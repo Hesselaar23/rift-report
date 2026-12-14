@@ -1577,7 +1577,8 @@
     },
     {
      "n": 1,
-     "name": "Not So Fast!"
+     "name": "Not So Fast!",
+     "img": "e576fefdce72ad862a7e374bf8c0fd509f359da9-744x1039.png"
     },
     {
      "n": 1,
@@ -5892,7 +5893,8 @@
    "main": [
     {
      "n": 1,
-     "name": "Vex Apathetic"
+     "name": "Vex Apathetic",
+     "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png"
     },
     {
      "n": 1,
@@ -7682,7 +7684,8 @@
     },
     {
      "n": 1,
-     "name": "Not So Fast!"
+     "name": "Not So Fast!",
+     "img": "e576fefdce72ad862a7e374bf8c0fd509f359da9-744x1039.png"
     },
     {
      "n": 1,
@@ -8437,7 +8440,8 @@
     },
     {
      "n": 1,
-     "name": "Evelyn, Entrancing"
+     "name": "Evelyn, Entrancing",
+     "img": "1cea41a2b9c3de59a1c95ceacc59950be1d01907-744x1039.png"
     },
     {
      "n": 1,
@@ -9010,7 +9014,8 @@
     },
     {
      "n": 1,
-     "name": "Smokescreen"
+     "name": "Smokescreen",
+     "img": "06c34457afd09b828ee0b2862ed51eb31004d888-744x1039.png"
     },
     {
      "n": 1,
@@ -13005,7 +13010,8 @@
     },
     {
      "n": 1,
-     "name": "in Zhao, Vigilant"
+     "name": "in Zhao, Vigilant",
+     "img": "ec694ac53a49fd4419434cb144daaaf0f38da574-744x1039.png"
     },
     {
      "n": 1,
@@ -13859,11 +13865,13 @@
    "main": [
     {
      "n": 1,
-     "name": "Kaisa daughter of the void"
+     "name": "Kaisa daughter of the void",
+     "img": "3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png"
     },
     {
      "n": 1,
-     "name": "kaisa survivor"
+     "name": "kaisa survivor",
+     "img": "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png"
     },
     {
      "n": 1,
@@ -13887,11 +13895,13 @@
     },
     {
      "n": 3,
-     "name": "thousand tailed watcher"
+     "name": "thousand tailed watcher",
+     "img": "b20e5644c33924a58e0497dd9f7db19723147003-744x1039.png"
     },
     {
      "n": 1,
-     "name": "ferous forerunner"
+     "name": "ferous forerunner",
+     "img": "b2873a352c0158a677255894cec458d1c17709f7-744x1039.png"
     },
     {
      "n": 1,
@@ -26472,7 +26482,8 @@
     },
     {
      "n": 3,
-     "name": "Bedevilling Stranger"
+     "name": "Bedevilling Stranger",
+     "img": "d112a706fe957e5cea58ea1e4366ac02e3ba292b-744x1039.png"
     },
     {
      "n": 2,
@@ -28721,7 +28732,8 @@
    "sideboard": [
     {
      "n": 1,
-     "name": "Whiteflamme Protector"
+     "name": "Whiteflamme Protector",
+     "img": "a5cdd793736f915fa1b4ea388af66de7b2bc00cb-744x1039.png"
     },
     {
      "n": 1,
@@ -28775,6 +28787,7 @@
    "tier": "d1",
    "id": "vegas-rc-157",
    "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "championImg": "4d9e9cc17be6aebf33ee1db42b515ad87ba8ee8c-744x1039.png",
    "playerSlug": "kxmzzy",
    "counts": {
     "main": 39,
@@ -34000,7 +34013,8 @@
     },
     {
      "n": 1,
-     "name": "Evelyn, Entrancing"
+     "name": "Evelyn, Entrancing",
+     "img": "1cea41a2b9c3de59a1c95ceacc59950be1d01907-744x1039.png"
     },
     {
      "n": 1,
@@ -46222,11 +46236,13 @@
    "main": [
     {
      "n": 1,
-     "name": "Kai'sa,  daughter of the void"
+     "name": "Kai'sa,  daughter of the void",
+     "img": "3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png"
     },
     {
      "n": 1,
-     "name": "Kai'sa Survior"
+     "name": "Kai'sa Survior",
+     "img": "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png"
     },
     {
      "n": 2,
@@ -46345,7 +46361,8 @@
     },
     {
      "n": 1,
-     "name": "get excited"
+     "name": "get excited",
+     "img": "2906c932c482af17fbb2979a8c42a6992f95d6a6-744x1039.png"
     },
     {
      "n": 2,
@@ -46354,7 +46371,8 @@
     },
     {
      "n": 1,
-     "name": "thermal beam"
+     "name": "thermal beam",
+     "img": "88661e852b864491e6d7f5f087caf4263f61c361-744x1039.png"
     },
     {
      "n": 1,
@@ -46368,7 +46386,8 @@
     },
     {
      "n": 1,
-     "name": "skysplitter"
+     "name": "skysplitter",
+     "img": "01faae468720dd5bf5e3fe12ba56c01af70263be-744x1039.png"
     }
    ],
    "battlefields": [
@@ -56952,7 +56971,8 @@
    "main": [
     {
      "n": 1,
-     "name": "Riven, Deserter (Chosen Champion)"
+     "name": "Riven, Deserter (Chosen Champion)",
+     "img": "59c080321a697164c9eeb6f0ad297ff0d0b85808-744x1039.png"
     },
     {
      "n": 2,
@@ -61257,7 +61277,8 @@
     },
     {
      "n": 2,
-     "name": "Stupify"
+     "name": "Stupify",
+     "img": "837a5976192bbf8bdb4086429802167548ecc119-744x1039.png"
     },
     {
      "n": 2,

@@ -2936,7 +2936,9 @@
     },
     {
      "n": 1,
-     "name": "Trapping Ground"
+     "name": "Trapping Ground",
+     "img": "234bb01e24892aefa024ae402f6ee7703ccdbbd4-1039x744.png",
+     "land": true
     },
     {
      "n": 1,
