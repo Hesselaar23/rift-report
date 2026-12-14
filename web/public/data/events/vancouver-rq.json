@@ -665,6 +665,13 @@
    "playerSlug": "alanzq",
    "placement": "Champion",
    "tier": "t1",
+   "price": {
+    "usd": 92.76,
+    "sideboardUsd": 87.41,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -813,6 +820,13 @@
    "playerSlug": "samdsherman",
    "placement": "Finalist",
    "tier": "t2",
+   "price": {
+    "usd": 273.5,
+    "sideboardUsd": 6.01,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -976,6 +990,13 @@
    "playerSlug": "housesarebig",
    "placement": "Top 4",
    "tier": "t4",
+   "price": {
+    "usd": 177.85,
+    "sideboardUsd": 10.81,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -1149,6 +1170,13 @@
    "playerSlug": "dhawally",
    "placement": "Top 4",
    "tier": "t4",
+   "price": {
+    "usd": 93.07,
+    "sideboardUsd": 87.25,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -1317,6 +1345,13 @@
    "playerSlug": "rocklho",
    "placement": "Top 8",
    "tier": "t8",
+   "price": {
+    "usd": 92.26,
+    "sideboardUsd": 9.25,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -1500,6 +1535,13 @@
    "playerSlug": "arito",
    "placement": "Top 8",
    "tier": "t8",
+   "price": {
+    "usd": 136,
+    "sideboardUsd": 25.98,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -1663,6 +1705,13 @@
    "playerSlug": "swagyolo420yea",
    "placement": "Top 8",
    "tier": "t8",
+   "price": {
+    "usd": 127.97,
+    "sideboardUsd": 3.52,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -1856,6 +1905,13 @@
    "playerSlug": "baobaoaz",
    "placement": "Top 8",
    "tier": "t8",
+   "price": {
+    "usd": 155.5,
+    "sideboardUsd": 2.89,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -2009,6 +2065,13 @@
    "playerSlug": "ddragon999",
    "placement": "Top 16",
    "tier": "t16",
+   "price": {
+    "usd": 56.52,
+    "sideboardUsd": 25.75,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -2192,6 +2255,13 @@
    "playerSlug": "prismaticismism",
    "placement": "Top 16",
    "tier": "t16",
+   "price": {
+    "usd": 222.2,
+    "sideboardUsd": 18.09,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -2345,6 +2415,13 @@
    "playerSlug": "ricemaster",
    "placement": "Top 16",
    "tier": "t16",
+   "price": {
+    "usd": 177.75,
+    "sideboardUsd": 12.55,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -2528,6 +2605,13 @@
    "playerSlug": "sinzari",
    "placement": "Top 16",
    "tier": "t16",
+   "price": {
+    "usd": 255.99,
+    "sideboardUsd": 26.37,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -2681,6 +2765,13 @@
    "playerSlug": "riuzake",
    "placement": "Best of",
    "tier": "bo",
+   "price": {
+    "usd": 109,
+    "sideboardUsd": 37.59,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -2874,6 +2965,13 @@
    "playerSlug": "royy",
    "placement": "Best of",
    "tier": "bo",
+   "price": {
+    "usd": 212.96,
+    "sideboardUsd": 9.45,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -3032,6 +3130,13 @@
    "playerSlug": "zrob",
    "placement": "Best of",
    "tier": "bo",
+   "price": {
+    "usd": 223.55,
+    "sideboardUsd": 19.62,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -3215,6 +3320,13 @@
    "playerSlug": "slabshark2025",
    "placement": "Best of",
    "tier": "bo",
+   "price": {
+    "usd": 100.52,
+    "sideboardUsd": 91.04,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -3368,6 +3480,13 @@
    "playerSlug": "noveggies",
    "placement": "Best of",
    "tier": "bo",
+   "price": {
+    "usd": 154.14,
+    "sideboardUsd": 143.97,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -3556,6 +3675,13 @@
    "playerSlug": "matcharuzu",
    "placement": "Best of",
    "tier": "bo",
+   "price": {
+    "usd": 166.51,
+    "sideboardUsd": 6.13,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -3724,6 +3850,13 @@
    "playerSlug": "chungus",
    "placement": "Best of",
    "tier": "bo",
+   "price": {
+    "usd": 258.01,
+    "sideboardUsd": 39.43,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -3907,6 +4040,13 @@
    "playerSlug": "zaboomafoo",
    "placement": "Best of",
    "tier": "bo",
+   "price": {
+    "usd": 64.1,
+    "sideboardUsd": 21.26,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -4080,6 +4220,13 @@
    "playerSlug": "tingfw",
    "placement": "Best of",
    "tier": "bo",
+   "price": {
+    "usd": 186.1,
+    "sideboardUsd": 39.37,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -4233,6 +4380,13 @@
    "playerSlug": "lunasky",
    "placement": "Best of",
    "tier": "bo",
+   "price": {
+    "usd": 44.51,
+    "sideboardUsd": 96.18,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -4411,6 +4565,13 @@
    "playerSlug": "tex",
    "placement": "Best of",
    "tier": "bo",
+   "price": {
+    "usd": 48.23,
+    "sideboardUsd": 1.87,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -4589,6 +4750,13 @@
    "playerSlug": "ghaelwinds",
    "placement": "Best of",
    "tier": "bo",
+   "price": {
+    "usd": 73.09,
+    "sideboardUsd": 2.64,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -4752,6 +4920,13 @@
    "playerSlug": "collin-k",
    "placement": "Best of",
    "tier": "bo",
+   "price": {
+    "usd": 205.72,
+    "sideboardUsd": 5.25,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -4905,6 +5080,13 @@
    "playerSlug": "violetexe",
    "placement": "Best of",
    "tier": "bo",
+   "price": {
+    "usd": 216.03,
+    "sideboardUsd": 31.22,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -5078,6 +5260,13 @@
    "playerSlug": "blaedsounds",
    "placement": "Best of",
    "tier": "bo",
+   "price": {
+    "usd": 180.98,
+    "sideboardUsd": 8.23,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -5251,6 +5440,13 @@
    "playerSlug": "dinobravo",
    "placement": "Best of",
    "tier": "bo",
+   "price": {
+    "usd": 79.36,
+    "sideboardUsd": 9.83,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -5414,6 +5610,13 @@
    "playerSlug": "kiiro",
    "placement": "Best of",
    "tier": "bo",
+   "price": {
+    "usd": 81.89,
+    "sideboardUsd": 70.47,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -5582,6 +5785,13 @@
    "playerSlug": "terrythecactus",
    "placement": "Best of",
    "tier": "bo",
+   "price": {
+    "usd": 225.88,
+    "sideboardUsd": 13.31,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -5770,6 +5980,13 @@
    "playerSlug": "youknowwho",
    "placement": "Best of",
    "tier": "bo",
+   "price": {
+    "usd": 105.58,
+    "sideboardUsd": 8.5,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -5948,6 +6165,13 @@
    "playerSlug": "boulevard",
    "placement": "Best of",
    "tier": "bo",
+   "price": {
+    "usd": 31.6,
+    "sideboardUsd": 2.34,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -6126,6 +6350,13 @@
    "playerSlug": "suoo",
    "placement": "Best of",
    "tier": "bo",
+   "price": {
+    "usd": 113.05,
+    "sideboardUsd": 1.78,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -6274,6 +6505,13 @@
    "playerSlug": "stephe",
    "placement": "Best of",
    "tier": "bo",
+   "price": {
+    "usd": 122.27,
+    "sideboardUsd": 2.41,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -6422,6 +6660,13 @@
    "playerSlug": "villionaire",
    "placement": "Best of",
    "tier": "bo",
+   "price": {
+    "usd": 296.93,
+    "sideboardUsd": 2.18,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -6590,6 +6835,13 @@
    "playerSlug": "alienbed",
    "placement": "Best of",
    "tier": "bo",
+   "price": {
+    "usd": 167.22,
+    "sideboardUsd": 45.76,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -6766,6 +7018,13 @@
    "playerSlug": "bargosy",
    "placement": "Best of",
    "tier": "bo",
+   "price": {
+    "usd": 111.97,
+    "sideboardUsd": 1.85,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -6929,6 +7188,13 @@
    "playerSlug": "swainy",
    "placement": "Best of",
    "tier": "bo",
+   "price": {
+    "usd": 100.29,
+    "sideboardUsd": 4.61,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -7087,6 +7353,13 @@
    "playerSlug": "ennelle",
    "placement": "Best of",
    "tier": "bo",
+   "price": {
+    "usd": 168.55,
+    "sideboardUsd": 15.12,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -7275,6 +7548,13 @@
    "playerSlug": "spiritless",
    "placement": "Best of",
    "tier": "bo",
+   "price": {
+    "usd": 108.77,
+    "sideboardUsd": 5.65,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -7443,6 +7723,13 @@
    "playerSlug": "nack",
    "placement": "Best of",
    "tier": "bo",
+   "price": {
+    "usd": 208.96,
+    "sideboardUsd": 50.3,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
@@ -7606,6 +7893,13 @@
    "playerSlug": "davo88",
    "placement": "Best of",
    "tier": "bo",
+   "price": {
+    "usd": 56.61,
+    "sideboardUsd": 9.84,
+    "missing": 0,
+    "missingSideboard": 0,
+    "asOf": "2026-12-13T20:06:24+0000"
+   },
    "counts": {
     "main": 39,
     "battlefields": 3,
