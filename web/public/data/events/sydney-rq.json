@@ -8,12 +8,15 @@
   "deckCount": 42,
   "rosterCount": null,
   "hasDecks": true,
+  "standingsCount": null,
+  "inProgress": false,
   "champion": {
    "player": "EDG Rico1997",
    "playerSlug": "edg-rico1997",
    "legend": "Irelia, Blade Dancer"
   },
-  "sourceUrl": "https://playriftbound.com/en-us/news/organizedplay/sydneys-top-decks/"
+  "sourceUrl": "https://playriftbound.com/en-us/news/organizedplay/sydneys-top-decks/",
+  "standingsUrl": null
  },
  "legendMeta": [
   {
@@ -7412,5 +7415,7 @@
    }
   }
  ],
- "roster": null
+ "roster": null,
+ "standings": null,
+ "bracket": null
 }

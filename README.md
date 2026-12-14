@@ -5,7 +5,7 @@ published results for: **legend meta breakdowns, full decklists, rosters, and a 
 with all of their published placements. All data comes from **official Riot Organized Play** pages
 on playriftbound.com.
 
-Live at **https://riftbound.hesselaar.dev**. It updates itself daily.
+Live at **https://riftbound.hesselaar.dev**. It updates itself every 3 hours.
 
 ## How the data flows
 
@@ -19,8 +19,10 @@ pipeline/lib/parse.mjs          tables → legend meta + decks
         ▼
 data/articles/<slug>.json       committed cache, one per article (only rewritten when content changes)
 data/events.registry.json       one entry per article: slug, name, kind, city, location, date
-data/rosters/<event>.json       optional full rosters (see "RC rosters" below)
+data/rosters/<event>.json       optional full rosters (see "Event pages" below)
+data/standings/<event>.json     official standings from the event page (see "Event pages" below)
 data/cards.json                 card art index from Riot's official card gallery (kept if the gallery fails)
+data/legends.json               legend card codes ("unl-193") → names ("Vex, Gloomist"), from the same gallery
         ▼
 pipeline/lib/site.mjs           events + players (+ legends filled in from champions)
         ▼
@@ -32,9 +34,9 @@ web/public/data/events/*.json   fetched per event: decks, legend table, roster
 If one article fails to load or parse, its last good cache is kept and the rest still update.
 The run fails outright only when the index can't be loaded or every article fails.
 
-### Daily run
+### Scheduled run
 
-`.github/workflows/update.yml` runs at 05:00 UTC every day, and on demand
+`.github/workflows/update.yml` runs every 3 hours (GitHub may start it late), and on demand
 (`gh workflow run update.yml`). It tests, updates, builds `web/`, deploys with
 `wrangler deploy`, then commits any data changes back to `main`. It needs two repo secrets:
 `CLOUDFLARE_API_TOKEN` (from the "Edit Cloudflare Workers" template) and `CLOUDFLARE_ACCOUNT_ID`.
@@ -71,9 +73,13 @@ it can't match (usually typos in an article) show as a name tile.
 **Legends.** Some articles (e.g. Houston) list only the champion. The legend is then filled in
 when exactly one known legend matches that champion, and the site marks it "from champion".
 
-**RC rosters.** The full player list of an RC is only on its event page. Add the event's id as
-`"rosterEventId"` to its registry entry and the next run fetches the roster once into
-`data/rosters/<event>.json`. An event whose results aren't published yet (like the NA Regional
+**Event pages.** An event's page on playriftbound.com (`/en-US/events/<id>`) has its player list and,
+once rounds are played, the official standings: every player's final rank, Swiss record, Day 2 and
+top cut finish, and legend (no card lists). Add the event's id as `"rosterEventId"` to its registry
+entry. The next run fetches the roster once into `data/rosters/<event>.json`, and fetches the
+standings into `data/standings/<event>.json` on every run until the event is COMPLETED. With
+standings, the event shows a champion, a standings table and a legend breakdown even before Riot
+publishes decklists, and every player in it gets their placement on their player page. An event whose results aren't published yet (like the NA Regional
 Championship, `vegas-rc`) is an entry with no `articleSlug`; it shows its roster only. When Riot
 publishes its results article, the updater registers that article as a new entry: move its
 `articleSlug` onto the existing entry and delete the new one, so the roster and the decks share one page.

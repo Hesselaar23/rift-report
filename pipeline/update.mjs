@@ -9,7 +9,8 @@ import { INDEX_URL, listResultsArticles, indexTruncated, parseRoster, contentHas
 import { playerKey, suspectDuplicates } from './lib/identity.mjs';
 import { upsertFromArticle } from './lib/registry.mjs';
 import { buildSite } from './lib/site.mjs';
-import { GALLERY_URL, parseGallery, buildCardIndex } from './lib/cards.mjs';
+import { GALLERY_URL, parseGallery, buildCardIndex, buildLegendCodes } from './lib/cards.mjs';
+import { parseStandings, STANDINGS_VERSION } from './lib/standings.mjs';
 
 /** Fewer cards than this means the gallery page changed shape; keep the cached art instead. */
 const MIN_GALLERY_CARDS = 500;
@@ -50,7 +51,7 @@ export async function runUpdate(deps) {
   const prefixes = readJSON(join(dataDir, 'team-prefixes.json'), []);
   const articlesDir = join(dataDir, 'articles');
 
-  const result = { changed: [], added: [], unparseable: [], failed: [], suspects: [] };
+  const result = { changed: [], added: [], unparseable: [], failed: [], suspects: [], standings: [] };
   const pending = [];
   for (const { slug, url } of listed) {
     let page;
@@ -92,31 +93,55 @@ export async function runUpdate(deps) {
   }
   if (result.added.length) writeJSON(regPath, registry);
 
-  // Rosters for events with a hand-supplied event id and no roster yet.
+  // Event pages (hand-supplied event id): the roster once, and the standings until the event is completed.
   const rosters = {};
+  const standings = {};
   for (const e of registry.entries) {
-    const p = join(dataDir, 'rosters', `${e.slug}.json`);
-    if (existsSync(p)) rosters[e.slug] = readJSON(p);
-    else if (e.rosterEventId) {
-      try {
-        const players = parseRoster(await fetchText(`https://playriftbound.com/en-US/events/${e.rosterEventId}`));
+    const rosterPath = join(dataDir, 'rosters', `${e.slug}.json`);
+    const standingsPath = join(dataDir, 'standings', `${e.slug}.json`);
+    if (existsSync(rosterPath)) rosters[e.slug] = readJSON(rosterPath);
+    if (existsSync(standingsPath)) standings[e.slug] = readJSON(standingsPath);
+    const needRoster = !rosters[e.slug];
+    const saved = standings[e.slug];
+    const needStandings = saved?.status !== 'COMPLETED' || saved?.version !== STANDINGS_VERSION;
+    if (!e.rosterEventId || (!needRoster && !needStandings)) continue;
+    let html;
+    try {
+      html = await fetchText(`https://playriftbound.com/en-US/events/${e.rosterEventId}`);
+    } catch (err) {
+      log(`event page failed: ${e.slug} (${err.message})`);
+      continue;
+    }
+    if (needRoster) {
+      const players = parseRoster(html);
+      if (players.length) {
         rosters[e.slug] = { eventId: e.rosterEventId, players };
-        writeJSON(p, rosters[e.slug]);
+        writeJSON(rosterPath, rosters[e.slug]);
         log(`roster: ${e.slug} (${players.length} players)`);
-      } catch (err) {
-        log(`roster failed: ${e.slug} (${err.message})`);
+      } else log(`roster: ${e.slug} has no players listed yet`);
+    }
+    if (needStandings) {
+      const parsed = parseStandings(html);
+      if (parsed?.players.length) {
+        standings[e.slug] = { eventId: e.rosterEventId, version: STANDINGS_VERSION, ...parsed };
+        if (writeJSON(standingsPath, standings[e.slug])) {
+          result.standings.push(e.slug);
+          log(`standings: ${e.slug} (${parsed.status}, ${parsed.players.length} players)`);
+        }
       }
     }
   }
 
   // Card art from the official gallery; any problem keeps the cached index (art is never wiped).
   const cardsPath = join(dataDir, 'cards.json');
+  const legendsPath = join(dataDir, 'legends.json');
   try {
     const gallery = parseGallery(await fetchText(GALLERY_URL));
     const legends = gallery.filter((c) => c.type === 'legend').length;
     const landscape = gallery.filter((c) => c.orientation === 'landscape').length;
     if (gallery.length >= MIN_GALLERY_CARDS && legends >= MIN_GALLERY_LEGENDS && landscape >= MIN_GALLERY_LANDSCAPE) {
       if (writeJSON(cardsPath, buildCardIndex(gallery))) log(`card gallery: updated (${gallery.length} cards)`);
+      writeJSON(legendsPath, buildLegendCodes(gallery));
     } else {
       log(`card gallery: unexpected shape (${gallery.length} cards, ${legends} legends, ${landscape} landscape) — keeping the cached art`);
     }
@@ -124,6 +149,7 @@ export async function runUpdate(deps) {
     log(`card gallery failed (${err.message}) — keeping the cached art`);
   }
   const cards = readJSON(cardsPath, undefined);
+  const legendCodes = readJSON(legendsPath, {});
 
   // Regenerate the site data from every cached article.
   const articles = {};
@@ -133,7 +159,7 @@ export async function runUpdate(deps) {
       articles[a.articleSlug] = a;
     }
   }
-  const { site, details } = buildSite({ registry, articles, rosters, aliases, prefixes, cards });
+  const { site, details } = buildSite({ registry, articles, rosters, standings, legendCodes, aliases, prefixes, cards });
   writeJSON(join(outDir, 'src', 'data', 'site.json'), site);
   const eventsDir = join(outDir, 'public', 'data', 'events');
   mkdirSync(eventsDir, { recursive: true });
@@ -168,6 +194,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     });
     console.log(`\nchanged: ${r.changed.length ? r.changed.join(', ') : 'none'}`);
     console.log(`new events: ${r.added.length ? r.added.join(', ') : 'none'}`);
+    console.log(`standings: ${r.standings.length ? r.standings.join(', ') : 'none'}`);
     console.log(`unparseable: ${r.unparseable.length ? r.unparseable.join(', ') : 'none'}`);
     console.log(`failed: ${r.failed.length ? r.failed.join(', ') : 'none'}`);
   } catch (err) {

@@ -1,10 +1,11 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { parseGallery, buildCardIndex, lookupCard, canonicalLegend } from '../lib/cards.mjs';
+import { parseGallery, buildCardIndex, buildLegendCodes, lookupCard, canonicalLegend } from '../lib/cards.mjs';
 
 const BASE = 'https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/';
-const card = (name, subtitle, type, code, file, orientation = 'portrait') => ({
+const card = (name, subtitle, type, code, file, orientation = 'portrait', tag = undefined) => ({
   id: code.toLowerCase(), name, ...(subtitle ? { subtitle } : {}), publicCode: code, orientation,
+  ...(tag ? { tags: { tags: [].concat(tag) } } : {}),
   cardType: { type: [{ id: type }] },
   cardImage: { url: `${BASE}${file}?accountingTag=RB`, dimensions: { width: 744, height: 1039 } },
 });
@@ -14,8 +15,8 @@ const gallery = (items) =>
 const ITEMS = [
   card('Vex', 'Cheerless', 'unit', 'SFD-146/221', 'vexbase-744x1039.png'),
   card('Vex', 'Cheerless', 'unit', 'SFD-146a/221', 'vexalt-744x1039.png'),
-  card('Glorious Executioner', null, 'legend', 'SFD-242/221', 'draven-over-744x1039.png'),
-  card('Glorious Executioner', null, 'legend', 'SFD-185/221', 'draven-base-744x1039.png'),
+  card('Glorious Executioner', null, 'legend', 'SFD-242/221', 'draven-over-744x1039.png', 'portrait', 'Draven'),
+  card('Glorious Executioner', null, 'legend', 'SFD-185/221', 'draven-base-744x1039.png', 'portrait', 'Draven'),
   card('Hunters’ Circle', null, 'battlefield', 'RAD-163/167', 'circle-1039x744.png', 'landscape'),
   card('Moonfall', null, 'spell', 'OGN-010/298', 'moonfall-744x1039.png'),
 ];
@@ -23,7 +24,7 @@ const ITEMS = [
 test('parseGallery reads every card with its image path', () => {
   const cards = parseGallery(gallery(ITEMS));
   assert.equal(cards.length, 6);
-  assert.deepEqual(cards[0], { name: 'Vex', subtitle: 'Cheerless', type: 'unit', orientation: 'portrait', code: 'SFD-146/221', img: 'vexbase-744x1039.png' });
+  assert.deepEqual(cards[0], { name: 'Vex', subtitle: 'Cheerless', type: 'unit', orientation: 'portrait', code: 'SFD-146/221', img: 'vexbase-744x1039.png', tags: [] });
 });
 
 test('parseGallery returns [] when the page has no card list', () => {
@@ -79,4 +80,19 @@ test('a legend title with a stray leading "the" resolves to the official spellin
   assert.equal(canonicalLegend(idx, 'Zed, the Unknown'), 'Zed, the Unknown', 'unknown legends keep their spelling');
   assert.equal(canonicalLegend(undefined, 'Draven, the Glorious Executioner'), 'Draven, the Glorious Executioner');
   assert.equal(canonicalLegend(idx, ''), '');
+});
+
+test('buildLegendCodes maps event-page legend codes to "Champion, Title"', () => {
+  const items = [
+    ...ITEMS,
+    card('Kennen', 'Swift', 'unit', 'VEN-010/166', 'kennen-744x1039.png'),
+    card('Heart of the Tempest', null, 'legend', 'VEN-155/166', 'kennen-legend-744x1039.png', 'portrait', ['Yordle', 'Kennen']),
+    card('Wuju Bladesman', 'Starter', 'legend', 'OGS-019/024', 'yi-744x1039.png', 'portrait', ['Master Yi']),
+  ];
+  assert.deepEqual(buildLegendCodes(parseGallery(gallery(items))), {
+    'ogs-019': 'Master Yi, Wuju Bladesman',
+    'sfd-185': 'Draven, Glorious Executioner',
+    'sfd-242': 'Draven, Glorious Executioner',
+    'ven-155': 'Kennen, Heart of the Tempest',
+  });
 });

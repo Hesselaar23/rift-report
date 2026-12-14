@@ -1,7 +1,8 @@
 // Shapes of the generated data (pipeline/lib/site.mjs writes them).
 /** img: file name on Riot's CDN (see lib/cards.ts); land: landscape card (battlefields). */
 export type CardLine = { n: number; name: string; img?: string; land?: true };
-export type Tier = "t1" | "t2" | "t4" | "t8" | "t16" | "bo";
+/** bo: in a "best of" article without a top cut placing; d2/d1: official standings, made Day 2 or not. */
+export type Tier = "t1" | "t2" | "t4" | "t8" | "t16" | "bo" | "d2" | "d1";
 export type Kind = "RC" | "RQ";
 
 export type LegendMeta = { legend: string; day1: number; day2: number; pctDay1: string; pctDay2: string };
@@ -15,8 +16,13 @@ export type EventSummary = {
   deckCount: number;
   rosterCount: number | null;
   hasDecks: boolean;
+  /** players in the official standings (from the event page), null when there are none */
+  standingsCount: number | null;
+  /** official standings exist but the event isn't finished */
+  inProgress: boolean;
   champion: { player: string; playerSlug: string; legend: string } | null;
   sourceUrl: string | null;
+  standingsUrl: string | null;
 };
 
 export type PlayerResult = {
@@ -24,13 +30,17 @@ export type PlayerResult = {
   eventName: string;
   date: string | null;
   kind: Kind;
-  deckId: string;
+  /** null: an official placement without a published deck */
+  deckId: string | null;
   placement: string;
   tier: Tier;
   overallRank: number | null;
   legend: string;
   champion: string;
   legendInferred?: true;
+  /** Swiss record W-L-D and points, from the official standings */
+  record?: string;
+  points?: number;
 };
 
 export type PlayerSummary = { slug: string; name: string; handles: string[]; results: PlayerResult[] };
@@ -55,10 +65,39 @@ export type Deck = {
   sideboard: CardLine[];
 };
 
+export type Standing = {
+  rank: number;
+  player: string;
+  playerSlug: string;
+  legend: string | null;
+  legendImg?: string;
+  record: string;
+  points: number;
+  day2: boolean;
+  placement: string;
+  tier: Tier;
+};
+
+export type BracketSide = {
+  name: string | null;
+  seed: number | null;
+  /** games won in this match */
+  wins: number;
+  winner: boolean;
+  playerSlug: string | null;
+  legend: string | null;
+  legendImg?: string;
+};
+export type BracketMatch = { status: string; sides: BracketSide[] };
+export type BracketRound = { name: string; matches: BracketMatch[] };
+
 export type EventDetail = {
   event: EventSummary;
   legendMeta: LegendMeta[];
   legendSpotlight: { legend: string; decks: number; best: number }[];
   decks: Deck[];
   roster: { name: string; playerSlug: string | null }[] | null;
+  standings: Standing[] | null;
+  /** top cut, first round first */
+  bracket: BracketRound[] | null;
 };

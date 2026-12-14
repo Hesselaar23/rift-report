@@ -8,12 +8,15 @@
   "deckCount": 33,
   "rosterCount": null,
   "hasDecks": true,
+  "standingsCount": null,
+  "inProgress": false,
   "champion": {
    "player": "SAMDSHERMAN",
    "playerSlug": "samdsherman",
    "legend": "Draven, Glorious Executioner"
   },
-  "sourceUrl": "https://playriftbound.com/en-us/news/organizedplay/vegas-top-decks/"
+  "sourceUrl": "https://playriftbound.com/en-us/news/organizedplay/vegas-top-decks/",
+  "standingsUrl": null
  },
  "legendMeta": [
   {
@@ -5863,5 +5866,7 @@
    }
   }
  ],
- "roster": null
+ "roster": null,
+ "standings": null,
+ "bracket": null
 }

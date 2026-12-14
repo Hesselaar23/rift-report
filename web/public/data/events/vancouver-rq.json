@@ -8,12 +8,15 @@
   "deckCount": 42,
   "rosterCount": null,
   "hasDecks": true,
+  "standingsCount": null,
+  "inProgress": false,
   "champion": {
    "player": "Alanzq",
    "playerSlug": "alanzq",
    "legend": "Diana, Scorn of the Moon"
   },
-  "sourceUrl": "https://playriftbound.com/en-us/news/organizedplay/vancouvers-top-decks/"
+  "sourceUrl": "https://playriftbound.com/en-us/news/organizedplay/vancouvers-top-decks/",
+  "standingsUrl": null
  },
  "legendMeta": [
   {
@@ -7610,5 +7613,7 @@
    }
   }
  ],
- "roster": null
+ "roster": null,
+ "standings": null,
+ "bracket": null
 }

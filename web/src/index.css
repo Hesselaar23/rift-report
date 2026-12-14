@@ -145,7 +145,7 @@
 .tier-t2 { background: #cfd6e6; color: #10151f; border: 0; }
 .tier-t4 { background: var(--rb-teal); color: #042a26; border: 0; }
 .tier-t8 { background: #5b8cff; color: #fff; border: 0; }
-.tier-t16, .tier-bo { background: color-mix(in oklab, var(--foreground) 10%, transparent); color: var(--muted-foreground); border: 0; }
+.tier-t16, .tier-bo, .tier-d2, .tier-d1 { background: color-mix(in oklab, var(--foreground) 10%, transparent); color: var(--muted-foreground); border: 0; }
 .bar-d1 { background: linear-gradient(90deg, var(--rb-teal), #5b8cff); }
 .bar-d2 { background: linear-gradient(90deg, var(--rb-gold), var(--rb-gold2)); }
 .live-dot { animation: rb-pulse 1.8s infinite; }

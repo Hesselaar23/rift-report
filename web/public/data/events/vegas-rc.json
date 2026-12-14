@@ -8,16 +8,220 @@
   "deckCount": 0,
   "rosterCount": 391,
   "hasDecks": false,
-  "champion": null,
-  "sourceUrl": null
+  "standingsCount": 373,
+  "inProgress": false,
+  "champion": {
+   "player": "ASC A Turtle",
+   "playerSlug": "a-turtle",
+   "legend": "Kennen, Heart of the Tempest"
+  },
+  "sourceUrl": null,
+  "standingsUrl": "https://playriftbound.com/en-US/events/117670866933751199"
  },
- "legendMeta": [],
+ "legendMeta": [
+  {
+   "legend": "Nasus",
+   "day1": 52,
+   "day2": 18,
+   "pctDay1": "13.9%",
+   "pctDay2": "15.1%"
+  },
+  {
+   "legend": "Irelia",
+   "day1": 39,
+   "day2": 13,
+   "pctDay1": "10.5%",
+   "pctDay2": "10.9%"
+  },
+  {
+   "legend": "Vex",
+   "day1": 37,
+   "day2": 15,
+   "pctDay1": "9.9%",
+   "pctDay2": "12.6%"
+  },
+  {
+   "legend": "Fiora",
+   "day1": 36,
+   "day2": 12,
+   "pctDay1": "9.7%",
+   "pctDay2": "10.1%"
+  },
+  {
+   "legend": "Lillia",
+   "day1": 26,
+   "day2": 3,
+   "pctDay1": "7.0%",
+   "pctDay2": "2.5%"
+  },
+  {
+   "legend": "Diana",
+   "day1": 23,
+   "day2": 8,
+   "pctDay1": "6.2%",
+   "pctDay2": "6.7%"
+  },
+  {
+   "legend": "Kai'Sa",
+   "day1": 22,
+   "day2": 6,
+   "pctDay1": "5.9%",
+   "pctDay2": "5.0%"
+  },
+  {
+   "legend": "Ornn",
+   "day1": 21,
+   "day2": 2,
+   "pctDay1": "5.6%",
+   "pctDay2": "1.7%"
+  },
+  {
+   "legend": "Kennen",
+   "day1": 18,
+   "day2": 6,
+   "pctDay1": "4.8%",
+   "pctDay2": "5.0%"
+  },
+  {
+   "legend": "Master Yi",
+   "day1": 16,
+   "day2": 4,
+   "pctDay1": "4.3%",
+   "pctDay2": "3.4%"
+  },
+  {
+   "legend": "Sett",
+   "day1": 15,
+   "day2": 8,
+   "pctDay1": "4.0%",
+   "pctDay2": "6.7%"
+  },
+  {
+   "legend": "Azir",
+   "day1": 12,
+   "day2": 5,
+   "pctDay1": "3.2%",
+   "pctDay2": "4.2%"
+  },
+  {
+   "legend": "Rek'Sai",
+   "day1": 11,
+   "day2": 10,
+   "pctDay1": "2.9%",
+   "pctDay2": "8.4%"
+  },
+  {
+   "legend": "Rengar",
+   "day1": 9,
+   "day2": 3,
+   "pctDay1": "2.4%",
+   "pctDay2": "2.5%"
+  },
+  {
+   "legend": "Riven",
+   "day1": 6,
+   "day2": 3,
+   "pctDay1": "1.6%",
+   "pctDay2": "2.5%"
+  },
+  {
+   "legend": "Kha'Zix",
+   "day1": 5,
+   "day2": 1,
+   "pctDay1": "1.3%",
+   "pctDay2": "0.8%"
+  },
+  {
+   "legend": "Draven",
+   "day1": 4,
+   "day2": 2,
+   "pctDay1": "1.1%",
+   "pctDay2": "1.7%"
+  },
+  {
+   "legend": "Evelynn",
+   "day1": 3,
+   "day2": 0,
+   "pctDay1": "0.8%",
+   "pctDay2": "0.0%"
+  },
+  {
+   "legend": "LeBlanc",
+   "day1": 3,
+   "day2": 0,
+   "pctDay1": "0.8%",
+   "pctDay2": "0.0%"
+  },
+  {
+   "legend": "Viktor",
+   "day1": 3,
+   "day2": 0,
+   "pctDay1": "0.8%",
+   "pctDay2": "0.0%"
+  },
+  {
+   "legend": "Ezreal",
+   "day1": 2,
+   "day2": 0,
+   "pctDay1": "0.5%",
+   "pctDay2": "0.0%"
+  },
+  {
+   "legend": "Lucian",
+   "day1": 2,
+   "day2": 0,
+   "pctDay1": "0.5%",
+   "pctDay2": "0.0%"
+  },
+  {
+   "legend": "Pyke",
+   "day1": 2,
+   "day2": 0,
+   "pctDay1": "0.5%",
+   "pctDay2": "0.0%"
+  },
+  {
+   "legend": "Volibear",
+   "day1": 2,
+   "day2": 0,
+   "pctDay1": "0.5%",
+   "pctDay2": "0.0%"
+  },
+  {
+   "legend": "Jax",
+   "day1": 1,
+   "day2": 0,
+   "pctDay1": "0.3%",
+   "pctDay2": "0.0%"
+  },
+  {
+   "legend": "Lux",
+   "day1": 1,
+   "day2": 0,
+   "pctDay1": "0.3%",
+   "pctDay2": "0.0%"
+  },
+  {
+   "legend": "Rumble",
+   "day1": 1,
+   "day2": 0,
+   "pctDay1": "0.3%",
+   "pctDay2": "0.0%"
+  },
+  {
+   "legend": "Seraphine",
+   "day1": 1,
+   "day2": 0,
+   "pctDay1": "0.3%",
+   "pctDay2": "0.0%"
+  }
+ ],
  "legendSpotlight": [],
  "decks": [],
  "roster": [
   {
    "name": "0AK1IN",
-   "playerSlug": null
+   "playerSlug": "0ak1in"
   },
   {
    "name": "100T Alex",
@@ -25,11 +229,11 @@
   },
   {
    "name": "100T Manten",
-   "playerSlug": null
+   "playerSlug": "manten"
   },
   {
    "name": "100T Minh",
-   "playerSlug": null
+   "playerSlug": "minh"
   },
   {
    "name": "100T Mirru",
@@ -49,7 +253,7 @@
   },
   {
    "name": "3vo",
-   "playerSlug": null
+   "playerSlug": "3vo"
   },
   {
    "name": "AA Balou",
@@ -57,15 +261,15 @@
   },
   {
    "name": "ABG JiHoonAah",
-   "playerSlug": null
+   "playerSlug": "abg-jihoonaah"
   },
   {
    "name": "ABG matcharuzu",
-   "playerSlug": null
+   "playerSlug": "abg-matcharuzu"
   },
   {
    "name": "Aedric",
-   "playerSlug": null
+   "playerSlug": "aedric"
   },
   {
    "name": "aggresia",
@@ -73,11 +277,11 @@
   },
   {
    "name": "Aikado",
-   "playerSlug": null
+   "playerSlug": "aikado"
   },
   {
    "name": "aionlights",
-   "playerSlug": null
+   "playerSlug": "aionlights"
   },
   {
    "name": "Alex",
@@ -89,19 +293,19 @@
   },
   {
    "name": "An Qi Xu",
-   "playerSlug": null
+   "playerSlug": "an-qi-xu"
   },
   {
    "name": "andurieldani",
-   "playerSlug": null
+   "playerSlug": "andurieldani"
   },
   {
    "name": "AnimationModule",
-   "playerSlug": null
+   "playerSlug": "animationmodule"
   },
   {
    "name": "Anzid To Win",
-   "playerSlug": null
+   "playerSlug": "anzid-to-win"
   },
   {
    "name": "apexlyy",
@@ -109,7 +313,7 @@
   },
   {
    "name": "Apexy",
-   "playerSlug": null
+   "playerSlug": "apexy"
   },
   {
    "name": "Argan",
@@ -117,11 +321,11 @@
   },
   {
    "name": "Arya",
-   "playerSlug": null
+   "playerSlug": "arya"
   },
   {
    "name": "ASC A Turtle",
-   "playerSlug": null
+   "playerSlug": "a-turtle"
   },
   {
    "name": "ASC Brandon",
@@ -133,7 +337,7 @@
   },
   {
    "name": "ASC D1agram",
-   "playerSlug": null
+   "playerSlug": "d1agram"
   },
   {
    "name": "ASC Deamon",
@@ -145,11 +349,11 @@
   },
   {
    "name": "ASC Hfang",
-   "playerSlug": null
+   "playerSlug": "hfang"
   },
   {
    "name": "ASC Jaraoh",
-   "playerSlug": null
+   "playerSlug": "jaraoh"
   },
   {
    "name": "ASC JUN",
@@ -157,11 +361,11 @@
   },
   {
    "name": "ASC Loofbone",
-   "playerSlug": null
+   "playerSlug": "loofbone"
   },
   {
    "name": "ASC Marcus",
-   "playerSlug": null
+   "playerSlug": "marcus"
   },
   {
    "name": "ASC nalkpas",
@@ -169,7 +373,7 @@
   },
   {
    "name": "ASC PAUL",
-   "playerSlug": null
+   "playerSlug": "paul"
   },
   {
    "name": "ASC rien",
@@ -177,7 +381,7 @@
   },
   {
    "name": "ASC Ryan",
-   "playerSlug": null
+   "playerSlug": "ryan"
   },
   {
    "name": "ASC samdsherman",
@@ -185,27 +389,27 @@
   },
   {
    "name": "ASC weiseguy",
-   "playerSlug": null
+   "playerSlug": "weiseguy"
   },
   {
    "name": "Aserenation",
-   "playerSlug": null
+   "playerSlug": "aserenation"
   },
   {
    "name": "ASH Ashwin",
-   "playerSlug": null
+   "playerSlug": "ashwin"
   },
   {
    "name": "ASH DanNoble",
-   "playerSlug": null
+   "playerSlug": "dannoble"
   },
   {
    "name": "ASH rRat69ly",
-   "playerSlug": null
+   "playerSlug": "rrat69ly"
   },
   {
    "name": "ASH ue",
-   "playerSlug": null
+   "playerSlug": "ue"
   },
   {
    "name": "AshenOCE",
@@ -213,7 +417,7 @@
   },
   {
    "name": "Ashome",
-   "playerSlug": null
+   "playerSlug": "ashome"
   },
   {
    "name": "asiptofu",
@@ -225,15 +429,15 @@
   },
   {
    "name": "AURL Xapo",
-   "playerSlug": null
+   "playerSlug": "aurl-xapo"
   },
   {
    "name": "AverageManStan",
-   "playerSlug": null
+   "playerSlug": "averagemanstan"
   },
   {
    "name": "bakedkale",
-   "playerSlug": null
+   "playerSlug": "bakedkale"
   },
   {
    "name": "BaoBaoaz",
@@ -245,15 +449,15 @@
   },
   {
    "name": "Ben Bigger",
-   "playerSlug": null
+   "playerSlug": "ben-bigger"
   },
   {
    "name": "BlackSesame",
-   "playerSlug": null
+   "playerSlug": "blacksesame"
   },
   {
    "name": "Blade",
-   "playerSlug": null
+   "playerSlug": "blade"
   },
   {
    "name": "Blank",
@@ -269,7 +473,7 @@
   },
   {
    "name": "Bolun Zhang",
-   "playerSlug": null
+   "playerSlug": "bolun-zhang"
   },
   {
    "name": "Boulevard",
@@ -277,7 +481,7 @@
   },
   {
    "name": "BOY W0ND3R",
-   "playerSlug": null
+   "playerSlug": "boy-w0nd3r"
   },
   {
    "name": "BQO Caravaggio",
@@ -285,7 +489,7 @@
   },
   {
    "name": "Brinster",
-   "playerSlug": null
+   "playerSlug": "brinster"
   },
   {
    "name": "bsweitz",
@@ -293,35 +497,35 @@
   },
   {
    "name": "Burn Victim",
-   "playerSlug": null
+   "playerSlug": "burn-victim"
   },
   {
    "name": "BurningX",
-   "playerSlug": null
+   "playerSlug": "burningx"
   },
   {
    "name": "buttöns",
-   "playerSlug": null
+   "playerSlug": "buttons"
   },
   {
    "name": "Caban",
-   "playerSlug": null
+   "playerSlug": "caban"
   },
   {
    "name": "CarmenHandiego",
-   "playerSlug": null
+   "playerSlug": "carmenhandiego"
   },
   {
    "name": "Cash",
-   "playerSlug": null
+   "playerSlug": "cash"
   },
   {
    "name": "CATL DrRickMarsh",
-   "playerSlug": null
+   "playerSlug": "drrickmarsh"
   },
   {
    "name": "CATL KactusKing",
-   "playerSlug": null
+   "playerSlug": "kactusking"
   },
   {
    "name": "CATL Riuzake",
@@ -329,43 +533,43 @@
   },
   {
    "name": "CATL rmdljet",
-   "playerSlug": null
+   "playerSlug": "rmdljet"
   },
   {
    "name": "CATL WasianSwag",
-   "playerSlug": null
+   "playerSlug": "wasianswag"
   },
   {
    "name": "CB Bradykin",
-   "playerSlug": null
+   "playerSlug": "cb-bradykin"
   },
   {
    "name": "CB Darkvoider",
-   "playerSlug": null
+   "playerSlug": "cb-darkvoider"
   },
   {
    "name": "CB vAzn",
-   "playerSlug": null
+   "playerSlug": "cb-vazn"
   },
   {
    "name": "CB Vekx3r",
-   "playerSlug": null
+   "playerSlug": "cb-vekx3r"
   },
   {
    "name": "CB Vouz",
-   "playerSlug": null
+   "playerSlug": "cb-vouz"
   },
   {
    "name": "CC Prymor",
-   "playerSlug": null
+   "playerSlug": "cc-prymor"
   },
   {
    "name": "cftsoc3",
-   "playerSlug": null
+   "playerSlug": "cftsoc3"
   },
   {
    "name": "Chicas",
-   "playerSlug": null
+   "playerSlug": "chicas"
   },
   {
    "name": "ChiếnThầnLậnĐận",
@@ -377,11 +581,11 @@
   },
   {
    "name": "cmeks",
-   "playerSlug": null
+   "playerSlug": "cmeks"
   },
   {
    "name": "conconman",
-   "playerSlug": null
+   "playerSlug": "conconman"
   },
   {
    "name": "CTCG DZiden",
@@ -397,11 +601,11 @@
   },
   {
    "name": "CTCG TSS MERC Ve",
-   "playerSlug": null
+   "playerSlug": "tss-merc-ve"
   },
   {
    "name": "CTY Dokgebi",
-   "playerSlug": null
+   "playerSlug": "cty-dokgebi"
   },
   {
    "name": "Cuoemrei",
@@ -409,7 +613,7 @@
   },
   {
    "name": "Danix",
-   "playerSlug": null
+   "playerSlug": "danix"
   },
   {
    "name": "DanOz",
@@ -417,23 +621,23 @@
   },
   {
    "name": "dantalius",
-   "playerSlug": null
+   "playerSlug": "dantalius"
   },
   {
    "name": "DareMx",
-   "playerSlug": null
+   "playerSlug": "daremx"
   },
   {
    "name": "Death and Doom",
-   "playerSlug": null
+   "playerSlug": "death-and-doom"
   },
   {
    "name": "DeluxePhilCheeze",
-   "playerSlug": null
+   "playerSlug": "deluxephilcheeze"
   },
   {
    "name": "Detra63Youtube",
-   "playerSlug": null
+   "playerSlug": "detra63youtube"
   },
   {
    "name": "Doctor Snuffles",
@@ -441,7 +645,7 @@
   },
   {
    "name": "Doomdg",
-   "playerSlug": null
+   "playerSlug": "doomdg"
   },
   {
    "name": "drinkmaker888",
@@ -461,43 +665,43 @@
   },
   {
    "name": "DSG Sehnbon",
-   "playerSlug": null
+   "playerSlug": "sehnbon"
   },
   {
    "name": "DSS Arito",
-   "playerSlug": null
+   "playerSlug": "dss-arito"
   },
   {
    "name": "DSS Ddragon999",
-   "playerSlug": null
+   "playerSlug": "dss-ddragon999"
   },
   {
    "name": "DSS Feynman F",
-   "playerSlug": null
+   "playerSlug": "dss-feynman-f"
   },
   {
    "name": "DSS Powlow",
-   "playerSlug": null
+   "playerSlug": "dss-powlow"
   },
   {
    "name": "DSS VVES",
-   "playerSlug": null
+   "playerSlug": "dss-vves"
   },
   {
    "name": "dts",
-   "playerSlug": null
+   "playerSlug": "dts"
   },
   {
    "name": "Duckling",
-   "playerSlug": null
+   "playerSlug": "duckling"
   },
   {
    "name": "Durantula",
-   "playerSlug": null
+   "playerSlug": "durantula"
   },
   {
    "name": "EclipseCasanova",
-   "playerSlug": null
+   "playerSlug": "eclipsecasanova"
   },
   {
    "name": "EclipseFactor",
@@ -509,7 +713,7 @@
   },
   {
    "name": "EDG Et3rna1ly",
-   "playerSlug": null
+   "playerSlug": "edg-et3rna1ly"
   },
   {
    "name": "EDG Rico1997",
@@ -529,15 +733,15 @@
   },
   {
    "name": "ElderGargaroth",
-   "playerSlug": null
+   "playerSlug": "eldergargaroth"
   },
   {
    "name": "eldist101",
-   "playerSlug": null
+   "playerSlug": "eldist101"
   },
   {
    "name": "EmmeMoure",
-   "playerSlug": null
+   "playerSlug": "emmemoure"
   },
   {
    "name": "Employee 427",
@@ -545,7 +749,7 @@
   },
   {
    "name": "EmpyreanHorizon",
-   "playerSlug": null
+   "playerSlug": "empyreanhorizon"
   },
   {
    "name": "EN1AK",
@@ -553,19 +757,19 @@
   },
   {
    "name": "Ezib",
-   "playerSlug": null
+   "playerSlug": "ezib"
   },
   {
    "name": "Fatpoe",
-   "playerSlug": null
+   "playerSlug": "fatpoe"
   },
   {
    "name": "FH JahWick",
-   "playerSlug": null
+   "playerSlug": "fh-jahwick"
   },
   {
    "name": "FIshyLube",
-   "playerSlug": null
+   "playerSlug": "fishylube"
   },
   {
    "name": "Flamekilla",
@@ -573,31 +777,31 @@
   },
   {
    "name": "FLX Mrtoolshed",
-   "playerSlug": null
+   "playerSlug": "flx-mrtoolshed"
   },
   {
    "name": "Fr0zen54",
-   "playerSlug": null
+   "playerSlug": "fr0zen54"
   },
   {
    "name": "FujitoraHS",
-   "playerSlug": null
+   "playerSlug": "fujitorahs"
   },
   {
    "name": "GAG Auria",
-   "playerSlug": null
+   "playerSlug": "gag-auria"
   },
   {
    "name": "GAG Xun",
-   "playerSlug": null
+   "playerSlug": "gag-xun"
   },
   {
    "name": "GG Boky",
-   "playerSlug": null
+   "playerSlug": "gg-boky"
   },
   {
    "name": "GG Dhawally",
-   "playerSlug": null
+   "playerSlug": "gg-dhawally"
   },
   {
    "name": "Ghosty",
@@ -605,7 +809,7 @@
   },
   {
    "name": "GLHF Jolly",
-   "playerSlug": null
+   "playerSlug": "glhf-jolly"
   },
   {
    "name": "GLT V0LKATA2",
@@ -613,11 +817,11 @@
   },
   {
    "name": "Grifatronic",
-   "playerSlug": null
+   "playerSlug": "grifatronic"
   },
   {
    "name": "Guukboii",
-   "playerSlug": null
+   "playerSlug": "guukboii"
   },
   {
    "name": "Harablo",
@@ -629,19 +833,19 @@
   },
   {
    "name": "Haxoruslove",
-   "playerSlug": null
+   "playerSlug": "haxoruslove"
   },
   {
    "name": "Hendy",
-   "playerSlug": null
+   "playerSlug": "hendy"
   },
   {
    "name": "Hi Im Fenton",
-   "playerSlug": null
+   "playerSlug": "hi-im-fenton"
   },
   {
    "name": "HighAPM Hot Wife",
-   "playerSlug": null
+   "playerSlug": "highapm-hot-wife"
   },
   {
    "name": "his depression",
@@ -649,11 +853,11 @@
   },
   {
    "name": "HO JIN",
-   "playerSlug": null
+   "playerSlug": "ho-jin"
   },
   {
    "name": "HO jordenjorden",
-   "playerSlug": null
+   "playerSlug": "ho-jordenjorden"
   },
   {
    "name": "HTO Juicy",
@@ -669,11 +873,11 @@
   },
   {
    "name": "HXN Jace",
-   "playerSlug": null
+   "playerSlug": "hxn-jace"
   },
   {
    "name": "HXN Pandanaconda",
-   "playerSlug": null
+   "playerSlug": "hxn-pandanaconda"
   },
   {
    "name": "HXN TEMPETE一些雪",
@@ -685,19 +889,19 @@
   },
   {
    "name": "IGC SketchyMan",
-   "playerSlug": null
+   "playerSlug": "igc-sketchyman"
   },
   {
    "name": "IllaoiWowi",
-   "playerSlug": null
+   "playerSlug": "illaoiwowi"
   },
   {
    "name": "ImGonnaGoAFK",
-   "playerSlug": null
+   "playerSlug": "imgonnagoafk"
   },
   {
    "name": "inazumi",
-   "playerSlug": null
+   "playerSlug": "inazumi"
   },
   {
    "name": "IPO BigWillyDfoe",
@@ -705,7 +909,7 @@
   },
   {
    "name": "JABMTG",
-   "playerSlug": null
+   "playerSlug": "jabmtg"
   },
   {
    "name": "JarbsX",
@@ -713,15 +917,15 @@
   },
   {
    "name": "JasonILTG",
-   "playerSlug": null
+   "playerSlug": "jasoniltg"
   },
   {
    "name": "Javier D",
-   "playerSlug": null
+   "playerSlug": "javier-d"
   },
   {
    "name": "JDW",
-   "playerSlug": null
+   "playerSlug": "jdw"
   },
   {
    "name": "Jerri",
@@ -729,11 +933,11 @@
   },
   {
    "name": "John riftbound",
-   "playerSlug": null
+   "playerSlug": "john-riftbound"
   },
   {
    "name": "JSTR barczek",
-   "playerSlug": null
+   "playerSlug": "jstr-barczek"
   },
   {
    "name": "JSTR Fase",
@@ -741,7 +945,7 @@
   },
   {
    "name": "justcuz",
-   "playerSlug": null
+   "playerSlug": "justcuz"
   },
   {
    "name": "justmilkey",
@@ -749,23 +953,23 @@
   },
   {
    "name": "jyk",
-   "playerSlug": null
+   "playerSlug": "jyk"
   },
   {
    "name": "Kaalor",
-   "playerSlug": null
+   "playerSlug": "kaalor"
   },
   {
    "name": "keahyun",
-   "playerSlug": null
+   "playerSlug": "keahyun"
   },
   {
    "name": "kensho",
-   "playerSlug": null
+   "playerSlug": "kensho"
   },
   {
    "name": "KGo",
-   "playerSlug": null
+   "playerSlug": "kgo"
   },
   {
    "name": "Kiiro",
@@ -773,7 +977,7 @@
   },
   {
    "name": "KING TDARK",
-   "playerSlug": null
+   "playerSlug": "king-tdark"
   },
   {
    "name": "Kitzuo",
@@ -781,7 +985,7 @@
   },
   {
    "name": "KKayn",
-   "playerSlug": null
+   "playerSlug": "kkayn"
   },
   {
    "name": "krowz",
@@ -797,7 +1001,7 @@
   },
   {
    "name": "Kxmzzy",
-   "playerSlug": null
+   "playerSlug": "kxmzzy"
   },
   {
    "name": "KZG Rowan",
@@ -805,7 +1009,7 @@
   },
   {
    "name": "Lambda",
-   "playerSlug": null
+   "playerSlug": "lambda"
   },
   {
    "name": "lambyseries",
@@ -813,15 +1017,15 @@
   },
   {
    "name": "Lansen",
-   "playerSlug": null
+   "playerSlug": "lansen"
   },
   {
    "name": "LeBronze Gems",
-   "playerSlug": null
+   "playerSlug": "lebronze-gems"
   },
   {
    "name": "Leseandre",
-   "playerSlug": null
+   "playerSlug": "leseandre"
   },
   {
    "name": "lets see lol",
@@ -837,11 +1041,11 @@
   },
   {
    "name": "LND Migan",
-   "playerSlug": null
+   "playerSlug": "lnd-migan"
   },
   {
    "name": "LND Vendorty",
-   "playerSlug": null
+   "playerSlug": "lnd-vendorty"
   },
   {
    "name": "LockOn",
@@ -849,7 +1053,7 @@
   },
   {
    "name": "Lordpet",
-   "playerSlug": null
+   "playerSlug": "lordpet"
   },
   {
    "name": "Lunar",
@@ -861,23 +1065,23 @@
   },
   {
    "name": "lunch",
-   "playerSlug": null
+   "playerSlug": "lunch"
   },
   {
    "name": "LURK xSimo",
-   "playerSlug": null
+   "playerSlug": "lurk-xsimo"
   },
   {
    "name": "LvLupcoaching",
-   "playerSlug": null
+   "playerSlug": "lvlupcoaching"
   },
   {
    "name": "MajiinBae",
-   "playerSlug": null
+   "playerSlug": "majiinbae"
   },
   {
    "name": "Majority",
-   "playerSlug": null
+   "playerSlug": "majority"
   },
   {
    "name": "Malakx",
@@ -885,43 +1089,43 @@
   },
   {
    "name": "MANA DerrickD",
-   "playerSlug": null
+   "playerSlug": "mana-derrickd"
   },
   {
    "name": "MANA ominousmilk",
-   "playerSlug": null
+   "playerSlug": "mana-ominousmilk"
   },
   {
    "name": "MANA Shade",
-   "playerSlug": null
+   "playerSlug": "mana-shade"
   },
   {
    "name": "Maxx C",
-   "playerSlug": null
+   "playerSlug": "maxx-c"
   },
   {
    "name": "Mayor",
-   "playerSlug": null
+   "playerSlug": "mayor"
   },
   {
    "name": "McKillins",
-   "playerSlug": null
+   "playerSlug": "mckillins"
   },
   {
    "name": "MERC Aadesh",
-   "playerSlug": null
+   "playerSlug": "merc-aadesh"
   },
   {
    "name": "MERC GYAT",
-   "playerSlug": null
+   "playerSlug": "merc-gyat"
   },
   {
    "name": "MERC keenan",
-   "playerSlug": null
+   "playerSlug": "merc-keenan"
   },
   {
    "name": "MERC Koopastar",
-   "playerSlug": null
+   "playerSlug": "merc-koopastar"
   },
   {
    "name": "Micah Catelan",
@@ -929,15 +1133,15 @@
   },
   {
    "name": "MICE Dr Mateo",
-   "playerSlug": null
+   "playerSlug": "dr-mateo"
   },
   {
    "name": "MICE itsAdro",
-   "playerSlug": null
+   "playerSlug": "itsadro"
   },
   {
    "name": "Mice manukoka",
-   "playerSlug": null
+   "playerSlug": "mice-manukoka"
   },
   {
    "name": "MICE Squirtle",
@@ -965,15 +1169,15 @@
   },
   {
    "name": "Miralis",
-   "playerSlug": null
+   "playerSlug": "miralis"
   },
   {
    "name": "mito",
-   "playerSlug": null
+   "playerSlug": "mito"
   },
   {
    "name": "MrMordekaiser",
-   "playerSlug": null
+   "playerSlug": "mrmordekaiser"
   },
   {
    "name": "MtyAlley Kuroji",
@@ -981,15 +1185,15 @@
   },
   {
    "name": "Myelinme",
-   "playerSlug": null
+   "playerSlug": "myelinme"
   },
   {
    "name": "naLa",
-   "playerSlug": null
+   "playerSlug": "nala"
   },
   {
    "name": "Nammersquats",
-   "playerSlug": null
+   "playerSlug": "nammersquats"
   },
   {
    "name": "Nashun",
@@ -997,23 +1201,23 @@
   },
   {
    "name": "Nathan",
-   "playerSlug": null
+   "playerSlug": "nathan"
   },
   {
    "name": "NBC Eric",
-   "playerSlug": null
+   "playerSlug": "nbc-eric"
   },
   {
    "name": "NBC Frosty",
-   "playerSlug": null
+   "playerSlug": "nbc-frosty"
   },
   {
    "name": "NBC Tawkos",
-   "playerSlug": null
+   "playerSlug": "nbc-tawkos"
   },
   {
    "name": "NexusKnight",
-   "playerSlug": null
+   "playerSlug": "nexusknight"
   },
   {
    "name": "nice boy",
@@ -1021,19 +1225,19 @@
   },
   {
    "name": "Ninetales",
-   "playerSlug": null
+   "playerSlug": "ninetales"
   },
   {
    "name": "NRG Gorica",
-   "playerSlug": null
+   "playerSlug": "nrg-gorica"
   },
   {
    "name": "NRW Darisu",
-   "playerSlug": null
+   "playerSlug": "darisu"
   },
   {
    "name": "NRW Olliluke",
-   "playerSlug": null
+   "playerSlug": "olliluke"
   },
   {
    "name": "NRW Rocklho",
@@ -1041,7 +1245,7 @@
   },
   {
    "name": "NRWGhosterdriver",
-   "playerSlug": null
+   "playerSlug": "nrwghosterdriver"
   },
   {
    "name": "nUitWlTuiAZEWIKX",
@@ -1049,19 +1253,19 @@
   },
   {
    "name": "Nutty",
-   "playerSlug": null
+   "playerSlug": "nutty"
   },
   {
    "name": "O Golfinho Voraz",
-   "playerSlug": null
+   "playerSlug": "o-golfinho-voraz"
   },
   {
    "name": "OneZoa",
-   "playerSlug": null
+   "playerSlug": "onezoa"
   },
   {
    "name": "Opettino",
-   "playerSlug": null
+   "playerSlug": "opettino"
   },
   {
    "name": "OrangeOctober",
@@ -1069,39 +1273,39 @@
   },
   {
    "name": "Ozmister",
-   "playerSlug": null
+   "playerSlug": "ozmister"
   },
   {
    "name": "Paggro",
-   "playerSlug": null
+   "playerSlug": "paggro"
   },
   {
    "name": "Papelito",
-   "playerSlug": null
+   "playerSlug": "papelito"
   },
   {
    "name": "perk",
-   "playerSlug": null
+   "playerSlug": "perk"
   },
   {
    "name": "PEsh",
-   "playerSlug": null
+   "playerSlug": "pesh"
   },
   {
    "name": "Petunia04",
-   "playerSlug": null
+   "playerSlug": "petunia04"
   },
   {
    "name": "pieisgood15",
-   "playerSlug": null
+   "playerSlug": "pieisgood15"
   },
   {
    "name": "Pittunk",
-   "playerSlug": null
+   "playerSlug": "pittunk"
   },
   {
    "name": "PocketMith",
-   "playerSlug": null
+   "playerSlug": "pocketmith"
   },
   {
    "name": "POG CHUNGUS",
@@ -1113,27 +1317,27 @@
   },
   {
    "name": "PorkFlavour",
-   "playerSlug": null
+   "playerSlug": "porkflavour"
   },
   {
    "name": "PoW MonteCapana",
-   "playerSlug": null
+   "playerSlug": "pow-montecapana"
   },
   {
    "name": "PoW WhiteWolf",
-   "playerSlug": null
+   "playerSlug": "pow-whitewolf"
   },
   {
    "name": "PP LilacAngel",
-   "playerSlug": null
+   "playerSlug": "pp-lilacangel"
   },
   {
    "name": "PP Maryillo",
-   "playerSlug": null
+   "playerSlug": "pp-maryillo"
   },
   {
    "name": "PP Qemsu",
-   "playerSlug": null
+   "playerSlug": "pp-qemsu"
   },
   {
    "name": "Ppoong",
@@ -1145,15 +1349,15 @@
   },
   {
    "name": "R650 GrandpaRoji",
-   "playerSlug": null
+   "playerSlug": "r650-grandparoji"
   },
   {
    "name": "R650 Kidleotcg",
-   "playerSlug": null
+   "playerSlug": "r650-kidleotcg"
   },
   {
    "name": "R650 Puyshpii",
-   "playerSlug": null
+   "playerSlug": "r650-puyshpii"
   },
   {
    "name": "Randyyy",
@@ -1161,11 +1365,11 @@
   },
   {
    "name": "raodawgzz",
-   "playerSlug": null
+   "playerSlug": "raodawgzz"
   },
   {
    "name": "Raqqoon",
-   "playerSlug": null
+   "playerSlug": "raqqoon"
   },
   {
    "name": "Ricemaster",
@@ -1177,7 +1381,7 @@
   },
   {
    "name": "RiftlabPentestag",
-   "playerSlug": null
+   "playerSlug": "riftlabpentestag"
   },
   {
    "name": "Ritaqua",
@@ -1185,7 +1389,7 @@
   },
   {
    "name": "Riyze",
-   "playerSlug": null
+   "playerSlug": "riyze"
   },
   {
    "name": "RoyY",
@@ -1193,11 +1397,11 @@
   },
   {
    "name": "Ryan Ferries",
-   "playerSlug": null
+   "playerSlug": "ryan-ferries"
   },
   {
    "name": "s1m0n",
-   "playerSlug": null
+   "playerSlug": "s1m0n"
   },
   {
    "name": "SamRS",
@@ -1205,39 +1409,39 @@
   },
   {
    "name": "Sand Bird",
-   "playerSlug": null
+   "playerSlug": "sand-bird"
   },
   {
    "name": "Sargent pickle",
-   "playerSlug": null
+   "playerSlug": "sargent-pickle"
   },
   {
    "name": "Sccflame",
-   "playerSlug": null
+   "playerSlug": "sccflame"
   },
   {
    "name": "SD AHumanBean",
-   "playerSlug": null
+   "playerSlug": "sd-ahumanbean"
   },
   {
    "name": "SDK StarDust",
-   "playerSlug": null
+   "playerSlug": "sdk-stardust"
   },
   {
    "name": "SeaweedStrangler",
-   "playerSlug": null
+   "playerSlug": "seaweedstrangler"
   },
   {
    "name": "Serkesul",
-   "playerSlug": null
+   "playerSlug": "serkesul"
   },
   {
    "name": "seven",
-   "playerSlug": null
+   "playerSlug": "seven"
   },
   {
    "name": "sexybeast",
-   "playerSlug": null
+   "playerSlug": "sexybeast"
   },
   {
    "name": "Shaßßat Shalom",
@@ -1245,7 +1449,7 @@
   },
   {
    "name": "shekki",
-   "playerSlug": null
+   "playerSlug": "shekki"
   },
   {
    "name": "shizzle",
@@ -1257,15 +1461,15 @@
   },
   {
    "name": "Sir",
-   "playerSlug": null
+   "playerSlug": "sir"
   },
   {
    "name": "Sirch",
-   "playerSlug": null
+   "playerSlug": "sirch"
   },
   {
    "name": "skilliton",
-   "playerSlug": null
+   "playerSlug": "skilliton"
   },
   {
    "name": "slabshark2025",
@@ -1277,27 +1481,27 @@
   },
   {
    "name": "Soul",
-   "playerSlug": null
+   "playerSlug": "soul"
   },
   {
    "name": "Staroson",
-   "playerSlug": null
+   "playerSlug": "staroson"
   },
   {
    "name": "Steven",
-   "playerSlug": null
+   "playerSlug": "steven"
   },
   {
    "name": "Stigit",
-   "playerSlug": null
+   "playerSlug": "stigit"
   },
   {
    "name": "Strudel",
-   "playerSlug": null
+   "playerSlug": "strudel"
   },
   {
    "name": "SuBobo",
-   "playerSlug": null
+   "playerSlug": "subobo"
   },
   {
    "name": "Suoo",
@@ -1305,7 +1509,7 @@
   },
   {
    "name": "Supreme",
-   "playerSlug": null
+   "playerSlug": "supreme"
   },
   {
    "name": "SWAGALISK",
@@ -1313,35 +1517,35 @@
   },
   {
    "name": "Szychu",
-   "playerSlug": null
+   "playerSlug": "szychu"
   },
   {
    "name": "T1 LS",
-   "playerSlug": null
+   "playerSlug": "t1-ls"
   },
   {
    "name": "Tabris",
-   "playerSlug": null
+   "playerSlug": "tabris"
   },
   {
    "name": "Talion",
-   "playerSlug": null
+   "playerSlug": "talion"
   },
   {
    "name": "TariqPatel",
-   "playerSlug": null
+   "playerSlug": "tariqpatel"
   },
   {
    "name": "Taytay9113",
-   "playerSlug": null
+   "playerSlug": "taytay9113"
   },
   {
    "name": "TCD GdayMaverick",
-   "playerSlug": null
+   "playerSlug": "tcd-gdaymaverick"
   },
   {
    "name": "TCG Dantelush",
-   "playerSlug": null
+   "playerSlug": "tcg-dantelush"
   },
   {
    "name": "TCG SogeKing",
@@ -1349,19 +1553,19 @@
   },
   {
    "name": "TCR Ch0b1",
-   "playerSlug": null
+   "playerSlug": "tcr-ch0b1"
   },
   {
    "name": "TCR Jorge",
-   "playerSlug": null
+   "playerSlug": "tcr-jorge"
   },
   {
    "name": "TCR Zokla",
-   "playerSlug": null
+   "playerSlug": "tcr-zokla"
   },
   {
    "name": "TCS ElderKane",
-   "playerSlug": null
+   "playerSlug": "tcs-elderkane"
   },
   {
    "name": "Teh Bestest One",
@@ -1369,19 +1573,19 @@
   },
   {
    "name": "Th3 RaT",
-   "playerSlug": null
+   "playerSlug": "th3-rat"
   },
   {
    "name": "TheForbiddenOne",
-   "playerSlug": null
+   "playerSlug": "theforbiddenone"
   },
   {
    "name": "TheMansh",
-   "playerSlug": null
+   "playerSlug": "themansh"
   },
   {
    "name": "TheTopDeckHero",
-   "playerSlug": null
+   "playerSlug": "thetopdeckhero"
   },
   {
    "name": "TheVeryBestGamer",
@@ -1393,7 +1597,7 @@
   },
   {
    "name": "ThunderTrees",
-   "playerSlug": null
+   "playerSlug": "thundertrees"
   },
   {
    "name": "tingfw",
@@ -1401,7 +1605,7 @@
   },
   {
    "name": "TinyXTheXGiant",
-   "playerSlug": null
+   "playerSlug": "tinyxthexgiant"
   },
   {
    "name": "TM2",
@@ -1409,11 +1613,11 @@
   },
   {
    "name": "tofu",
-   "playerSlug": null
+   "playerSlug": "tofu"
   },
   {
    "name": "Transience",
-   "playerSlug": null
+   "playerSlug": "transience"
   },
   {
    "name": "TrinityJohn",
@@ -1421,15 +1625,15 @@
   },
   {
    "name": "Tristan",
-   "playerSlug": null
+   "playerSlug": "tristan"
   },
   {
    "name": "Triton",
-   "playerSlug": null
+   "playerSlug": "triton"
   },
   {
    "name": "TSS CamerenK",
-   "playerSlug": null
+   "playerSlug": "camerenk"
   },
   {
    "name": "TSS DaemonXGG",
@@ -1437,7 +1641,7 @@
   },
   {
    "name": "TSS Dezaster",
-   "playerSlug": null
+   "playerSlug": "dezaster"
   },
   {
    "name": "TSS GhaelWinds",
@@ -1449,7 +1653,7 @@
   },
   {
    "name": "TSS icer",
-   "playerSlug": null
+   "playerSlug": "icer"
   },
   {
    "name": "TSS Jibbs",
@@ -1481,7 +1685,7 @@
   },
   {
    "name": "Uch1haa13x",
-   "playerSlug": null
+   "playerSlug": "uch1haa13x"
   },
   {
    "name": "urlichmtg",
@@ -1489,11 +1693,11 @@
   },
   {
    "name": "VG Blayzd",
-   "playerSlug": null
+   "playerSlug": "vg-blayzd"
   },
   {
    "name": "Vian",
-   "playerSlug": null
+   "playerSlug": "vian"
   },
   {
    "name": "VinzHS",
@@ -1501,15 +1705,15 @@
   },
   {
    "name": "Voidliss",
-   "playerSlug": null
+   "playerSlug": "voidliss"
   },
   {
    "name": "WARP Fuwalos",
-   "playerSlug": null
+   "playerSlug": "warp-fuwalos"
   },
   {
    "name": "will win",
-   "playerSlug": null
+   "playerSlug": "will-win"
   },
   {
    "name": "wojtek",
@@ -1517,7 +1721,7 @@
   },
   {
    "name": "Wugtrio",
-   "playerSlug": null
+   "playerSlug": "wugtrio"
   },
   {
    "name": "wysley",
@@ -1525,11 +1729,11 @@
   },
   {
    "name": "Xatu",
-   "playerSlug": null
+   "playerSlug": "xatu"
   },
   {
    "name": "Xeloo",
-   "playerSlug": null
+   "playerSlug": "xeloo"
   },
   {
    "name": "Xeno",
@@ -1537,19 +1741,19 @@
   },
   {
    "name": "xjonag",
-   "playerSlug": null
+   "playerSlug": "xjonag"
   },
   {
    "name": "YATAI",
-   "playerSlug": null
+   "playerSlug": "yatai"
   },
   {
    "name": "YBE FSK piorro",
-   "playerSlug": null
+   "playerSlug": "ybe-fsk-piorro"
   },
   {
    "name": "Yoshi",
-   "playerSlug": null
+   "playerSlug": "yoshi"
   },
   {
    "name": "YoungNewNew",
@@ -1569,7 +1773,7 @@
   },
   {
    "name": "Zoe",
-   "playerSlug": null
+   "playerSlug": "zoe"
   },
   {
    "name": "Zult",
@@ -1577,7 +1781,4663 @@
   },
   {
    "name": "Zwiing",
-   "playerSlug": null
+   "playerSlug": "zwiing"
+  }
+ ],
+ "standings": [
+  {
+   "rank": 1,
+   "player": "ASC A Turtle",
+   "playerSlug": "a-turtle",
+   "legend": "Kennen, Heart of the Tempest",
+   "legendImg": "0eab83392b310417d2630d50a3bfee3dd02b31c4-744x1039.png",
+   "record": "9-1-2",
+   "points": 29,
+   "day2": true,
+   "placement": "Champion",
+   "tier": "t1"
+  },
+  {
+   "rank": 2,
+   "player": "100T Collin K",
+   "playerSlug": "collin-k",
+   "legend": "Sett, The Boss",
+   "legendImg": "b132becb843b2cf418cb110ead64758f49f51554-744x1039.png",
+   "record": "9-1-2",
+   "points": 29,
+   "day2": true,
+   "placement": "Finalist",
+   "tier": "t2"
+  },
+  {
+   "rank": 3,
+   "player": "DSS Ddragon999",
+   "playerSlug": "dss-ddragon999",
+   "legend": "Rek'Sai, Void Burrower",
+   "legendImg": "2db78549c30d8f9012af797fe075c4dc2355ec5d-744x1039.png",
+   "record": "10-2-0",
+   "points": 30,
+   "day2": true,
+   "placement": "Top 4",
+   "tier": "t4"
+  },
+  {
+   "rank": 4,
+   "player": "pieisgood15",
+   "playerSlug": "pieisgood15",
+   "legend": "Azir, Emperor of the Sands",
+   "legendImg": "0472274c49f6540858758ebf9bd2f107a601541a-744x1039.png",
+   "record": "9-1-2",
+   "points": 29,
+   "day2": true,
+   "placement": "Top 4",
+   "tier": "t4"
+  },
+  {
+   "rank": 5,
+   "player": "ThunderTrees",
+   "playerSlug": "thundertrees",
+   "legend": "Kennen, Heart of the Tempest",
+   "legendImg": "0eab83392b310417d2630d50a3bfee3dd02b31c4-744x1039.png",
+   "record": "10-2-0",
+   "points": 30,
+   "day2": true,
+   "placement": "Top 8",
+   "tier": "t8"
+  },
+  {
+   "rank": 6,
+   "player": "ASC weiseguy",
+   "playerSlug": "weiseguy",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "10-2-0",
+   "points": 30,
+   "day2": true,
+   "placement": "Top 8",
+   "tier": "t8"
+  },
+  {
+   "rank": 7,
+   "player": "bsweitz",
+   "playerSlug": "bsweitz",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "10-2-0",
+   "points": 30,
+   "day2": true,
+   "placement": "Top 8",
+   "tier": "t8"
+  },
+  {
+   "rank": 8,
+   "player": "asiptofu",
+   "playerSlug": "asiptofu",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "9-1-2",
+   "points": 29,
+   "day2": true,
+   "placement": "Top 8",
+   "tier": "t8"
+  },
+  {
+   "rank": 9,
+   "player": "lets see lol",
+   "playerSlug": "lets-see-lol",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "9-3-0",
+   "points": 27,
+   "day2": true,
+   "placement": "Top 16",
+   "tier": "t16"
+  },
+  {
+   "rank": 10,
+   "player": "Mice manukoka",
+   "playerSlug": "mice-manukoka",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "9-3-0",
+   "points": 27,
+   "day2": true,
+   "placement": "Top 16",
+   "tier": "t16"
+  },
+  {
+   "rank": 11,
+   "player": "Talion",
+   "playerSlug": "talion",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "9-3-0",
+   "points": 27,
+   "day2": true,
+   "placement": "Top 16",
+   "tier": "t16"
+  },
+  {
+   "rank": 12,
+   "player": "Zult",
+   "playerSlug": "zult",
+   "legend": "Rek'Sai, Void Burrower",
+   "legendImg": "2db78549c30d8f9012af797fe075c4dc2355ec5d-744x1039.png",
+   "record": "9-3-0",
+   "points": 27,
+   "day2": true,
+   "placement": "Top 16",
+   "tier": "t16"
+  },
+  {
+   "rank": 13,
+   "player": "100T Mirru",
+   "playerSlug": "mirru",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "9-3-0",
+   "points": 27,
+   "day2": true,
+   "placement": "Top 16",
+   "tier": "t16"
+  },
+  {
+   "rank": 14,
+   "player": "MajiinBae",
+   "playerSlug": "majiinbae",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "9-3-0",
+   "points": 27,
+   "day2": true,
+   "placement": "Top 16",
+   "tier": "t16"
+  },
+  {
+   "rank": 15,
+   "player": "Aikado",
+   "playerSlug": "aikado",
+   "legend": "Draven, Glorious Executioner",
+   "legendImg": "b01b2d0454ceeffdc106c4c64a390b275ebf390b-744x1039.png",
+   "record": "9-3-0",
+   "points": 27,
+   "day2": true,
+   "placement": "Top 16",
+   "tier": "t16"
+  },
+  {
+   "rank": 16,
+   "player": "KKayn",
+   "playerSlug": "kkayn",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "8-3-1",
+   "points": 25,
+   "day2": true,
+   "placement": "Top 16",
+   "tier": "t16"
+  },
+  {
+   "rank": 17,
+   "player": "s1m0n",
+   "playerSlug": "s1m0n",
+   "legend": "Diana, Scorn of the Moon",
+   "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png",
+   "record": "8-3-1",
+   "points": 25,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 18,
+   "player": "BurningX",
+   "playerSlug": "burningx",
+   "legend": "Riven, The Exile",
+   "legendImg": "342befcaab98642a2348bd2f6fdb92c68563b6d7-744x1039.png",
+   "record": "8-3-1",
+   "points": 25,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 19,
+   "player": "ASH Ashwin",
+   "playerSlug": "ashwin",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "8-3-1",
+   "points": 25,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 20,
+   "player": "ASC Loofbone",
+   "playerSlug": "loofbone",
+   "legend": "Azir, Emperor of the Sands",
+   "legendImg": "0472274c49f6540858758ebf9bd2f107a601541a-744x1039.png",
+   "record": "8-3-1",
+   "points": 25,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 21,
+   "player": "ASC samdsherman",
+   "playerSlug": "samdsherman",
+   "legend": "Sett, The Boss",
+   "legendImg": "b132becb843b2cf418cb110ead64758f49f51554-744x1039.png",
+   "record": "8-3-1",
+   "points": 25,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 22,
+   "player": "John riftbound",
+   "playerSlug": "john-riftbound",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "8-3-1",
+   "points": 25,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 23,
+   "player": "Javier D",
+   "playerSlug": "javier-d",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "8-3-1",
+   "points": 25,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 24,
+   "player": "Fatpoe",
+   "playerSlug": "fatpoe",
+   "legend": "Lillia, Bashful Bloom",
+   "legendImg": "7e1554365120c5042947aef8bcac48a07445e9f3-744x1039.png",
+   "record": "8-3-1",
+   "points": 25,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 25,
+   "player": "andurieldani",
+   "playerSlug": "andurieldani",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "8-3-1",
+   "points": 25,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 26,
+   "player": "EclipseFactor",
+   "playerSlug": "eclipsefactor",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "8-3-1",
+   "points": 25,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 27,
+   "player": "Taytay9113",
+   "playerSlug": "taytay9113",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "8-3-1",
+   "points": 25,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 28,
+   "player": "EclipseCasanova",
+   "playerSlug": "eclipsecasanova",
+   "legend": "Rek'Sai, Void Burrower",
+   "legendImg": "2db78549c30d8f9012af797fe075c4dc2355ec5d-744x1039.png",
+   "record": "8-3-1",
+   "points": 25,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 29,
+   "player": "Sand Bird",
+   "playerSlug": "sand-bird",
+   "legend": "Master Yi, Wuju Bladesman",
+   "legendImg": "8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png",
+   "record": "8-4-0",
+   "points": 24,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 30,
+   "player": "JSTR Fase",
+   "playerSlug": "jstr-fase",
+   "legend": "Ornn, Fire Below the Mountain",
+   "legendImg": "ed58d654034d545e54c85d836f3a6552772dd75b-744x1039.png",
+   "record": "8-4-0",
+   "points": 24,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 31,
+   "player": "TCR Ch0b1",
+   "playerSlug": "tcr-ch0b1",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "8-4-0",
+   "points": 24,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 32,
+   "player": "Tristan",
+   "playerSlug": "tristan",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "8-4-0",
+   "points": 24,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 33,
+   "player": "CTCG TSS MERC Ve",
+   "playerSlug": "tss-merc-ve",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "8-4-0",
+   "points": 24,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 34,
+   "player": "DSG Alanzq",
+   "playerSlug": "alanzq",
+   "legend": "Diana, Scorn of the Moon",
+   "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png",
+   "record": "8-4-0",
+   "points": 24,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 35,
+   "player": "TSS SouledOut",
+   "playerSlug": "souledout",
+   "legend": "Sett, The Boss",
+   "legendImg": "b132becb843b2cf418cb110ead64758f49f51554-744x1039.png",
+   "record": "8-4-0",
+   "points": 24,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 36,
+   "player": "Lordpet",
+   "playerSlug": "lordpet",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "8-4-0",
+   "points": 24,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 37,
+   "player": "MANA ominousmilk",
+   "playerSlug": "mana-ominousmilk",
+   "legend": "Sett, The Boss",
+   "legendImg": "b132becb843b2cf418cb110ead64758f49f51554-744x1039.png",
+   "record": "8-4-0",
+   "points": 24,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 38,
+   "player": "ASC Ryan",
+   "playerSlug": "ryan",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "8-4-0",
+   "points": 24,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 39,
+   "player": "dantalius",
+   "playerSlug": "dantalius",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "8-4-0",
+   "points": 24,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 40,
+   "player": "MICE Dr Mateo",
+   "playerSlug": "dr-mateo",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "8-4-0",
+   "points": 24,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 41,
+   "player": "ASC Evansrhim",
+   "playerSlug": "evansrhim",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "8-4-0",
+   "points": 24,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 42,
+   "player": "Bolun Zhang",
+   "playerSlug": "bolun-zhang",
+   "legend": "Rek'Sai, Void Burrower",
+   "legendImg": "2db78549c30d8f9012af797fe075c4dc2355ec5d-744x1039.png",
+   "record": "8-4-0",
+   "points": 24,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 43,
+   "player": "YBE FSK piorro",
+   "playerSlug": "ybe-fsk-piorro",
+   "legend": "Azir, Emperor of the Sands",
+   "legendImg": "0472274c49f6540858758ebf9bd2f107a601541a-744x1039.png",
+   "record": "8-4-0",
+   "points": 24,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 44,
+   "player": "LND Vendorty",
+   "playerSlug": "lnd-vendorty",
+   "legend": "Lillia, Bashful Bloom",
+   "legendImg": "7e1554365120c5042947aef8bcac48a07445e9f3-744x1039.png",
+   "record": "7-3-2",
+   "points": 23,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 45,
+   "player": "FujitoraHS",
+   "playerSlug": "fujitorahs",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "7-3-2",
+   "points": 23,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 46,
+   "player": "NRW Rocklho",
+   "playerSlug": "rocklho",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "7-3-2",
+   "points": 23,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 47,
+   "player": "0AK1IN",
+   "playerSlug": "0ak1in",
+   "legend": "Diana, Scorn of the Moon",
+   "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png",
+   "record": "7-3-2",
+   "points": 23,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 48,
+   "player": "Opettino",
+   "playerSlug": "opettino",
+   "legend": "Kennen, Heart of the Tempest",
+   "legendImg": "0eab83392b310417d2630d50a3bfee3dd02b31c4-744x1039.png",
+   "record": "7-3-2",
+   "points": 23,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 49,
+   "player": "Soul",
+   "playerSlug": "soul",
+   "legend": "Diana, Scorn of the Moon",
+   "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png",
+   "record": "7-3-2",
+   "points": 23,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 50,
+   "player": "R650 Puyshpii",
+   "playerSlug": "r650-puyshpii",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "7-3-2",
+   "points": 23,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 51,
+   "player": "MERC Koopastar",
+   "playerSlug": "merc-koopastar",
+   "legend": "Rek'Sai, Void Burrower",
+   "legendImg": "2db78549c30d8f9012af797fe075c4dc2355ec5d-744x1039.png",
+   "record": "7-3-2",
+   "points": 23,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 52,
+   "player": "Shaßßat Shalom",
+   "playerSlug": "sha-at-shalom",
+   "legend": "Master Yi, Wuju Bladesman",
+   "legendImg": "8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png",
+   "record": "7-3-2",
+   "points": 23,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 53,
+   "player": "HXN Pandanaconda",
+   "playerSlug": "hxn-pandanaconda",
+   "legend": "Sett, The Boss",
+   "legendImg": "b132becb843b2cf418cb110ead64758f49f51554-744x1039.png",
+   "record": "7-3-2",
+   "points": 23,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 54,
+   "player": "rbtest0002",
+   "playerSlug": "rbtest0002",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "7-3-2",
+   "points": 23,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 55,
+   "player": "Employee 427",
+   "playerSlug": "employee-427",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "7-4-1",
+   "points": 22,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 56,
+   "player": "Htpiper151",
+   "playerSlug": "htpiper151",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "7-4-1",
+   "points": 22,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 57,
+   "player": "MICE itsAdro",
+   "playerSlug": "itsadro",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "7-4-1",
+   "points": 22,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 58,
+   "player": "naLa",
+   "playerSlug": "nala",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "7-4-1",
+   "points": 22,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 59,
+   "player": "sexybeast",
+   "playerSlug": "sexybeast",
+   "legend": "Riven, The Exile",
+   "legendImg": "342befcaab98642a2348bd2f6fdb92c68563b6d7-744x1039.png",
+   "record": "7-3-1",
+   "points": 22,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 60,
+   "player": "Kiiro",
+   "playerSlug": "kiiro",
+   "legend": "Kha'Zix, Voidreaver",
+   "legendImg": "a5db0b3340a189de1cf9d8174b11eb583f19ea28-744x1039.png",
+   "record": "7-4-1",
+   "points": 22,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 61,
+   "player": "ASH rRat69ly",
+   "playerSlug": "rrat69ly",
+   "legend": "Azir, Emperor of the Sands",
+   "legendImg": "0472274c49f6540858758ebf9bd2f107a601541a-744x1039.png",
+   "record": "7-4-1",
+   "points": 22,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 62,
+   "player": "shizzle",
+   "playerSlug": "shizzle",
+   "legend": "Diana, Scorn of the Moon",
+   "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png",
+   "record": "7-5-0",
+   "points": 21,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 63,
+   "player": "YoungNewNew",
+   "playerSlug": "youngnewnew",
+   "legend": "Kennen, Heart of the Tempest",
+   "legendImg": "0eab83392b310417d2630d50a3bfee3dd02b31c4-744x1039.png",
+   "record": "7-5-0",
+   "points": 21,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 64,
+   "player": "HXN Gonkra",
+   "playerSlug": "hxn-gonkra",
+   "legend": "Sett, The Boss",
+   "legendImg": "b132becb843b2cf418cb110ead64758f49f51554-744x1039.png",
+   "record": "7-5-0",
+   "points": 21,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 65,
+   "player": "DSG Prismaticism",
+   "playerSlug": "prismaticismism",
+   "legend": "Rengar, Pridestalker",
+   "legendImg": "b3d3085f62aee993b9f5b80d4659a88439da83be-744x1039.png",
+   "record": "7-5-0",
+   "points": 21,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 66,
+   "player": "JasonILTG",
+   "playerSlug": "jasoniltg",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "7-5-0",
+   "points": 21,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 67,
+   "player": "TCG Dantelush",
+   "playerSlug": "tcg-dantelush",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "7-5-0",
+   "points": 21,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 68,
+   "player": "O Golfinho Voraz",
+   "playerSlug": "o-golfinho-voraz",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "7-5-0",
+   "points": 21,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 69,
+   "player": "Lansen",
+   "playerSlug": "lansen",
+   "legend": "Kai'Sa, Daughter of the Void",
+   "legendImg": "3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png",
+   "record": "7-5-0",
+   "points": 21,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 70,
+   "player": "NRWGhosterdriver",
+   "playerSlug": "nrwghosterdriver",
+   "legend": "Rek'Sai, Void Burrower",
+   "legendImg": "2db78549c30d8f9012af797fe075c4dc2355ec5d-744x1039.png",
+   "record": "7-5-0",
+   "points": 21,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 71,
+   "player": "CB Vouz",
+   "playerSlug": "cb-vouz",
+   "legend": "Rek'Sai, Void Burrower",
+   "legendImg": "2db78549c30d8f9012af797fe075c4dc2355ec5d-744x1039.png",
+   "record": "7-5-0",
+   "points": 21,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 72,
+   "player": "ASC CustomDipped",
+   "playerSlug": "customdipped",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "6-3-3",
+   "points": 21,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 73,
+   "player": "TTA",
+   "playerSlug": "tta",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "7-5-0",
+   "points": 21,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 74,
+   "player": "aionlights",
+   "playerSlug": "aionlights",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "7-5-0",
+   "points": 21,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 75,
+   "player": "100T Relivia",
+   "playerSlug": "relivia",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "7-5-0",
+   "points": 21,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 76,
+   "player": "Ricemaster",
+   "playerSlug": "ricemaster",
+   "legend": "Kai'Sa, Daughter of the Void",
+   "legendImg": "3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png",
+   "record": "7-5-0",
+   "points": 21,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 77,
+   "player": "TheTopDeckHero",
+   "playerSlug": "thetopdeckhero",
+   "legend": "Kai'Sa, Daughter of the Void",
+   "legendImg": "3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png",
+   "record": "7-5-0",
+   "points": 21,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 78,
+   "player": "JSTR barczek",
+   "playerSlug": "jstr-barczek",
+   "legend": "Ornn, Fire Below the Mountain",
+   "legendImg": "ed58d654034d545e54c85d836f3a6552772dd75b-744x1039.png",
+   "record": "7-5-0",
+   "points": 21,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 79,
+   "player": "DSS Arito",
+   "playerSlug": "dss-arito",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "7-5-0",
+   "points": 21,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 80,
+   "player": "MrMordekaiser",
+   "playerSlug": "mrmordekaiser",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "7-5-0",
+   "points": 21,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 81,
+   "player": "TCD GdayMaverick",
+   "playerSlug": "tcd-gdaymaverick",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "7-5-0",
+   "points": 21,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 82,
+   "player": "bakedkale",
+   "playerSlug": "bakedkale",
+   "legend": "Rengar, Pridestalker",
+   "legendImg": "b3d3085f62aee993b9f5b80d4659a88439da83be-744x1039.png",
+   "record": "7-5-0",
+   "points": 21,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 83,
+   "player": "Durantula",
+   "playerSlug": "durantula",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "7-5-0",
+   "points": 21,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 84,
+   "player": "Anzid To Win",
+   "playerSlug": "anzid-to-win",
+   "legend": "Diana, Scorn of the Moon",
+   "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png",
+   "record": "6-4-2",
+   "points": 20,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 85,
+   "player": "ASC nalkpas",
+   "playerSlug": "nalkpas",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "6-5-1",
+   "points": 19,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 86,
+   "player": "Apexy",
+   "playerSlug": "apexy",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "6-5-1",
+   "points": 19,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 87,
+   "player": "Detra63Youtube",
+   "playerSlug": "detra63youtube",
+   "legend": "Rengar, Pridestalker",
+   "legendImg": "b3d3085f62aee993b9f5b80d4659a88439da83be-744x1039.png",
+   "record": "6-5-1",
+   "points": 19,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 88,
+   "player": "NBC Eric",
+   "playerSlug": "nbc-eric",
+   "legend": "Draven, Glorious Executioner",
+   "legendImg": "b01b2d0454ceeffdc106c4c64a390b275ebf390b-744x1039.png",
+   "record": "6-5-1",
+   "points": 19,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 89,
+   "player": "Fr0zen54",
+   "playerSlug": "fr0zen54",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "6-5-1",
+   "points": 19,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 90,
+   "player": "3vo",
+   "playerSlug": "3vo",
+   "legend": "Master Yi, Wuju Bladesman",
+   "legendImg": "8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png",
+   "record": "6-5-0",
+   "points": 18,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 91,
+   "player": "NBC Frosty",
+   "playerSlug": "nbc-frosty",
+   "legend": "Kai'Sa, Daughter of the Void",
+   "legendImg": "3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png",
+   "record": "6-6-0",
+   "points": 18,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 92,
+   "player": "TM2",
+   "playerSlug": "tm2",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "6-6-0",
+   "points": 18,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 93,
+   "player": "EEP Bonk Repeat",
+   "playerSlug": "eep-bonk-repeat",
+   "legend": "Riven, The Exile",
+   "legendImg": "342befcaab98642a2348bd2f6fdb92c68563b6d7-744x1039.png",
+   "record": "6-6-0",
+   "points": 18,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 94,
+   "player": "DSG Sehnbon",
+   "playerSlug": "sehnbon",
+   "legend": "Diana, Scorn of the Moon",
+   "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png",
+   "record": "6-6-0",
+   "points": 18,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 95,
+   "player": "NRG Gorica",
+   "playerSlug": "nrg-gorica",
+   "legend": "Diana, Scorn of the Moon",
+   "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png",
+   "record": "6-6-0",
+   "points": 18,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 96,
+   "player": "linsanity",
+   "playerSlug": "linsanity",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "6-6-0",
+   "points": 18,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 97,
+   "player": "wojtek",
+   "playerSlug": "wojtek",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "6-6-0",
+   "points": 18,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 98,
+   "player": "perk",
+   "playerSlug": "perk",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "6-6-0",
+   "points": 18,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 99,
+   "player": "SuBobo",
+   "playerSlug": "subobo",
+   "legend": "Rek'Sai, Void Burrower",
+   "legendImg": "2db78549c30d8f9012af797fe075c4dc2355ec5d-744x1039.png",
+   "record": "6-6-0",
+   "points": 18,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 100,
+   "player": "TSS Jibbs",
+   "playerSlug": "jibbs",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "6-6-0",
+   "points": 18,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 101,
+   "player": "CATL Riuzake",
+   "playerSlug": "riuzake",
+   "legend": "Azir, Emperor of the Sands",
+   "legendImg": "0472274c49f6540858758ebf9bd2f107a601541a-744x1039.png",
+   "record": "6-6-0",
+   "points": 18,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 102,
+   "player": "PorkFlavour",
+   "playerSlug": "porkflavour",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "6-6-0",
+   "points": 18,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 103,
+   "player": "Ben Bigger",
+   "playerSlug": "ben-bigger",
+   "legend": "Master Yi, Wuju Bladesman",
+   "legendImg": "8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png",
+   "record": "6-6-0",
+   "points": 18,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 104,
+   "player": "Maxx C",
+   "playerSlug": "maxx-c",
+   "legend": "Kai'Sa, Daughter of the Void",
+   "legendImg": "3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png",
+   "record": "6-6-0",
+   "points": 18,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 105,
+   "player": "CTCG GeorgeG",
+   "playerSlug": "georgeg",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "5-6-1",
+   "points": 16,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 106,
+   "player": "MICE xTacio",
+   "playerSlug": "xtacio",
+   "legend": "Rek'Sai, Void Burrower",
+   "legendImg": "2db78549c30d8f9012af797fe075c4dc2355ec5d-744x1039.png",
+   "record": "5-3-0",
+   "points": 15,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 107,
+   "player": "TheVeryBestGamer",
+   "playerSlug": "theverybestgamer",
+   "legend": "Lillia, Bashful Bloom",
+   "legendImg": "7e1554365120c5042947aef8bcac48a07445e9f3-744x1039.png",
+   "record": "5-6-0",
+   "points": 15,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 108,
+   "player": "Ezib",
+   "playerSlug": "ezib",
+   "legend": "Sett, The Boss",
+   "legendImg": "b132becb843b2cf418cb110ead64758f49f51554-744x1039.png",
+   "record": "5-7-0",
+   "points": 15,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 109,
+   "player": "PEsh",
+   "playerSlug": "pesh",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "5-7-0",
+   "points": 15,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 110,
+   "player": "TSS DaemonXGG",
+   "playerSlug": "daemonxgg",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "5-7-0",
+   "points": 15,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 111,
+   "player": "NexusKnight",
+   "playerSlug": "nexusknight",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "5-6-0",
+   "points": 15,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 112,
+   "player": "cftsoc3",
+   "playerSlug": "cftsoc3",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "5-5-0",
+   "points": 15,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 113,
+   "player": "Teh Bestest One",
+   "playerSlug": "teh-bestest-one",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "5-5-0",
+   "points": 15,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 114,
+   "player": "rbtest0003",
+   "playerSlug": "rbtest0003",
+   "legend": "Kennen, Heart of the Tempest",
+   "legendImg": "0eab83392b310417d2630d50a3bfee3dd02b31c4-744x1039.png",
+   "record": "4-7-1",
+   "points": 13,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 115,
+   "player": "Burn Victim",
+   "playerSlug": "burn-victim",
+   "legend": "Kai'Sa, Daughter of the Void",
+   "legendImg": "3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png",
+   "record": "4-5-1",
+   "points": 13,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 116,
+   "player": "MERC Aadesh",
+   "playerSlug": "merc-aadesh",
+   "legend": "Rek'Sai, Void Burrower",
+   "legendImg": "2db78549c30d8f9012af797fe075c4dc2355ec5d-744x1039.png",
+   "record": "4-5-0",
+   "points": 12,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 117,
+   "player": "Lambda",
+   "playerSlug": "lambda",
+   "legend": "Sett, The Boss",
+   "legendImg": "b132becb843b2cf418cb110ead64758f49f51554-744x1039.png",
+   "record": "4-6-0",
+   "points": 12,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 118,
+   "player": "BaoBaoaz",
+   "playerSlug": "baobaoaz",
+   "legend": "Kennen, Heart of the Tempest",
+   "legendImg": "0eab83392b310417d2630d50a3bfee3dd02b31c4-744x1039.png",
+   "record": "4-8-0",
+   "points": 12,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 119,
+   "player": "HO JIN",
+   "playerSlug": "ho-jin",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "4-5-0",
+   "points": 12,
+   "day2": true,
+   "placement": "Day 2",
+   "tier": "d2"
+  },
+  {
+   "rank": 120,
+   "player": "Xatu",
+   "playerSlug": "xatu",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "3-1-2",
+   "points": 11,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 121,
+   "player": "Death and Doom",
+   "playerSlug": "death-and-doom",
+   "legend": "Azir, Emperor of the Sands",
+   "legendImg": "0472274c49f6540858758ebf9bd2f107a601541a-744x1039.png",
+   "record": "3-1-2",
+   "points": 11,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 122,
+   "player": "skilliton",
+   "playerSlug": "skilliton",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "3-2-1",
+   "points": 10,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 123,
+   "player": "PoW MonteCapana",
+   "playerSlug": "pow-montecapana",
+   "legend": "Ornn, Fire Below the Mountain",
+   "legendImg": "ed58d654034d545e54c85d836f3a6552772dd75b-744x1039.png",
+   "record": "3-2-1",
+   "points": 10,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 124,
+   "player": "Cuoemrei",
+   "playerSlug": "cuoemrei",
+   "legend": "Kha'Zix, Voidreaver",
+   "legendImg": "a5db0b3340a189de1cf9d8174b11eb583f19ea28-744x1039.png",
+   "record": "3-2-1",
+   "points": 10,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 125,
+   "player": "DeluxePhilCheeze",
+   "playerSlug": "deluxephilcheeze",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "3-2-1",
+   "points": 10,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 126,
+   "player": "raodawgzz",
+   "playerSlug": "raodawgzz",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "3-2-1",
+   "points": 10,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 127,
+   "player": "his depression",
+   "playerSlug": "his-depression",
+   "legend": "Kennen, Heart of the Tempest",
+   "legendImg": "0eab83392b310417d2630d50a3bfee3dd02b31c4-744x1039.png",
+   "record": "3-2-1",
+   "points": 10,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 128,
+   "player": "AshenOCE",
+   "playerSlug": "ashenoce",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "3-2-1",
+   "points": 10,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 129,
+   "player": "ASH ue",
+   "playerSlug": "ue",
+   "legend": "Ornn, Fire Below the Mountain",
+   "legendImg": "ed58d654034d545e54c85d836f3a6552772dd75b-744x1039.png",
+   "record": "3-2-1",
+   "points": 10,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 130,
+   "player": "kensho",
+   "playerSlug": "kensho",
+   "legend": "Sett, The Boss",
+   "legendImg": "b132becb843b2cf418cb110ead64758f49f51554-744x1039.png",
+   "record": "3-2-1",
+   "points": 10,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 131,
+   "player": "BOY W0ND3R",
+   "playerSlug": "boy-w0nd3r",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "3-2-1",
+   "points": 10,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 132,
+   "player": "CB Bradykin",
+   "playerSlug": "cb-bradykin",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "3-2-1",
+   "points": 10,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 133,
+   "player": "rbtest0005",
+   "playerSlug": "rbtest0005",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 134,
+   "player": "Boulevard",
+   "playerSlug": "boulevard",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 135,
+   "player": "100T AliEldrazi",
+   "playerSlug": "alieldrazi",
+   "legend": "LeBlanc, Deceiver",
+   "legendImg": "c17d29602d61d6702372fec4db44c6fb2a29e8a2-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 136,
+   "player": "DSS VVES",
+   "playerSlug": "dss-vves",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 137,
+   "player": "IGC SketchyMan",
+   "playerSlug": "igc-sketchyman",
+   "legend": "Ornn, Fire Below the Mountain",
+   "legendImg": "ed58d654034d545e54c85d836f3a6552772dd75b-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 138,
+   "player": "CATL WasianSwag",
+   "playerSlug": "wasianswag",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 139,
+   "player": "PP LilacAngel",
+   "playerSlug": "pp-lilacangel",
+   "legend": "Master Yi, Wuju Bladesman",
+   "legendImg": "8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 140,
+   "player": "Hi Im Fenton",
+   "playerSlug": "hi-im-fenton",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 141,
+   "player": "Doomdg",
+   "playerSlug": "doomdg",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 142,
+   "player": "Xeno",
+   "playerSlug": "xeno",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 143,
+   "player": "EDG Et3rna1ly",
+   "playerSlug": "edg-et3rna1ly",
+   "legend": "Kennen, Heart of the Tempest",
+   "legendImg": "0eab83392b310417d2630d50a3bfee3dd02b31c4-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 144,
+   "player": "Xeloo",
+   "playerSlug": "xeloo",
+   "legend": "Rengar, Pridestalker",
+   "legendImg": "b3d3085f62aee993b9f5b80d4659a88439da83be-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 145,
+   "player": "LMJeffJones",
+   "playerSlug": "lmjeffjones",
+   "legend": "Evelynn, Agony's Embrace",
+   "legendImg": "ca217b57d0e8d2e04e7a35105deaa6be17e854f0-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 146,
+   "player": "MILL TwistedTCG",
+   "playerSlug": "mill-twistedtcg",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 147,
+   "player": "Szychu",
+   "playerSlug": "szychu",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 148,
+   "player": "Transience",
+   "playerSlug": "transience",
+   "legend": "Diana, Scorn of the Moon",
+   "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 149,
+   "player": "ASC Jaraoh",
+   "playerSlug": "jaraoh",
+   "legend": "Sett, The Boss",
+   "legendImg": "b132becb843b2cf418cb110ead64758f49f51554-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 150,
+   "player": "GG Dhawally",
+   "playerSlug": "gg-dhawally",
+   "legend": "Lillia, Bashful Bloom",
+   "legendImg": "7e1554365120c5042947aef8bcac48a07445e9f3-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 151,
+   "player": "TinyXTheXGiant",
+   "playerSlug": "tinyxthexgiant",
+   "legend": "Kai'Sa, Daughter of the Void",
+   "legendImg": "3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 152,
+   "player": "Flamekilla",
+   "playerSlug": "flamekilla",
+   "legend": "Ornn, Fire Below the Mountain",
+   "legendImg": "ed58d654034d545e54c85d836f3a6552772dd75b-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 153,
+   "player": "buttöns",
+   "playerSlug": "buttons",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 154,
+   "player": "Cash",
+   "playerSlug": "cash",
+   "legend": "Kai'Sa, Daughter of the Void",
+   "legendImg": "3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 155,
+   "player": "Guukboii",
+   "playerSlug": "guukboii",
+   "legend": "Ornn, Fire Below the Mountain",
+   "legendImg": "ed58d654034d545e54c85d836f3a6552772dd75b-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 156,
+   "player": "AURL Xapo",
+   "playerSlug": "aurl-xapo",
+   "legend": "Sett, The Boss",
+   "legendImg": "b132becb843b2cf418cb110ead64758f49f51554-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 157,
+   "player": "EmmeMoure",
+   "playerSlug": "emmemoure",
+   "legend": "Kai'Sa, Daughter of the Void",
+   "legendImg": "3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 158,
+   "player": "Kxmzzy",
+   "playerSlug": "kxmzzy",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 159,
+   "player": "NRW Darisu",
+   "playerSlug": "darisu",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 160,
+   "player": "justcuz",
+   "playerSlug": "justcuz",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 161,
+   "player": "CB Darkvoider",
+   "playerSlug": "cb-darkvoider",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 162,
+   "player": "ASC D1agram",
+   "playerSlug": "d1agram",
+   "legend": "Master Yi, Wuju Bladesman",
+   "legendImg": "8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 163,
+   "player": "100T DZiden",
+   "playerSlug": "dziden",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 164,
+   "player": "Duckling",
+   "playerSlug": "duckling",
+   "legend": "Kennen, Heart of the Tempest",
+   "legendImg": "0eab83392b310417d2630d50a3bfee3dd02b31c4-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 165,
+   "player": "ASC JUN",
+   "playerSlug": "jun",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 166,
+   "player": "EDG Rico1997",
+   "playerSlug": "edg-rico1997",
+   "legend": "Kennen, Heart of the Tempest",
+   "legendImg": "0eab83392b310417d2630d50a3bfee3dd02b31c4-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 167,
+   "player": "ASH DanNoble",
+   "playerSlug": "dannoble",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 168,
+   "player": "CATL DrRickMarsh",
+   "playerSlug": "drrickmarsh",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 169,
+   "player": "PoW WhiteWolf",
+   "playerSlug": "pow-whitewolf",
+   "legend": "Ornn, Fire Below the Mountain",
+   "legendImg": "ed58d654034d545e54c85d836f3a6552772dd75b-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 170,
+   "player": "PP Maryillo",
+   "playerSlug": "pp-maryillo",
+   "legend": "Ornn, Fire Below the Mountain",
+   "legendImg": "ed58d654034d545e54c85d836f3a6552772dd75b-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 171,
+   "player": "OneZoa",
+   "playerSlug": "onezoa",
+   "legend": "Azir, Emperor of the Sands",
+   "legendImg": "0472274c49f6540858758ebf9bd2f107a601541a-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 172,
+   "player": "HO jordenjorden",
+   "playerSlug": "ho-jordenjorden",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 173,
+   "player": "SWAGALISK",
+   "playerSlug": "swagalisk",
+   "legend": "Azir, Emperor of the Sands",
+   "legendImg": "0472274c49f6540858758ebf9bd2f107a601541a-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 174,
+   "player": "HaruKaze",
+   "playerSlug": "harukaze",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 175,
+   "player": "cmeks",
+   "playerSlug": "cmeks",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 176,
+   "player": "Sir",
+   "playerSlug": "sir",
+   "legend": "Kai'Sa, Daughter of the Void",
+   "legendImg": "3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 177,
+   "player": "TCR Jorge",
+   "playerSlug": "tcr-jorge",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 178,
+   "player": "YATAI",
+   "playerSlug": "yatai",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 179,
+   "player": "Ninetales",
+   "playerSlug": "ninetales",
+   "legend": "Riven, The Exile",
+   "legendImg": "342befcaab98642a2348bd2f6fdb92c68563b6d7-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 180,
+   "player": "100T Villionaire",
+   "playerSlug": "villionaire",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 181,
+   "player": "VinzHS",
+   "playerSlug": "vinzhs",
+   "legend": "Diana, Scorn of the Moon",
+   "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 182,
+   "player": "TCS ElderKane",
+   "playerSlug": "tcs-elderkane",
+   "legend": "Diana, Scorn of the Moon",
+   "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 183,
+   "player": "Blunder",
+   "playerSlug": "blunder",
+   "legend": "Azir, Emperor of the Sands",
+   "legendImg": "0472274c49f6540858758ebf9bd2f107a601541a-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 184,
+   "player": "MANA DerrickD",
+   "playerSlug": "mana-derrickd",
+   "legend": "Sett, The Boss",
+   "legendImg": "b132becb843b2cf418cb110ead64758f49f51554-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 185,
+   "player": "rbtest0004",
+   "playerSlug": "rbtest0004",
+   "legend": "Kai'Sa, Daughter of the Void",
+   "legendImg": "3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 186,
+   "player": "Caban",
+   "playerSlug": "caban",
+   "legend": "Master Yi, Wuju Bladesman",
+   "legendImg": "8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 187,
+   "player": "nice boy",
+   "playerSlug": "nice-boy",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 188,
+   "player": "NRW Olliluke",
+   "playerSlug": "olliluke",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 189,
+   "player": "FH JahWick",
+   "playerSlug": "fh-jahwick",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 190,
+   "player": "TCG SogeKing",
+   "playerSlug": "tcg-sogeking",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 191,
+   "player": "ASC Brandon",
+   "playerSlug": "brandon",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 192,
+   "player": "ASC Hfang",
+   "playerSlug": "hfang",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 193,
+   "player": "TCR Zokla",
+   "playerSlug": "tcr-zokla",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 194,
+   "player": "apexlyy",
+   "playerSlug": "apexlyy",
+   "legend": "Ezreal, Prodigal Explorer",
+   "legendImg": "d0e143d9edbc14971b2a7b463b3c25b2b6a0c098-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 195,
+   "player": "ASC PAUL",
+   "playerSlug": "paul",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 196,
+   "player": "TSS GhaelWinds",
+   "playerSlug": "ghaelwinds",
+   "legend": "Lillia, Bashful Bloom",
+   "legendImg": "7e1554365120c5042947aef8bcac48a07445e9f3-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 197,
+   "player": "bloody",
+   "playerSlug": "bloody",
+   "legend": "Draven, Glorious Executioner",
+   "legendImg": "b01b2d0454ceeffdc106c4c64a390b275ebf390b-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 198,
+   "player": "Myelinme",
+   "playerSlug": "myelinme",
+   "legend": "Diana, Scorn of the Moon",
+   "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 199,
+   "player": "ASC Marcus",
+   "playerSlug": "marcus",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 200,
+   "player": "Nammersquats",
+   "playerSlug": "nammersquats",
+   "legend": "Lillia, Bashful Bloom",
+   "legendImg": "7e1554365120c5042947aef8bcac48a07445e9f3-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 201,
+   "player": "Zoe",
+   "playerSlug": "zoe",
+   "legend": "Lucian, Purifier",
+   "legendImg": "450cfb71b8890904d48b37a24bbdc78f8d849614-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 202,
+   "player": "ASC rien",
+   "playerSlug": "rien",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "3-3-0",
+   "points": 9,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 203,
+   "player": "Chicas",
+   "playerSlug": "chicas",
+   "legend": "Master Yi, Wuju Bladesman",
+   "legendImg": "8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png",
+   "record": "2-2-2",
+   "points": 8,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 204,
+   "player": "GAG Xun",
+   "playerSlug": "gag-xun",
+   "legend": "Diana, Scorn of the Moon",
+   "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png",
+   "record": "2-2-2",
+   "points": 8,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 205,
+   "player": "TSS icer",
+   "playerSlug": "icer",
+   "legend": "Kha'Zix, Voidreaver",
+   "legendImg": "a5db0b3340a189de1cf9d8174b11eb583f19ea28-744x1039.png",
+   "record": "2-2-2",
+   "points": 8,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 206,
+   "player": "MERC keenan",
+   "playerSlug": "merc-keenan",
+   "legend": "Master Yi, Wuju Bladesman",
+   "legendImg": "8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png",
+   "record": "2-2-1",
+   "points": 7,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 207,
+   "player": "HighAPM Hot Wife",
+   "playerSlug": "highapm-hot-wife",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "2-2-1",
+   "points": 7,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 208,
+   "player": "100T Minh",
+   "playerSlug": "minh",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "2-3-1",
+   "points": 7,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 209,
+   "player": "MICE TheManLand",
+   "playerSlug": "themanland",
+   "legend": "Ornn, Fire Below the Mountain",
+   "legendImg": "ed58d654034d545e54c85d836f3a6552772dd75b-744x1039.png",
+   "record": "2-2-1",
+   "points": 7,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 210,
+   "player": "KING TDARK",
+   "playerSlug": "king-tdark",
+   "legend": "Lillia, Bashful Bloom",
+   "legendImg": "7e1554365120c5042947aef8bcac48a07445e9f3-744x1039.png",
+   "record": "2-3-1",
+   "points": 7,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 211,
+   "player": "Snake",
+   "playerSlug": "snake",
+   "legend": "Diana, Scorn of the Moon",
+   "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 212,
+   "player": "100T Manten",
+   "playerSlug": "manten",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 213,
+   "player": "Papelito",
+   "playerSlug": "papelito",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 214,
+   "player": "Haxoruslove",
+   "playerSlug": "haxoruslove",
+   "legend": "Diana, Scorn of the Moon",
+   "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 215,
+   "player": "T1 LS",
+   "playerSlug": "t1-ls",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "2-4-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 216,
+   "player": "KGo",
+   "playerSlug": "kgo",
+   "legend": "Ornn, Fire Below the Mountain",
+   "legendImg": "ed58d654034d545e54c85d836f3a6552772dd75b-744x1039.png",
+   "record": "2-4-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 217,
+   "player": "GG Boky",
+   "playerSlug": "gg-boky",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "2-4-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 218,
+   "player": "Sinzari",
+   "playerSlug": "sinzari",
+   "legend": "Kai'Sa, Daughter of the Void",
+   "legendImg": "3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 219,
+   "player": "CB vAzn",
+   "playerSlug": "cb-vazn",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 220,
+   "player": "Th3 RaT",
+   "playerSlug": "th3-rat",
+   "legend": "Kai'Sa, Daughter of the Void",
+   "legendImg": "3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png",
+   "record": "2-4-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 221,
+   "player": "TSS CamerenK",
+   "playerSlug": "camerenk",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 222,
+   "player": "Serkesul",
+   "playerSlug": "serkesul",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "2-4-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 223,
+   "player": "Miralis",
+   "playerSlug": "miralis",
+   "legend": "Azir, Emperor of the Sands",
+   "legendImg": "0472274c49f6540858758ebf9bd2f107a601541a-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 224,
+   "player": "DanOz",
+   "playerSlug": "danoz",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "2-4-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 225,
+   "player": "KZG Rowan",
+   "playerSlug": "kzg-rowan",
+   "legend": "Rengar, Pridestalker",
+   "legendImg": "b3d3085f62aee993b9f5b80d4659a88439da83be-744x1039.png",
+   "record": "2-4-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 226,
+   "player": "Stigit",
+   "playerSlug": "stigit",
+   "legend": "Kai'Sa, Daughter of the Void",
+   "legendImg": "3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png",
+   "record": "2-4-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 227,
+   "player": "DareMx",
+   "playerSlug": "daremx",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "2-4-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 228,
+   "player": "Blank",
+   "playerSlug": "blank",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 229,
+   "player": "BQO Caravaggio",
+   "playerSlug": "bqo-caravaggio",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 230,
+   "player": "RiftlabPentestag",
+   "playerSlug": "riftlabpentestag",
+   "legend": "Master Yi, Wuju Bladesman",
+   "legendImg": "8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png",
+   "record": "2-4-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 231,
+   "player": "Randyyy",
+   "playerSlug": "randyyy",
+   "legend": "Lillia, Bashful Bloom",
+   "legendImg": "7e1554365120c5042947aef8bcac48a07445e9f3-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 232,
+   "player": "Ekpilot",
+   "playerSlug": "ekpilot",
+   "legend": "Master Yi, Wuju Bladesman",
+   "legendImg": "8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 233,
+   "player": "100T Zrob",
+   "playerSlug": "zrob",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "2-4-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 234,
+   "player": "Nathan",
+   "playerSlug": "nathan",
+   "legend": "Kennen, Heart of the Tempest",
+   "legendImg": "0eab83392b310417d2630d50a3bfee3dd02b31c4-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 235,
+   "player": "justmilkey",
+   "playerSlug": "justmilkey",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "2-4-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 236,
+   "player": "BlackSesame",
+   "playerSlug": "blacksesame",
+   "legend": "Kai'Sa, Daughter of the Void",
+   "legendImg": "3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png",
+   "record": "2-4-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 237,
+   "player": "TSS housesarebig",
+   "playerSlug": "housesarebig",
+   "legend": "Viktor, Herald of the Arcane",
+   "legendImg": "913236dabf1e4f71650bbba46870fff8163e2eff-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 238,
+   "player": "lunasky",
+   "playerSlug": "lunasky",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "2-4-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 239,
+   "player": "jyk",
+   "playerSlug": "jyk",
+   "legend": "Diana, Scorn of the Moon",
+   "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 240,
+   "player": "Micah Catelan",
+   "playerSlug": "micah-catelan",
+   "legend": "Ezreal, Prodigal Explorer",
+   "legendImg": "d0e143d9edbc14971b2a7b463b3c25b2b6a0c098-744x1039.png",
+   "record": "2-4-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 241,
+   "player": "Zwiing",
+   "playerSlug": "zwiing",
+   "legend": "Ornn, Fire Below the Mountain",
+   "legendImg": "ed58d654034d545e54c85d836f3a6552772dd75b-744x1039.png",
+   "record": "2-4-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 242,
+   "player": "OrangeOctober",
+   "playerSlug": "orangeoctober",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "2-4-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 243,
+   "player": "FLX Mrtoolshed",
+   "playerSlug": "flx-mrtoolshed",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 244,
+   "player": "TariqPatel",
+   "playerSlug": "tariqpatel",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 245,
+   "player": "MICE Squirtle",
+   "playerSlug": "squirtle",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 246,
+   "player": "Staroson",
+   "playerSlug": "staroson",
+   "legend": "Evelynn, Agony's Embrace",
+   "legendImg": "ca217b57d0e8d2e04e7a35105deaa6be17e854f0-744x1039.png",
+   "record": "2-4-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 247,
+   "player": "will win",
+   "playerSlug": "will-win",
+   "legend": "Kai'Sa, Daughter of the Void",
+   "legendImg": "3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 248,
+   "player": "Triton",
+   "playerSlug": "triton",
+   "legend": "Azir, Emperor of the Sands",
+   "legendImg": "0472274c49f6540858758ebf9bd2f107a601541a-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 249,
+   "player": "Arya",
+   "playerSlug": "arya",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "2-4-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 250,
+   "player": "Egoist",
+   "playerSlug": "egoist",
+   "legend": "Diana, Scorn of the Moon",
+   "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png",
+   "record": "2-4-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 251,
+   "player": "Aedric",
+   "playerSlug": "aedric",
+   "legend": "Sett, The Boss",
+   "legendImg": "b132becb843b2cf418cb110ead64758f49f51554-744x1039.png",
+   "record": "2-4-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 252,
+   "player": "DSS Powlow",
+   "playerSlug": "dss-powlow",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 253,
+   "player": "Paggro",
+   "playerSlug": "paggro",
+   "legend": "Master Yi, Wuju Bladesman",
+   "legendImg": "8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 254,
+   "player": "LND Migan",
+   "playerSlug": "lnd-migan",
+   "legend": "Lillia, Bashful Bloom",
+   "legendImg": "7e1554365120c5042947aef8bcac48a07445e9f3-744x1039.png",
+   "record": "2-4-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 255,
+   "player": "CarmenHandiego",
+   "playerSlug": "carmenhandiego",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 256,
+   "player": "AverageManStan",
+   "playerSlug": "averagemanstan",
+   "legend": "Kai'Sa, Daughter of the Void",
+   "legendImg": "3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 257,
+   "player": "MERC GYAT",
+   "playerSlug": "merc-gyat",
+   "legend": "LeBlanc, Deceiver",
+   "legendImg": "c17d29602d61d6702372fec4db44c6fb2a29e8a2-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 258,
+   "player": "conconman",
+   "playerSlug": "conconman",
+   "legend": "Lillia, Bashful Bloom",
+   "legendImg": "7e1554365120c5042947aef8bcac48a07445e9f3-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 259,
+   "player": "IllaoiWowi",
+   "playerSlug": "illaoiwowi",
+   "legend": "Master Yi, Wuju Bladesman",
+   "legendImg": "8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 260,
+   "player": "CTY Dokgebi",
+   "playerSlug": "cty-dokgebi",
+   "legend": "Viktor, Herald of the Arcane",
+   "legendImg": "913236dabf1e4f71650bbba46870fff8163e2eff-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 261,
+   "player": "ABG matcharuzu",
+   "playerSlug": "abg-matcharuzu",
+   "legend": "Seraphine, Starry-Eyed Songstress",
+   "legendImg": "399262205b15aa3b6306eb1d80a308791dcbe2ca-744x1039.png",
+   "record": "2-4-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 262,
+   "player": "Majority",
+   "playerSlug": "majority",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 263,
+   "player": "POG CHUNGUS",
+   "playerSlug": "chungus",
+   "legend": "Master Yi, Wuju Bladesman",
+   "legendImg": "8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 264,
+   "player": "FIshyLube",
+   "playerSlug": "fishylube",
+   "legend": "Rengar, Pridestalker",
+   "legendImg": "b3d3085f62aee993b9f5b80d4659a88439da83be-744x1039.png",
+   "record": "2-4-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 265,
+   "player": "Nashun",
+   "playerSlug": "nashun",
+   "legend": "Pyke, Bloodharbor Ripper",
+   "legendImg": "8ca1bfde8d898a11a6abc73bbab8fc7092b0dcb4-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 266,
+   "player": "TSS SaintAuz",
+   "playerSlug": "saintauz",
+   "legend": "Ornn, Fire Below the Mountain",
+   "legendImg": "ed58d654034d545e54c85d836f3a6552772dd75b-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 267,
+   "player": "DSG AwesumRosum",
+   "playerSlug": "awesumrosum",
+   "legend": "Diana, Scorn of the Moon",
+   "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 268,
+   "player": "Wugtrio",
+   "playerSlug": "wugtrio",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "2-3-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 269,
+   "player": "ABG JiHoonAah",
+   "playerSlug": "abg-jihoonaah",
+   "legend": "Kai'Sa, Daughter of the Void",
+   "legendImg": "3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png",
+   "record": "2-4-0",
+   "points": 6,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 270,
+   "player": "Malakx",
+   "playerSlug": "malakx",
+   "legend": "Volibear, Relentless Storm",
+   "legendImg": "8ef9c1827ccbba313d4591275e831854afffa5b1-744x1039.png",
+   "record": "1-2-1",
+   "points": 4,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 271,
+   "player": "mito",
+   "playerSlug": "mito",
+   "legend": "Master Yi, Wuju Bladesman",
+   "legendImg": "8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png",
+   "record": "1-2-1",
+   "points": 4,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 272,
+   "player": "Zaboomafoo",
+   "playerSlug": "zaboomafoo",
+   "legend": "Rek'Sai, Void Burrower",
+   "legendImg": "2db78549c30d8f9012af797fe075c4dc2355ec5d-744x1039.png",
+   "record": "1-2-1",
+   "points": 4,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 273,
+   "player": "DSS Feynman F",
+   "playerSlug": "dss-feynman-f",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "1-2-1",
+   "points": 4,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 274,
+   "player": "Supreme",
+   "playerSlug": "supreme",
+   "legend": "Kai'Sa, Daughter of the Void",
+   "legendImg": "3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png",
+   "record": "1-2-1",
+   "points": 4,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 275,
+   "player": "AnimationModule",
+   "playerSlug": "animationmodule",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "1-2-1",
+   "points": 4,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 276,
+   "player": "LeBronze Gems",
+   "playerSlug": "lebronze-gems",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "1-2-1",
+   "points": 4,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 277,
+   "player": "rbtest0006",
+   "playerSlug": "rbtest0006",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 278,
+   "player": "SDK StarDust",
+   "playerSlug": "sdk-stardust",
+   "legend": "Draven, Glorious Executioner",
+   "legendImg": "b01b2d0454ceeffdc106c4c64a390b275ebf390b-744x1039.png",
+   "record": "1-4-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 279,
+   "player": "Kaalor",
+   "playerSlug": "kaalor",
+   "legend": "Diana, Scorn of the Moon",
+   "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 280,
+   "player": "JarbsX",
+   "playerSlug": "jarbsx",
+   "legend": "Diana, Scorn of the Moon",
+   "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 281,
+   "player": "Ozmister",
+   "playerSlug": "ozmister",
+   "legend": "Lillia, Bashful Bloom",
+   "legendImg": "7e1554365120c5042947aef8bcac48a07445e9f3-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 282,
+   "player": "eldist101",
+   "playerSlug": "eldist101",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 283,
+   "player": "LURK xSimo",
+   "playerSlug": "lurk-xsimo",
+   "legend": "Kha'Zix, Voidreaver",
+   "legendImg": "a5db0b3340a189de1cf9d8174b11eb583f19ea28-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 284,
+   "player": "seven",
+   "playerSlug": "seven",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "1-2-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 285,
+   "player": "rbtest0001",
+   "playerSlug": "rbtest0001",
+   "legend": "Lillia, Bashful Bloom",
+   "legendImg": "7e1554365120c5042947aef8bcac48a07445e9f3-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 286,
+   "player": "RiftboundPlus",
+   "playerSlug": "riftboundplus",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 287,
+   "player": "SD AHumanBean",
+   "playerSlug": "sd-ahumanbean",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 288,
+   "player": "SeaweedStrangler",
+   "playerSlug": "seaweedstrangler",
+   "legend": "Lillia, Bashful Bloom",
+   "legendImg": "7e1554365120c5042947aef8bcac48a07445e9f3-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 289,
+   "player": "Strudel",
+   "playerSlug": "strudel",
+   "legend": "LeBlanc, Deceiver",
+   "legendImg": "c17d29602d61d6702372fec4db44c6fb2a29e8a2-744x1039.png",
+   "record": "1-4-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 290,
+   "player": "Alex",
+   "playerSlug": "alex",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "1-1-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 291,
+   "player": "CATL KactusKing",
+   "playerSlug": "kactusking",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 292,
+   "player": "krowz",
+   "playerSlug": "krowz",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 293,
+   "player": "Aserenation",
+   "playerSlug": "aserenation",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "1-4-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 294,
+   "player": "TrinityJohn",
+   "playerSlug": "trinityjohn",
+   "legend": "Diana, Scorn of the Moon",
+   "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 295,
+   "player": "CB Vekx3r",
+   "playerSlug": "cb-vekx3r",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 296,
+   "player": "TSS RiftboundTee",
+   "playerSlug": "riftboundtee",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 297,
+   "player": "LvLupcoaching",
+   "playerSlug": "lvlupcoaching",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "1-4-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 298,
+   "player": "Steven",
+   "playerSlug": "steven",
+   "legend": "Lillia, Bashful Bloom",
+   "legendImg": "7e1554365120c5042947aef8bcac48a07445e9f3-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 299,
+   "player": "Grifatronic",
+   "playerSlug": "grifatronic",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 300,
+   "player": "An Qi Xu",
+   "playerSlug": "an-qi-xu",
+   "legend": "Evelynn, Agony's Embrace",
+   "legendImg": "ca217b57d0e8d2e04e7a35105deaa6be17e854f0-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 301,
+   "player": "Hendy",
+   "playerSlug": "hendy",
+   "legend": "Lillia, Bashful Bloom",
+   "legendImg": "7e1554365120c5042947aef8bcac48a07445e9f3-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 302,
+   "player": "xjonag",
+   "playerSlug": "xjonag",
+   "legend": "Jax, Grandmaster at Arms",
+   "legendImg": "c6ddf49d7249bc8ac194fd9b194bfcb8857a4466-744x1039.png",
+   "record": "1-5-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 303,
+   "player": "Riyze",
+   "playerSlug": "riyze",
+   "legend": "Lillia, Bashful Bloom",
+   "legendImg": "7e1554365120c5042947aef8bcac48a07445e9f3-744x1039.png",
+   "record": "1-4-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 304,
+   "player": "TSS KnightinGale",
+   "playerSlug": "knightingale",
+   "legend": "Viktor, Herald of the Arcane",
+   "legendImg": "913236dabf1e4f71650bbba46870fff8163e2eff-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 305,
+   "player": "aggresia",
+   "playerSlug": "aggresia",
+   "legend": "Kennen, Heart of the Tempest",
+   "legendImg": "0eab83392b310417d2630d50a3bfee3dd02b31c4-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 306,
+   "player": "Pittunk",
+   "playerSlug": "pittunk",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "1-4-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 307,
+   "player": "GAG Auria",
+   "playerSlug": "gag-auria",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "1-4-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 308,
+   "player": "ASC Deamon",
+   "playerSlug": "deamon",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "1-5-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 309,
+   "player": "TheMansh",
+   "playerSlug": "themansh",
+   "legend": "Volibear, Relentless Storm",
+   "legendImg": "8ef9c1827ccbba313d4591275e831854afffa5b1-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 310,
+   "player": "Alex Shans",
+   "playerSlug": "alex-shans",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "1-1-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 311,
+   "player": "Ashome",
+   "playerSlug": "ashome",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "1-4-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 312,
+   "player": "TSS NoVeggies",
+   "playerSlug": "noveggies",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "1-4-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 313,
+   "player": "R650 GrandpaRoji",
+   "playerSlug": "r650-grandparoji",
+   "legend": "Ornn, Fire Below the Mountain",
+   "legendImg": "ed58d654034d545e54c85d836f3a6552772dd75b-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 314,
+   "player": "Mayor",
+   "playerSlug": "mayor",
+   "legend": "Sett, The Boss",
+   "legendImg": "b132becb843b2cf418cb110ead64758f49f51554-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 315,
+   "player": "GLHF Jolly",
+   "playerSlug": "glhf-jolly",
+   "legend": "Riven, The Exile",
+   "legendImg": "342befcaab98642a2348bd2f6fdb92c68563b6d7-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 316,
+   "player": "Blade",
+   "playerSlug": "blade",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 317,
+   "player": "RoyY",
+   "playerSlug": "royy",
+   "legend": "Pyke, Bloodharbor Ripper",
+   "legendImg": "8ca1bfde8d898a11a6abc73bbab8fc7092b0dcb4-744x1039.png",
+   "record": "1-4-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 318,
+   "player": "100T Alex",
+   "playerSlug": "alex",
+   "legend": "Kai'Sa, Daughter of the Void",
+   "legendImg": "3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png",
+   "record": "1-4-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 319,
+   "player": "Battle Cattle",
+   "playerSlug": "battle-cattle",
+   "legend": "Ornn, Fire Below the Mountain",
+   "legendImg": "ed58d654034d545e54c85d836f3a6552772dd75b-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 320,
+   "player": "Yoshi",
+   "playerSlug": "yoshi",
+   "legend": "Rengar, Pridestalker",
+   "legendImg": "b3d3085f62aee993b9f5b80d4659a88439da83be-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 321,
+   "player": "Tabris",
+   "playerSlug": "tabris",
+   "legend": "Azir, Emperor of the Sands",
+   "legendImg": "0472274c49f6540858758ebf9bd2f107a601541a-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 322,
+   "player": "Ppoong",
+   "playerSlug": "ppoong",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 323,
+   "player": "Leseandre",
+   "playerSlug": "leseandre",
+   "legend": "Lillia, Bashful Bloom",
+   "legendImg": "7e1554365120c5042947aef8bcac48a07445e9f3-744x1039.png",
+   "record": "1-4-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 324,
+   "player": "Ksdden",
+   "playerSlug": "ksdden",
+   "legend": "Lillia, Bashful Bloom",
+   "legendImg": "7e1554365120c5042947aef8bcac48a07445e9f3-744x1039.png",
+   "record": "1-4-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 325,
+   "player": "Nutty",
+   "playerSlug": "nutty",
+   "legend": "Master Yi, Wuju Bladesman",
+   "legendImg": "8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 326,
+   "player": "Uch1haa13x",
+   "playerSlug": "uch1haa13x",
+   "legend": "Rengar, Pridestalker",
+   "legendImg": "b3d3085f62aee993b9f5b80d4659a88439da83be-744x1039.png",
+   "record": "1-5-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 327,
+   "player": "HXN TEMPETE一些雪",
+   "playerSlug": "hxn-tempete",
+   "legend": "Lillia, Bashful Bloom",
+   "legendImg": "7e1554365120c5042947aef8bcac48a07445e9f3-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 328,
+   "player": "lunch",
+   "playerSlug": "lunch",
+   "legend": "Kha'Zix, Voidreaver",
+   "legendImg": "a5db0b3340a189de1cf9d8174b11eb583f19ea28-744x1039.png",
+   "record": "1-4-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 329,
+   "player": "Danix",
+   "playerSlug": "danix",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 330,
+   "player": "inazumi",
+   "playerSlug": "inazumi",
+   "legend": "Ornn, Fire Below the Mountain",
+   "legendImg": "ed58d654034d545e54c85d836f3a6552772dd75b-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 331,
+   "player": "Voidliss",
+   "playerSlug": "voidliss",
+   "legend": "Diana, Scorn of the Moon",
+   "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png",
+   "record": "1-4-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 332,
+   "player": "dts",
+   "playerSlug": "dts",
+   "legend": "Lillia, Bashful Bloom",
+   "legendImg": "7e1554365120c5042947aef8bcac48a07445e9f3-744x1039.png",
+   "record": "1-3-0",
+   "points": 3,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 333,
+   "player": "Clyde",
+   "playerSlug": "clyde",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "0-3-1",
+   "points": 1,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 334,
+   "player": "McKillins",
+   "playerSlug": "mckillins",
+   "legend": "Lillia, Bashful Bloom",
+   "legendImg": "7e1554365120c5042947aef8bcac48a07445e9f3-744x1039.png",
+   "record": "0-2-1",
+   "points": 1,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 335,
+   "player": "JDW",
+   "playerSlug": "jdw",
+   "legend": "Rengar, Pridestalker",
+   "legendImg": "b3d3085f62aee993b9f5b80d4659a88439da83be-744x1039.png",
+   "record": "0-2-1",
+   "points": 1,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 336,
+   "player": "lambyseries",
+   "playerSlug": "lambyseries",
+   "legend": "Kennen, Heart of the Tempest",
+   "legendImg": "0eab83392b310417d2630d50a3bfee3dd02b31c4-744x1039.png",
+   "record": "0-2-1",
+   "points": 1,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 337,
+   "player": "JABMTG",
+   "playerSlug": "jabmtg",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "0-2-1",
+   "points": 1,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 338,
+   "player": "CATL rmdljet",
+   "playerSlug": "rmdljet",
+   "legend": "Rumble, Mechanized Menace",
+   "legendImg": "f311115e4c527ce82010596ce462d4050a9201b2-744x1039.png",
+   "record": "0-4-1",
+   "points": 1,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 339,
+   "player": "EmpyreanHorizon",
+   "playerSlug": "empyreanhorizon",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "0-4-1",
+   "points": 1,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 340,
+   "player": "QCK Sanan",
+   "playerSlug": "sanan",
+   "legend": "Lillia, Bashful Bloom",
+   "legendImg": "7e1554365120c5042947aef8bcac48a07445e9f3-744x1039.png",
+   "record": "0-2-1",
+   "points": 1,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 341,
+   "player": "Ryan Ferries",
+   "playerSlug": "ryan-ferries",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "0-3-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 342,
+   "player": "ImGonnaGoAFK",
+   "playerSlug": "imgonnagoafk",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "0-3-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 343,
+   "player": "tofu",
+   "playerSlug": "tofu",
+   "legend": "Kennen, Heart of the Tempest",
+   "legendImg": "0eab83392b310417d2630d50a3bfee3dd02b31c4-744x1039.png",
+   "record": "0-3-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 344,
+   "player": "PocketMith",
+   "playerSlug": "pocketmith",
+   "legend": "Diana, Scorn of the Moon",
+   "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png",
+   "record": "0-3-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 345,
+   "player": "Sirch",
+   "playerSlug": "sirch",
+   "legend": "Kennen, Heart of the Tempest",
+   "legendImg": "0eab83392b310417d2630d50a3bfee3dd02b31c4-744x1039.png",
+   "record": "0-3-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 346,
+   "player": "Raqqoon",
+   "playerSlug": "raqqoon",
+   "legend": "Lillia, Bashful Bloom",
+   "legendImg": "7e1554365120c5042947aef8bcac48a07445e9f3-744x1039.png",
+   "record": "0-3-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 347,
+   "player": "keahyun",
+   "playerSlug": "keahyun",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "0-3-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 348,
+   "player": "urlichmtg",
+   "playerSlug": "urlichmtg",
+   "legend": "Kai'Sa, Daughter of the Void",
+   "legendImg": "3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png",
+   "record": "0-3-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 349,
+   "player": "drinkmaker888",
+   "playerSlug": "drinkmaker888",
+   "legend": "Lucian, Purifier",
+   "legendImg": "450cfb71b8890904d48b37a24bbdc78f8d849614-744x1039.png",
+   "record": "0-3-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 350,
+   "player": "MANA Shade",
+   "playerSlug": "mana-shade",
+   "legend": "Sett, The Boss",
+   "legendImg": "b132becb843b2cf418cb110ead64758f49f51554-744x1039.png",
+   "record": "0-3-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 351,
+   "player": "Sccflame",
+   "playerSlug": "sccflame",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "0-4-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 352,
+   "player": "TSS Dezaster",
+   "playerSlug": "dezaster",
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+   "record": "0-3-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 353,
+   "player": "HXN Jace",
+   "playerSlug": "hxn-jace",
+   "legend": "Ornn, Fire Below the Mountain",
+   "legendImg": "ed58d654034d545e54c85d836f3a6552772dd75b-744x1039.png",
+   "record": "0-4-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 354,
+   "player": "HTO Juicy",
+   "playerSlug": "hto-juicy",
+   "legend": "Ornn, Fire Below the Mountain",
+   "legendImg": "ed58d654034d545e54c85d836f3a6552772dd75b-744x1039.png",
+   "record": "0-3-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 355,
+   "player": "Petunia04",
+   "playerSlug": "petunia04",
+   "legend": "Lillia, Bashful Bloom",
+   "legendImg": "7e1554365120c5042947aef8bcac48a07445e9f3-744x1039.png",
+   "record": "0-3-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 356,
+   "player": "Zent",
+   "playerSlug": "zent",
+   "legend": "Ornn, Fire Below the Mountain",
+   "legendImg": "ed58d654034d545e54c85d836f3a6552772dd75b-744x1039.png",
+   "record": "0-3-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 357,
+   "player": "WARP Fuwalos",
+   "playerSlug": "warp-fuwalos",
+   "legend": "Kennen, Heart of the Tempest",
+   "legendImg": "0eab83392b310417d2630d50a3bfee3dd02b31c4-744x1039.png",
+   "record": "0-3-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 358,
+   "player": "tingfw",
+   "playerSlug": "tingfw",
+   "legend": "Lux, Lady of Luminosity",
+   "legendImg": "44885d811b70621b188d9813b2b10b5cff1b81e6-744x1039.png",
+   "record": "0-3-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 359,
+   "player": "I Missed My Q",
+   "playerSlug": "i-missed-my-q",
+   "legend": "Lillia, Bashful Bloom",
+   "legendImg": "7e1554365120c5042947aef8bcac48a07445e9f3-744x1039.png",
+   "record": "0-3-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 360,
+   "player": "Sargent pickle",
+   "playerSlug": "sargent-pickle",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "0-3-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 361,
+   "player": "TheForbiddenOne",
+   "playerSlug": "theforbiddenone",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "0-3-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 362,
+   "player": "NBC Tawkos",
+   "playerSlug": "nbc-tawkos",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "0-4-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 363,
+   "player": "VG Blayzd",
+   "playerSlug": "vg-blayzd",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "0-3-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 364,
+   "player": "Brinster",
+   "playerSlug": "brinster",
+   "legend": "Kai'Sa, Daughter of the Void",
+   "legendImg": "3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png",
+   "record": "0-5-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 365,
+   "player": "PP Qemsu",
+   "playerSlug": "pp-qemsu",
+   "legend": "Lillia, Bashful Bloom",
+   "legendImg": "7e1554365120c5042947aef8bcac48a07445e9f3-744x1039.png",
+   "record": "0-3-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 366,
+   "player": "ElderGargaroth",
+   "playerSlug": "eldergargaroth",
+   "legend": "Vex, Gloomist",
+   "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+   "record": "0-3-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 367,
+   "player": "Doctor Snuffles",
+   "playerSlug": "doctor-snuffles",
+   "legend": "Riven, The Exile",
+   "legendImg": "342befcaab98642a2348bd2f6fdb92c68563b6d7-744x1039.png",
+   "record": "0-3-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 368,
+   "player": "R650 Kidleotcg",
+   "playerSlug": "r650-kidleotcg",
+   "legend": "Nasus, Curator of the Sands",
+   "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+   "record": "0-5-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 369,
+   "player": "Zile",
+   "playerSlug": "zile",
+   "legend": "Ornn, Fire Below the Mountain",
+   "legendImg": "ed58d654034d545e54c85d836f3a6552772dd75b-744x1039.png",
+   "record": "0-3-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 370,
+   "player": "Lunar",
+   "playerSlug": "lunar",
+   "legend": "Kennen, Heart of the Tempest",
+   "legendImg": "0eab83392b310417d2630d50a3bfee3dd02b31c4-744x1039.png",
+   "record": "0-3-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 371,
+   "player": "CC Prymor",
+   "playerSlug": "cc-prymor",
+   "legend": "Ornn, Fire Below the Mountain",
+   "legendImg": "ed58d654034d545e54c85d836f3a6552772dd75b-744x1039.png",
+   "record": "0-3-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 372,
+   "player": "shekki",
+   "playerSlug": "shekki",
+   "legend": "Fiora, Grand Duelist",
+   "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+   "record": "0-3-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  },
+  {
+   "rank": 373,
+   "player": "Vian",
+   "playerSlug": "vian",
+   "legend": "Kennen, Heart of the Tempest",
+   "legendImg": "0eab83392b310417d2630d50a3bfee3dd02b31c4-744x1039.png",
+   "record": "0-3-0",
+   "points": 0,
+   "day2": false,
+   "placement": "Day 1",
+   "tier": "d1"
+  }
+ ],
+ "bracket": [
+  {
+   "name": "Quarterfinals",
+   "matches": [
+    {
+     "status": "COMPLETED",
+     "sides": [
+      {
+       "name": "DSS Ddragon999",
+       "seed": 1,
+       "wins": 2,
+       "winner": true,
+       "playerSlug": "dss-ddragon999",
+       "legend": "Rek'Sai, Void Burrower",
+       "legendImg": "2db78549c30d8f9012af797fe075c4dc2355ec5d-744x1039.png"
+      },
+      {
+       "name": "asiptofu",
+       "seed": 8,
+       "wins": 0,
+       "winner": false,
+       "playerSlug": "asiptofu",
+       "legend": "Fiora, Grand Duelist",
+       "legendImg": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png"
+      }
+     ]
+    },
+    {
+     "status": "COMPLETED",
+     "sides": [
+      {
+       "name": "bsweitz",
+       "seed": 4,
+       "wins": 1,
+       "winner": false,
+       "playerSlug": "bsweitz",
+       "legend": "Vex, Gloomist",
+       "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png"
+      },
+      {
+       "name": "ASC A Turtle",
+       "seed": 5,
+       "wins": 2,
+       "winner": true,
+       "playerSlug": "a-turtle",
+       "legend": "Kennen, Heart of the Tempest",
+       "legendImg": "0eab83392b310417d2630d50a3bfee3dd02b31c4-744x1039.png"
+      }
+     ]
+    },
+    {
+     "status": "COMPLETED",
+     "sides": [
+      {
+       "name": "ThunderTrees",
+       "seed": 2,
+       "wins": 0,
+       "winner": false,
+       "playerSlug": "thundertrees",
+       "legend": "Kennen, Heart of the Tempest",
+       "legendImg": "0eab83392b310417d2630d50a3bfee3dd02b31c4-744x1039.png"
+      },
+      {
+       "name": "pieisgood15",
+       "seed": 7,
+       "wins": 2,
+       "winner": true,
+       "playerSlug": "pieisgood15",
+       "legend": "Azir, Emperor of the Sands",
+       "legendImg": "0472274c49f6540858758ebf9bd2f107a601541a-744x1039.png"
+      }
+     ]
+    },
+    {
+     "status": "COMPLETED",
+     "sides": [
+      {
+       "name": "ASC weiseguy",
+       "seed": 3,
+       "wins": 1,
+       "winner": false,
+       "playerSlug": "weiseguy",
+       "legend": "Nasus, Curator of the Sands",
+       "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png"
+      },
+      {
+       "name": "100T Collin K",
+       "seed": 6,
+       "wins": 2,
+       "winner": true,
+       "playerSlug": "collin-k",
+       "legend": "Sett, The Boss",
+       "legendImg": "b132becb843b2cf418cb110ead64758f49f51554-744x1039.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Semifinals",
+   "matches": [
+    {
+     "status": "COMPLETED",
+     "sides": [
+      {
+       "name": "DSS Ddragon999",
+       "seed": 1,
+       "wins": 1,
+       "winner": false,
+       "playerSlug": "dss-ddragon999",
+       "legend": "Rek'Sai, Void Burrower",
+       "legendImg": "2db78549c30d8f9012af797fe075c4dc2355ec5d-744x1039.png"
+      },
+      {
+       "name": "ASC A Turtle",
+       "seed": 5,
+       "wins": 2,
+       "winner": true,
+       "playerSlug": "a-turtle",
+       "legend": "Kennen, Heart of the Tempest",
+       "legendImg": "0eab83392b310417d2630d50a3bfee3dd02b31c4-744x1039.png"
+      }
+     ]
+    },
+    {
+     "status": "COMPLETED",
+     "sides": [
+      {
+       "name": "pieisgood15",
+       "seed": 7,
+       "wins": 0,
+       "winner": false,
+       "playerSlug": "pieisgood15",
+       "legend": "Azir, Emperor of the Sands",
+       "legendImg": "0472274c49f6540858758ebf9bd2f107a601541a-744x1039.png"
+      },
+      {
+       "name": "100T Collin K",
+       "seed": 6,
+       "wins": 2,
+       "winner": true,
+       "playerSlug": "collin-k",
+       "legend": "Sett, The Boss",
+       "legendImg": "b132becb843b2cf418cb110ead64758f49f51554-744x1039.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Final",
+   "matches": [
+    {
+     "status": "COMPLETED",
+     "sides": [
+      {
+       "name": "ASC A Turtle",
+       "seed": 5,
+       "wins": 2,
+       "winner": true,
+       "playerSlug": "a-turtle",
+       "legend": "Kennen, Heart of the Tempest",
+       "legendImg": "0eab83392b310417d2630d50a3bfee3dd02b31c4-744x1039.png"
+      },
+      {
+       "name": "100T Collin K",
+       "seed": 6,
+       "wins": 1,
+       "winner": false,
+       "playerSlug": "collin-k",
+       "legend": "Sett, The Boss",
+       "legendImg": "b132becb843b2cf418cb110ead64758f49f51554-744x1039.png"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

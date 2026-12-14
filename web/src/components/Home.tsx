@@ -99,7 +99,7 @@ export function Home() {
           <p className="mt-3 text-sm text-muted-foreground">
             <b className="text-foreground">{SITE.events.length}</b> events ·{" "}
             <b className="text-foreground">{SITE.players.length}</b> players ·{" "}
-            <b className="text-foreground">{totalDecks}</b> decklists. Updated daily from Riot's published results.
+            <b className="text-foreground">{totalDecks}</b> decklists. Updated every few hours from Riot's published results.
           </p>
         </div>
         <PlayerSearch />

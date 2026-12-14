@@ -56,7 +56,7 @@ export function PlayerPage({ player: p }: { player: PlayerSummary }) {
         <h1 className="mt-2 text-3xl sm:text-4xl font-extrabold leading-none rb-title">{p.name}</h1>
         {aliases.length > 0 && <p className="mt-2 text-sm text-muted-foreground">Also listed as {aliases.join(", ")}</p>}
         <div className="mt-5 grid grid-cols-1 sm:grid-cols-3 gap-3">
-          <Stat k="Events with a published deck" v={events} />
+          <Stat k="Events" v={events} />
           <Stat k="Best finish" v={TIER_LABEL[best.tier]} highlight />
           <Stat k="Most-played legend" v={mostPlayed(p)} />
         </div>
@@ -79,7 +79,7 @@ export function PlayerPage({ player: p }: { player: PlayerSummary }) {
             </TableHeader>
             <TableBody>
               {p.results.map((r) => (
-                <TableRow key={r.deckId}>
+                <TableRow key={`${r.eventSlug}-${r.deckId ?? "standing"}`}>
                   <TableCell className="whitespace-nowrap text-muted-foreground">{fmtDate(r.date)}</TableCell>
                   <TableCell>
                     <a href={href({ name: "event", slug: r.eventSlug })} className="font-medium hover:underline">
@@ -89,13 +89,18 @@ export function PlayerPage({ player: p }: { player: PlayerSummary }) {
                   <TableCell>
                     <TierBadge tier={r.tier}>{r.placement}</TierBadge>
                     {r.overallRank != null && <span className="ml-2 text-xs text-muted-foreground">#{r.overallRank} overall</span>}
+                    {r.record && <span className="ml-2 text-xs tabular-nums text-muted-foreground">{r.record}</span>}
                   </TableCell>
                   <TableCell><LegendName legend={r.legend} inferred={r.legendInferred} short /></TableCell>
                   <TableCell className="hidden md:table-cell text-muted-foreground">{r.champion || "—"}</TableCell>
                   <TableCell className="text-right">
-                    <Button size="sm" variant="outline" disabled={loading === r.deckId} onClick={() => openDeck(r.eventSlug, r.deckId)}>
-                      {loading === r.deckId ? "Loading…" : "Deck"}
-                    </Button>
+                    {r.deckId ? (
+                      <Button size="sm" variant="outline" disabled={loading === r.deckId} onClick={() => openDeck(r.eventSlug, r.deckId!)}>
+                        {loading === r.deckId ? "Loading…" : "Deck"}
+                      </Button>
+                    ) : (
+                      <span className="text-xs text-muted-foreground">Not published</span>
+                    )}
                   </TableCell>
                 </TableRow>
               ))}

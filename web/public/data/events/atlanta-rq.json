@@ -8,12 +8,15 @@
   "deckCount": 30,
   "rosterCount": null,
   "hasDecks": true,
+  "standingsCount": null,
+  "inProgress": false,
   "champion": {
    "player": "Prismaticismism",
    "playerSlug": "prismaticismism",
    "legend": "Annie, Dark Child"
   },
-  "sourceUrl": "https://playriftbound.com/en-us/news/organizedplay/atlantas-top-decks/"
+  "sourceUrl": "https://playriftbound.com/en-us/news/organizedplay/atlantas-top-decks/",
+  "standingsUrl": null
  },
  "legendMeta": [
   {
@@ -5227,5 +5230,7 @@
    }
   }
  ],
- "roster": null
+ "roster": null,
+ "standings": null,
+ "bracket": null
 }

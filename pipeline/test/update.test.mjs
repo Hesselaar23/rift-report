@@ -4,6 +4,7 @@ import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, readdirSync, exist
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { runUpdate } from '../update.mjs';
+import { tournament, eventPage, html as completedPage } from './fixtures/event-page.mjs';
 
 const indexHtml = (paths) =>
   `<script id="__NEXT_DATA__" type="application/json">${JSON.stringify({ items: paths.map((url) => ({ url })), limit: 200, totalItems: 2 })}</script>`;
@@ -152,21 +153,72 @@ test('every article failing rejects', async () => {
   await assert.rejects(runUpdate(deps(dirs, { scrapeArticle: async () => { throw new Error('timeout'); } })), /all .*failed/i);
 });
 
-test('a registry roster id without a roster file is fetched once; an existing file is not refetched', async () => {
+test('a registry event id fetches the roster once; an existing roster file is kept', async () => {
   const dirs = setup({ registry: { entries: [
     { articleSlug: 'vancouvers-top-decks', slug: 'vancouver-rq', name: 'Vancouver Regional Qualifier', kind: 'RQ', city: 'Vancouver', location: 'Vancouver, Canada', date: '2026-06-04', rosterEventId: '42' },
   ] } });
   const calls = [];
+  let players = ['Alanzq', 'Zed'];
   const fetchText = async (url) => {
     if (url.includes("card-gallery")) throw new Error("no gallery in this test");
     calls.push(url);
-    return 'x{\\"__typename\\":\\"CompetePlayer\\",\\"displayName\\":\\"Alanzq\\"}{\\"__typename\\":\\"CompetePlayer\\",\\"displayName\\":\\"Zed\\"}';
+    return players.map((n) => `{\\"__typename\\":\\"CompetePlayer\\",\\"displayName\\":\\"${n}\\"}`).join('');
   };
   await runUpdate(deps(dirs, { fetchText }));
   assert.deepEqual(calls, ['https://playriftbound.com/en-US/events/42']);
   assert.deepEqual(readJSON(join(dirs.dataDir, 'rosters', 'vancouver-rq.json')), { eventId: '42', players: ['Alanzq', 'Zed'] });
+  players = ['Someone else'];
   await runUpdate(deps(dirs, { fetchText }));
-  assert.equal(calls.length, 1);
+  assert.deepEqual(readJSON(join(dirs.dataDir, 'rosters', 'vancouver-rq.json')).players, ['Alanzq', 'Zed']);
+});
+
+test('event page standings are refetched until the event is completed, then kept', async () => {
+  const dirs = setup({ registry: { entries: [
+    { slug: 'test-rc', name: 'Test Regional Championship', kind: 'RC', city: 'Vegas', location: 'Vegas', date: '2026-12-11', rosterEventId: '7' },
+  ] } });
+  const live = structuredClone(tournament);
+  live.status = 'IN_PROGRESS';
+  live.stages[1].sections[0].rounds[0].endOfRoundStandings = [];
+  live.stages[1].sections[0].rounds[0].matches[0].status = 'IN_PROGRESS';
+  let current = eventPage(live);
+  const calls = [];
+  const fetchText = async (url) => {
+    if (url.includes('card-gallery')) throw new Error('no gallery in this test');
+    calls.push(url);
+    return current;
+  };
+  const legends = { 'unl-193': 'Vex, Gloomist', 'sfd-195': 'Irelia, Blade Dancer', 'ogn-247': "Kai'Sa, Daughter of the Void" };
+  writeFileSync(join(dirs.dataDir, 'legends.json'), JSON.stringify(legends));
+
+  const r1 = await runUpdate(deps(dirs, { fetchText }));
+  assert.deepEqual(r1.standings, ['test-rc']);
+  assert.equal(readJSON(join(dirs.dataDir, 'standings', 'test-rc.json')).status, 'IN_PROGRESS');
+
+  current = completedPage;
+  const r2 = await runUpdate(deps(dirs, { fetchText }));
+  assert.deepEqual(r2.standings, ['test-rc']);
+  const saved = readJSON(join(dirs.dataDir, 'standings', 'test-rc.json'));
+  assert.equal(saved.status, 'COMPLETED');
+  assert.equal(saved.eventId, '7');
+  assert.equal(saved.players[0].name, 'Bob');
+
+  const detail = readJSON(join(dirs.outDir, 'public', 'data', 'events', 'test-rc.json'));
+  assert.equal(detail.event.champion.player, 'Bob');
+  assert.equal(detail.event.champion.legend, 'Irelia, Blade Dancer');
+  assert.equal(detail.standings.length, 5);
+
+  const r3 = await runUpdate(deps(dirs, { fetchText }));
+  assert.deepEqual(r3.standings, []);
+  assert.equal(calls.length, 2);
+
+  // standings saved by an older parser are read again once
+  const path = join(dirs.dataDir, 'standings', 'test-rc.json');
+  const { bracket, version, ...old } = readJSON(path);
+  writeFileSync(path, JSON.stringify(old));
+  const r4 = await runUpdate(deps(dirs, { fetchText }));
+  assert.deepEqual(r4.standings, ['test-rc']);
+  assert.equal(calls.length, 3);
+  assert.equal(readJSON(path).bracket.length, 1);
 });
 
 test('possible duplicate players are reported and logged', async () => {

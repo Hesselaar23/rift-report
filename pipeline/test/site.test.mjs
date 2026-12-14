@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { placement, fillMissingLegends, buildSite } from '../lib/site.mjs';
+import { placement, standingPlacement, bracketRoundName, fillMissingLegends, buildSite } from '../lib/site.mjs';
 
 const P = ['CTCG'];
 const mk = (player, legend, champion, overallRank = null, extra = {}) => ({
@@ -51,9 +51,9 @@ test('events: sorted by date desc, empty events dropped, roster-only kept, date 
   const [d, b, a] = site.events;
   assert.deepEqual(a, {
     slug: 'aaa-rq', name: 'Aaa Regional Qualifier', kind: 'RQ', date: '2026-06-01', location: 'Aaa',
-    deckCount: 2, rosterCount: null, hasDecks: true,
+    deckCount: 2, rosterCount: null, hasDecks: true, standingsCount: null, inProgress: false,
     champion: { player: 'Alanzq', playerSlug: 'alanzq', legend: 'Diana, Scorn of the Moon' },
-    sourceUrl: 'https://x/a-top-decks/',
+    sourceUrl: 'https://x/a-top-decks/', standingsUrl: null,
   });
   assert.equal(b.date, '2026-07-01');
   assert.equal(b.rosterCount, 2);
@@ -234,4 +234,101 @@ test('a legend misspelled with a leading "the" is shown and counted as the offic
   assert.deepEqual(decks.map((d) => d.legendImg), ['ornn-legend.png', 'ornn-legend.png']);
   assert.deepEqual(site.legendArt, { 'Ornn, Fire Below the Mountain': 'ornn-legend.png' });
   assert.equal(site.players.find((p) => p.name === 'A').results[0].legend, 'Ornn, Fire Below the Mountain');
+});
+
+const standing = (name, rank, legend, day2, finish = null, w = 5, l = 1, d = 0) =>
+  ({ name, legend, rank, wins: w, losses: l, draws: d, points: 3 * w + d, day2, finish });
+const legendCodes = { 'unl-193': 'Vex, Gloomist', 'sfd-195': 'Irelia, Blade Dancer' };
+
+test('standingPlacement: top cut finishes, Top 16 only once completed, then Day 2 / Day 1', () => {
+  assert.deepEqual(standingPlacement({ rank: 1, finish: 1, day2: true }, true), { label: 'Champion', tier: 't1' });
+  assert.deepEqual(standingPlacement({ rank: 4, finish: 4, day2: true }, true), { label: 'Top 4', tier: 't4' });
+  assert.deepEqual(standingPlacement({ rank: 12, finish: null, day2: true }, true), { label: 'Top 16', tier: 't16' });
+  assert.deepEqual(standingPlacement({ rank: 12, finish: null, day2: true }, false), { label: 'Day 2', tier: 'd2' });
+  assert.deepEqual(standingPlacement({ rank: 200, finish: null, day2: false }, true), { label: 'Day 1', tier: 'd1' });
+});
+
+test('an event with only official standings gets a champion, standings, a legend table and player results', () => {
+  const standings = { 'ddd-rc': { eventId: '10', status: 'COMPLETED', day1Rounds: 6, swissRounds: 12, topCut: 8, players: [
+    standing('Q', 1, 'unl-193', true, 1, 9, 1, 2),
+    standing('CTCG Collin K', 2, 'sfd-195', true, 2),
+    standing('Newbie', 30, 'unl-193', false),
+    standing('Nolegend', 31, null, false),
+  ] } };
+  const { site, details } = buildSite({ ...input, standings, legendCodes });
+  const ev = site.events.find((e) => e.slug === 'ddd-rc');
+  assert.deepEqual(ev.champion, { player: 'Q', playerSlug: 'q', legend: 'Vex, Gloomist' });
+  assert.equal(ev.standingsCount, 4);
+  assert.equal(ev.standingsUrl, 'https://playriftbound.com/en-US/events/10');
+  assert.equal(ev.inProgress, false);
+  assert.equal(ev.hasDecks, false);
+
+  const d = details.find((x) => x.event.slug === 'ddd-rc');
+  assert.deepEqual(d.standings[0], {
+    rank: 1, player: 'Q', playerSlug: 'q', legend: 'Vex, Gloomist', record: '9-1-2', points: 29, day2: true,
+    placement: 'Champion', tier: 't1',
+  });
+  assert.equal(d.standings[3].legend, null);
+  assert.deepEqual(d.legendMeta, [
+    { legend: 'Vex', day1: 2, day2: 1, pctDay1: '66.7%', pctDay2: '50.0%' },
+    { legend: 'Irelia', day1: 1, day2: 1, pctDay1: '33.3%', pctDay2: '50.0%' },
+  ]);
+
+  // standings players get pages; Collin keeps his deck results and gains this placement
+  assert.deepEqual(site.players.map((p) => p.slug), ['alanzq', 'collin-k', 'newbie', 'nolegend', 'q']);
+  const collin = site.players.find((p) => p.slug === 'collin-k');
+  assert.deepEqual(collin.results[0], {
+    eventSlug: 'ddd-rc', eventName: 'Ddd Regional Championship', date: '2026-08-01', kind: 'RC', deckId: null,
+    placement: 'Finalist', tier: 't2', overallRank: 2, legend: 'Irelia, Blade Dancer', champion: '', record: '5-1-0', points: 15,
+  });
+  assert.equal(collin.results.length, 3);
+});
+
+test('a player with both a published deck and a standing at one event has one result, with the record added', () => {
+  const standings = { 'bbb-rc': { eventId: '9', status: 'COMPLETED', day1Rounds: 6, swissRounds: 12, topCut: 8, players: [
+    standing('Someone', 1, 'unl-193', true, 1),
+    standing('Collin K', 3, 'sfd-195', true, 4, 9, 2, 1),
+  ] } };
+  const { site, details } = buildSite({ ...input, standings, legendCodes });
+  const collin = site.players.find((p) => p.slug === 'collin-k');
+  const atB = collin.results.filter((r) => r.eventSlug === 'bbb-rc');
+  assert.equal(atB.length, 1);
+  assert.equal(atB[0].deckId, 'bbb-rc-0');
+  assert.equal(atB[0].record, '9-2-1');
+  // the article's champion is unknown here, so the standings' champion is used
+  assert.equal(site.events.find((e) => e.slug === 'bbb-rc').champion.player, 'Someone');
+  assert.equal(details.find((x) => x.event.slug === 'bbb-rc').standings.length, 2);
+});
+
+test('an event still in progress has no champion and no Top 16 yet', () => {
+  const standings = { 'ddd-rc': { eventId: '10', status: 'IN_PROGRESS', day1Rounds: 6, swissRounds: 7, topCut: 8, players: [
+    standing('Q', 1, 'unl-193', true),
+  ] } };
+  const { site, details } = buildSite({ ...input, standings, legendCodes });
+  const ev = site.events.find((e) => e.slug === 'ddd-rc');
+  assert.equal(ev.champion, null);
+  assert.equal(ev.inProgress, true);
+  assert.equal(details.find((x) => x.event.slug === 'ddd-rc').standings[0].placement, 'Day 2');
+});
+
+test('bracket rounds are named back from the final', () => {
+  assert.deepEqual([0, 1, 2].map((i) => bracketRoundName(i, 3)), ['Quarterfinals', 'Semifinals', 'Final']);
+  assert.deepEqual([0, 1].map((i) => bracketRoundName(i, 4)), ['Round of 16', 'Quarterfinals']);
+});
+
+test('the bracket gets round names, player links and legends', () => {
+  const standings = { 'ddd-rc': { eventId: '10', status: 'COMPLETED', day1Rounds: 6, swissRounds: 12, topCut: 2, players: [
+    standing('Q', 1, 'unl-193', true, 1),
+    standing('CTCG Collin K', 2, 'sfd-195', true, 2),
+  ], bracket: [[{ status: 'COMPLETED', sides: [
+    { name: 'Q', seed: 2, wins: 2, winner: true },
+    { name: 'CTCG Collin K', seed: 1, wins: 1, winner: false },
+  ] }]] } };
+  const { details } = buildSite({ ...input, standings, legendCodes });
+  const d = details.find((x) => x.event.slug === 'ddd-rc');
+  assert.deepEqual(d.bracket, [{ name: 'Final', matches: [{ status: 'COMPLETED', sides: [
+    { name: 'Q', seed: 2, wins: 2, winner: true, playerSlug: 'q', legend: 'Vex, Gloomist' },
+    { name: 'CTCG Collin K', seed: 1, wins: 1, winner: false, playerSlug: 'collin-k', legend: 'Irelia, Blade Dancer' },
+  ] }] }]);
+  assert.equal(details.find((x) => x.event.slug === 'aaa-rq').bracket, null);
 });

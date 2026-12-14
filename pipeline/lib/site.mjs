@@ -76,6 +76,49 @@ export function fillMissingLegends(articles) {
   }));
 }
 
+/**
+ * Placement from official standings. Top cut finishes and Top 16 only once the event is completed.
+ * @param {{ rank: number, finish: number|null, day2: boolean }} p @param {boolean} completed
+ * @returns {{ label: string, tier: 't1'|'t2'|'t4'|'t8'|'t16'|'d2'|'d1' }}
+ */
+export function standingPlacement(p, completed) {
+  if (p.finish === 1) return { label: 'Champion', tier: 't1' };
+  if (p.finish === 2) return { label: 'Finalist', tier: 't2' };
+  if (p.finish === 4) return { label: 'Top 4', tier: 't4' };
+  if (p.finish === 8) return { label: 'Top 8', tier: 't8' };
+  if (completed && p.rank <= 16) return { label: 'Top 16', tier: 't16' };
+  return p.day2 ? { label: 'Day 2', tier: 'd2' } : { label: 'Day 1', tier: 'd1' };
+}
+
+/** "Final", "Semifinals", "Quarterfinals", then "Round of 16" and up, counted back from the final. */
+export function bracketRoundName(index, rounds) {
+  const left = rounds - index;
+  if (left === 1) return 'Final';
+  if (left === 2) return 'Semifinals';
+  if (left === 3) return 'Quarterfinals';
+  return `Round of ${2 ** left}`;
+}
+
+const pct = (n, total) => (total ? `${((n / total) * 100).toFixed(1)}%` : '');
+
+/** Legend table (Day 1 field vs Day 2) from standings, by champion, like the articles' tables. */
+export function legendMetaFromStandings(players) {
+  const rows = new Map();
+  const total1 = players.filter((p) => p.legendName).length;
+  const total2 = players.filter((p) => p.legendName && p.day2).length;
+  for (const p of players) {
+    if (!p.legendName) continue;
+    const legend = p.legendName.split(',')[0].trim();
+    const r = rows.get(legend) ?? { legend, day1: 0, day2: 0 };
+    r.day1++;
+    if (p.day2) r.day2++;
+    rows.set(legend, r);
+  }
+  return [...rows.values()]
+    .sort((a, b) => b.day1 - a.day1 || cmp(a.legend, b.legend))
+    .map((r) => ({ ...r, pctDay1: pct(r.day1, total1), pctDay2: pct(r.day2, total2) }));
+}
+
 const dateDesc = (a, b) => {
   if (a.date === b.date) return 0;
   if (a.date == null) return 1;
@@ -85,9 +128,10 @@ const dateDesc = (a, b) => {
 
 /**
  * @param {{ registry: { entries: any[] }, articles: Record<string, any>, rosters: Record<string, { eventId: string, players: string[] }>,
+ *   standings?: Record<string, import('./standings.mjs').Standings>, legendCodes?: Record<string, string>,
  *   aliases: Record<string,string>, prefixes: string[], cards?: Record<string, {img: string, land?: true}> }} input
  */
-export function buildSite({ registry, articles, rosters, aliases, prefixes, cards }) {
+export function buildSite({ registry, articles, rosters, standings = {}, legendCodes = {}, aliases, prefixes, cards }) {
   /** card line + its art (when the official gallery knows it) */
   const withArt = (l) => {
     const a = cards ? lookupCard(cards, l.name) : null;
@@ -108,28 +152,42 @@ export function buildSite({ registry, articles, rosters, aliases, prefixes, card
     const okArt = art && art.status === 'ok' ? art : null;
     const roster = rosters[entry.slug] ?? null;
     const raw = okArt ? okArt.decks : [];
-    if (!raw.length && !roster) continue;
+    const st = standings[entry.slug]?.players?.length ? standings[entry.slug] : null;
+    if (!raw.length && !roster && !st) continue;
+    const ranked = st
+      ? st.players.map((p) => ({ ...p, legendName: (p.legend && legendCodes[p.legend]) || null, key: keyOf(p.name) }))
+      : [];
     const decks = raw
       .map((d, i) => ({ d, i }))
       .sort((x, y) => (x.d.overallRank ?? Infinity) - (y.d.overallRank ?? Infinity) || x.i - y.i)
       .map(({ d, i }) => ({ ...d, id: `${entry.slug}-${i}`, key: keyOf(d.player) }));
     events.push({
-      entry, okArt, roster, decks,
+      entry, okArt, roster, decks, st, ranked,
       date: entry.date ?? okArt?.published ?? null,
     });
   }
   events.sort((a, b) => dateDesc(a, b) || cmp(a.entry.slug, b.entry.slug));
 
-  // 2. player slugs (only people with published decks get a page)
-  const slugs = assignSlugs(events.flatMap((e) => e.decks.map((d) => d.key)));
+  // 2. player slugs (people with a published deck or an official placement get a page)
+  const slugs = assignSlugs(events.flatMap((e) => [...e.decks.map((d) => d.key), ...e.ranked.map((p) => p.key)]));
+  const legendImgOf = (legend) => {
+    const img = cards && legend ? lookupCard(cards, legend, { legend: true })?.img : undefined;
+    if (img) legendArt[legend] = img;
+    return img;
+  };
 
   // 3. per-event summary + detail
   const details = [];
   const summaries = [];
   const players = new Map();
   for (const e of events) {
-    const { entry, okArt, roster, decks } = e;
-    const champ = decks.find((d) => d.overallRank === 1);
+    const { entry, okArt, roster, decks, st, ranked } = e;
+    const completed = st?.status === 'COMPLETED';
+    const deckChamp = decks.find((d) => d.overallRank === 1);
+    const standChamp = ranked.find((p) => p.finish === 1);
+    const champ = deckChamp
+      ?? (standChamp ? { player: standChamp.name, key: standChamp.key, legend: standChamp.legendName ?? '' } : null);
+    if (champ?.legend) legendImgOf(champ.legend);
     const summary = {
       slug: entry.slug,
       name: entry.name,
@@ -139,8 +197,11 @@ export function buildSite({ registry, articles, rosters, aliases, prefixes, card
       deckCount: decks.length,
       rosterCount: roster ? roster.players.length : null,
       hasDecks: decks.length > 0,
+      standingsCount: st ? st.players.length : null,
+      inProgress: Boolean(st && !completed),
       champion: champ ? { player: champ.player, playerSlug: slugs.get(champ.key), legend: champ.legend } : null,
       sourceUrl: okArt ? okArt.url : null,
+      standingsUrl: st?.eventId ? `https://playriftbound.com/en-US/events/${st.eventId}` : null,
     };
     summaries.push(summary);
 
@@ -164,9 +225,8 @@ export function buildSite({ registry, articles, rosters, aliases, prefixes, card
         _player: d.player,
       });
       players.set(key, pl);
-      const legendImg = cards && d.legend ? lookupCard(cards, d.legend, { legend: true })?.img : undefined;
+      const legendImg = legendImgOf(d.legend);
       const championImg = cards && d.champion ? lookupCard(cards, d.champion)?.img : undefined;
-      if (legendImg) legendArt[d.legend] = legendImg;
       return {
         ...d,
         ...(legendImg ? { legendImg } : {}),
@@ -177,14 +237,56 @@ export function buildSite({ registry, articles, rosters, aliases, prefixes, card
         counts: { main: sum(d.main), battlefields: d.battlefields.length, sideboard: sum(d.sideboard) },
       };
     });
+    // official standings: a placement for everyone, merged into their deck result when they have one
+    const deckResult = new Map(decks.map((d) => [d.key, d.id]));
+    const outStandings = ranked.map((p) => {
+      const pl = standingPlacement(p, completed);
+      const record = `${p.wins}-${p.losses}-${p.draws}`;
+      const legendImg = legendImgOf(p.legendName);
+      const entryOf = players.get(p.key) ?? { handles: new Set(), results: [] };
+      entryOf.handles.add(p.name);
+      const existing = deckResult.has(p.key) && entryOf.results.find((r) => r.deckId === deckResult.get(p.key));
+      if (existing) Object.assign(existing, { record, points: p.points });
+      else {
+        entryOf.results.push({
+          eventSlug: entry.slug, eventName: entry.name, date: e.date, kind: entry.kind, deckId: null,
+          placement: pl.label, tier: pl.tier, overallRank: completed ? p.rank : null,
+          legend: p.legendName ?? '', champion: '', record, points: p.points,
+          _player: p.name,
+        });
+      }
+      players.set(p.key, entryOf);
+      return {
+        rank: p.rank, player: p.name, playerSlug: slugs.get(p.key), legend: p.legendName,
+        ...(legendImg ? { legendImg } : {}),
+        record, points: p.points, day2: p.day2, placement: pl.label, tier: pl.tier,
+      };
+    });
+
     details.push({
       event: summary,
-      legendMeta: okArt ? okArt.legendMeta : [],
+      legendMeta: okArt?.legendMeta?.length ? okArt.legendMeta : st ? legendMetaFromStandings(ranked) : [],
       legendSpotlight: [...spotlight.values()],
       decks: outDecks,
       roster: roster
         ? roster.players.map((name) => ({ name, playerSlug: slugs.get(keyOf(name)) ?? null }))
         : null,
+      standings: st ? outStandings : null,
+      bracket: st?.bracket?.length ? st.bracket.map((matches, i) => ({
+        name: bracketRoundName(i, st.bracket.length),
+        matches: matches.map((m) => ({
+          status: m.status,
+          sides: m.sides.map((side) => {
+            const row = outStandings.find((x) => x.player === side.name);
+            return {
+              ...side,
+              playerSlug: row?.playerSlug ?? null,
+              legend: row?.legend ?? null,
+              ...(row?.legendImg ? { legendImg: row.legendImg } : {}),
+            };
+          }),
+        })),
+      })) : null,
     });
   }
 

@@ -20,7 +20,7 @@ export function Roster({ detail }: { detail: EventDetail }) {
           <div className="p-5 text-sm leading-relaxed text-muted-foreground">
             <span className="rb-gold font-semibold">Decklists aren't published yet.</span>{" "}
             Riot publishes legends and decklists in a "Top Decks" article after the event. Until then only the
-            enrolled player list is public. This page updates itself daily, so the decks appear here once Riot
+            enrolled player list is public. This page updates itself every few hours, so the decks appear here once Riot
             publishes them.
           </div>
         </Card>

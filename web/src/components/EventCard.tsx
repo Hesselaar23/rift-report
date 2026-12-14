@@ -36,10 +36,10 @@ export function EventCard({ e }: { e: EventSummary }) {
               {e.champion.legend && <span className="truncate text-muted-foreground">· {baseLegend(e.champion.legend)}</span>}
             </div>
           ) : (
-            <div className="pt-1 text-sm font-semibold rb-gold">Decks not published yet</div>
+            <div className="pt-1 text-sm font-semibold rb-gold">{e.inProgress ? "In progress" : "Decks not published yet"}</div>
           )}
           <div className="text-xs text-muted-foreground">
-            {[e.hasDecks && `${e.deckCount} decklists`, e.rosterCount != null && `${e.rosterCount} players`].filter(Boolean).join(" · ") || KIND_LABEL[e.kind]}
+            {[e.hasDecks && `${e.deckCount} decklists`, (e.standingsCount ?? e.rosterCount) != null && `${e.standingsCount ?? e.rosterCount} players`].filter(Boolean).join(" · ") || KIND_LABEL[e.kind]}
           </div>
         </div>
       </Card>

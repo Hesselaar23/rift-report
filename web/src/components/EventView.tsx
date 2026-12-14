@@ -5,6 +5,8 @@ import { cn } from "@/lib/utils";
 import { baseLegend, fmtDate, KIND_LABEL } from "@/lib/format";
 import { loadEvent } from "@/lib/data";
 import { Roster } from "./Roster";
+import { Standings } from "./Standings";
+import { Bracket } from "./Bracket";
 import { LegendMeta } from "./LegendMeta";
 import { DeckGrid } from "./DeckGrid";
 import { CalendarDays, MapPin } from "lucide-react";
@@ -53,13 +55,13 @@ export function EventView({ summary: e }: { summary: EventSummary }) {
         </div>
 
         <div className="mt-5 grid grid-cols-2 sm:grid-cols-4 gap-3">
-          {e.hasDecks ? (
+          {e.hasDecks || e.standingsCount != null ? (
             <>
               <Stat k="Champion" v={<ChampionValue e={e} />} highlight />
               <Stat k="Winning legend" v={e.champion?.legend ? baseLegend(e.champion.legend) : "—"} />
-              <Stat k="Published decks" v={e.deckCount} />
-              <Stat k={e.rosterCount != null ? "Players enrolled" : "Legends in top decks"}
-                v={e.rosterCount ?? (detail ? detail.legendSpotlight.length : "…")} />
+              <Stat k="Published decks" v={e.hasDecks ? e.deckCount : e.inProgress ? "Event in progress" : "Not yet published"} />
+              <Stat k={e.standingsCount != null ? "Players" : e.rosterCount != null ? "Players enrolled" : "Legends in top decks"}
+                v={e.standingsCount ?? e.rosterCount ?? (detail ? detail.legendSpotlight.length : "…")} />
             </>
           ) : (
             <>
@@ -79,18 +81,28 @@ export function EventView({ summary: e }: { summary: EventSummary }) {
       )}
       {detail && (
         <>
+          {detail.bracket && <Bracket rounds={detail.bracket} />}
           {detail.legendMeta.length > 0 && <LegendMeta legendMeta={detail.legendMeta} />}
           {detail.decks.length > 0 && <DeckGrid decks={detail.decks} event={e} />}
-          {detail.roster && <Roster detail={detail} />}
+          {detail.standings && <Standings detail={detail} />}
+          {detail.roster && !detail.standings && <Roster detail={detail} />}
         </>
       )}
 
-      {e.sourceUrl && (
+      {(e.sourceUrl || e.standingsUrl) && (
         <p className="text-xs text-muted-foreground">
           Source:{" "}
-          <a className="underline hover:text-foreground" href={e.sourceUrl} target="_blank" rel="noopener">
-            Riot Organized Play: Top Decks article
-          </a>
+          {e.sourceUrl && (
+            <a className="underline hover:text-foreground" href={e.sourceUrl} target="_blank" rel="noopener">
+              Riot Organized Play: Top Decks article
+            </a>
+          )}
+          {e.sourceUrl && e.standingsUrl && " · "}
+          {e.standingsUrl && (
+            <a className="underline hover:text-foreground" href={e.standingsUrl} target="_blank" rel="noopener">
+              official event page (standings)
+            </a>
+          )}
         </p>
       )}
     </div>

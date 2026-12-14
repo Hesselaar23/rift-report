@@ -8,12 +8,15 @@
   "deckCount": 21,
   "rosterCount": null,
   "hasDecks": true,
+  "standingsCount": null,
+  "inProgress": false,
   "champion": {
    "player": "Dhawally",
    "playerSlug": "dhawally",
    "legend": "Annie, Dark Child"
   },
-  "sourceUrl": "https://playriftbound.com/en-us/news/announcements/from-garen-to-annie-rq-houstons-top-decks/"
+  "sourceUrl": "https://playriftbound.com/en-us/news/announcements/from-garen-to-annie-rq-houstons-top-decks/",
+  "standingsUrl": null
  },
  "legendMeta": [
   {
@@ -3515,5 +3518,7 @@
    }
   }
  ],
- "roster": null
+ "roster": null,
+ "standings": null,
+ "bracket": null
 }

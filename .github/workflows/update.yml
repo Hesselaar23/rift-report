@@ -1,9 +1,10 @@
-# Daily: discover new/changed official results articles, rebuild the site data, deploy, commit the data.
+# Every 3 hours: discover new/changed official results articles and event standings, rebuild the site data,
+# deploy, commit the data. A run with nothing new changes no files.
 name: update
 
 on:
   schedule:
-    - cron: "0 5 * * *"
+    - cron: "17 */3 * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -46,5 +47,5 @@ jobs:
           git config user.name "Hessel van Bakel"
           git config user.email "81434106+Hesselaar23@users.noreply.github.com"
           git add data web/src/data web/public/data
-          git diff --cached --quiet || git commit -m "data: daily update"
+          git diff --cached --quiet || git commit -m "data: update"
           git push

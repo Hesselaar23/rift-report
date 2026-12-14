@@ -8,12 +8,15 @@
   "deckCount": 38,
   "rosterCount": null,
   "hasDecks": true,
+  "standingsCount": null,
+  "inProgress": false,
   "champion": {
    "player": "Gorica",
    "playerSlug": "gorica",
    "legend": "Akali, Rogue Assassin"
   },
-  "sourceUrl": "https://playriftbound.com/en-us/news/organizedplay/singapores-top-decks/"
+  "sourceUrl": "https://playriftbound.com/en-us/news/organizedplay/singapores-top-decks/",
+  "standingsUrl": null
  },
  "legendMeta": [
   {
@@ -7191,5 +7194,7 @@
    }
   }
  ],
- "roster": null
+ "roster": null,
+ "standings": null,
+ "bracket": null
 }

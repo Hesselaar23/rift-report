@@ -8,12 +8,15 @@
   "deckCount": 36,
   "rosterCount": null,
   "hasDecks": true,
+  "standingsCount": null,
+  "inProgress": false,
   "champion": {
    "player": "DSG Prismaticism",
    "playerSlug": "prismaticismism",
    "legend": "Rengar, Pridestalker"
   },
-  "sourceUrl": "https://playriftbound.com/en-us/news/organizedplay/los-angeles-top-decks/"
+  "sourceUrl": "https://playriftbound.com/en-us/news/organizedplay/los-angeles-top-decks/",
+  "standingsUrl": null
  },
  "legendMeta": [
   {
@@ -6855,5 +6858,7 @@
    }
   }
  ],
- "roster": null
+ "roster": null,
+ "standings": null,
+ "bracket": null
 }

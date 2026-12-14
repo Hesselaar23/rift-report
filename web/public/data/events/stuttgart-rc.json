@@ -8,12 +8,15 @@
   "deckCount": 22,
   "rosterCount": null,
   "hasDecks": true,
+  "standingsCount": null,
+  "inProgress": false,
   "champion": {
    "player": "ASC Evansrhim",
    "playerSlug": "evansrhim",
    "legend": "Kennen, Heart of the Tempest"
   },
-  "sourceUrl": "https://playriftbound.com/en-us/news/organizedplay/best-ofs-for-the-european-championship/"
+  "sourceUrl": "https://playriftbound.com/en-us/news/organizedplay/best-ofs-for-the-european-championship/",
+  "standingsUrl": null
  },
  "legendMeta": [
   {
@@ -4203,5 +4206,7 @@
    }
   }
  ],
- "roster": null
+ "roster": null,
+ "standings": null,
+ "bracket": null
 }

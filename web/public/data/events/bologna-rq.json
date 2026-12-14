@@ -8,12 +8,15 @@
   "deckCount": 31,
   "rosterCount": null,
   "hasDecks": true,
+  "standingsCount": null,
+  "inProgress": false,
   "champion": {
    "player": "Alanzq1",
    "playerSlug": "alanzq",
    "legend": "Ezreal, Prodigal Explorer"
   },
-  "sourceUrl": "https://playriftbound.com/en-us/news/organizedplay/the-best-decks-out-of-bologna/"
+  "sourceUrl": "https://playriftbound.com/en-us/news/organizedplay/the-best-decks-out-of-bologna/",
+  "standingsUrl": null
  },
  "legendMeta": [
   {
@@ -5424,5 +5427,7 @@
    }
   }
  ],
- "roster": null
+ "roster": null,
+ "standings": null,
+ "bracket": null
 }

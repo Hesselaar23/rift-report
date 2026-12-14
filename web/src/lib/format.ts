@@ -21,9 +21,11 @@ export const TIER_LABEL: Record<Tier, string> = {
   t8: "Top 8",
   t16: "Top 16",
   bo: "Best of",
+  d2: "Day 2",
+  d1: "Day 1",
 };
 
 export const KIND_LABEL = { RC: "Regional Championship", RQ: "Regional Qualifier" } as const;
 
 /** Lower is better: champion first, best-of (no top cut placement) last. */
-export const TIER_ORDER: Record<Tier, number> = { t1: 0, t2: 1, t4: 2, t8: 3, t16: 4, bo: 5 };
+export const TIER_ORDER: Record<Tier, number> = { t1: 0, t2: 1, t4: 2, t8: 3, t16: 4, bo: 5, d2: 6, d1: 7 };

@@ -8,12 +8,15 @@
   "deckCount": 37,
   "rosterCount": null,
   "hasDecks": true,
+  "standingsCount": null,
+  "inProgress": false,
   "champion": {
    "player": "MICE TheManland",
    "playerSlug": "themanland",
    "legend": "Ornn, Fire Below the Mountain"
   },
-  "sourceUrl": "https://playriftbound.com/en-us/news/organizedplay/barcelonas-top-decks/"
+  "sourceUrl": "https://playriftbound.com/en-us/news/organizedplay/barcelonas-top-decks/",
+  "standingsUrl": null
  },
  "legendMeta": [
   {
@@ -6949,5 +6952,7 @@
    }
   }
  ],
- "roster": null
+ "roster": null,
+ "standings": null,
+ "bracket": null
 }

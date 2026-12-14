@@ -55,7 +55,7 @@ export default function App() {
         <footer className="mt-10 border-t">
           <div className="mx-auto max-w-6xl px-5 py-6 text-xs leading-relaxed text-muted-foreground">
             Fan-made viewer over <b className="text-foreground/80">official Riot Organized Play</b> data (playriftbound.com),
-            refreshed daily. Not affiliated with or endorsed by Riot Games. Riftbound and League of Legends are
+            refreshed every few hours. Not affiliated with or endorsed by Riot Games. Riftbound and League of Legends are
             trademarks of Riot Games, Inc.
           </div>
         </footer>

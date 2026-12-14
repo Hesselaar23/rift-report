@@ -5,7 +5,7 @@ import { cmp } from './identity.mjs';
 export const GALLERY_URL = 'https://riftbound.leagueoflegends.com/en-us/card-gallery/';
 export const IMG_BASE = 'https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/';
 
-/** @typedef {{ name: string, subtitle: string|null, type: string, orientation: string, code: string, img: string }} GalleryCard */
+/** @typedef {{ name: string, subtitle: string|null, type: string, orientation: string, code: string, img: string, tags?: string[] }} GalleryCard */
 /** @typedef {{ img: string, land?: true }} CardArt */
 
 /** @param {string} html @returns {GalleryCard[]} */
@@ -31,6 +31,7 @@ export function parseGallery(html) {
       orientation: it.orientation ?? 'portrait',
       code: it.publicCode ?? it.id ?? '',
       img: url.slice(IMG_BASE.length).split('?')[0],
+      tags: Array.isArray(it.tags?.tags) ? it.tags.tags.filter((t) => typeof t === 'string') : [],
     });
   }
   return out;
@@ -103,4 +104,23 @@ export function canonicalLegend(index, name) {
   const fixed = dropThe(title);
   if (fixed === title || !index[`legend:${norm(fixed)}`]) return name;
   return `${name.slice(0, name.indexOf(','))}, ${fixed.trim()}`;
+}
+
+/**
+ * Legend card codes as event pages give them ("unl-193", "ogs-019") → the name decklists use
+ * ("Vex, Gloomist"). A legend's champion is the tag that is also a unit's name: Kennen's legend
+ * is tagged ["Yordle", "Kennen"].
+ * @param {GalleryCard[]} cards @returns {Record<string, string>}
+ */
+export function buildLegendCodes(cards) {
+  const units = new Set(cards.filter((c) => c.type === 'unit').map((c) => c.name));
+  const out = {};
+  for (const c of cards) {
+    const m = c.code.match(/^([A-Za-z]+)-(\d+)/);
+    const tags = c.tags ?? [];
+    const champion = tags.find((t) => units.has(t)) ?? tags[tags.length - 1];
+    if (c.type !== 'legend' || !m || !champion) continue;
+    out[`${m[1].toLowerCase()}-${m[2]}`] ??= `${champion}, ${c.name}`;
+  }
+  return Object.fromEntries(Object.keys(out).sort(cmp).map((k) => [k, out[k]]));
 }

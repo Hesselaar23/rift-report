@@ -8,12 +8,15 @@
   "deckCount": 31,
   "rosterCount": null,
   "hasDecks": true,
+  "standingsCount": null,
+  "inProgress": false,
   "champion": {
    "player": "Squirtle",
    "playerSlug": "squirtle",
    "legend": "Azir, Emperor of the Sands"
   },
-  "sourceUrl": "https://playriftbound.com/en-us/news/organizedplay/lilles-top-decks/"
+  "sourceUrl": "https://playriftbound.com/en-us/news/organizedplay/lilles-top-decks/",
+  "standingsUrl": null
  },
  "legendMeta": [
   {
@@ -5544,5 +5547,7 @@
    }
   }
  ],
- "roster": null
+ "roster": null,
+ "standings": null,
+ "bracket": null
 }

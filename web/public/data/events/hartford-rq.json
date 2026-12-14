@@ -8,12 +8,15 @@
   "deckCount": 42,
   "rosterCount": null,
   "hasDecks": true,
+  "standingsCount": null,
+  "inProgress": false,
   "champion": {
    "player": "Factor",
    "playerSlug": "factor",
    "legend": "Master Yi, Wuju Bladesman"
   },
-  "sourceUrl": "https://playriftbound.com/en-us/news/hartfords-top-decks/"
+  "sourceUrl": "https://playriftbound.com/en-us/news/hartfords-top-decks/",
+  "standingsUrl": null
  },
  "legendMeta": [
   {
@@ -7382,5 +7385,7 @@
    }
   }
  ],
- "roster": null
+ "roster": null,
+ "standings": null,
+ "bracket": null
 }
