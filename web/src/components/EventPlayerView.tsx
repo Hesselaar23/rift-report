@@ -187,10 +187,10 @@ export function EventPlayerView({ event: e, playerSlug }: { event: EventSummary;
 
         <section className="space-y-3">
           <h2 className="text-lg font-semibold">
-            Deck{deck?.champion && <span className="ml-2 text-sm font-normal text-muted-foreground">Champion: {deck.champion}</span>}
+            Deck
           </h2>
           {deck ? (
-            <Card className="p-4 sm:p-5"><DeckCards deck={deck} event={e} /></Card>
+            <Card className="p-4 sm:p-5"><DeckCards deck={deck} event={e} withLegend /></Card>
           ) : (
             <Card className="p-5 text-sm text-muted-foreground">
               {e.inProgress ? "Decklists are published when the event is over." : "This player's decklist wasn't published."}

@@ -32,9 +32,30 @@ function CardSection({ title, cards, min, width, className }: {
 }
 
 /** A deck's cards by section, with where the list came from. */
-export function DeckCards({ deck, event, className }: { deck: Deck; event: EventSummary; className?: string }) {
+export function DeckCards({ deck, event, className, withLegend }: {
+  deck: Deck;
+  event: EventSummary;
+  className?: string;
+  /** show the legend and chosen champion too (the dialog has them in its header) */
+  withLegend?: boolean;
+}) {
+  const heads = withLegend ? [
+    deck.legend && { title: "Legend", name: deck.legend, img: deck.legendImg },
+    deck.champion && { title: "Chosen champion", name: deck.champion, img: deck.championImg },
+  ].filter((x): x is { title: string; name: string; img: string | undefined } => Boolean(x)) : [];
   return (
     <div className={cn("space-y-6", className)}>
+      {heads.length > 0 && (
+        <div className="flex flex-wrap gap-6">
+          {heads.map((h) => (
+            <section key={h.title}>
+              <h4 className="mb-2.5 text-[11px] font-semibold uppercase tracking-wider rb-gold">{h.title}</h4>
+              <CardArt name={h.name} img={h.img} width={180} className="w-32 sm:w-36" />
+              <p className="mt-1.5 max-w-36 text-xs text-muted-foreground">{h.name}</p>
+            </section>
+          ))}
+        </div>
+      )}
       <CardSection title="Main deck" cards={deck.main} min={92} width={180} />
       <div className={cn("grid gap-6", deck.sideboard.length > 0 && "lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]")}>
         <div className="space-y-6">
