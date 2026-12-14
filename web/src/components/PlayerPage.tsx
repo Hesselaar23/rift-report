@@ -1,5 +1,5 @@
-import { Fragment, useState } from "react";
-import type { Deck, EventSummary, PlayedMatch, PlayerSummary } from "@/types";
+import { useState } from "react";
+import type { Deck, EventSummary, PlayerSummary } from "@/types";
 import { eventBySlug, loadEvent } from "@/lib/data";
 import { baseLegend, fmtDate, TIER_LABEL, TIER_ORDER } from "@/lib/format";
 import { href } from "@/lib/route";
@@ -10,7 +10,6 @@ import { TierBadge } from "./TierBadge";
 import { DeckDialog } from "./DeckDialog";
 import { LegendName } from "./LegendName";
 import { Stat } from "./EventView";
-import { MatchList } from "./MatchList";
 
 function mostPlayed(p: PlayerSummary): string {
   const counts = new Map<string, number>();
@@ -27,28 +26,6 @@ export function PlayerPage({ player: p }: { player: PlayerSummary }) {
   const [active, setActive] = useState<{ deck: Deck; event: EventSummary } | null>(null);
   const [loading, setLoading] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
-  /** event slug -> this player's matches there (loaded with the event's detail) */
-  const [matches, setMatches] = useState<Record<string, { list: PlayedMatch[]; topCutRounds: number } | null>>({});
-
-  async function toggleMatches(eventSlug: string) {
-    if (eventSlug in matches) {
-      setMatches((m) => {
-        const next = { ...m };
-        delete next[eventSlug];
-        return next;
-      });
-      return;
-    }
-    setError(null);
-    try {
-      const detail = await loadEvent(eventSlug);
-      const row = detail.standings?.find((s) => s.playerSlug === p.slug);
-      setMatches((m) => ({ ...m, [eventSlug]: row ? { list: row.matches, topCutRounds: detail.bracket?.length ?? 0 } : null }));
-    } catch (err) {
-      setError(`Couldn't load the matches: ${(err as Error).message}`);
-    }
-  }
-
   const best = [...p.results].sort((a, b) => TIER_ORDER[a.tier] - TIER_ORDER[b.tier])[0];
   const events = new Set(p.results.map((r) => r.eventSlug)).size;
   const aliases = p.handles.filter((h) => h !== p.name);
@@ -101,8 +78,7 @@ export function PlayerPage({ player: p }: { player: PlayerSummary }) {
             </TableHeader>
             <TableBody>
               {p.results.map((r) => (
-                <Fragment key={`${r.eventSlug}-${r.deckId ?? "standing"}`}>
-                <TableRow>
+                <TableRow key={`${r.eventSlug}-${r.deckId ?? "standing"}`}>
                   <TableCell className="whitespace-nowrap text-muted-foreground">{fmtDate(r.date)}</TableCell>
                   <TableCell>
                     <a href={href({ name: "event", slug: r.eventSlug })} className="font-medium hover:underline">
@@ -118,9 +94,8 @@ export function PlayerPage({ player: p }: { player: PlayerSummary }) {
                   <TableCell className="hidden md:table-cell text-muted-foreground">{r.champion || "—"}</TableCell>
                   <TableCell className="text-right whitespace-nowrap">
                     {r.record && (
-                      <Button size="sm" variant="ghost" className="mr-1" onClick={() => toggleMatches(r.eventSlug)}
-                        aria-expanded={r.eventSlug in matches}>
-                        {r.eventSlug in matches ? "Hide matches" : "Matches"}
+                      <Button size="sm" variant="ghost" className="mr-1" asChild>
+                        <a href={href({ name: "eventPlayer", slug: r.eventSlug, player: p.slug })}>Details</a>
                       </Button>
                     )}
                     {r.deckId ? (
@@ -132,16 +107,6 @@ export function PlayerPage({ player: p }: { player: PlayerSummary }) {
                     )}
                   </TableCell>
                 </TableRow>
-                {r.eventSlug in matches && (
-                  <TableRow className="hover:bg-transparent">
-                    <TableCell colSpan={6} className="whitespace-normal bg-muted/20 p-3">
-                      {matches[r.eventSlug]
-                        ? <MatchList matches={matches[r.eventSlug]!.list} topCutRounds={matches[r.eventSlug]!.topCutRounds} />
-                        : <p className="text-sm text-muted-foreground">No matches recorded for this event.</p>}
-                    </TableCell>
-                  </TableRow>
-                )}
-                </Fragment>
               ))}
             </TableBody>
           </Table>

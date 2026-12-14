@@ -112,6 +112,7 @@ export type EventDetail = {
   decks: Deck[];
   roster: { name: string; playerSlug: string | null }[] | null;
   standings: Standing[] | null;
+  rounds?: { day1: number | null; swiss: number | null } | null;
   /** top cut, first round first */
   bracket: BracketRound[] | null;
 };

@@ -294,6 +294,8 @@ export function buildSite({ registry, articles, rosters, standings = {}, eventDe
         ? roster.players.map((name) => ({ name, playerSlug: slugs.get(keyOf(name)) ?? null }))
         : null,
       standings: st ? outStandings : null,
+      /** Swiss rounds on day 1 and in all, to split a player's record by day */
+      rounds: st ? { day1: st.day1Rounds ?? null, swiss: st.swissRounds ?? null } : null,
       bracket: st?.bracket?.length ? st.bracket.map((matches, i) => ({
         name: bracketRoundName(i, st.bracket.length),
         matches: matches.map((m) => ({

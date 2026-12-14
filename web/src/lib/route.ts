@@ -6,6 +6,8 @@ export type Route =
   | { name: "players" }
   | { name: "events" }
   | { name: "player"; slug: string }
+  /** one player at one event: their matches, opponents, stats and deck */
+  | { name: "eventPlayer"; slug: string; player: string }
   | { name: "notFound" };
 
 const SLUG = /^[a-z0-9][a-z0-9-]*$/;
@@ -20,6 +22,9 @@ export function parseRoute(hash: string): Route {
     if (parts[0] === "event") return { name: "event", slug: parts[1] };
     if (parts[0] === "player") return { name: "player", slug: parts[1] };
   }
+  if (parts.length === 4 && parts[0] === "event" && parts[2] === "player" && SLUG.test(parts[1]) && SLUG.test(parts[3])) {
+    return { name: "eventPlayer", slug: parts[1], player: parts[3] };
+  }
   return { name: "notFound" };
 }
 
@@ -30,6 +35,7 @@ export function href(r: Route): string {
     case "players": return "#/players";
     case "events": return "#/events";
     case "player": return `#/player/${r.slug}`;
+    case "eventPlayer": return `#/event/${r.slug}/player/${r.player}`;
     case "notFound": return "#/404";
   }
 }

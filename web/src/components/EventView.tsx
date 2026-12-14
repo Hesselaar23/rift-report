@@ -13,6 +13,7 @@ import { LegendMeta } from "./LegendMeta";
 import { DeckGrid } from "./DeckGrid";
 import { CalendarDays, MapPin } from "lucide-react";
 import { PlayerLink } from "./PlayerLink";
+import { EventContext } from "@/lib/eventContext";
 
 export function Stat({ k, v, sub, highlight }: { k: string; v: React.ReactNode; sub?: string; highlight?: boolean }) {
   return (
@@ -53,6 +54,7 @@ export function EventView({ summary: e }: { summary: EventSummary }) {
   }, [e.slug]);
 
   return (
+    <EventContext.Provider value={e.slug}>
     <div className="space-y-8">
       <header>
         <div className="text-xs font-bold uppercase tracking-[0.2em] rb-gold">{KIND_LABEL[e.kind]}</div>
@@ -94,7 +96,10 @@ export function EventView({ summary: e }: { summary: EventSummary }) {
           {detail.decks.length > 0 && <DeckGrid decks={detail.decks} event={e} />}
           {detail.standings && <Standings detail={detail} onOpenDeck={openDeck} />}
           <DeckDialog deck={deck} event={e} open={deckOpen} onOpenChange={setDeckOpen} />
-          {detail.roster && !detail.standings && <Roster detail={detail} />}
+          {/* a roster has no results to show per player: its names go to the player's own page */}
+          {detail.roster && !detail.standings && (
+            <EventContext.Provider value={null}><Roster detail={detail} /></EventContext.Provider>
+          )}
         </>
       )}
 
@@ -115,5 +120,6 @@ export function EventView({ summary: e }: { summary: EventSummary }) {
         </p>
       )}
     </div>
+    </EventContext.Provider>
   );
 }

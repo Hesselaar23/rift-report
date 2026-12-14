@@ -2,6 +2,7 @@ import { eventBySlug, playerBySlug } from "@/lib/data";
 import { href } from "@/lib/route";
 import { useRoute } from "@/lib/useRoute";
 import { EventView } from "@/components/EventView";
+import { EventPlayerView } from "@/components/EventPlayerView";
 import { NotFound } from "@/components/NotFound";
 import { PlayersIndex } from "@/components/PlayersIndex";
 import { PlayerPage } from "@/components/PlayerPage";
@@ -27,6 +28,9 @@ export default function App() {
   else if (route.name === "event") {
     const e = eventBySlug(route.slug);
     page = e ? <EventView key={e.slug} summary={e} /> : <NotFound what="event" />;
+  } else if (route.name === "eventPlayer") {
+    const e = eventBySlug(route.slug);
+    page = e ? <EventPlayerView key={`${e.slug}/${route.player}`} event={e} playerSlug={route.player} /> : <NotFound what="event" />;
   } else if (route.name === "players") page = <PlayersIndex />;
   else if (route.name === "player") {
     const p = playerBySlug(route.slug);
@@ -44,7 +48,7 @@ export default function App() {
             </a>
             <nav className="ml-auto flex gap-1.5">
               <a href={href({ name: "home" })} className={pill(route.name === "home")}>Home</a>
-              <a href={href({ name: "events" })} className={pill(route.name === "events" || route.name === "event")}>Events</a>
+              <a href={href({ name: "events" })} className={pill(route.name === "events" || route.name === "event" || route.name === "eventPlayer")}>Events</a>
               <a href={href({ name: "players" })} className={pill(route.name === "players" || route.name === "player")}>Players</a>
             </nav>
           </div>

@@ -31,6 +31,31 @@ function CardSection({ title, cards, min, width, className }: {
   );
 }
 
+/** A deck's cards by section, with where the list came from. */
+export function DeckCards({ deck, event, className }: { deck: Deck; event: EventSummary; className?: string }) {
+  return (
+    <div className={cn("space-y-6", className)}>
+      <CardSection title="Main deck" cards={deck.main} min={92} width={180} />
+      <div className={cn("grid gap-6", deck.sideboard.length > 0 && "lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]")}>
+        <div className="space-y-6">
+          <CardSection title="Battlefields" cards={deck.battlefields} min={150} width={240} />
+          <CardSection title="Rune pool" cards={deck.runePool} min={72} width={120} />
+        </div>
+        <CardSection title="Sideboard" cards={deck.sideboard} min={84} width={150} />
+      </div>
+      {event.sourceUrl && (
+        <p className="text-[11px] text-muted-foreground">
+          Decklist from{" "}
+          <a className="underline hover:text-foreground" href={event.sourceUrl} target="_blank" rel="noopener">
+            Riot's Top Decks article
+          </a>
+          ; card art from Riot's official card gallery.
+        </p>
+      )}
+    </div>
+  );
+}
+
 export function DeckDialog({ deck, event, open, onOpenChange }: {
   deck: Deck | null;
   event: EventSummary;
@@ -69,25 +94,7 @@ export function DeckDialog({ deck, event, open, onOpenChange }: {
           </div>
         </DialogHeader>
         <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain">
-          <div className="space-y-6 p-4 sm:p-5">
-            <CardSection title="Main deck" cards={deck.main} min={92} width={180} />
-            <div className={cn("grid gap-6", deck.sideboard.length > 0 && "lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]")}>
-              <div className="space-y-6">
-                <CardSection title="Battlefields" cards={deck.battlefields} min={150} width={240} />
-                <CardSection title="Rune pool" cards={deck.runePool} min={72} width={120} />
-              </div>
-              <CardSection title="Sideboard" cards={deck.sideboard} min={84} width={150} />
-            </div>
-            {event.sourceUrl && (
-              <p className="text-[11px] text-muted-foreground">
-                Decklist from{" "}
-                <a className="underline hover:text-foreground" href={event.sourceUrl} target="_blank" rel="noopener">
-                  Riot's Top Decks article
-                </a>
-                ; card art from Riot's official card gallery.
-              </p>
-            )}
-          </div>
+          <DeckCards deck={deck} event={event} className="p-4 sm:p-5" />
         </div>
       </DialogContent>
     </Dialog>
