@@ -175,3 +175,39 @@ export function buildLegendCodes(cards) {
   }
   return Object.fromEntries(Object.keys(out).sort(cmp).map((k) => [k, out[k]]));
 }
+
+/**
+ * Repairs decklist lines that lost a line break: "Wages of Pain3 Xin Zhao, Vigilant" (3 each) and
+ * "Ruin Runner2 Se" + "a Monkey" (2 Ruin Runner, 2 Sea Monkey). A line is only split when the part
+ * before the count is a real card name, so names with digits in them are left alone.
+ * @param {{n: number, name: string}[]} list
+ * @param {Record<string, CardArt>|undefined} index
+ * @returns {{n: number, name: string}[]}
+ */
+export function splitGluedCards(list, index) {
+  if (!index) return list;
+  const isCard = (name) => Boolean(index[norm(name)]);
+  const out = [];
+  const queue = [...list];
+  while (queue.length) {
+    const c = queue.shift();
+    const m = c.name.match(/^(.*[^\d\s])(\d+)\s+(.+)$/);
+    if (!m || !isCard(m[1]) || isCard(c.name)) {
+      out.push(c);
+      continue;
+    }
+    out.push({ ...c, name: m[1].trim() });
+    const rest = { n: Number(m[2]), name: m[3].trim() };
+    const next = queue[0];
+    if (!isCard(rest.name) && next) {
+      // the rest was cut off mid-name and its end is the next line ("Se" + "a Monkey")
+      const joined = [rest.name + next.name, `${rest.name} ${next.name}`].find(isCard);
+      if (joined) {
+        queue.shift();
+        rest.name = joined;
+      }
+    }
+    queue.unshift(rest);
+  }
+  return out;
+}

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { parseGallery, buildCardIndex, buildLegendCodes, lookupCard, canonicalLegend } from '../lib/cards.mjs';
+import { parseGallery, buildCardIndex, buildLegendCodes, lookupCard, canonicalLegend, splitGluedCards } from '../lib/cards.mjs';
 
 const BASE = 'https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/';
 const card = (name, subtitle, type, code, file, orientation = 'portrait', tag = undefined) => ({
@@ -107,4 +107,14 @@ test('lookupCard falls back to the closest card name for typos', () => {
   assert.equal(lookupCard(idx, 'Kaisa, Survivor (Chosen Champion)').img, 'kaisa.png');
   assert.equal(lookupCard(idx, 'Something Else Entirely'), null);
   assert.equal(lookupCard(idx, 'x'), null);
+});
+
+test('splitGluedCards splits lines that lost a line break', () => {
+  const idx = { 'wages of pain': {}, 'xin zhao, vigilant': {}, 'ruin runner': {}, 'sea monkey': {}, 'showstopper': {}, 'b2 bomber': {} };
+  assert.deepEqual(splitGluedCards([{ n: 3, name: 'Wages of Pain3 Xin Zhao, Vigilant' }], idx),
+    [{ n: 3, name: 'Wages of Pain' }, { n: 3, name: 'Xin Zhao, Vigilant' }]);
+  assert.deepEqual(splitGluedCards([{ n: 2, name: 'Ruin Runner2 Se' }, { n: 1, name: 'a Monkey' }, { n: 3, name: 'Showstopper' }], idx),
+    [{ n: 2, name: 'Ruin Runner' }, { n: 2, name: 'Sea Monkey' }, { n: 3, name: 'Showstopper' }]);
+  assert.deepEqual(splitGluedCards([{ n: 1, name: 'B2 Bomber' }, { n: 1, name: 'Mystery9 Thing' }], idx),
+    [{ n: 1, name: 'B2 Bomber' }, { n: 1, name: 'Mystery9 Thing' }]);
 });

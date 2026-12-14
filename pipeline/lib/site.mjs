@@ -1,7 +1,7 @@
 // Turn the committed caches (registry, parsed articles, rosters, aliases) into the site's data:
 // one small bundled SiteData plus one EventDetail per event. Pure and deterministic.
 import { playerKey, assignSlugs, cmp } from './identity.mjs';
-import { lookupCard, canonicalLegend } from './cards.mjs';
+import { lookupCard, canonicalLegend, splitGluedCards } from './cards.mjs';
 import { parseDeckText } from './eventdecks.mjs';
 
 /** @param {number|null} rank @returns {{ label: string, tier: 't1'|'t2'|'t4'|'t8'|'t16'|'bo' }} */
@@ -139,6 +139,8 @@ export function buildSite({ registry, articles, rosters, standings = {}, eventDe
     const a = cards ? lookupCard(cards, l.name) : null;
     return a ? { ...l, ...a } : l;
   };
+  /** a deck section with lines that lost their line break split up again, with art */
+  const fix = (list) => splitGluedCards(list, cards).map(withArt);
   const legendArt = {};
   // fix legend spellings first, so a misspelled legend counts with the real one (also when inferring legends)
   const spelled = Object.fromEntries(Object.entries(articles).map(([k, a]) => [k, a?.decks
@@ -248,8 +250,8 @@ export function buildSite({ registry, articles, rosters, standings = {}, eventDe
         ...d,
         ...(legendImg ? { legendImg } : {}),
         ...(championImg ? { championImg } : {}),
-        main: d.main.map(withArt), battlefields: d.battlefields.map(withArt),
-        runePool: d.runePool.map(withArt), sideboard: d.sideboard.map(withArt),
+        main: fix(d.main), battlefields: fix(d.battlefields),
+        runePool: fix(d.runePool), sideboard: fix(d.sideboard),
         playerSlug: slug, placement: p.label, tier: p.tier,
         counts: { main: sum(d.main), battlefields: d.battlefields.length, sideboard: sum(d.sideboard) },
       };
