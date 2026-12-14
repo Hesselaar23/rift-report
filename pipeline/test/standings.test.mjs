@@ -52,3 +52,16 @@ test('parseStandings reads the top cut bracket in bracket order, with games won 
     ],
   }]]);
 });
+
+test('parseStandings lists every match a player played, with byes and game scores', () => {
+  const s = parseStandings(html);
+  const of = (name) => s.players.find((p) => p.name === name);
+  assert.deepEqual(of('Bob').matches, [
+    { stage: 'swiss', round: 1, opponent: 'Cara', result: 'W', games: '' },
+    { stage: 'swiss', round: 2, opponent: 'Cara', result: 'W', games: '' },
+    { stage: 'top', round: 1, opponent: 'Alice', result: 'W', games: '2-1' },
+  ]);
+  assert.deepEqual(of('Dan').matches[0], { stage: 'swiss', round: 1, opponent: null, result: 'W', games: '', bye: true });
+  assert.equal(of('Alice').matches.at(-1).games, '1-2');
+  assert.equal(of('Alice').playerId, 'p1');
+});

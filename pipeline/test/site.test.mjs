@@ -266,7 +266,7 @@ test('an event with only official standings gets a champion, standings, a legend
   const d = details.find((x) => x.event.slug === 'ddd-rc');
   assert.deepEqual(d.standings[0], {
     rank: 1, player: 'Q', playerSlug: 'q', legend: 'Vex, Gloomist', record: '9-1-2', points: 29, day2: true,
-    placement: 'Champion', tier: 't1',
+    placement: 'Champion', tier: 't1', deckId: null, matches: [],
   });
   assert.equal(d.standings[3].legend, null);
   assert.deepEqual(d.legendMeta, [
@@ -327,8 +327,37 @@ test('the bracket gets round names, player links and legends', () => {
   const { details } = buildSite({ ...input, standings, legendCodes });
   const d = details.find((x) => x.event.slug === 'ddd-rc');
   assert.deepEqual(d.bracket, [{ name: 'Final', matches: [{ status: 'COMPLETED', sides: [
-    { name: 'Q', seed: 2, wins: 2, winner: true, playerSlug: 'q', legend: 'Vex, Gloomist' },
-    { name: 'CTCG Collin K', seed: 1, wins: 1, winner: false, playerSlug: 'collin-k', legend: 'Irelia, Blade Dancer' },
+    { name: 'Q', seed: 2, wins: 2, winner: true, playerSlug: 'q', legend: 'Vex, Gloomist', deckId: null },
+    { name: 'CTCG Collin K', seed: 1, wins: 1, winner: false, playerSlug: 'collin-k', legend: 'Irelia, Blade Dancer', deckId: null },
   ] }] }]);
   assert.equal(details.find((x) => x.event.slug === 'aaa-rq').bracket, null);
+});
+
+test('decks fetched from the event page become the event\'s decklists, linked from standings and player pages', () => {
+  const withId = (p, playerId, matches = []) => ({ ...p, playerId, matches });
+  const standings = { 'ddd-rc': { eventId: '10', status: 'COMPLETED', day1Rounds: 6, swissRounds: 12, topCut: 8, players: [
+    withId(standing('Q', 1, 'unl-193', true, 1), 'pq', [
+      { stage: 'swiss', round: 1, opponent: 'Newbie', result: 'W', games: '2-0' },
+      { stage: 'swiss', round: 2, opponent: null, result: 'W', games: '', bye: true },
+    ]),
+    withId(standing('Newbie', 30, 'unl-193', false), 'pn'),
+    withId(standing('Nodeck', 31, null, false), 'px'),
+  ] } };
+  const deck = (legend) => ({ player: 'x', text: `Legend:\n1 ${legend}\n\nChampion:\n1 Vex, Apathetic\n\nMainDeck:\n3 X` });
+  const eventDecks = { 'ddd-rc': { eventId: '10', decks: { pq: deck('Vex, Gloomist'), pn: deck('Vex, Gloomist'), px: null } } };
+  const { site, details } = buildSite({ ...input, standings, eventDecks, legendCodes });
+  const d = details.find((x) => x.event.slug === 'ddd-rc');
+  assert.equal(d.event.hasDecks, true);
+  assert.deepEqual(d.decks.map((x) => [x.id, x.player, x.overallRank, x.placement, x.tier]), [
+    ['ddd-rc-0', 'Q', 1, 'Champion', 't1'],
+    ['ddd-rc-1', 'Newbie', 30, 'Day 1', 'd1'],
+  ]);
+  assert.deepEqual(d.standings.map((x) => x.deckId), ['ddd-rc-0', 'ddd-rc-1', null]);
+  assert.deepEqual(d.standings[0].matches, [
+    { stage: 'swiss', round: 1, opponent: 'Newbie', result: 'W', games: '2-0', opponentSlug: 'newbie' },
+    { stage: 'swiss', round: 2, opponent: null, result: 'W', games: '', bye: true, opponentSlug: null },
+  ]);
+  const q = site.players.find((p) => p.slug === 'q');
+  assert.deepEqual(q.results.map((r) => [r.eventSlug, r.deckId, r.placement, r.record]), [['ddd-rc', 'ddd-rc-0', 'Champion', '5-1-0']]);
+  assert.equal(site.players.find((p) => p.slug === 'nodeck').results[0].deckId, null);
 });

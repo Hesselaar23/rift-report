@@ -65,6 +65,17 @@ export type Deck = {
   sideboard: CardLine[];
 };
 
+/** One match a player played. games: their games won-lost(-drawn), "" for a bye or an intentional draw. */
+export type PlayedMatch = {
+  stage: "swiss" | "top";
+  round: number;
+  opponent: string | null;
+  opponentSlug: string | null;
+  result: "W" | "L" | "D";
+  games: string;
+  bye?: true;
+};
+
 export type Standing = {
   rank: number;
   player: string;
@@ -76,6 +87,8 @@ export type Standing = {
   day2: boolean;
   placement: string;
   tier: Tier;
+  deckId: string | null;
+  matches: PlayedMatch[];
 };
 
 export type BracketSide = {
@@ -87,6 +100,7 @@ export type BracketSide = {
   playerSlug: string | null;
   legend: string | null;
   legendImg?: string;
+  deckId: string | null;
 };
 export type BracketMatch = { status: string; sides: BracketSide[] };
 export type BracketRound = { name: string; matches: BracketMatch[] };

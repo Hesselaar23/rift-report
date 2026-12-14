@@ -11,6 +11,12 @@ import { upsertFromArticle } from './lib/registry.mjs';
 import { buildSite } from './lib/site.mjs';
 import { GALLERY_URL, parseGallery, buildCardIndex, buildLegendCodes } from './lib/cards.mjs';
 import { parseStandings, STANDINGS_VERSION } from './lib/standings.mjs';
+import { deckUrl, deckTextFrom, DECK_HEADERS } from './lib/eventdecks.mjs';
+
+/** Pause between deck requests, so a 400-player event doesn't hammer Riot's API. */
+const DECK_PAUSE_MS = 150;
+/** This many failed deck requests in a row means the API changed: stop for this run. */
+const DECK_MAX_FAILURES = 5;
 
 /** Fewer cards than this means the gallery page changed shape; keep the cached art instead. */
 const MIN_GALLERY_CARDS = 500;
@@ -33,7 +39,8 @@ function writeJSON(path, value) {
  * @param {{ loadIndexHtml: () => Promise<string>,
  *   scrapeArticle: (url: string) => Promise<{ title: string, lead: string, published: string|null, tables: string[][][] }>,
  *   fetchText: (url: string) => Promise<string>, dataDir: string, outDir: string, log: (m: string) => void,
- *   now?: () => string }} deps
+ *   fetchJSON?: (url: string, headers: Record<string, string>) => Promise<any>,
+ *   sleep?: (ms: number) => Promise<void>, now?: () => string }} deps
  */
 export async function runUpdate(deps) {
   const { loadIndexHtml, scrapeArticle, fetchText, dataDir, outDir, log } = deps;
@@ -51,7 +58,7 @@ export async function runUpdate(deps) {
   const prefixes = readJSON(join(dataDir, 'team-prefixes.json'), []);
   const articlesDir = join(dataDir, 'articles');
 
-  const result = { changed: [], added: [], unparseable: [], failed: [], suspects: [], standings: [] };
+  const result = { changed: [], added: [], unparseable: [], failed: [], suspects: [], standings: [], decklists: [] };
   const pending = [];
   for (const { slug, url } of listed) {
     let page;
@@ -132,6 +139,44 @@ export async function runUpdate(deps) {
     }
   }
 
+  // Decklists of completed events whose decks Riot made public: each missing deck is fetched once.
+  const eventDecks = {};
+  const sleep = deps.sleep ?? ((ms) => new Promise((done) => setTimeout(done, ms)));
+  for (const e of registry.entries) {
+    const path = join(dataDir, 'decklists', `${e.slug}.json`);
+    const saved = readJSON(path, null);
+    if (saved) eventDecks[e.slug] = saved;
+    const st = standings[e.slug];
+    if (!deps.fetchJSON || st?.status !== 'COMPLETED' || st.deckVisibility !== 'FULL_LIST') continue;
+    // saved as the raw text the player submitted; parsed when the site is built
+    const decks = Object.fromEntries(Object.entries(saved?.decks ?? {}).filter(([, d]) => d === null || typeof d?.text === 'string'));
+    const todo = st.players.filter((p) => p.playerId && !(p.playerId in decks));
+    if (!todo.length) continue;
+    let failures = 0;
+    let found = 0;
+    for (const p of todo) {
+      try {
+        const text = deckTextFrom(await deps.fetchJSON(deckUrl(st.eventId, p.playerId), DECK_HEADERS));
+        // null = no visible deck; kept, so it isn't asked for again
+        decks[p.playerId] = text ? { player: p.name, text } : null;
+        if (text) found++;
+        failures = 0;
+      } catch (err) {
+        if (++failures >= DECK_MAX_FAILURES) {
+          log(`decklists: ${e.slug} stopped after ${failures} failed requests in a row (${err.message}) — the events API may have changed`);
+          break;
+        }
+      }
+      await sleep(DECK_PAUSE_MS);
+    }
+    const sorted = Object.fromEntries(Object.keys(decks).sort().map((k) => [k, decks[k]]));
+    eventDecks[e.slug] = { eventId: st.eventId, decks: sorted };
+    if (writeJSON(path, eventDecks[e.slug])) {
+      result.decklists.push(e.slug);
+      log(`decklists: ${e.slug} (${found} new, ${Object.values(sorted).filter(Boolean).length} of ${st.players.length} players)`);
+    }
+  }
+
   // Card art from the official gallery; any problem keeps the cached index (art is never wiped).
   const cardsPath = join(dataDir, 'cards.json');
   const legendsPath = join(dataDir, 'legends.json');
@@ -159,7 +204,7 @@ export async function runUpdate(deps) {
       articles[a.articleSlug] = a;
     }
   }
-  const { site, details } = buildSite({ registry, articles, rosters, standings, legendCodes, aliases, prefixes, cards });
+  const { site, details } = buildSite({ registry, articles, rosters, standings, eventDecks, legendCodes, aliases, prefixes, cards });
   writeJSON(join(outDir, 'src', 'data', 'site.json'), site);
   const eventsDir = join(outDir, 'public', 'data', 'events');
   mkdirSync(eventsDir, { recursive: true });
@@ -188,6 +233,12 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         return res.text();
       },
+      fetchJSON: async (url, headers) => {
+        const res = await fetch(url, { headers: { 'user-agent': 'Mozilla/5.0', ...headers } });
+        const body = await res.json().catch(() => null);
+        if (!res.ok && !body?.errors) throw new Error(`HTTP ${res.status}`);
+        return body;
+      },
       dataDir: join(root, 'data'),
       outDir: join(root, 'web'),
       log: (m) => console.log(m),
@@ -195,6 +246,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     console.log(`\nchanged: ${r.changed.length ? r.changed.join(', ') : 'none'}`);
     console.log(`new events: ${r.added.length ? r.added.join(', ') : 'none'}`);
     console.log(`standings: ${r.standings.length ? r.standings.join(', ') : 'none'}`);
+    console.log(`decklists: ${r.decklists.length ? r.decklists.join(', ') : 'none'}`);
     console.log(`unparseable: ${r.unparseable.length ? r.unparseable.join(', ') : 'none'}`);
     console.log(`failed: ${r.failed.length ? r.failed.join(', ') : 'none'}`);
   } catch (err) {

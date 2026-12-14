@@ -25,6 +25,15 @@ export const TIER_LABEL: Record<Tier, string> = {
   d1: "Day 1",
 };
 
+/** Top cut round names counted back from the final (pipeline/lib/site.mjs bracketRoundName). */
+export function topCutRoundName(round: number, rounds: number): string {
+  const left = rounds - round + 1;
+  if (left === 1) return "Final";
+  if (left === 2) return "Semifinals";
+  if (left === 3) return "Quarterfinals";
+  return `Round of ${2 ** left}`;
+}
+
 export const KIND_LABEL = { RC: "Regional Championship", RQ: "Regional Qualifier" } as const;
 
 /** Lower is better: champion first, best-of (no top cut placement) last. */

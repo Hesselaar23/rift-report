@@ -11,6 +11,10 @@ import { PlayerLink } from "./PlayerLink";
 import { artSrc } from "@/lib/cards";
 import { DeckDialog } from "./DeckDialog";
 import { Search } from "lucide-react";
+import { Button } from "@/components/ui/button";
+
+/** Tiles shown before "Show all": an event page can have 400 decks. */
+const PAGE = 48;
 
 function DeckTile({ deck, onClick }: { deck: Deck; onClick: () => void }) {
   const { name: legendName, sub: legendSub } = splitLegend(deck.legend);
@@ -56,6 +60,7 @@ export function DeckGrid({ decks, event }: { decks: Deck[]; event: EventSummary 
   const [legend, setLegend] = useState("");
   const [active, setActive] = useState<Deck | null>(null);
   const [open, setOpen] = useState(false);
+  const [shown, setShown] = useState(PAGE);
 
   const legends = useMemo(
     () => [...new Set(decks.map((d) => baseLegend(d.legend)).filter(Boolean))].sort(),
@@ -101,11 +106,16 @@ export function DeckGrid({ decks, event }: { decks: Deck[]; event: EventSummary 
       </div>
 
       <div className="grid grid-cols-[repeat(auto-fill,minmax(250px,1fr))] gap-3">
-        {filtered.map((d) => (
+        {filtered.slice(0, shown).map((d) => (
           <DeckTile key={d.id} deck={d} onClick={() => { setActive(d); setOpen(true); }} />
         ))}
       </div>
       {filtered.length === 0 && <p className="py-10 text-center text-muted-foreground">No decks match.</p>}
+      {filtered.length > shown && (
+        <div className="text-center">
+          <Button variant="outline" onClick={() => setShown(filtered.length)}>Show all {filtered.length} decks</Button>
+        </div>
+      )}
 
       <DeckDialog deck={active} event={event} open={open} onOpenChange={setOpen} />
     </section>

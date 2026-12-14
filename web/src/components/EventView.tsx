@@ -7,6 +7,8 @@ import { loadEvent } from "@/lib/data";
 import { Roster } from "./Roster";
 import { Standings } from "./Standings";
 import { Bracket } from "./Bracket";
+import { DeckDialog } from "./DeckDialog";
+import type { Deck } from "@/types";
 import { LegendMeta } from "./LegendMeta";
 import { DeckGrid } from "./DeckGrid";
 import { CalendarDays, MapPin } from "lucide-react";
@@ -38,6 +40,12 @@ function ChampionValue({ e }: { e: EventSummary }) {
 export function EventView({ summary: e }: { summary: EventSummary }) {
   const [detail, setDetail] = useState<EventDetail | null>(null);
   const [error, setError] = useState<string | null>(null);
+  const [deck, setDeck] = useState<Deck | null>(null);
+  const [deckOpen, setDeckOpen] = useState(false);
+  const openDeck = (id: string) => {
+    const d = detail?.decks.find((x) => x.id === id);
+    if (d) { setDeck(d); setDeckOpen(true); }
+  };
   useEffect(() => {
     let live = true;
     loadEvent(e.slug).then((d) => live && setDetail(d), (err: Error) => live && setError(err.message));
@@ -81,10 +89,11 @@ export function EventView({ summary: e }: { summary: EventSummary }) {
       )}
       {detail && (
         <>
-          {detail.bracket && <Bracket rounds={detail.bracket} />}
+          {detail.bracket && <Bracket rounds={detail.bracket} onOpenDeck={openDeck} />}
           {detail.legendMeta.length > 0 && <LegendMeta legendMeta={detail.legendMeta} />}
           {detail.decks.length > 0 && <DeckGrid decks={detail.decks} event={e} />}
-          {detail.standings && <Standings detail={detail} />}
+          {detail.standings && <Standings detail={detail} onOpenDeck={openDeck} />}
+          <DeckDialog deck={deck} event={e} open={deckOpen} onOpenChange={setDeckOpen} />
           {detail.roster && !detail.standings && <Roster detail={detail} />}
         </>
       )}

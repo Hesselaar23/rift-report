@@ -22,6 +22,7 @@ data/events.registry.json       one entry per article: slug, name, kind, city, l
 data/rosters/<event>.json       optional full rosters (see "Event pages" below)
 data/standings/<event>.json     official standings from the event page (see "Event pages" below)
 data/cards.json                 card art index from Riot's official card gallery (kept if the gallery fails)
+data/decklists/<event>.json     each player's decklist text from the event page (see "Event pages" below)
 data/legends.json               legend card codes ("unl-193") → names ("Vex, Gloomist"), from the same gallery
         ▼
 pipeline/lib/site.mjs           events + players (+ legends filled in from champions)
@@ -79,7 +80,21 @@ top cut finish, and legend (no card lists). Add the event's id as `"rosterEventI
 entry. The next run fetches the roster once into `data/rosters/<event>.json`, and fetches the
 standings into `data/standings/<event>.json` on every run until the event is COMPLETED. With
 standings, the event shows a champion, a standings table and a legend breakdown even before Riot
-publishes decklists, and every player in it gets their placement on their player page. An event whose results aren't published yet (like the NA Regional
+publishes decklists, and every player in it gets their placement on their player page.
+The standings also hold every match each player played (round, opponent, result, game score) and the
+top cut bracket.
+
+**Decklists from event pages.** When an event is COMPLETED and its decks are public
+(`deckVisibility: FULL_LIST`), the updater fetches each player's deck once into
+`data/decklists/<event>.json`, as the text the player submitted. It goes through Riot's events API
+the way the event page does: a persisted query (`GetRbOpponentDeck`) sent by its ID with the page's
+client headers, all in `pipeline/lib/eventdecks.mjs`. Those values come from Riot's site code, so a
+redeploy of that site can change them; the updater then logs `decklists: … stopped after 5 failed
+requests` and the rest of the run carries on. To find the new values, open an event page, look in its
+scripts for the query manifest (`"name":"GetRbOpponentDeck"`, its `id`) and the `Esports Web` client
+version. The text is parsed when the site is built, tolerant of the ways players type lists
+("3x Defy", "Defy x3", missing or renamed headers). An article's decks, when Riot publishes one,
+take precedence over these. An event whose results aren't published yet (like the NA Regional
 Championship, `vegas-rc`) is an entry with no `articleSlug`; it shows its roster only. When Riot
 publishes its results article, the updater registers that article as a new entry: move its
 `articleSlug` onto the existing entry and delete the new one, so the roster and the decks share one page.

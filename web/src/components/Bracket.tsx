@@ -10,7 +10,7 @@ import { PlayerLink } from "./PlayerLink";
  * Top cut as a bracket. A grid with one row per first-round match: a match in round r spans 2^r rows,
  * so it sits centred between the two matches that feed it. Connector lines live in the 2rem column gap.
  */
-export function Bracket({ rounds }: { rounds: BracketRound[] }) {
+export function Bracket({ rounds, onOpenDeck }: { rounds: BracketRound[]; onOpenDeck?: (deckId: string) => void }) {
   const first = rounds[0]?.matches.length ?? 0;
   if (!first) return null;
   const final = rounds[rounds.length - 1].matches[0];
@@ -53,7 +53,7 @@ export function Bracket({ rounds }: { rounds: BracketRound[] }) {
                 )}
                 <Card className="w-full gap-0 overflow-hidden p-0">
                   {m.sides.map((s, si) => (
-                    <Side key={si} side={s} done={m.status === "COMPLETED"} divider={si > 0} />
+                    <Side key={si} side={s} done={m.status === "COMPLETED"} divider={si > 0} onOpenDeck={onOpenDeck} />
                   ))}
                   {m.sides.length === 0 && <div className="px-3 py-4 text-xs text-muted-foreground">To be decided</div>}
                 </Card>
@@ -89,7 +89,9 @@ export function Bracket({ rounds }: { rounds: BracketRound[] }) {
   );
 }
 
-function Side({ side: s, done, divider }: { side: BracketSide; done: boolean; divider: boolean }) {
+function Side({ side: s, done, divider, onOpenDeck }: {
+  side: BracketSide; done: boolean; divider: boolean; onOpenDeck?: (deckId: string) => void;
+}) {
   const lost = done && !s.winner;
   return (
     <div className={cn("flex items-center gap-2 px-2.5 py-2 text-sm", divider && "border-t", s.winner && "bg-[color-mix(in_oklab,var(--rb-gold)_7%,transparent)]")}>
@@ -103,7 +105,14 @@ function Side({ side: s, done, divider }: { side: BracketSide; done: boolean; di
       <span className="min-w-0 flex-1 leading-tight">
         <PlayerLink name={s.name ?? "TBD"} slug={s.playerSlug}
           className={cn("block truncate", s.winner ? "font-bold text-foreground" : lost ? "text-muted-foreground" : "font-semibold")} />
-        {s.legend && <span className="block truncate text-[11px] text-muted-foreground">{baseLegend(s.legend)}</span>}
+        {s.legend && (
+          s.deckId && onOpenDeck ? (
+            <button type="button" onClick={() => onOpenDeck(s.deckId!)} title="Show deck"
+              className="block max-w-full truncate text-left text-[11px] text-muted-foreground underline decoration-dotted underline-offset-2 hover:text-foreground">
+              {baseLegend(s.legend)} · deck
+            </button>
+          ) : <span className="block truncate text-[11px] text-muted-foreground">{baseLegend(s.legend)}</span>
+        )}
       </span>
       <span className={cn("w-4 text-right font-bold tabular-nums", s.winner ? "rb-gold" : "text-muted-foreground")}>{done || s.wins ? s.wins : ""}</span>
     </div>

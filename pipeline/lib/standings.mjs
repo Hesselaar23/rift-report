@@ -21,17 +21,17 @@ export function decodeFlight(html) {
 
 /** A resolver for "$<row>:<path>" references (one level at a time; callers resolve as they walk). */
 function resolver(rows) {
-  const get = (ref) => {
-    const [id, ...path] = ref.split(':');
-    let o = rows.get(id);
-    for (const k of path) o = o?.[k];
-    return o;
-  };
   /** @returns {any} */
   const r = (o, depth = 0) => {
     if (depth < 20 && typeof o === 'string') {
       const m = o.match(/^\$([0-9a-f]+(?::[^$]*)?)$/);
-      if (m && rows.has(m[1].split(':')[0])) return r(get(m[1]), depth + 1);
+      if (m && rows.has(m[1].split(':')[0])) {
+        // a path can run through objects that are themselves references, so resolve at every step
+        const [id, ...path] = m[1].split(':');
+        let v = rows.get(id);
+        for (const k of path) v = r(v, depth + 1)?.[k];
+        return r(v, depth + 1);
+      }
     }
     return o;
   };
@@ -55,13 +55,15 @@ export function findTournament(rows) {
 }
 
 /** Bump when parseStandings returns more or different fields, so saved standings are read again. */
-export const STANDINGS_VERSION = 2;
+export const STANDINGS_VERSION = 3;
 
 const isBye = (teamId) => typeof teamId === 'string' && teamId.startsWith('bye');
 
 /**
- * @typedef {{ name: string, legend: string|null, rank: number, wins: number, losses: number, draws: number,
- *   points: number, day2: boolean, finish: 1|2|4|8|16|32|null }} Standing
+ * @typedef {{ stage: 'swiss'|'top', round: number, opponent: string|null, result: 'W'|'L'|'D',
+ *   games: string, bye?: true }} PlayedMatch  games: games won-lost(-drawn) by this player, e.g. "2-1"
+ * @typedef {{ name: string, playerId: string|null, legend: string|null, rank: number, wins: number, losses: number, draws: number,
+ *   points: number, day2: boolean, finish: 1|2|4|8|16|32|null, matches: PlayedMatch[] }} Standing
  * @typedef {{ name: string|null, seed: number|null, wins: number, winner: boolean }} BracketSide
  * @typedef {{ status: string, sides: BracketSide[] }} BracketMatch
  * @typedef {{ status: string, day1Rounds: number|null, swissRounds: number, topCut: number,
@@ -77,7 +79,7 @@ export function parseStandings(html) {
   const found = findTournament(decodeFlight(html));
   if (!found) return null;
   const { t, r } = found;
-  const arr = (o) => (Array.isArray(r(o)) ? r(o).map((x) => r(x)) : []);
+  const arr = (o) => (Array.isArray(r(o)) ? r(o).map((x) => r(x)).filter((x) => x != null) : []);
 
   const swiss = [];
   const elim = [];
@@ -106,7 +108,7 @@ export function parseStandings(html) {
     player = r(player);
     if (!teamId || isBye(teamId) || !player?.displayName || teams.has(teamId)) return;
     const deck = r(r(r(player.tournamentConfig)?.deck));
-    teams.set(teamId, { name: player.displayName, legend: deck?.legend ?? null });
+    teams.set(teamId, { name: player.displayName, playerId: r(player.id) ?? null, legend: deck?.legend ?? null });
   };
   for (const p of arr(t.tournamentParticipants)) addPlayer(r(p.esportsTeamId), p.player);
   for (const round of [...swiss, ...elim]) {
@@ -141,6 +143,35 @@ export function parseStandings(html) {
     }
   });
 
+  // Every match each player played, round by round.
+  const RESULT = { WIN: 'W', LOSS: 'L', TIE: 'D' };
+  const history = new Map();
+  const played_ = (id) => history.get(id) ?? (history.set(id, []), history.get(id));
+  const addRound = (round, stage, number) => {
+    for (const m of arr(round.matches)) {
+      const outcomes = arr(m.teamOutcomes).map((o) => ({ id: r(o.esportsTeamId), result: RESULT[r(o.outcome)] }));
+      if (!outcomes.length || outcomes.some((o) => !o.result)) continue;
+      const games = arr(m.games).map((g) => new Map(arr(g.teamOutcomes).map((o) => [r(o.esportsTeamId), r(o.outcome)])));
+      for (const o of outcomes) {
+        if (isBye(o.id)) continue;
+        const opp = outcomes.find((x) => x.id !== o.id);
+        if (!opp || isBye(opp.id)) {
+          played_(o.id).push({ stage, round: number, opponent: null, result: o.result, games: '', bye: true });
+          continue;
+        }
+        const count = (v) => games.filter((g) => g.get(o.id) === v).length;
+        const [w, l, d] = [count('WIN'), count('LOSS'), count('TIE')];
+        played_(o.id).push({
+          stage, round: number, opponent: teams.get(opp.id)?.name ?? null, result: o.result,
+          // a draw with no game won either way (intentional draws come as all-drawn games) has no score
+          games: w + l === 0 ? '' : `${w}-${l}${d ? `-${d}` : ''}`,
+        });
+      }
+    }
+  };
+  swiss.forEach((round, i) => addRound(round, 'swiss', i + 1));
+  elim.forEach((round, i) => addRound(round, 'top', i + 1));
+
   const lastSwiss = [...swiss].reverse().find((x) => standingsOf(x).length);
   const record = new Map(standingsOf(lastSwiss).map((e) => [r(e.esportsTeamId), e]));
   const final = standingsOf(played[played.length - 1]);
@@ -153,6 +184,7 @@ export function parseStandings(html) {
     const s = record.get(id) ?? e;
     players.push({
       name: who.name,
+      playerId: who.playerId,
       legend: who.legend,
       rank: r(e.rank),
       wins: r(s.matchWins) ?? 0,
@@ -161,6 +193,7 @@ export function parseStandings(html) {
       points: r(s.matchPoints) ?? 0,
       day2: day2.has(id) || finish.has(id),
       finish: finish.get(id) ?? null,
+      matches: history.get(id) ?? [],
     });
   }
   players.sort((a, b) => a.rank - b.rank || cmp(a.name, b.name));
@@ -189,6 +222,7 @@ export function parseStandings(html) {
     day1Rounds,
     swissRounds: swiss.length,
     topCut: elim.length ? 2 ** elim.length : 0,
+    deckVisibility: String(r(config.deckVisibility) ?? 'UNKNOWN'),
     players,
     bracket,
   };

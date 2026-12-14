@@ -2,6 +2,7 @@
 // one small bundled SiteData plus one EventDetail per event. Pure and deterministic.
 import { playerKey, assignSlugs, cmp } from './identity.mjs';
 import { lookupCard, canonicalLegend } from './cards.mjs';
+import { parseDeckText } from './eventdecks.mjs';
 
 /** @param {number|null} rank @returns {{ label: string, tier: 't1'|'t2'|'t4'|'t8'|'t16'|'bo' }} */
 export function placement(rank) {
@@ -129,9 +130,10 @@ const dateDesc = (a, b) => {
 /**
  * @param {{ registry: { entries: any[] }, articles: Record<string, any>, rosters: Record<string, { eventId: string, players: string[] }>,
  *   standings?: Record<string, import('./standings.mjs').Standings>, legendCodes?: Record<string, string>,
+ *   eventDecks?: Record<string, { eventId: string, decks: Record<string, any> }>,
  *   aliases: Record<string,string>, prefixes: string[], cards?: Record<string, {img: string, land?: true}> }} input
  */
-export function buildSite({ registry, articles, rosters, standings = {}, legendCodes = {}, aliases, prefixes, cards }) {
+export function buildSite({ registry, articles, rosters, standings = {}, eventDecks = {}, legendCodes = {}, aliases, prefixes, cards }) {
   /** card line + its art (when the official gallery knows it) */
   const withArt = (l) => {
     const a = cards ? lookupCard(cards, l.name) : null;
@@ -151,12 +153,27 @@ export function buildSite({ registry, articles, rosters, standings = {}, legendC
     const art = filled[entry.articleSlug];
     const okArt = art && art.status === 'ok' ? art : null;
     const roster = rosters[entry.slug] ?? null;
-    const raw = okArt ? okArt.decks : [];
     const st = standings[entry.slug]?.players?.length ? standings[entry.slug] : null;
-    if (!raw.length && !roster && !st) continue;
     const ranked = st
       ? st.players.map((p) => ({ ...p, legendName: (p.legend && legendCodes[p.legend]) || null, key: keyOf(p.name) }))
       : [];
+    // decks from the article; without one, the decks fetched from the event page (in standings order)
+    const fetched = eventDecks[entry.slug]?.decks ?? {};
+    const raw = okArt?.decks?.length ? okArt.decks : ranked
+      .filter((p) => p.playerId && fetched[p.playerId])
+      .map((p) => {
+        const pl = standingPlacement(p, st.status === 'COMPLETED');
+        const parsed = parseDeckText(fetched[p.playerId].text);
+        // no battlefield section (a list without headers): the gallery knows which cards are battlefields
+        if (!parsed.battlefields.length && cards) {
+          const isField = (c) => lookupCard(cards, c.name)?.land;
+          parsed.battlefields = parsed.main.filter(isField);
+          parsed.main = parsed.main.filter((c) => !isField(c));
+        }
+        // the event page's legend is official; the typed one is only a fallback
+        return { ...parsed, legend: p.legendName ?? parsed.legend, player: p.name, overallRank: p.rank, placement: pl.label, tier: pl.tier, fromEventPage: true };
+      });
+    if (!raw.length && !roster && !st) continue;
     const decks = raw
       .map((d, i) => ({ d, i }))
       .sort((x, y) => (x.d.overallRank ?? Infinity) - (y.d.overallRank ?? Infinity) || x.i - y.i)
@@ -206,8 +223,8 @@ export function buildSite({ registry, articles, rosters, standings = {}, legendC
     summaries.push(summary);
 
     const spotlight = new Map();
-    const outDecks = decks.map(({ key, ...d }) => {
-      const p = placement(d.overallRank);
+    const outDecks = decks.map(({ key, fromEventPage, ...d }) => {
+      const p = fromEventPage ? { label: d.placement, tier: d.tier } : placement(d.overallRank);
       if (d.legend) {
         const base = d.legend.split(',')[0].trim();
         const s = spotlight.get(base) ?? { legend: base, decks: 0, best: 9999 };
@@ -239,6 +256,7 @@ export function buildSite({ registry, articles, rosters, standings = {}, legendC
     });
     // official standings: a placement for everyone, merged into their deck result when they have one
     const deckResult = new Map(decks.map((d) => [d.key, d.id]));
+    const slugOf = (name) => (name ? slugs.get(keyOf(name)) ?? null : null);
     const outStandings = ranked.map((p) => {
       const pl = standingPlacement(p, completed);
       const record = `${p.wins}-${p.losses}-${p.draws}`;
@@ -260,6 +278,8 @@ export function buildSite({ registry, articles, rosters, standings = {}, legendC
         rank: p.rank, player: p.name, playerSlug: slugs.get(p.key), legend: p.legendName,
         ...(legendImg ? { legendImg } : {}),
         record, points: p.points, day2: p.day2, placement: pl.label, tier: pl.tier,
+        deckId: deckResult.get(p.key) ?? null,
+        matches: (p.matches ?? []).map((m) => ({ ...m, opponentSlug: slugOf(m.opponent) })),
       };
     });
 
@@ -282,6 +302,7 @@ export function buildSite({ registry, articles, rosters, standings = {}, legendC
               ...side,
               playerSlug: row?.playerSlug ?? null,
               legend: row?.legend ?? null,
+              deckId: row?.deckId ?? null,
               ...(row?.legendImg ? { legendImg: row.legendImg } : {}),
             };
           }),

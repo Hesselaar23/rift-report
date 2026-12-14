@@ -296,3 +296,58 @@ test('a gallery that parses but has lost its legends or landscape cards keeps th
   assert.equal(readFileSync(join(dirs.dataDir, 'cards.json'), 'utf8'), good);
   assert.ok(d.logs.some((l) => l.includes('card gallery') && l.includes('keeping')));
 });
+
+test('decklists of a completed event are fetched once per player; a failing API stops after 5 tries', async () => {
+  const dirs = setup({ registry: { entries: [
+    { slug: 'test-rc', name: 'Test Regional Championship', kind: 'RC', city: 'Vegas', location: 'Vegas', date: '2026-12-11', rosterEventId: '7' },
+  ] } });
+  const fetchText = async (url) => {
+    if (url.includes('card-gallery')) throw new Error('no gallery in this test');
+    return completedPage;
+  };
+  const asked = [];
+  const deckText = 'Legend:\n1 Vex, Gloomist\n\nChampion:\n1 Vex, Apathetic\n\nMainDeck:\n3 Moonfall\n\nRunes:\n12 Chaos Rune';
+  let broken = false;
+  const fetchJSON = async (url, headers) => {
+    assert.equal(headers['apollographql-client-name'], 'Esports Web');
+    const { playerId } = JSON.parse(new URL(url).searchParams.get('variables'));
+    asked.push(playerId);
+    if (broken) return { errors: [{ message: 'PersistedQueryNotFound' }] };
+    const deck = playerId === 'p4' ? null : { deckText, legend: 'unl-193', visibility: 'FULL_LIST' };
+    return { data: { competePlayerById: { tournamentConfig: { deck } } } };
+  };
+  // fixture standings say nothing about visibility: mark them public
+  const r1 = await runUpdate(deps(dirs, { fetchText, fetchJSON, sleep: async () => {} }));
+  assert.deepEqual(r1.decklists, []);
+  const sp = join(dirs.dataDir, 'standings', 'test-rc.json');
+  writeFileSync(sp, JSON.stringify({ ...readJSON(sp), deckVisibility: 'FULL_LIST' }));
+
+  const r2 = await runUpdate(deps(dirs, { fetchText, fetchJSON, sleep: async () => {} }));
+  assert.deepEqual(r2.decklists, ['test-rc']);
+  assert.deepEqual(asked.sort(), ['p1', 'p2', 'p3', 'p4', 'p5']);
+  const saved = readJSON(join(dirs.dataDir, 'decklists', 'test-rc.json'));
+  assert.equal(saved.decks.p4, null);
+  assert.equal(saved.decks.p2.text, deckText);
+  assert.equal(saved.decks.p2.player, 'Bob');
+  const detail = readJSON(join(dirs.outDir, 'public', 'data', 'events', 'test-rc.json'));
+  assert.equal(detail.decks.length, 4);
+  assert.equal(detail.decks[0].player, 'Bob');
+
+  // nothing left to fetch: no requests
+  await runUpdate(deps(dirs, { fetchText, fetchJSON, sleep: async () => {} }));
+  assert.equal(asked.length, 5);
+
+  // a broken API: stops after 5 failures in a row and keeps what it had
+  const d2 = setup({ registry: { entries: [
+    { slug: 'test-rc', name: 'Test Regional Championship', kind: 'RC', city: 'Vegas', location: 'Vegas', date: '2026-12-11', rosterEventId: '7' },
+  ] } });
+  mkdirSync(join(d2.dataDir, 'standings'), { recursive: true });
+  const many = { ...readJSON(sp), players: Array.from({ length: 9 }, (_, i) => ({ ...readJSON(sp).players[0], name: `P${i}`, playerId: `x${i}` })) };
+  writeFileSync(join(d2.dataDir, 'standings', 'test-rc.json'), JSON.stringify(many));
+  broken = true;
+  asked.length = 0;
+  const logs = deps(d2, { fetchText, fetchJSON, sleep: async () => {} });
+  await runUpdate(logs);
+  assert.equal(asked.length, 5);
+  assert.ok(logs.logs.some((l) => l.includes('stopped after 5 failed requests')));
+});
