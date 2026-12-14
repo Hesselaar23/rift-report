@@ -23,6 +23,7 @@ data/rosters/<event>.json       optional full rosters (see "Event pages" below)
 data/standings/<event>.json     official standings from the event page (see "Event pages" below)
 data/cards.json                 card art index from Riot's official card gallery (kept if the gallery fails)
 data/decklists/<event>.json     each player's decklist text from the event page (see "Event pages" below)
+data/prices.json                card prices (TCGplayer market price via tcgcsv.com, refreshed when it publishes)
 data/legends.json               legend card codes ("unl-193") → names ("Vex, Gloomist"), from the same gallery
         ▼
 pipeline/lib/site.mjs           events + players (+ legends filled in from champions)
@@ -124,3 +125,10 @@ npm run build --prefix web && npx wrangler deploy   # needs `wrangler login` onc
 ```
 
 Fan-made; not affiliated with or endorsed by Riot Games. Linked from the hesselaar.dev portfolio.
+
+**Deck prices.** Every deck shows what it costs to buy: the cheapest printing of each card at
+TCGplayer's market price, from [TCGCSV](https://tcgcsv.com)'s free daily copy of TCGplayer's catalog
+(no key needed; `pipeline/lib/prices.mjs`). The updater checks TCGCSV's `last-updated.txt` each run and
+downloads the Riftbound sets only when it changed; if TCGCSV is down, the cached `data/prices.json` stays.
+The total covers the legend, chosen champion, main deck, battlefields and runes; the sideboard is priced
+separately, and cards with no price are counted rather than guessed.

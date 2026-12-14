@@ -10,6 +10,7 @@ import { playerKey, suspectDuplicates } from './lib/identity.mjs';
 import { upsertFromArticle } from './lib/registry.mjs';
 import { buildSite } from './lib/site.mjs';
 import { GALLERY_URL, parseGallery, buildCardIndex, buildLegendCodes } from './lib/cards.mjs';
+import { fetchPriceIndex, PRICES_UPDATED_URL } from './lib/prices.mjs';
 import { parseStandings, STANDINGS_VERSION } from './lib/standings.mjs';
 import { deckUrl, deckTextFrom, DECK_HEADERS } from './lib/eventdecks.mjs';
 
@@ -193,6 +194,23 @@ export async function runUpdate(deps) {
   } catch (err) {
     log(`card gallery failed (${err.message}) — keeping the cached art`);
   }
+  // Card prices (TCGplayer, via TCGCSV's daily copy): fetched only when TCGCSV has published new ones;
+  // any problem keeps the cached prices.
+  const pricesPath = join(dataDir, 'prices.json');
+  try {
+    const saved = readJSON(pricesPath, null);
+    const updated = (await fetchText(PRICES_UPDATED_URL)).trim();
+    if (!/^\d{4}-\d\d-\d\dT/.test(updated)) throw new Error(`unexpected last-updated "${updated.slice(0, 40)}"`);
+    if (saved?.updated !== updated) {
+      const cards = await fetchPriceIndex(fetchText);
+      if (Object.keys(cards).length < MIN_GALLERY_CARDS) throw new Error(`only ${Object.keys(cards).length} priced cards`);
+      writeJSON(pricesPath, { source: 'TCGplayer market price via tcgcsv.com', updated, cards });
+      log(`card prices: updated (${Object.keys(cards).length} cards, ${updated})`);
+    }
+  } catch (err) {
+    log(`card prices failed (${err.message}) — keeping the cached prices`);
+  }
+  const prices = readJSON(pricesPath, null);
   const cards = readJSON(cardsPath, undefined);
   const legendCodes = readJSON(legendsPath, {});
 
@@ -204,7 +222,7 @@ export async function runUpdate(deps) {
       articles[a.articleSlug] = a;
     }
   }
-  const { site, details } = buildSite({ registry, articles, rosters, standings, eventDecks, legendCodes, aliases, prefixes, cards });
+  const { site, details } = buildSite({ registry, articles, rosters, standings, eventDecks, legendCodes, aliases, prefixes, cards, prices });
   writeJSON(join(outDir, 'src', 'data', 'site.json'), site);
   const eventsDir = join(outDir, 'public', 'data', 'events');
   mkdirSync(eventsDir, { recursive: true });

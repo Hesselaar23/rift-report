@@ -161,6 +161,7 @@ test('a registry event id fetches the roster once; an existing roster file is ke
   let players = ['Alanzq', 'Zed'];
   const fetchText = async (url) => {
     if (url.includes("card-gallery")) throw new Error("no gallery in this test");
+    if (url.includes("tcgcsv")) throw new Error("no prices in this test");
     calls.push(url);
     return players.map((n) => `{\\"__typename\\":\\"CompetePlayer\\",\\"displayName\\":\\"${n}\\"}`).join('');
   };
@@ -184,6 +185,7 @@ test('event page standings are refetched until the event is completed, then kept
   const calls = [];
   const fetchText = async (url) => {
     if (url.includes('card-gallery')) throw new Error('no gallery in this test');
+    if (url.includes("tcgcsv")) throw new Error("no prices in this test");
     calls.push(url);
     return current;
   };
@@ -303,6 +305,7 @@ test('decklists of a completed event are fetched once per player; a failing API 
   ] } });
   const fetchText = async (url) => {
     if (url.includes('card-gallery')) throw new Error('no gallery in this test');
+    if (url.includes("tcgcsv")) throw new Error("no prices in this test");
     return completedPage;
   };
   const asked = [];
@@ -350,4 +353,44 @@ test('decklists of a completed event are fetched once per player; a failing API 
   await runUpdate(logs);
   assert.equal(asked.length, 5);
   assert.ok(logs.logs.some((l) => l.includes('stopped after 5 failed requests')));
+});
+
+test('card prices are fetched when TCGCSV has new ones, priced into decks, and kept when it fails', async () => {
+  const dirs = setup();
+  const products = Array.from({ length: 600 }, (_, i) => ({
+    productId: i, name: i === 0 ? 'Moonfall' : `Card ${i}`, url: `https://www.tcgplayer.com/product/${i}`,
+    extendedData: [{ name: 'Number', value: '001/221' }],
+  }));
+  let updated = '2026-12-13T20:06:24+0000';
+  const calls = [];
+  let down = false;
+  const fetchText = async (url) => {
+    if (url.includes('card-gallery')) throw new Error('no gallery in this test');
+    calls.push(url);
+    if (down) throw new Error('HTTP 503');
+    if (url.endsWith('last-updated.txt')) return `${updated}\n`;
+    if (url.endsWith('/groups')) return JSON.stringify({ results: [{ groupId: 1 }] });
+    if (url.endsWith('/products')) return JSON.stringify({ results: products });
+    if (url.endsWith('/prices')) return JSON.stringify({ results: products.map((p) => ({ productId: p.productId, marketPrice: 2 })) });
+    throw new Error(`unexpected ${url}`);
+  };
+  await runUpdate(deps(dirs, { fetchText }));
+  const saved = JSON.parse(readFileSync(join(dirs.dataDir, 'prices.json'), 'utf8'));
+  assert.equal(saved.updated, updated);
+  assert.deepEqual(saved.cards.moonfall, { usd: 2, url: 'https://www.tcgplayer.com/product/0' });
+  const detail = JSON.parse(readFileSync(join(dirs.outDir, 'public', 'data', 'events', 'vancouver-rq.json'), 'utf8'));
+  assert.equal(detail.decks[0].price.usd, 6); // 3 Moonfall; the rest of the fixture deck has no price
+  assert.equal(detail.decks[0].price.asOf, updated);
+
+  // same date: only the date is checked
+  calls.length = 0;
+  await runUpdate(deps(dirs, { fetchText }));
+  assert.deepEqual(calls, ['https://tcgcsv.com/last-updated.txt']);
+
+  // TCGCSV down: the cached prices stay
+  down = true;
+  const d3 = deps(dirs, { fetchText });
+  await runUpdate(d3);
+  assert.ok(d3.logs.some((m) => m.startsWith('card prices failed')));
+  assert.equal(JSON.parse(readFileSync(join(dirs.dataDir, 'prices.json'), 'utf8')).updated, updated);
 });

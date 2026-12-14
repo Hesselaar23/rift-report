@@ -59,6 +59,8 @@ export type Deck = {
   placement: string;
   tier: Tier;
   counts: { main: number; battlefields: number; sideboard: number };
+  /** cheapest copies at TCGplayer market price; missing = card copies with no price */
+  price?: { usd: number; sideboardUsd: number; missing: number; missingSideboard: number; asOf: string | null };
   main: CardLine[];
   battlefields: CardLine[];
   runePool: CardLine[];

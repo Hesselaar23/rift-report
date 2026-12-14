@@ -5,6 +5,7 @@ import { TierBadge } from "./TierBadge";
 import { PlayerLink } from "./PlayerLink";
 import { CardArt } from "./CardArt";
 import { InferredMark, splitLegend } from "./LegendName";
+import { DeckTools } from "./DeckTools";
 
 const total = (cards: CardLine[]) => cards.reduce((a, c) => a + (c.n || 0), 0);
 
@@ -45,6 +46,7 @@ export function DeckCards({ deck, event, className, withLegend }: {
   ].filter((x): x is { title: string; name: string; img: string | undefined } => Boolean(x)) : [];
   return (
     <div className={cn("space-y-6", className)}>
+      <DeckTools deck={deck} />
       {heads.length > 0 && (
         <div className="flex flex-wrap gap-6">
           {heads.map((h) => (

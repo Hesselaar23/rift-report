@@ -12,6 +12,7 @@ import { artSrc } from "@/lib/cards";
 import { DeckDialog } from "./DeckDialog";
 import { Search } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { usd } from "@/lib/deckText";
 
 /** Tiles shown before "Show all": an event page can have 400 decks. */
 const PAGE = 48;
@@ -50,6 +51,7 @@ function DeckTile({ deck, onClick }: { deck: Deck; onClick: () => void }) {
         <span>{deck.counts.main} main</span>
         <span>{deck.counts.battlefields} battlefields</span>
         <span>{deck.counts.sideboard} side</span>
+        {deck.price && deck.price.usd > 0 && <span className="ml-auto font-semibold rb-gold">≈ {usd(deck.price.usd)}</span>}
       </div>
     </Card>
   );

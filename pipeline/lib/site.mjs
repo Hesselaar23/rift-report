@@ -133,7 +133,30 @@ const dateDesc = (a, b) => {
  *   eventDecks?: Record<string, { eventId: string, decks: Record<string, any> }>,
  *   aliases: Record<string,string>, prefixes: string[], cards?: Record<string, {img: string, land?: true}> }} input
  */
-export function buildSite({ registry, articles, rosters, standings = {}, eventDecks = {}, legendCodes = {}, aliases, prefixes, cards }) {
+/**
+ * What a deck costs to buy: the cheapest copy of every card (TCGplayer market price). The deck is
+ * the legend, chosen champion, main deck, battlefields and runes; the sideboard is priced apart.
+ * Cards with no price are counted in `missing` rather than guessed.
+ * @param {{ legend?: string, champion?: string, main: {n:number,name:string}[], battlefields: {n:number,name:string}[], runePool: {n:number,name:string}[], sideboard: {n:number,name:string}[] }} d
+ * @param {Record<string, { usd: number }>} index
+ */
+export function deckPrice(d, index) {
+  let missing = 0;
+  const cost = (lines) => lines.reduce((sum, l) => {
+    const hit = lookupCard(index, l.name);
+    if (!hit) missing += l.n || 0;
+    return sum + (hit ? hit.usd * (l.n || 0) : 0);
+  }, 0);
+  const heads = [d.legend, d.champion].filter(Boolean).map((name) => ({ n: 1, name }));
+  const fix = (lines) => splitGluedCards(lines, index);
+  const usd = cost([...heads, ...fix(d.main), ...fix(d.battlefields), ...fix(d.runePool)]);
+  const missingDeck = missing;
+  const sideboardUsd = cost(fix(d.sideboard));
+  const round = (x) => Math.round(x * 100) / 100;
+  return { usd: round(usd), sideboardUsd: round(sideboardUsd), missing: missingDeck, missingSideboard: missing - missingDeck };
+}
+
+export function buildSite({ registry, articles, rosters, standings = {}, eventDecks = {}, legendCodes = {}, aliases, prefixes, cards, prices = null }) {
   /** card line + its art (when the official gallery knows it) */
   const withArt = (l) => {
     const a = cards ? lookupCard(cards, l.name) : null;
@@ -253,6 +276,7 @@ export function buildSite({ registry, articles, rosters, standings = {}, eventDe
         main: fix(d.main), battlefields: fix(d.battlefields),
         runePool: fix(d.runePool), sideboard: fix(d.sideboard),
         playerSlug: slug, placement: p.label, tier: p.tier,
+        ...(prices?.cards ? { price: { ...deckPrice(d, prices.cards), asOf: prices.updated ?? null } } : {}),
         counts: { main: sum(d.main), battlefields: d.battlefields.length, sideboard: sum(d.sideboard) },
       };
     });

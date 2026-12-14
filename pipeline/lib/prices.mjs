@@ -1,0 +1,57 @@
+// Card prices: TCGplayer market prices for Riftbound, from TCGCSV's free daily copy of TCGplayer's
+// catalog (https://tcgcsv.com, no key needed). Keyed like the card art index, so the same lookup
+// (exact name, then the closest name) finds a decklist card's price.
+
+export const PRICES_BASE = 'https://tcgcsv.com/tcgplayer';
+/** TCGplayer's category for Riftbound League of Legends Trading Card Game */
+export const RIFTBOUND_CATEGORY = 89;
+export const PRICES_UPDATED_URL = 'https://tcgcsv.com/last-updated.txt';
+export const groupsUrl = () => `${PRICES_BASE}/${RIFTBOUND_CATEGORY}/groups`;
+export const productsUrl = (groupId) => `${PRICES_BASE}/${RIFTBOUND_CATEGORY}/${groupId}/products`;
+export const pricesUrl = (groupId) => `${PRICES_BASE}/${RIFTBOUND_CATEGORY}/${groupId}/prices`;
+
+const norm = (s) => s.normalize('NFKC').toLowerCase().replace(/['’‘`]/g, '').replace(/\s+/g, ' ').trim();
+/** "Ahri, Nine-Tailed Fox (Signature)" and "Mind Rune (R03a)" are printings of the same card */
+const baseName = (name) => name.replace(/\s*\([^)]*\)\s*$/, '');
+
+/**
+ * @param {{ products: any[], prices: any[] }[]} groups one entry per set, as TCGCSV serves them
+ * @returns {Record<string, { usd: number, url: string }>} card name (normalized) → its cheapest copy:
+ *   the lowest market price over every printing (alt arts, foils, reprints), and that product's page
+ */
+export function buildPriceIndex(groups) {
+  const best = {};
+  for (const { products, prices } of groups) {
+    const byId = new Map();
+    for (const p of prices) {
+      const usd = p.marketPrice ?? p.lowPrice ?? p.midPrice;
+      if (typeof usd !== 'number' || !(usd > 0)) continue;
+      const cur = byId.get(p.productId);
+      if (cur == null || usd < cur) byId.set(p.productId, usd);
+    }
+    for (const prod of products) {
+      // cards carry a collector number; sealed product (boxes, bundles) doesn't
+      if (!prod.extendedData?.some((e) => e.name === 'Number')) continue;
+      const usd = byId.get(prod.productId);
+      if (usd == null) continue;
+      const key = norm(baseName(prod.name));
+      if (!best[key] || usd < best[key].usd) best[key] = { usd, url: prod.url };
+    }
+  }
+  return Object.fromEntries(Object.keys(best).sort().map((k) => [k, best[k]]));
+}
+
+/**
+ * Fetches every Riftbound set from TCGCSV.
+ * @param {(url: string) => Promise<string>} fetchText
+ */
+export async function fetchPriceIndex(fetchText) {
+  const groups = JSON.parse(await fetchText(groupsUrl())).results ?? [];
+  const sets = [];
+  for (const g of groups) {
+    const products = JSON.parse(await fetchText(productsUrl(g.groupId))).results ?? [];
+    const prices = JSON.parse(await fetchText(pricesUrl(g.groupId))).results ?? [];
+    sets.push({ products, prices });
+  }
+  return buildPriceIndex(sets);
+}
