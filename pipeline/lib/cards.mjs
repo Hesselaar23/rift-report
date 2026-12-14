@@ -84,7 +84,58 @@ export function lookupCard(index, name, opts = {}) {
     const hit = index[`legend:${norm(title)}`] ?? index[`legend:${norm(dropThe(title))}`];
     if (hit) return hit;
   }
-  return index[norm(name)] ?? null;
+  return index[norm(name)] ?? closestCard(index, name);
+}
+
+/** Letters and digits only: "Not So Fast!" = "not so fast", "Thousand Tailed Watcher" = "Thousand-Tailed Watcher". */
+const squash = (s) => norm(s).replace(/\([^)]*\)/g, '').replace(/[^a-z0-9]/g, '');
+const squashed = new WeakMap();
+
+/**
+ * Typed names that match no card exactly ("Stupify", "Kai'sa Survior", "ferous forerunner") get the
+ * art of the card whose name is closest, within a couple of typos; anything further off gets none.
+ */
+function closestCard(index, name) {
+  const want = squash(name);
+  if (want.length < 4) return null;
+  let keys = squashed.get(index);
+  if (!keys) {
+    keys = Object.keys(index).filter((k) => !k.startsWith('legend:')).map((k) => [squash(k), k]);
+    squashed.set(index, keys);
+  }
+  const limit = want.length < 8 ? 1 : want.length < 16 ? 2 : 3;
+  let best = null;
+  let bestDist = limit + 1;
+  for (const [sq, key] of keys) {
+    if (Math.abs(sq.length - want.length) >= bestDist) continue;
+    const d = sq === want ? 0 : editDistance(sq, want, bestDist);
+    if (d < bestDist) [best, bestDist] = [key, d];
+    if (d === 0) break;
+  }
+  if (best) return index[best];
+  // a legend written as "Kaisa daughter of the void": its title at the end of the name
+  for (const key of Object.keys(index)) {
+    if (!key.startsWith('legend:')) continue;
+    const title = squash(key.slice(7));
+    if (title.length >= 8 && want.endsWith(title)) return index[key];
+  }
+  return null;
+}
+
+/** Levenshtein distance, giving up (returning max) once it reaches max. */
+function editDistance(a, b, max) {
+  let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i];
+    let low = i;
+    for (let j = 1; j <= b.length; j++) {
+      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (cur[j] < low) low = cur[j];
+    }
+    if (low >= max) return max;
+    prev = cur;
+  }
+  return prev[b.length];
 }
 
 const legendTitle = (name) => (name.includes(',') ? name.slice(name.indexOf(',') + 1) : name);

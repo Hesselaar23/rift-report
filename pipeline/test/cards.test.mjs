@@ -96,3 +96,15 @@ test('buildLegendCodes maps event-page legend codes to "Champion, Title"', () =>
     'ven-155': 'Kennen, Heart of the Tempest',
   });
 });
+
+test('lookupCard falls back to the closest card name for typos', () => {
+  const idx = { 'not so fast': { img: 'nsf.png' }, stupefy: { img: 'stupefy.png' }, 'kaisa, survivor': { img: 'kaisa.png' }, 'legend:stupid': { img: 'l.png' }, 'legend:daughter of the void': { img: 'dotv.png' } };
+  assert.equal(lookupCard(idx, "Kai'sa,  daughter of the void").img, 'dotv.png');
+  assert.equal(lookupCard(idx, 'Kaisa daughter of the void').img, 'dotv.png');
+  assert.equal(lookupCard(idx, 'Not So Fast!').img, 'nsf.png');
+  assert.equal(lookupCard(idx, 'Stupify').img, 'stupefy.png');
+  assert.equal(lookupCard(idx, "Kai'sa Survior").img, 'kaisa.png');
+  assert.equal(lookupCard(idx, 'Kaisa, Survivor (Chosen Champion)').img, 'kaisa.png');
+  assert.equal(lookupCard(idx, 'Something Else Entirely'), null);
+  assert.equal(lookupCard(idx, 'x'), null);
+});
