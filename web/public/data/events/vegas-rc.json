@@ -96112,6 +96112,10 @@
    ]
   }
  ],
+ "rounds": {
+  "day1": 6,
+  "swiss": 12
+ },
  "bracket": [
   {
    "name": "Quarterfinals",
