@@ -2,8 +2,8 @@
 // has written or edited are never overwritten; unknown articles get a derived entry.
 import { slugify, cmp } from './identity.mjs';
 
-/** @typedef {{ articleSlug?: string, slug: string, name: string, kind: 'RC'|'RQ', city: string,
- *   location: string, date: string|null, rosterEventId?: string }} RegistryEntry */
+/** @typedef {{ articleSlug?: string, slug: string, name: string, kind: 'RC'|'RQ'|'SIDE', city: string,
+ *   location: string, date: string|null, rosterEventId?: string, locatorEventId?: string }} RegistryEntry */
 /** @typedef {{ entries: RegistryEntry[] }} Registry */
 
 const TOP_DECKS = /[’']s?\s+Top Decks\s*$/i;

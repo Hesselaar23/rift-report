@@ -3,7 +3,8 @@
 export type CardLine = { n: number; name: string; img?: string; land?: true };
 /** bo: in a "best of" article without a top cut placing; d2/d1: official standings, made Day 2 or not. */
 export type Tier = "t1" | "t2" | "t4" | "t8" | "t16" | "bo" | "d2" | "d1";
-export type Kind = "RC" | "RQ";
+/** SIDE: a side event at a Championship (e.g. the Nation Clash) */
+export type Kind = "RC" | "RQ" | "SIDE";
 
 export type LegendMeta = { legend: string; day1: number; day2: number; pctDay1: string; pctDay2: string };
 
@@ -20,6 +21,8 @@ export type EventSummary = {
   standingsCount: number | null;
   /** official standings exist but the event isn't finished */
   inProgress: boolean;
+  /** finished, and the organizers kept the decklists private */
+  decksPrivate?: true;
   champion: { player: string; playerSlug: string; legend: string } | null;
   sourceUrl: string | null;
   standingsUrl: string | null;

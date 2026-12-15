@@ -70,7 +70,7 @@ export function EventView({ summary: e }: { summary: EventSummary }) {
             <>
               <Stat k="Champion" v={<ChampionValue e={e} />} highlight />
               <Stat k="Winning legend" v={e.champion?.legend ? baseLegend(e.champion.legend) : "—"} />
-              <Stat k="Published decks" v={e.hasDecks ? e.deckCount : e.inProgress ? "Event in progress" : "Not yet published"} />
+              <Stat k="Published decks" v={e.hasDecks ? e.deckCount : e.inProgress ? "Event in progress" : e.decksPrivate ? "Not public" : "Not yet published"} />
               <Stat k={e.standingsCount != null ? "Players" : e.rosterCount != null ? "Players enrolled" : "Legends in top decks"}
                 v={e.standingsCount ?? e.rosterCount ?? (detail ? detail.legendSpotlight.length : "…")} />
             </>

@@ -10,6 +10,7 @@
   "hasDecks": true,
   "standingsCount": 1405,
   "inProgress": false,
+  "decksPrivate": true,
   "champion": {
    "player": "EDG Rico1997",
    "playerSlug": "edg-rico1997",

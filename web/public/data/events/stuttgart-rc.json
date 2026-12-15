@@ -10,6 +10,7 @@
   "hasDecks": true,
   "standingsCount": 315,
   "inProgress": false,
+  "decksPrivate": true,
   "champion": {
    "player": "ASC Evansrhim",
    "playerSlug": "evansrhim",

@@ -10,6 +10,7 @@
   "hasDecks": true,
   "standingsCount": 2054,
   "inProgress": false,
+  "decksPrivate": true,
   "champion": {
    "player": "Gorica",
    "playerSlug": "nrg-gorica",

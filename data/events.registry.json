@@ -137,6 +137,15 @@
    "location": "Las Vegas, NV, USA",
    "date": "2026-02-28",
    "locatorEventId": "365709"
+  },
+  {
+   "slug": "stuttgart-nation-clash",
+   "name": "Nation Clash (European Championship)",
+   "kind": "SIDE",
+   "city": "Stuttgart",
+   "location": "Stuttgart, Germany",
+   "date": "2026-11-07",
+   "locatorEventId": "1231374"
   }
  ]
 }

@@ -10,6 +10,7 @@
   "hasDecks": true,
   "standingsCount": 1833,
   "inProgress": false,
+  "decksPrivate": true,
   "champion": {
    "player": "Alanzq",
    "playerSlug": "alanzq",

@@ -10,6 +10,7 @@
   "hasDecks": true,
   "standingsCount": 2165,
   "inProgress": false,
+  "decksPrivate": true,
   "champion": {
    "player": "DSG Prismaticism",
    "playerSlug": "prismaticismism",

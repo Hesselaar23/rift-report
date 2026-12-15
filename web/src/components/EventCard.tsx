@@ -21,7 +21,7 @@ export function EventCard({ e }: { e: EventSummary }) {
             </div>
           )}
           <span className="absolute left-3 top-3 rounded-full bg-black/70 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider rb-gold">
-            {e.kind === "RC" ? "Championship" : "Qualifier"}
+            {e.kind === "RC" ? "Championship" : e.kind === "SIDE" ? "Side event" : "Qualifier"}
           </span>
         </div>
         <div className="space-y-1.5 p-4 pt-2">
@@ -62,7 +62,7 @@ export function EventsIndex() {
         <div className="text-xs font-bold uppercase tracking-[0.2em] rb-gold">Events</div>
         <h1 className="mt-2 text-3xl sm:text-4xl font-extrabold leading-none rb-title">Every Regional</h1>
         <p className="mt-3 text-sm text-muted-foreground">
-          {SITE.events.length} Regional Qualifiers and Championships with published results, newest first.
+          {SITE.events.length} Regional Qualifiers, Championships and side events with published results, newest first.
         </p>
       </header>
       <EventGrid events={SITE.events} />

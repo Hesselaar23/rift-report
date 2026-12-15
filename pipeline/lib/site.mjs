@@ -279,6 +279,8 @@ export function buildSite({ registry, articles, rosters, standings = {}, eventDe
       hasDecks: decks.length > 0,
       standingsCount: st ? st.players.length : null,
       inProgress: Boolean(st && !completed),
+      // a finished event whose organizers kept the decklists private: they won't be published later
+      ...(completed && st.deckVisibility === 'HIDDEN' ? { decksPrivate: true } : {}),
       champion: champ ? { player: champ.player, playerSlug: slugs.get(champ.key), legend: champ.legend } : null,
       sourceUrl: okArt ? okArt.url : null,
       standingsUrl: st?.url ?? (st?.eventId ? `https://playriftbound.com/en-US/events/${st.eventId}` : null),

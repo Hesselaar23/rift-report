@@ -20,6 +20,26 @@
    "standingsUrl": "https://playriftbound.com/en-US/events/117670866933751199"
   },
   {
+   "slug": "stuttgart-nation-clash",
+   "name": "Nation Clash (European Championship)",
+   "kind": "SIDE",
+   "date": "2026-11-07",
+   "location": "Stuttgart, Germany",
+   "deckCount": 0,
+   "rosterCount": null,
+   "hasDecks": false,
+   "standingsCount": 1976,
+   "inProgress": false,
+   "decksPrivate": true,
+   "champion": {
+    "player": "CTCG Collin K",
+    "playerSlug": "collin-k",
+    "legend": "Kai'Sa, Daughter of the Void"
+   },
+   "sourceUrl": null,
+   "standingsUrl": "https://locator.riftbound.uvsgames.com/events/1231374"
+  },
+  {
    "slug": "stuttgart-rc",
    "name": "European Regional Championship",
    "kind": "RC",
@@ -30,6 +50,7 @@
    "hasDecks": true,
    "standingsCount": 315,
    "inProgress": false,
+   "decksPrivate": true,
    "champion": {
     "player": "ASC Evansrhim",
     "playerSlug": "evansrhim",
@@ -49,6 +70,7 @@
    "hasDecks": true,
    "standingsCount": 2165,
    "inProgress": false,
+   "decksPrivate": true,
    "champion": {
     "player": "DSG Prismaticism",
     "playerSlug": "prismaticismism",
@@ -68,6 +90,7 @@
    "hasDecks": true,
    "standingsCount": 2054,
    "inProgress": false,
+   "decksPrivate": true,
    "champion": {
     "player": "Gorica",
     "playerSlug": "nrg-gorica",
@@ -87,6 +110,7 @@
    "hasDecks": true,
    "standingsCount": 2224,
    "inProgress": false,
+   "decksPrivate": true,
    "champion": {
     "player": "MICE TheManland",
     "playerSlug": "themanland",
@@ -106,6 +130,7 @@
    "hasDecks": true,
    "standingsCount": 1954,
    "inProgress": false,
+   "decksPrivate": true,
    "champion": {
     "player": "Factor",
     "playerSlug": "eclipsefactor",
@@ -125,6 +150,7 @@
    "hasDecks": true,
    "standingsCount": 1953,
    "inProgress": false,
+   "decksPrivate": true,
    "champion": {
     "player": "Squirtle",
     "playerSlug": "squirtle",
@@ -144,6 +170,7 @@
    "hasDecks": true,
    "standingsCount": 1833,
    "inProgress": false,
+   "decksPrivate": true,
    "champion": {
     "player": "Alanzq",
     "playerSlug": "alanzq",
@@ -163,6 +190,7 @@
    "hasDecks": true,
    "standingsCount": 1405,
    "inProgress": false,
+   "decksPrivate": true,
    "champion": {
     "player": "EDG Rico1997",
     "playerSlug": "edg-rico1997",
@@ -182,6 +210,7 @@
    "hasDecks": true,
    "standingsCount": 1832,
    "inProgress": false,
+   "decksPrivate": true,
    "champion": {
     "player": "Prismaticismism",
     "playerSlug": "prismaticismism",
@@ -201,6 +230,7 @@
    "hasDecks": true,
    "standingsCount": 1949,
    "inProgress": false,
+   "decksPrivate": true,
    "champion": {
     "player": "Squirtle",
     "playerSlug": "squirtle",
@@ -220,6 +250,7 @@
    "hasDecks": true,
    "standingsCount": 1670,
    "inProgress": false,
+   "decksPrivate": true,
    "champion": {
     "player": "SAMDSHERMAN",
     "playerSlug": "samdsherman",
@@ -239,6 +270,7 @@
    "hasDecks": true,
    "standingsCount": 1719,
    "inProgress": false,
+   "decksPrivate": true,
    "champion": {
     "player": "Alanzq1",
     "playerSlug": "alanzq",
@@ -276,16 +308,19 @@
   "Darius, Hand of Noxus": "5b9a904048b7fb936377844ec2d31564b7fedf81-744x1039.png",
   "Diana, Scorn of the Moon": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png",
   "Draven, Glorious Executioner": "b01b2d0454ceeffdc106c4c64a390b275ebf390b-744x1039.png",
+  "Ekko, Boy Who Shattered Time": "8ca3ef446631784ce1d261e30f6a163843ffcb2b-744x1039.png",
   "Evelynn, Agony's Embrace": "ca217b57d0e8d2e04e7a35105deaa6be17e854f0-744x1039.png",
   "Ezreal, Prodigal Explorer": "d0e143d9edbc14971b2a7b463b3c25b2b6a0c098-744x1039.png",
   "Fiora, Grand Duelist": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
   "Garen, Might of Demacia": "e7185deb46f17770802d06aeddfe3b929afff880-744x1039.png",
   "Irelia, Blade Dancer": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
   "Ivern, Green Father": "a2ca02d26c1e95db03690729bd31113bda7e4140-744x1039.png",
+  "Jarvan IV, Exemplar of Demacia": "e85c005f938e44655f926bb406a47359ae51ecc1-744x1039.png",
   "Jax, Grandmaster at Arms": "c6ddf49d7249bc8ac194fd9b194bfcb8857a4466-744x1039.png",
   "Jayce, Defender of Tomorrow": "670b7efd367a42beba11c18fb59e240a7c574a57-744x1039.png",
   "Jhin, Virtuoso": "d1e6947cf43a19488a2c31f71a4887aa0423a966-744x1039.png",
   "Jinx, Loose Cannon": "f57c14381b126e9f5a7b5bc4913151cb24c14fc3-744x1039.png",
+  "K'Sante, Pride of Nazumah": "190a27bf844fa21105824efc19de4e71c3137df6-744x1039.png",
   "Kai'Sa, Daughter of the Void": "3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png",
   "Kennen, Heart of the Tempest": "0eab83392b310417d2630d50a3bfee3dd02b31c4-744x1039.png",
   "Kha'Zix, Voidreaver": "a5db0b3340a189de1cf9d8174b11eb583f19ea28-744x1039.png",
@@ -321,7 +356,8 @@
   "Viktor, Herald of the Arcane": "913236dabf1e4f71650bbba46870fff8163e2eff-744x1039.png",
   "Volibear, Relentless Storm": "8ef9c1827ccbba313d4591275e831854afffa5b1-744x1039.png",
   "Yasuo, Unforgiven": "33e3d5596de0f560087d40414d62b8245d1dbb0d-744x1039.png",
-  "Zed, Master of Shadows": "aa316eb1b01c8d036eaba84b03909027fe69f6e2-744x1039.png"
+  "Zed, Master of Shadows": "aa316eb1b01c8d036eaba84b03909027fe69f6e2-744x1039.png",
+  "Ziggs, Hexplosives Expert": "69899f4d5e05ff0a060b9f38894cd77f9e17d195-744x1039.png"
  },
- "playerCount": 14270
+ "playerCount": 15054
 }

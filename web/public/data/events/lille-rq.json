@@ -10,6 +10,7 @@
   "hasDecks": true,
   "standingsCount": 1949,
   "inProgress": false,
+  "decksPrivate": true,
   "champion": {
    "player": "Squirtle",
    "playerSlug": "squirtle",

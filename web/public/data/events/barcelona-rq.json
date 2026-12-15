@@ -10,6 +10,7 @@
   "hasDecks": true,
   "standingsCount": 2224,
   "inProgress": false,
+  "decksPrivate": true,
   "champion": {
    "player": "MICE TheManland",
    "playerSlug": "themanland",
