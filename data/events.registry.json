@@ -16,7 +16,7 @@
    "kind": "RQ",
    "city": "Atlanta",
    "location": "Atlanta",
-   "date": "2026-05-01",
+   "date": "2026-04-25",
    "locatorEventId": "502327"
   },
   {
@@ -26,7 +26,7 @@
    "kind": "RQ",
    "city": "Barcelona",
    "location": "Barcelona",
-   "date": "2026-08-26",
+   "date": "2026-08-22",
    "locatorEventId": "857452"
   },
   {
@@ -46,7 +46,7 @@
    "kind": "RQ",
    "city": "Houston",
    "location": "Houston, TX, USA",
-   "date": "2025-12-07"
+   "date": "2025-12-05"
   },
   {
    "articleSlug": "hartfords-top-decks",
@@ -55,7 +55,7 @@
    "kind": "RQ",
    "city": "Hartford",
    "location": "Hartford",
-   "date": "2026-06-24",
+   "date": "2026-06-20",
    "locatorEventId": "683264"
   },
   {
@@ -65,7 +65,7 @@
    "kind": "RQ",
    "city": "Lille",
    "location": "Lille",
-   "date": "2026-04-22",
+   "date": "2026-04-18",
    "locatorEventId": "501773"
   },
   {
@@ -75,7 +75,7 @@
    "kind": "RQ",
    "city": "Los Angeles",
    "location": "Los Angeles",
-   "date": "2026-09-30",
+   "date": "2026-09-26",
    "locatorEventId": "889549"
   },
   {
@@ -85,7 +85,7 @@
    "kind": "RQ",
    "city": "Singapore",
    "location": "Singapore",
-   "date": "2026-09-09",
+   "date": "2026-09-05",
    "locatorEventId": "889532"
   },
   {
@@ -95,7 +95,7 @@
    "kind": "RQ",
    "city": "Sydney",
    "location": "Sydney",
-   "date": "2026-05-21",
+   "date": "2026-05-16",
    "locatorEventId": "559231"
   },
   {
@@ -115,7 +115,7 @@
    "kind": "RQ",
    "city": "Utrecht",
    "location": "Utrecht, Netherlands",
-   "date": "2026-06-14",
+   "date": "2026-06-13",
    "locatorEventId": "667904"
   },
   {
@@ -125,7 +125,7 @@
    "kind": "RQ",
    "city": "Vancouver",
    "location": "Vancouver, Canada",
-   "date": "2026-06-04",
+   "date": "2026-05-30",
    "locatorEventId": "600265"
   },
   {
