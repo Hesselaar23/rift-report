@@ -16,7 +16,8 @@
    "kind": "RQ",
    "city": "Atlanta",
    "location": "Atlanta",
-   "date": "2026-05-01"
+   "date": "2026-05-01",
+   "locatorEventId": "502327"
   },
   {
    "articleSlug": "barcelonas-top-decks",
@@ -25,7 +26,8 @@
    "kind": "RQ",
    "city": "Barcelona",
    "location": "Barcelona",
-   "date": "2026-08-26"
+   "date": "2026-08-26",
+   "locatorEventId": "857452"
   },
   {
    "articleSlug": "best-ofs-for-the-european-championship",
@@ -53,7 +55,8 @@
    "kind": "RQ",
    "city": "Hartford",
    "location": "Hartford",
-   "date": "2026-06-24"
+   "date": "2026-06-24",
+   "locatorEventId": "683264"
   },
   {
    "articleSlug": "lilles-top-decks",
@@ -62,7 +65,8 @@
    "kind": "RQ",
    "city": "Lille",
    "location": "Lille",
-   "date": "2026-04-22"
+   "date": "2026-04-22",
+   "locatorEventId": "501773"
   },
   {
    "articleSlug": "los-angeles-top-decks",
@@ -71,7 +75,8 @@
    "kind": "RQ",
    "city": "Los Angeles",
    "location": "Los Angeles",
-   "date": "2026-09-30"
+   "date": "2026-09-30",
+   "locatorEventId": "889549"
   },
   {
    "articleSlug": "singapores-top-decks",
@@ -80,7 +85,8 @@
    "kind": "RQ",
    "city": "Singapore",
    "location": "Singapore",
-   "date": "2026-09-09"
+   "date": "2026-09-09",
+   "locatorEventId": "889532"
   },
   {
    "articleSlug": "sydneys-top-decks",
@@ -89,7 +95,8 @@
    "kind": "RQ",
    "city": "Sydney",
    "location": "Sydney",
-   "date": "2026-05-21"
+   "date": "2026-05-21",
+   "locatorEventId": "559231"
   },
   {
    "articleSlug": "the-best-decks-out-of-bologna",
@@ -98,7 +105,8 @@
    "kind": "RQ",
    "city": "Bologna",
    "location": "Bologna, Italy",
-   "date": null
+   "date": "2026-02-21",
+   "locatorEventId": "365708"
   },
   {
    "articleSlug": "utrechts-top-decks",
@@ -107,7 +115,8 @@
    "kind": "RQ",
    "city": "Utrecht",
    "location": "Utrecht, Netherlands",
-   "date": "2026-06-14"
+   "date": "2026-06-14",
+   "locatorEventId": "667904"
   },
   {
    "articleSlug": "vancouvers-top-decks",
@@ -116,7 +125,8 @@
    "kind": "RQ",
    "city": "Vancouver",
    "location": "Vancouver, Canada",
-   "date": "2026-06-04"
+   "date": "2026-06-04",
+   "locatorEventId": "600265"
   },
   {
    "articleSlug": "vegas-top-decks",
@@ -125,7 +135,8 @@
    "kind": "RQ",
    "city": "Las Vegas",
    "location": "Las Vegas, NV, USA",
-   "date": null
+   "date": "2026-02-28",
+   "locatorEventId": "365709"
   }
  ]
 }
