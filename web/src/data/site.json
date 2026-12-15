@@ -23,12 +23,12 @@
    "slug": "stuttgart-rc",
    "name": "European Regional Championship",
    "kind": "RC",
-   "date": "2026-11-11",
+   "date": "2026-11-06",
    "location": "Stuttgart, Germany",
    "deckCount": 22,
    "rosterCount": null,
    "hasDecks": true,
-   "standingsCount": null,
+   "standingsCount": 315,
    "inProgress": false,
    "champion": {
     "player": "ASC Evansrhim",
@@ -36,7 +36,7 @@
     "legend": "Kennen, Heart of the Tempest"
    },
    "sourceUrl": "https://playriftbound.com/en-us/news/organizedplay/best-ofs-for-the-european-championship/",
-   "standingsUrl": null
+   "standingsUrl": "https://locator.riftbound.uvsgames.com/events/1227032"
   },
   {
    "slug": "los-angeles-rq",
@@ -313,6 +313,29 @@
    ]
   },
   {
+   "slug": "2am-miga",
+   "name": "2AM Miga",
+   "handles": [
+    "2AM Miga"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 285,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "0-2-0",
+     "points": 0
+    }
+   ]
+  },
+  {
    "slug": "3vo",
    "name": "3vo",
    "handles": [
@@ -336,6 +359,29 @@
    ]
   },
   {
+   "slug": "404-schorn",
+   "name": "404 Schorn",
+   "handles": [
+    "404 Schorn"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 154,
+     "legend": "Master Yi, Wuju Bladesman",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
+    }
+   ]
+  },
+  {
    "slug": "a-turtle",
    "name": "ASC A Turtle",
    "handles": [
@@ -355,6 +401,43 @@
      "champion": "Kennen, Keeper of Balance",
      "record": "9-1-2",
      "points": 29
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 284,
+     "legend": "",
+     "champion": "",
+     "record": "0-1-0",
+     "points": 0
+    }
+   ]
+  },
+  {
+   "slug": "aa-arestidios",
+   "name": "AA Arestidios",
+   "handles": [
+    "AA Arestidios"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 240,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "1-4-0",
+     "points": 3
     }
    ]
   },
@@ -447,6 +530,29 @@
    ]
   },
   {
+   "slug": "abysstcg-micah",
+   "name": "AbyssTCG Micah",
+   "handles": [
+    "AbyssTCG Micah"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 139,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
+    }
+   ]
+  },
+  {
    "slug": "aedric",
    "name": "Aedric",
    "handles": [
@@ -466,6 +572,20 @@
      "champion": "Sett, Kingpin",
      "record": "2-4-0",
      "points": 6
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 62,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "7-5-0",
+     "points": 21
     }
    ]
   },
@@ -512,6 +632,20 @@
      "points": 3
     },
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 134,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
+    },
+    {
      "eventSlug": "vegas-rq",
      "eventName": "Las Vegas Regional Qualifier",
      "date": "2026-03-04",
@@ -545,6 +679,20 @@
      "champion": "Draven, Showboat",
      "record": "9-3-0",
      "points": 27
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 70,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "6-5-1",
+     "points": 19
     }
    ]
   },
@@ -594,6 +742,20 @@
      "champion": "Diana, Lunari",
      "record": "8-4-0",
      "points": 24
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 68,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "7-5-0",
+     "points": 21
     },
     {
      "eventSlug": "los-angeles-rq",
@@ -707,11 +869,35 @@
    ]
   },
   {
+   "slug": "albertoxax69",
+   "name": "albertoxax69",
+   "handles": [
+    "albertoxax69"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 160,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
+    }
+   ]
+  },
+  {
    "slug": "alex",
    "name": "Alex",
    "handles": [
     "100T Alex",
-    "Alex"
+    "Alex",
+    "CTCG Alex"
    ],
    "results": [
     {
@@ -739,6 +925,20 @@
      "champion": "Kai'Sa, Survivor",
      "record": "1-4-0",
      "points": 3
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 87,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "6-6-0",
+     "points": 18
     },
     {
      "eventSlug": "hartford-rq",
@@ -776,6 +976,20 @@
      "points": 3
     },
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 17,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "8-3-1",
+     "points": 25
+    },
+    {
      "eventSlug": "lille-rq",
      "eventName": "Lille Regional Qualifier",
      "date": "2026-04-22",
@@ -786,6 +1000,29 @@
      "overallRank": 6,
      "legend": "Irelia, Blade Dancer",
      "champion": "Irelia, Fervent"
+    }
+   ]
+  },
+  {
+   "slug": "alexpok33",
+   "name": "alexpok33",
+   "handles": [
+    "alexpok33"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 266,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "1-4-0",
+     "points": 3
     }
    ]
   },
@@ -834,6 +1071,29 @@
    ]
   },
   {
+   "slug": "aloxmola",
+   "name": "Aloxmola",
+   "handles": [
+    "Aloxmola"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 273,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "1-4-0",
+     "points": 3
+    }
+   ]
+  },
+  {
    "slug": "an-qi-xu",
    "name": "An Qi Xu",
    "handles": [
@@ -853,6 +1113,20 @@
      "champion": "Evelynn, Entrancing",
      "record": "1-3-0",
      "points": 3
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 158,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
     }
    ]
   },
@@ -876,6 +1150,20 @@
      "champion": "Vex, Apathetic",
      "record": "8-3-1",
      "points": 25
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 105,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "3-2-1",
+     "points": 10
     }
    ]
   },
@@ -899,6 +1187,20 @@
      "champion": "Fiora, Victorious",
      "record": "1-2-1",
      "points": 4
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 135,
+     "legend": "Rek'Sai, Void Burrower",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
     }
    ]
   },
@@ -984,6 +1286,29 @@
    ]
   },
   {
+   "slug": "areen",
+   "name": "Areen",
+   "handles": [
+    "Areen"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 260,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "1-3-0",
+     "points": 3
+    }
+   ]
+  },
+  {
    "slug": "argan",
    "name": "Argan",
    "handles": [
@@ -1012,6 +1337,20 @@
    ],
    "results": [
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 313,
+     "legend": "",
+     "champion": "",
+     "record": "0-1-0",
+     "points": 0
+    },
+    {
      "eventSlug": "vancouver-rq",
      "eventName": "Vancouver Regional Qualifier",
      "date": "2026-06-04",
@@ -1022,6 +1361,29 @@
      "overallRank": 6,
      "legend": "Irelia, Blade Dancer",
      "champion": "Irelia, Fervent"
+    }
+   ]
+  },
+  {
+   "slug": "arneej",
+   "name": "Arneej",
+   "handles": [
+    "Arneej"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 140,
+     "legend": "Master Yi, Wuju Bladesman",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
     }
    ]
   },
@@ -1045,6 +1407,20 @@
      "champion": "Vex, Apathetic",
      "record": "2-4-0",
      "points": 6
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 96,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "4-6-0",
+     "points": 12
     }
    ]
   },
@@ -1168,6 +1544,20 @@
      "points": 10
     },
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 183,
+     "legend": "Teemo, Swift Scout",
+     "champion": "",
+     "record": "2-3-1",
+     "points": 7
+    },
+    {
      "eventSlug": "sydney-rq",
      "eventName": "Sydney Regional Qualifier",
      "date": "2026-05-21",
@@ -1231,6 +1621,7 @@
    "slug": "asiptofu",
    "name": "asiptofu",
    "handles": [
+    "ASH asiptofu",
     "asiptofu"
    ],
    "results": [
@@ -1247,6 +1638,20 @@
      "champion": "Fiora, Victorious",
      "record": "9-1-2",
      "points": 29
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 35,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "7-3-2",
+     "points": 23
     },
     {
      "eventSlug": "barcelona-rq",
@@ -1384,6 +1789,20 @@
      "points": 6
     },
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 242,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "1-3-0",
+     "points": 3
+    },
+    {
      "eventSlug": "los-angeles-rq",
      "eventName": "Los Angeles Regional Qualifier",
      "date": "2026-09-30",
@@ -1437,6 +1856,20 @@
     "Azirim"
    ],
    "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 222,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "2-4-0",
+     "points": 6
+    },
     {
      "eventSlug": "lille-rq",
      "eventName": "Lille Regional Qualifier",
@@ -1496,12 +1929,49 @@
    ]
   },
   {
+   "slug": "baloudelajungle",
+   "name": "baloudelajungle",
+   "handles": [
+    "baloudelajungle"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 247,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "1-4-0",
+     "points": 3
+    }
+   ]
+  },
+  {
    "slug": "banrate-demon",
    "name": "BANRATE DEMON",
    "handles": [
     "BANRATE DEMON"
    ],
    "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 292,
+     "legend": "Lucian, Purifier",
+     "champion": "",
+     "record": "0-4-0",
+     "points": 0
+    },
     {
      "eventSlug": "barcelona-rq",
      "eventName": "Barcelona Regional Qualifier",
@@ -1650,6 +2120,29 @@
    ]
   },
   {
+   "slug": "bazilard",
+   "name": "Bazilard",
+   "handles": [
+    "Bazilard"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 186,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "2-2-1",
+     "points": 7
+    }
+   ]
+  },
+  {
    "slug": "ben-bigger",
    "name": "Ben Bigger",
    "handles": [
@@ -1695,11 +2188,26 @@
   },
   {
    "slug": "bezz",
-   "name": "Bezz",
+   "name": "NRW Bezz",
    "handles": [
-    "Bezz"
+    "Bezz",
+    "NRW Bezz"
    ],
    "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 47,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "7-4-1",
+     "points": 22
+    },
     {
      "eventSlug": "utrecht-rq",
      "eventName": "Utrecht Regional Qualifier",
@@ -1711,6 +2219,29 @@
      "overallRank": 112,
      "legend": "Yasuo, Unforgiven",
      "champion": "Yasuo, Remorseful"
+    }
+   ]
+  },
+  {
+   "slug": "bianche",
+   "name": "BIanche",
+   "handles": [
+    "BIanche"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 149,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
     }
    ]
   },
@@ -1732,6 +2263,52 @@
      "overallRank": 38,
      "legend": "Irelia, Blade Dancer",
      "champion": "Irelia, Fervent"
+    }
+   ]
+  },
+  {
+   "slug": "biggiseung",
+   "name": "Biggiseung",
+   "handles": [
+    "Biggiseung"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 264,
+     "legend": "LeBlanc, Deceiver",
+     "champion": "",
+     "record": "1-4-0",
+     "points": 3
+    }
+   ]
+  },
+  {
+   "slug": "blackmamba120299",
+   "name": "Blackmamba120299",
+   "handles": [
+    "Blackmamba120299"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 159,
+     "legend": "Irelia, Blade Dancer",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
     }
    ]
   },
@@ -1824,6 +2401,20 @@
      "points": 6
     },
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 82,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "6-6-0",
+     "points": 18
+    },
+    {
      "eventSlug": "singapore-rq",
      "eventName": "Singapore Regional Qualifier",
      "date": "2026-09-09",
@@ -1879,6 +2470,20 @@
      "champion": "Draven, Showboat",
      "record": "3-3-0",
      "points": 9
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 205,
+     "legend": "Master Yi, Wuju Bladesman",
+     "champion": "",
+     "record": "2-3-0",
+     "points": 6
     },
     {
      "eventSlug": "hartford-rq",
@@ -1992,6 +2597,20 @@
      "champion": "Rek'Sai, Breacher",
      "record": "8-4-0",
      "points": 24
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Top 16",
+     "tier": "t16",
+     "overallRank": 16,
+     "legend": "Rek'Sai, Void Burrower",
+     "champion": "",
+     "record": "8-3-1",
+     "points": 25
     }
    ]
   },
@@ -2122,14 +2741,16 @@
     {
      "eventSlug": "stuttgart-rc",
      "eventName": "European Regional Championship",
-     "date": "2026-11-11",
+     "date": "2026-11-06",
      "kind": "RC",
      "deckId": "stuttgart-rc-20",
      "placement": "Top 4",
      "tier": "t4",
      "overallRank": 4,
      "legend": "Riven, The Exile",
-     "champion": "Riven, Broken Blade"
+     "champion": "Riven, Broken Blade",
+     "record": "9-2-1",
+     "points": 28
     }
    ]
   },
@@ -2151,6 +2772,29 @@
      "overallRank": null,
      "legend": "Ezreal, Prodigal Explorer",
      "champion": "Ezreal, Prodigy"
+    }
+   ]
+  },
+  {
+   "slug": "brandocalrission",
+   "name": "BrandoCalrission",
+   "handles": [
+    "BrandoCalrission"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 195,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "2-3-0",
+     "points": 6
     }
    ]
   },
@@ -2234,6 +2878,20 @@
      "points": 30
     },
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 197,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "2-4-0",
+     "points": 6
+    },
+    {
      "eventSlug": "los-angeles-rq",
      "eventName": "Los Angeles Regional Qualifier",
      "date": "2026-09-30",
@@ -2266,6 +2924,20 @@
     "Bubo"
    ],
    "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 177,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "2-2-1",
+     "points": 7
+    },
     {
      "eventSlug": "bologna-rq",
      "eventName": "Bologna Regional Qualifier",
@@ -2434,6 +3106,20 @@
      "champion": "Nasus, Ascended",
      "record": "2-3-0",
      "points": 6
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 84,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "6-6-0",
+     "points": 18
     }
    ]
   },
@@ -2535,14 +3221,16 @@
     {
      "eventSlug": "stuttgart-rc",
      "eventName": "European Regional Championship",
-     "date": "2026-11-11",
+     "date": "2026-11-06",
      "kind": "RC",
      "deckId": "stuttgart-rc-2",
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 259,
      "legend": "Diana, Scorn of the Moon",
-     "champion": "Diana, Lunari"
+     "champion": "Diana, Lunari",
+     "record": "1-4-0",
+     "points": 3
     }
    ]
   },
@@ -2587,6 +3275,20 @@
      "champion": "Vex, Apathetic",
      "record": "3-2-1",
      "points": 10
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 265,
+     "legend": "Ezreal, Prodigal Explorer",
+     "champion": "",
+     "record": "1-3-0",
+     "points": 3
     }
    ]
   },
@@ -2725,6 +3427,29 @@
    ]
   },
   {
+   "slug": "cc-membis",
+   "name": "CC Membis",
+   "handles": [
+    "CC Membis"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 309,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "0-1-0",
+     "points": 0
+    }
+   ]
+  },
+  {
    "slug": "cc-prymor",
    "name": "CC Prymor",
    "handles": [
@@ -2744,6 +3469,43 @@
      "champion": "Ornn, Blacksmith",
      "record": "0-3-0",
      "points": 0
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 39,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "7-3-2",
+     "points": 23
+    }
+   ]
+  },
+  {
+   "slug": "cc-ricochet",
+   "name": "CC Ricochet",
+   "handles": [
+    "CC Ricochet"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 168,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
     }
    ]
   },
@@ -2792,6 +3554,29 @@
    ]
   },
   {
+   "slug": "cheesus-rice",
+   "name": "Cheesus Rice",
+   "handles": [
+    "Cheesus Rice"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 276,
+     "legend": "Rek'Sai, Void Burrower",
+     "champion": "",
+     "record": "1-4-0",
+     "points": 3
+    }
+   ]
+  },
+  {
    "slug": "chicas",
    "name": "Chicas",
    "handles": [
@@ -2836,6 +3621,52 @@
    ]
   },
   {
+   "slug": "chimenysweeper",
+   "name": "chimenysweeper",
+   "handles": [
+    "chimenysweeper"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 187,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "2-4-0",
+     "points": 6
+    }
+   ]
+  },
+  {
+   "slug": "chosenonehs",
+   "name": "chosenonehs",
+   "handles": [
+    "chosenonehs"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 237,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "1-4-1",
+     "points": 4
+    }
+   ]
+  },
+  {
    "slug": "chungus",
    "name": "POG CHUNGUS",
    "handles": [
@@ -2867,6 +3698,29 @@
      "overallRank": 44,
      "legend": "Draven, Glorious Executioner",
      "champion": "Draven, Showboat"
+    }
+   ]
+  },
+  {
+   "slug": "cletus-van-damme",
+   "name": "Cletus Van Damme",
+   "handles": [
+    "Cletus Van Damme"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 213,
+     "legend": "LeBlanc, Deceiver",
+     "champion": "",
+     "record": "2-4-0",
+     "points": 6
     }
    ]
   },
@@ -2972,6 +3826,29 @@
    ]
   },
   {
+   "slug": "colakakao",
+   "name": "MICE ColaKaKAO",
+   "handles": [
+    "MICE ColaKaKAO"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 75,
+     "legend": "Rek'Sai, Void Burrower",
+     "champion": "",
+     "record": "6-6-0",
+     "points": 18
+    }
+   ]
+  },
+  {
    "slug": "collin-k",
    "name": "100T Collin K",
    "handles": [
@@ -2992,6 +3869,20 @@
      "champion": "Sett, Kingpin",
      "record": "9-1-2",
      "points": 29
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 236,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "2-3-0",
+     "points": 6
     },
     {
      "eventSlug": "hartford-rq",
@@ -3063,6 +3954,20 @@
    ],
    "results": [
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 229,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "2-4-0",
+     "points": 6
+    },
+    {
      "eventSlug": "utrecht-rq",
      "eventName": "Utrecht Regional Qualifier",
      "date": "2026-06-14",
@@ -3128,6 +4033,20 @@
    ],
    "results": [
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 219,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "2-3-0",
+     "points": 6
+    },
+    {
      "eventSlug": "bologna-rq",
      "eventName": "Bologna Regional Qualifier",
      "date": "2026-02-25",
@@ -3148,6 +4067,20 @@
     "Cramo"
    ],
    "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 121,
+     "legend": "Jayce, Defender of Tomorrow",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
+    },
     {
      "eventSlug": "barcelona-rq",
      "eventName": "Barcelona Regional Qualifier",
@@ -3525,6 +4458,66 @@
      "champion": "Fiora, Victorious",
      "record": "3-3-0",
      "points": 9
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 304,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "0-3-0",
+     "points": 0
+    }
+   ]
+  },
+  {
+   "slug": "darkchri99",
+   "name": "darkchri99",
+   "handles": [
+    "darkchri99"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Top 16",
+     "tier": "t16",
+     "overallRank": 9,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "9-3-0",
+     "points": 27
+    }
+   ]
+  },
+  {
+   "slug": "darththeron",
+   "name": "DarthTheron",
+   "handles": [
+    "DarthTheron"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 173,
+     "legend": "Lee Sin, Blind Monk",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
     }
    ]
   },
@@ -3590,6 +4583,20 @@
      "champion": "Irelia, Fervent",
      "record": "1-5-0",
      "points": 3
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 153,
+     "legend": "Lucian, Purifier",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
     },
     {
      "eventSlug": "los-angeles-rq",
@@ -3690,6 +4697,20 @@
      "champion": "Irelia, Fervent",
      "record": "3-2-1",
      "points": 10
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 76,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "6-6-0",
+     "points": 18
     }
    ]
   },
@@ -3734,6 +4755,29 @@
      "champion": "Rengar, Trophy Hunter",
      "record": "6-5-1",
      "points": 19
+    }
+   ]
+  },
+  {
+   "slug": "deynostream",
+   "name": "DeynoStream",
+   "handles": [
+    "DeynoStream"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 282,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "0-4-1",
+     "points": 1
     }
    ]
   },
@@ -3829,14 +4873,16 @@
     {
      "eventSlug": "stuttgart-rc",
      "eventName": "European Regional Championship",
-     "date": "2026-11-11",
+     "date": "2026-11-06",
      "kind": "RC",
      "deckId": "stuttgart-rc-21",
      "placement": "Top 4",
      "tier": "t4",
      "overallRank": 3,
      "legend": "Riven, The Exile",
-     "champion": "Riven, Broken Blade"
+     "champion": "Riven, Broken Blade",
+     "record": "10-2-0",
+     "points": 30
     },
     {
      "eventSlug": "utrecht-rq",
@@ -3916,6 +4962,29 @@
    ]
   },
   {
+   "slug": "diyifei",
+   "name": "Diyifei",
+   "handles": [
+    "Diyifei"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 178,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "2-3-1",
+     "points": 7
+    }
+   ]
+  },
+  {
    "slug": "doctor-snuffles",
    "name": "Doctor Snuffles",
    "handles": [
@@ -3958,6 +5027,20 @@
    ],
    "results": [
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 180,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "2-3-1",
+     "points": 7
+    },
+    {
      "eventSlug": "bologna-rq",
      "eventName": "Bologna Regional Qualifier",
      "date": "2026-02-25",
@@ -3989,6 +5072,29 @@
      "overallRank": 229,
      "legend": "Renata Glasc, Chem-Baroness",
      "champion": "Renata Glasc, Mastermind"
+    }
+   ]
+  },
+  {
+   "slug": "doncapucino",
+   "name": "DonCapucino",
+   "handles": [
+    "DonCapucino"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 33,
+     "legend": "Irelia, Blade Dancer",
+     "champion": "",
+     "record": "7-3-2",
+     "points": 23
     }
    ]
   },
@@ -4056,6 +5162,20 @@
      "champion": "Nasus, Ascended",
      "record": "8-4-0",
      "points": 24
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 43,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "7-4-1",
+     "points": 22
     }
    ]
   },
@@ -4104,14 +5224,16 @@
     {
      "eventSlug": "stuttgart-rc",
      "eventName": "European Regional Championship",
-     "date": "2026-11-11",
+     "date": "2026-11-06",
      "kind": "RC",
      "deckId": "stuttgart-rc-11",
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 61,
      "legend": "Nasus, Curator of the Sands",
-     "champion": "Nasus, Ascended"
+     "champion": "Nasus, Ascended",
+     "record": "7-5-0",
+     "points": 21
     },
     {
      "eventSlug": "barcelona-rq",
@@ -4398,6 +5520,43 @@
      "champion": "Irelia, Fervent",
      "record": "7-5-0",
      "points": 21
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 190,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "2-4-0",
+     "points": 6
+    }
+   ]
+  },
+  {
+   "slug": "duven-blejt",
+   "name": "Duven Blejt",
+   "handles": [
+    "Duven Blejt"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 307,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "0-3-0",
+     "points": 0
     }
    ]
   },
@@ -4429,6 +5588,20 @@
     "Dynamic"
    ],
    "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 92,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "5-7-0",
+     "points": 15
+    },
     {
      "eventSlug": "utrecht-rq",
      "eventName": "Utrecht Regional Qualifier",
@@ -4468,14 +5641,16 @@
     {
      "eventSlug": "stuttgart-rc",
      "eventName": "European Regional Championship",
-     "date": "2026-11-11",
+     "date": "2026-11-06",
      "kind": "RC",
      "deckId": "stuttgart-rc-19",
      "placement": "Top 8",
      "tier": "t8",
      "overallRank": 5,
      "legend": "Kai'Sa, Daughter of the Void",
-     "champion": "Kai'Sa, Survivor"
+     "champion": "Kai'Sa, Survivor",
+     "record": "10-2-0",
+     "points": 30
     },
     {
      "eventSlug": "sydney-rq",
@@ -4525,12 +5700,72 @@
    ]
   },
   {
+   "slug": "ecl-dicle",
+   "name": "ECL Dicle",
+   "handles": [
+    "ECL Dicle"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 137,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
+    }
+   ]
+  },
+  {
+   "slug": "ecl-kaiokampa",
+   "name": "ECL KaioKampa",
+   "handles": [
+    "ECL KaioKampa"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 165,
+     "legend": "Orianna, Lady of Clockwork",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
+    }
+   ]
+  },
+  {
    "slug": "ecl-mosik",
    "name": "ECL Mosik",
    "handles": [
     "ECL Mosik"
    ],
    "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 270,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "1-3-0",
+     "points": 3
+    },
     {
      "eventSlug": "barcelona-rq",
      "eventName": "Barcelona Regional Qualifier",
@@ -4542,6 +5777,75 @@
      "overallRank": 5,
      "legend": "Kennen, Heart of the Tempest",
      "champion": "Kennen, Storm of Shuriken"
+    }
+   ]
+  },
+  {
+   "slug": "ecl-prime",
+   "name": "ECL Prime",
+   "handles": [
+    "ECL Prime"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 59,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "7-5-0",
+     "points": 21
+    }
+   ]
+  },
+  {
+   "slug": "ecl-sargonvito",
+   "name": "ECL SargonVito",
+   "handles": [
+    "ECL SargonVito"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 204,
+     "legend": "Master Yi, Wuju Bladesman",
+     "champion": "",
+     "record": "2-3-0",
+     "points": 6
+    }
+   ]
+  },
+  {
+   "slug": "ecl-thered27",
+   "name": "ECL TheRed27",
+   "handles": [
+    "ECL TheRed27"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 249,
+     "legend": "Master Yi, Wuju Bladesman",
+     "champion": "",
+     "record": "1-3-0",
+     "points": 3
     }
    ]
   },
@@ -4592,14 +5896,16 @@
     {
      "eventSlug": "stuttgart-rc",
      "eventName": "European Regional Championship",
-     "date": "2026-11-11",
+     "date": "2026-11-06",
      "kind": "RC",
      "deckId": "stuttgart-rc-5",
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 155,
      "legend": "Ornn, Fire Below the Mountain",
-     "champion": "Ornn, Blacksmith"
+     "champion": "Ornn, Blacksmith",
+     "record": "3-3-0",
+     "points": 9
     }
    ]
   },
@@ -4644,6 +5950,20 @@
      "overallRank": 166,
      "legend": "Kennen, Heart of the Tempest",
      "champion": "Kennen, Storm of Shuriken",
+     "record": "3-3-0",
+     "points": 9
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 117,
+     "legend": "Riven, The Exile",
+     "champion": "",
      "record": "3-3-0",
      "points": 9
     },
@@ -4913,14 +6233,16 @@
     {
      "eventSlug": "stuttgart-rc",
      "eventName": "European Regional Championship",
-     "date": "2026-11-11",
+     "date": "2026-11-06",
      "kind": "RC",
      "deckId": "stuttgart-rc-9",
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 95,
      "legend": "Akali, Rogue Assassin",
-     "champion": "Akali, Deadly Weapon"
+     "champion": "Akali, Deadly Weapon",
+     "record": "4-6-0",
+     "points": 12
     }
    ]
   },
@@ -4969,6 +6291,29 @@
    ]
   },
   {
+   "slug": "erdellatcg",
+   "name": "erdellatcg",
+   "handles": [
+    "erdellatcg"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 130,
+     "legend": "Master Yi, Wuju Bladesman",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
+    }
+   ]
+  },
+  {
    "slug": "eric",
    "name": "Eric",
    "handles": [
@@ -5003,6 +6348,52 @@
    ]
   },
   {
+   "slug": "eric-sol",
+   "name": "ERIC Sol",
+   "handles": [
+    "ERIC Sol"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 144,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
+    }
+   ]
+  },
+  {
+   "slug": "erlinskaaa",
+   "name": "Erlinskaaa",
+   "handles": [
+    "Erlinskaaa"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 203,
+     "legend": "Rengar, Pridestalker",
+     "champion": "",
+     "record": "2-4-0",
+     "points": 6
+    }
+   ]
+  },
+  {
    "slug": "evansrhim",
    "name": "ASC Evansrhim",
    "handles": [
@@ -5026,14 +6417,16 @@
     {
      "eventSlug": "stuttgart-rc",
      "eventName": "European Regional Championship",
-     "date": "2026-11-11",
+     "date": "2026-11-06",
      "kind": "RC",
      "deckId": "stuttgart-rc-15",
      "placement": "Champion",
      "tier": "t1",
      "overallRank": 1,
      "legend": "Kennen, Heart of the Tempest",
-     "champion": "Kennen, Storm of Shuriken"
+     "champion": "Kennen, Storm of Shuriken",
+     "record": "9-2-1",
+     "points": 28
     },
     {
      "eventSlug": "hartford-rq",
@@ -5090,6 +6483,20 @@
      "champion": "Sett, Kingpin",
      "record": "5-7-0",
      "points": 15
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 271,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "1-3-0",
+     "points": 3
     }
    ]
   },
@@ -5157,6 +6564,29 @@
    ]
   },
   {
+   "slug": "fandrael",
+   "name": "Fandrael",
+   "handles": [
+    "Fandrael"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 305,
+     "legend": "Irelia, Blade Dancer",
+     "champion": "",
+     "record": "0-5-0",
+     "points": 0
+    }
+   ]
+  },
+  {
    "slug": "fatpoe",
    "name": "Fatpoe",
    "handles": [
@@ -5176,6 +6606,89 @@
      "champion": "Lillia, Fae Fawn",
      "record": "8-3-1",
      "points": 25
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 37,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "7-3-2",
+     "points": 23
+    }
+   ]
+  },
+  {
+   "slug": "fel-peon-u",
+   "name": "Fel Peon U",
+   "handles": [
+    "Fel Peon U"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 65,
+     "legend": "Rek'Sai, Void Burrower",
+     "champion": "",
+     "record": "7-5-0",
+     "points": 21
+    }
+   ]
+  },
+  {
+   "slug": "feynman-f",
+   "name": "Feynman F",
+   "handles": [
+    "Feynman F"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 66,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "7-5-0",
+     "points": 21
+    }
+   ]
+  },
+  {
+   "slug": "ff-connor",
+   "name": "FF Connor",
+   "handles": [
+    "FF Connor"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Top 16",
+     "tier": "t16",
+     "overallRank": 10,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "9-3-0",
+     "points": 27
     }
    ]
   },
@@ -5354,6 +6867,20 @@
    ],
    "results": [
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 73,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "6-5-1",
+     "points": 19
+    },
+    {
      "eventSlug": "singapore-rq",
      "eventName": "Singapore Regional Qualifier",
      "date": "2026-09-09",
@@ -5424,6 +6951,29 @@
    ]
   },
   {
+   "slug": "freakz",
+   "name": "Freakz",
+   "handles": [
+    "Freakz"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 97,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "3-2-1",
+     "points": 10
+    }
+   ]
+  },
+  {
    "slug": "frodan",
    "name": "ACAD Frodan",
    "handles": [
@@ -5466,6 +7016,20 @@
    ],
    "results": [
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 78,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "6-6-0",
+     "points": 18
+    },
+    {
      "eventSlug": "atlanta-rq",
      "eventName": "Atlanta Regional Qualifier",
      "date": "2026-05-01",
@@ -5476,6 +7040,29 @@
      "overallRank": 5,
      "legend": "Kai'Sa, Daughter of the Void",
      "champion": "Kai'Sa, Survivor"
+    }
+   ]
+  },
+  {
+   "slug": "ft-afrozial",
+   "name": "FT Afrozial",
+   "handles": [
+    "FT Afrozial"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 208,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "2-3-0",
+     "points": 6
     }
    ]
   },
@@ -5592,6 +7179,52 @@
    ]
   },
   {
+   "slug": "gay-poro",
+   "name": "GAY PORO",
+   "handles": [
+    "GAY PORO"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 263,
+     "legend": "Azir, Emperor of the Sands",
+     "champion": "",
+     "record": "1-5-0",
+     "points": 3
+    }
+   ]
+  },
+  {
+   "slug": "genosect",
+   "name": "Genosect",
+   "handles": [
+    "Genosect"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 38,
+     "legend": "Master Yi, Wuju Bladesman",
+     "champion": "",
+     "record": "7-3-2",
+     "points": 23
+    }
+   ]
+  },
+  {
    "slug": "gentlegiant",
    "name": "GentleGiant",
    "handles": [
@@ -5635,6 +7268,20 @@
      "points": 16
     },
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 51,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "7-4-1",
+     "points": 22
+    },
+    {
      "eventSlug": "houston-rq",
      "eventName": "Houston Regional Qualifier",
      "date": "2025-12-07",
@@ -5669,6 +7316,43 @@
      "champion": "Irelia, Fervent",
      "record": "2-4-0",
      "points": 6
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 145,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
+    }
+   ]
+  },
+  {
+   "slug": "gg-chuchex",
+   "name": "GG Chuchex",
+   "handles": [
+    "GG Chuchex"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 63,
+     "legend": "Rek'Sai, Void Burrower",
+     "champion": "",
+     "record": "7-5-0",
+     "points": 21
     }
    ]
   },
@@ -5692,6 +7376,66 @@
      "champion": "Lillia, Fae Fawn",
      "record": "3-3-0",
      "points": 9
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 49,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "7-4-1",
+     "points": 22
+    }
+   ]
+  },
+  {
+   "slug": "gg-greatpwnerer",
+   "name": "GG GreatPwnerer",
+   "handles": [
+    "GG GreatPwnerer"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 241,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "1-3-0",
+     "points": 3
+    }
+   ]
+  },
+  {
+   "slug": "gg-nmk",
+   "name": "GG NMK",
+   "handles": [
+    "GG NMK"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 133,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
     }
    ]
   },
@@ -5702,6 +7446,20 @@
     "GGNext00"
    ],
    "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 255,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "1-4-0",
+     "points": 3
+    },
     {
      "eventSlug": "utrecht-rq",
      "eventName": "Utrecht Regional Qualifier",
@@ -5737,6 +7495,20 @@
      "champion": "Lillia, Fae Fawn",
      "record": "3-3-0",
      "points": 9
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 90,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "5-6-0",
+     "points": 15
     },
     {
      "eventSlug": "vancouver-rq",
@@ -5886,6 +7658,29 @@
    ]
   },
   {
+   "slug": "giovanni",
+   "name": "Giovanni",
+   "handles": [
+    "Giovanni"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 30,
+     "legend": "Azir, Emperor of the Sands",
+     "champion": "",
+     "record": "7-3-2",
+     "points": 23
+    }
+   ]
+  },
+  {
    "slug": "glhf-jolly",
    "name": "GLHF Jolly",
    "handles": [
@@ -5909,12 +7704,118 @@
    ]
   },
   {
+   "slug": "glt-tsar",
+   "name": "GLT TSAR",
+   "handles": [
+    "GLT TSAR"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 101,
+     "legend": "Master Yi, Wuju Bladesman",
+     "champion": "",
+     "record": "3-2-1",
+     "points": 10
+    }
+   ]
+  },
+  {
+   "slug": "glt-v0lkata2",
+   "name": "GLT V0LKATA2",
+   "handles": [
+    "GLT V0LKATA2"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 226,
+     "legend": "Master Yi, Wuju Bladesman",
+     "champion": "",
+     "record": "2-3-0",
+     "points": 6
+    }
+   ]
+  },
+  {
+   "slug": "gn-akalj",
+   "name": "GN Akalj",
+   "handles": [
+    "GN Akalj"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 64,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "7-5-0",
+     "points": 21
+    }
+   ]
+  },
+  {
+   "slug": "gn-bias",
+   "name": "GN bias",
+   "handles": [
+    "GN bias"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 169,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
+    }
+   ]
+  },
+  {
    "slug": "gn-malediction",
    "name": "GN Malediction",
    "handles": [
     "GN Malediction"
    ],
    "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 267,
+     "legend": "Master Yi, Wuju Bladesman",
+     "champion": "",
+     "record": "1-4-0",
+     "points": 3
+    },
     {
      "eventSlug": "singapore-rq",
      "eventName": "Singapore Regional Qualifier",
@@ -5981,6 +7882,29 @@
      "legend": "Teemo, Swift Scout",
      "champion": "Teemo, Scout",
      "legendInferred": true
+    }
+   ]
+  },
+  {
+   "slug": "gozyr-0",
+   "name": "Gozyr 0",
+   "handles": [
+    "Gozyr 0"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 120,
+     "legend": "Irelia, Blade Dancer",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
     }
    ]
   },
@@ -6057,6 +7981,20 @@
    ],
    "results": [
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 136,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
+    },
+    {
      "eventSlug": "hartford-rq",
      "eventName": "Hartford Regional Qualifier",
      "date": "2026-06-24",
@@ -6090,6 +8028,20 @@
      "champion": "Ornn, Blacksmith",
      "record": "3-3-0",
      "points": 9
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 22,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "8-4-0",
+     "points": 24
     }
    ]
   },
@@ -6133,6 +8085,20 @@
      "overallRank": 174,
      "legend": "Nasus, Curator of the Sands",
      "champion": "Nasus, Ascended",
+     "record": "3-3-0",
+     "points": 9
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 115,
+     "legend": "Riven, The Exile",
+     "champion": "",
      "record": "3-3-0",
      "points": 9
     },
@@ -6186,6 +8152,29 @@
    ]
   },
   {
+   "slug": "hektortcg",
+   "name": "HektorTcg",
+   "handles": [
+    "HektorTcg"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 275,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "1-3-0",
+     "points": 3
+    }
+   ]
+  },
+  {
    "slug": "hendy",
    "name": "Hendy",
    "handles": [
@@ -6203,6 +8192,29 @@
      "overallRank": 301,
      "legend": "Lillia, Bashful Bloom",
      "champion": "Lillia, Fae Fawn",
+     "record": "1-3-0",
+     "points": 3
+    }
+   ]
+  },
+  {
+   "slug": "herat879",
+   "name": "herat879",
+   "handles": [
+    "herat879"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 268,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
      "record": "1-3-0",
      "points": 3
     }
@@ -6341,6 +8353,20 @@
    ],
    "results": [
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 150,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
+    },
+    {
      "eventSlug": "barcelona-rq",
      "eventName": "Barcelona Regional Qualifier",
      "date": "2026-08-26",
@@ -6401,6 +8427,29 @@
    ]
   },
   {
+   "slug": "hottihotti",
+   "name": "HottiHotti",
+   "handles": [
+    "HottiHotti"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 212,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "2-3-0",
+     "points": 6
+    }
+   ]
+  },
+  {
    "slug": "housesarebig",
    "name": "TSS housesarebig",
    "handles": [
@@ -6421,6 +8470,20 @@
      "champion": "Viktor, Leader",
      "record": "2-3-0",
      "points": 6
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 245,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "1-3-0",
+     "points": 3
     },
     {
      "eventSlug": "vancouver-rq",
@@ -6449,6 +8512,52 @@
    ]
   },
   {
+   "slug": "hrx-jey",
+   "name": "HRX Jey",
+   "handles": [
+    "HRX Jey"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 58,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "7-4-1",
+     "points": 22
+    }
+   ]
+  },
+  {
+   "slug": "htfgiggles",
+   "name": "HTFgiggles",
+   "handles": [
+    "HTFgiggles"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 191,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "2-4-0",
+     "points": 6
+    }
+   ]
+  },
+  {
    "slug": "hto-juicy",
    "name": "HTO Juicy",
    "handles": [
@@ -6467,6 +8576,20 @@
      "legend": "Ornn, Fire Below the Mountain",
      "champion": "Ornn, Blacksmith",
      "record": "0-3-0",
+     "points": 0
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 288,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "0-4-0",
      "points": 0
     },
     {
@@ -6519,6 +8642,29 @@
    ]
   },
   {
+   "slug": "hxn-elgranboa",
+   "name": "HXN ElGranBoa",
+   "handles": [
+    "HXN ElGranBoa"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 138,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
+    }
+   ]
+  },
+  {
    "slug": "hxn-gonkra",
    "name": "HXN Gonkra",
    "handles": [
@@ -6542,14 +8688,16 @@
     {
      "eventSlug": "stuttgart-rc",
      "eventName": "European Regional Championship",
-     "date": "2026-11-11",
+     "date": "2026-11-06",
      "kind": "RC",
      "deckId": "stuttgart-rc-17",
      "placement": "Top 8",
      "tier": "t8",
      "overallRank": 7,
      "legend": "Kennen, Heart of the Tempest",
-     "champion": "Kennen, Storm of Shuriken"
+     "champion": "Kennen, Storm of Shuriken",
+     "record": "9-1-2",
+     "points": 29
     },
     {
      "eventSlug": "barcelona-rq",
@@ -6585,6 +8733,43 @@
      "champion": "Ornn, Blacksmith",
      "record": "0-4-0",
      "points": 0
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 156,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
+    }
+   ]
+  },
+  {
+   "slug": "hxn-milan",
+   "name": "HXN Milan",
+   "handles": [
+    "HXN Milan"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 74,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "6-5-1",
+     "points": 19
     }
    ]
   },
@@ -6608,6 +8793,20 @@
      "champion": "Sett, Kingpin",
      "record": "7-3-2",
      "points": 23
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 118,
+     "legend": "Sett, The Boss",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
     }
    ]
   },
@@ -6619,6 +8818,20 @@
    ],
    "results": [
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 88,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "5-6-1",
+     "points": 16
+    },
+    {
      "eventSlug": "hartford-rq",
      "eventName": "Hartford Regional Qualifier",
      "date": "2026-06-24",
@@ -6629,6 +8842,29 @@
      "overallRank": 11,
      "legend": "Azir, Emperor of the Sands",
      "champion": "Azir, Sovereign"
+    }
+   ]
+  },
+  {
+   "slug": "hxn-tats",
+   "name": "HXN Tats",
+   "handles": [
+    "HXN Tats"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 142,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
     }
    ]
   },
@@ -6652,6 +8888,20 @@
      "champion": "Lillia, Fae Fawn",
      "record": "1-3-0",
      "points": 3
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 123,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
     },
     {
      "eventSlug": "los-angeles-rq",
@@ -6720,6 +8970,29 @@
      "overallRank": 204,
      "legend": "Draven, Glorious Executioner",
      "champion": "Draven, Showboat"
+    }
+   ]
+  },
+  {
+   "slug": "ibl-fabwizard",
+   "name": "IBL fabWizard",
+   "handles": [
+    "IBL fabWizard"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 126,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "3-2-0",
+     "points": 9
     }
    ]
   },
@@ -6835,6 +9108,75 @@
      "champion": "Ornn, Blacksmith",
      "record": "1-3-0",
      "points": 3
+    }
+   ]
+  },
+  {
+   "slug": "infern",
+   "name": "Infern",
+   "handles": [
+    "Infern"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 89,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "5-7-0",
+     "points": 15
+    }
+   ]
+  },
+  {
+   "slug": "infinity-yumyum",
+   "name": "INFINITY yumyum",
+   "handles": [
+    "INFINITY yumyum"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 182,
+     "legend": "Nasus, Curator of the Sands",
+     "champion": "",
+     "record": "2-3-1",
+     "points": 7
+    }
+   ]
+  },
+  {
+   "slug": "itah",
+   "name": "Itah",
+   "handles": [
+    "Itah"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 234,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "2-3-0",
+     "points": 6
     }
    ]
   },
@@ -6967,7 +9309,8 @@
    "slug": "jasoniltg",
    "name": "JasonILTG",
    "handles": [
-    "JasonILTG"
+    "JasonILTG",
+    "jasoniltg"
    ],
    "results": [
     {
@@ -6983,6 +9326,20 @@
      "champion": "Vex, Apathetic",
      "record": "7-5-0",
      "points": 21
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 41,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "7-4-1",
+     "points": 22
     }
    ]
   },
@@ -7031,6 +9388,29 @@
    ]
   },
   {
+   "slug": "jazolaboum",
+   "name": "jazolaboum",
+   "handles": [
+    "jazolaboum"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 231,
+     "legend": "Rengar, Pridestalker",
+     "champion": "",
+     "record": "2-4-0",
+     "points": 6
+    }
+   ]
+  },
+  {
    "slug": "jdw",
    "name": "JDW",
    "handles": [
@@ -7054,6 +9434,29 @@
    ]
   },
   {
+   "slug": "jencig",
+   "name": "Jencig",
+   "handles": [
+    "Jencig"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 230,
+     "legend": "Master Yi, Wuju Bladesman",
+     "champion": "",
+     "record": "2-3-0",
+     "points": 6
+    }
+   ]
+  },
+  {
    "slug": "jestekote",
    "name": "Jestekote",
    "handles": [
@@ -7071,6 +9474,29 @@
      "overallRank": 258,
      "legend": "Lee Sin, Blind Monk",
      "champion": "Lee Sin, Centered"
+    }
+   ]
+  },
+  {
+   "slug": "jgt-threebet",
+   "name": "JGT Threebet",
+   "handles": [
+    "JGT Threebet"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 79,
+     "legend": "Master Yi, Wuju Bladesman",
+     "champion": "",
+     "record": "6-6-0",
+     "points": 18
     }
    ]
   },
@@ -7175,6 +9601,20 @@
    ],
    "results": [
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 71,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "6-5-1",
+     "points": 19
+    },
+    {
      "eventSlug": "singapore-rq",
      "eventName": "Singapore Regional Qualifier",
      "date": "2026-09-09",
@@ -7208,6 +9648,20 @@
      "champion": "Nasus, Ascended",
      "record": "8-3-1",
      "points": 25
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 129,
+     "legend": "Rengar, Pridestalker",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
     }
    ]
   },
@@ -7256,6 +9710,20 @@
      "points": 24
     },
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 202,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "2-3-0",
+     "points": 6
+    },
+    {
      "eventSlug": "barcelona-rq",
      "eventName": "Barcelona Regional Qualifier",
      "date": "2026-08-26",
@@ -7266,6 +9734,52 @@
      "overallRank": 394,
      "legend": "Pyke, Bloodharbor Ripper",
      "champion": "Pyke, Dockside Butcher"
+    }
+   ]
+  },
+  {
+   "slug": "jstr-recker",
+   "name": "JSTR Recker",
+   "handles": [
+    "JSTR Recker"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 93,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "5-7-0",
+     "points": 15
+    }
+   ]
+  },
+  {
+   "slug": "jstr-vicrates",
+   "name": "JSTR Vicrates",
+   "handles": [
+    "JSTR Vicrates"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 301,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "0-3-0",
+     "points": 0
     }
    ]
   },
@@ -7294,14 +9808,16 @@
     {
      "eventSlug": "stuttgart-rc",
      "eventName": "European Regional Championship",
-     "date": "2026-11-11",
+     "date": "2026-11-06",
      "kind": "RC",
      "deckId": "stuttgart-rc-7",
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 103,
      "legend": "Kha'Zix, Voidreaver",
-     "champion": "Kha'Zix, Mutating Horror"
+     "champion": "Kha'Zix, Mutating Horror",
+     "record": "3-2-1",
+     "points": 10
     },
     {
      "eventSlug": "barcelona-rq",
@@ -7347,6 +9863,20 @@
      "overallRank": 160,
      "legend": "Irelia, Blade Dancer",
      "champion": "Irelia, Fervent",
+     "record": "3-3-0",
+     "points": 9
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 131,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
      "record": "3-3-0",
      "points": 9
     }
@@ -7397,14 +9927,16 @@
     {
      "eventSlug": "stuttgart-rc",
      "eventName": "European Regional Championship",
-     "date": "2026-11-11",
+     "date": "2026-11-06",
      "kind": "RC",
      "deckId": "stuttgart-rc-3",
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 196,
      "legend": "Vex, Gloomist",
-     "champion": "Vex, Apathetic"
+     "champion": "Vex, Apathetic",
+     "record": "2-3-0",
+     "points": 6
     },
     {
      "eventSlug": "bologna-rq",
@@ -7496,6 +10028,20 @@
     "KactusxKing"
    ],
    "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 302,
+     "legend": "Ezreal, Prodigal Explorer",
+     "champion": "",
+     "record": "0-3-0",
+     "points": 0
+    },
     {
      "eventSlug": "los-angeles-rq",
      "eventName": "Los Angeles Regional Qualifier",
@@ -7712,6 +10258,20 @@
    ],
    "results": [
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 146,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
+    },
+    {
      "eventSlug": "barcelona-rq",
      "eventName": "Barcelona Regional Qualifier",
      "date": "2026-08-26",
@@ -7735,14 +10295,16 @@
     {
      "eventSlug": "stuttgart-rc",
      "eventName": "European Regional Championship",
-     "date": "2026-11-11",
+     "date": "2026-11-06",
      "kind": "RC",
      "deckId": "stuttgart-rc-12",
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 46,
      "legend": "LeBlanc, Deceiver",
-     "champion": "LeBlanc, Fragmented"
+     "champion": "LeBlanc, Fragmented",
+     "record": "7-4-1",
+     "points": 22
     }
    ]
   },
@@ -7766,6 +10328,20 @@
      "champion": "Ornn, Blacksmith",
      "record": "2-4-0",
      "points": 6
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 170,
+     "legend": "Ornn, Fire Below the Mountain",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
     }
    ]
   },
@@ -7828,6 +10404,75 @@
    ]
   },
   {
+   "slug": "kinglouietcg",
+   "name": "KingLouieTCG",
+   "handles": [
+    "KingLouieTCG"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 296,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "0-1-0",
+     "points": 0
+    }
+   ]
+  },
+  {
+   "slug": "kiran",
+   "name": "kiran",
+   "handles": [
+    "kiran"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 110,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "3-2-1",
+     "points": 10
+    }
+   ]
+  },
+  {
+   "slug": "kitzuo",
+   "name": "Kitzuo",
+   "handles": [
+    "Kitzuo"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 289,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "0-3-0",
+     "points": 0
+    }
+   ]
+  },
+  {
    "slug": "kkayn",
    "name": "KKayn",
    "handles": [
@@ -7847,6 +10492,20 @@
      "champion": "Irelia, Fervent",
      "record": "8-3-1",
      "points": 25
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 232,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "2-4-0",
+     "points": 6
     }
    ]
   },
@@ -7920,6 +10579,29 @@
    ]
   },
   {
+   "slug": "krismas",
+   "name": "KRISMAS",
+   "handles": [
+    "KRISMAS"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 128,
+     "legend": "Lucian, Purifier",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
+    }
+   ]
+  },
+  {
    "slug": "krowz",
    "name": "krowz",
    "handles": [
@@ -7938,6 +10620,20 @@
      "legend": "Irelia, Blade Dancer",
      "champion": "Irelia, Fervent",
      "record": "1-3-0",
+     "points": 3
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 254,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "1-4-0",
      "points": 3
     },
     {
@@ -8011,6 +10707,29 @@
    ]
   },
   {
+   "slug": "kvn",
+   "name": "KVN",
+   "handles": [
+    "KVN"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 184,
+     "legend": "Kha'Zix, Voidreaver",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
+    }
+   ]
+  },
+  {
    "slug": "kxmzzy",
    "name": "Kxmzzy",
    "handles": [
@@ -8030,6 +10749,20 @@
      "champion": "Nasus Ascended",
      "record": "3-3-0",
      "points": 9
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 29,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "7-3-2",
+     "points": 23
     }
    ]
   },
@@ -8078,14 +10811,39 @@
     {
      "eventSlug": "stuttgart-rc",
      "eventName": "European Regional Championship",
-     "date": "2026-11-11",
+     "date": "2026-11-06",
      "kind": "RC",
      "deckId": "stuttgart-rc-8",
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 100,
      "legend": "Rengar, Pridestalker",
-     "champion": "Rengar, Trophy Hunter"
+     "champion": "Rengar, Trophy Hunter",
+     "record": "3-2-1",
+     "points": 10
+    }
+   ]
+  },
+  {
+   "slug": "l-ren",
+   "name": "LØREN",
+   "handles": [
+    "LØREN"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 91,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "5-7-0",
+     "points": 15
     }
    ]
   },
@@ -8174,6 +10932,20 @@
      "champion": "Kennen, Storm of Shuriken",
      "record": "0-2-1",
      "points": 1
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 238,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "1-3-1",
+     "points": 4
     },
     {
      "eventSlug": "singapore-rq",
@@ -8282,14 +11054,39 @@
     {
      "eventSlug": "stuttgart-rc",
      "eventName": "European Regional Championship",
-     "date": "2026-11-11",
+     "date": "2026-11-06",
      "kind": "RC",
      "deckId": "stuttgart-rc-18",
      "placement": "Top 8",
      "tier": "t8",
      "overallRank": 6,
      "legend": "Riven, The Exile",
-     "champion": "Riven, Broken Blade"
+     "champion": "Riven, Broken Blade",
+     "record": "9-1-2",
+     "points": 29
+    }
+   ]
+  },
+  {
+   "slug": "lift",
+   "name": "Lift",
+   "handles": [
+    "Lift"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 253,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "1-4-0",
+     "points": 3
     }
    ]
   },
@@ -8338,14 +11135,16 @@
     {
      "eventSlug": "stuttgart-rc",
      "eventName": "European Regional Championship",
-     "date": "2026-11-11",
+     "date": "2026-11-06",
      "kind": "RC",
      "deckId": "stuttgart-rc-6",
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 111,
      "legend": "Lillia, Bashful Bloom",
-     "champion": "Lillia, Fae Fawn"
+     "champion": "Lillia, Fae Fawn",
+     "record": "3-2-1",
+     "points": 10
     },
     {
      "eventSlug": "utrecht-rq",
@@ -8398,6 +11197,29 @@
    ]
   },
   {
+   "slug": "lnd-flixus",
+   "name": "LND Flixus",
+   "handles": [
+    "LND Flixus"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 69,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "6-4-2",
+     "points": 20
+    }
+   ]
+  },
+  {
    "slug": "lnd-migan",
    "name": "LND Migan",
    "handles": [
@@ -8417,6 +11239,20 @@
      "champion": "Lillia, Fae Fawn",
      "record": "2-4-0",
      "points": 6
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 239,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "1-4-1",
+     "points": 4
     }
    ]
   },
@@ -8465,6 +11301,29 @@
    ]
   },
   {
+   "slug": "lolloashe",
+   "name": "lolloashe",
+   "handles": [
+    "lolloashe"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 122,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
+    }
+   ]
+  },
+  {
    "slug": "loofbone",
    "name": "ASC Loofbone",
    "handles": [
@@ -8507,6 +11366,20 @@
      "champion": "Vex, Apathetic",
      "record": "8-4-0",
      "points": 24
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 207,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "2-4-0",
+     "points": 6
     }
    ]
   },
@@ -8517,6 +11390,20 @@
     "loriwwa"
    ],
    "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 50,
+     "legend": "Jayce, Defender of Tomorrow",
+     "champion": "",
+     "record": "7-4-1",
+     "points": 22
+    },
     {
      "eventSlug": "utrecht-rq",
      "eventName": "Utrecht Regional Qualifier",
@@ -8574,6 +11461,20 @@
      "points": 0
     },
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 303,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "0-3-0",
+     "points": 0
+    },
+    {
      "eventSlug": "los-angeles-rq",
      "eventName": "Los Angeles Regional Qualifier",
      "date": "2026-09-30",
@@ -8605,6 +11506,20 @@
      "overallRank": 238,
      "legend": "Fiora, Grand Duelist",
      "champion": "Fiora, Victorious",
+     "record": "2-4-0",
+     "points": 6
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 199,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
      "record": "2-4-0",
      "points": 6
     },
@@ -8711,14 +11626,16 @@
     {
      "eventSlug": "stuttgart-rc",
      "eventName": "European Regional Championship",
-     "date": "2026-11-11",
+     "date": "2026-11-06",
      "kind": "RC",
      "deckId": "stuttgart-rc-10",
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 67,
      "legend": "Orianna, Lady of Clockwork",
-     "champion": "Orianna, Exquisite"
+     "champion": "Orianna, Exquisite",
+     "record": "7-5-0",
+     "points": 21
     }
    ]
   },
@@ -8763,6 +11680,52 @@
      "overallRank": 7,
      "legend": "Draven, Glorious Executioner",
      "champion": "Draven, Vanquisher"
+    }
+   ]
+  },
+  {
+   "slug": "maestro-otaku",
+   "name": "Maestro Otaku",
+   "handles": [
+    "Maestro Otaku"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 217,
+     "legend": "Irelia, Blade Dancer",
+     "champion": "",
+     "record": "2-4-0",
+     "points": 6
+    }
+   ]
+  },
+  {
+   "slug": "magadd",
+   "name": "Magadd",
+   "handles": [
+    "Magadd"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 124,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
     }
    ]
   },
@@ -8834,6 +11797,20 @@
      "points": 4
     },
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 161,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
+    },
+    {
      "eventSlug": "utrecht-rq",
      "eventName": "Utrecht Regional Qualifier",
      "date": "2026-06-14",
@@ -8903,6 +11880,20 @@
      "champion": "Sett, Kingpin",
      "record": "8-4-0",
      "points": 24
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 201,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "2-3-0",
+     "points": 6
     }
    ]
   },
@@ -8972,6 +11963,20 @@
      "champion": "Nasus, Ascended",
      "record": "3-3-0",
      "points": 9
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 256,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "1-4-0",
+     "points": 3
     }
    ]
   },
@@ -9030,6 +12035,29 @@
    ]
   },
   {
+   "slug": "mastershien",
+   "name": "mastershien",
+   "handles": [
+    "mastershien"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 281,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "0-3-1",
+     "points": 1
+    }
+   ]
+  },
+  {
    "slug": "matcharuzu",
    "name": "matcharuzu",
    "handles": [
@@ -9047,6 +12075,29 @@
      "overallRank": 36,
      "legend": "Miss Fortune, Bounty Hunter",
      "champion": "Miss Fortune, Captain"
+    }
+   ]
+  },
+  {
+   "slug": "maverickjack",
+   "name": "MaverickJack",
+   "handles": [
+    "MaverickJack"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 198,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "2-4-0",
+     "points": 6
     }
    ]
   },
@@ -9120,6 +12171,52 @@
    ]
   },
   {
+   "slug": "mco",
+   "name": "Mco",
+   "handles": [
+    "Mco"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 57,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "7-4-1",
+     "points": 22
+    }
+   ]
+  },
+  {
+   "slug": "mehrzweckeier",
+   "name": "Mehrzweckeier",
+   "handles": [
+    "Mehrzweckeier"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 311,
+     "legend": "",
+     "champion": "",
+     "record": "0-1-0",
+     "points": 0
+    }
+   ]
+  },
+  {
    "slug": "merc-aadesh",
    "name": "MERC Aadesh",
    "handles": [
@@ -9139,6 +12236,20 @@
      "champion": "Rek'Sai, Breacher",
      "record": "4-5-0",
      "points": 12
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 200,
+     "legend": "Viktor, Herald of the Arcane",
+     "champion": "",
+     "record": "2-4-0",
+     "points": 6
     }
    ]
   },
@@ -9162,6 +12273,20 @@
      "champion": "LeBlanc, Fragmented",
      "record": "2-3-0",
      "points": 6
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 18,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "8-3-1",
+     "points": 25
     }
    ]
   },
@@ -9185,6 +12310,20 @@
      "champion": "Master Yi, Tempered",
      "record": "2-2-1",
      "points": 7
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 80,
+     "legend": "Master Yi, Wuju Bladesman",
+     "champion": "",
+     "record": "6-6-0",
+     "points": 18
     }
    ]
   },
@@ -9208,6 +12347,20 @@
      "champion": "Rek'Sai, Breacher",
      "record": "7-3-2",
      "points": 23
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 163,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
     }
    ]
   },
@@ -9266,6 +12419,43 @@
      "champion": "Nasus, Ascended",
      "record": "9-3-0",
      "points": 27
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 223,
+     "legend": "Rek'Sai, Void Burrower",
+     "champion": "",
+     "record": "2-4-0",
+     "points": 6
+    }
+   ]
+  },
+  {
+   "slug": "mill-russtcg",
+   "name": "MILL RussTCG",
+   "handles": [
+    "MILL RussTCG"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 272,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "1-4-0",
+     "points": 3
     }
    ]
   },
@@ -9289,6 +12479,20 @@
      "champion": "Vex, Apathetic",
      "record": "3-3-0",
      "points": 9
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 243,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "1-3-0",
+     "points": 3
     },
     {
      "eventSlug": "los-angeles-rq",
@@ -9328,6 +12532,52 @@
    ]
   },
   {
+   "slug": "minh-wins",
+   "name": "CTCG Minh Wins",
+   "handles": [
+    "CTCG Minh Wins"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 162,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
+    }
+   ]
+  },
+  {
+   "slug": "minikozmo",
+   "name": "Minikozmo",
+   "handles": [
+    "Minikozmo"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 176,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "2-2-1",
+     "points": 7
+    }
+   ]
+  },
+  {
    "slug": "minjuu",
    "name": "Minjuu",
    "handles": [
@@ -9345,6 +12595,29 @@
      "overallRank": 12,
      "legend": "Master Yi, Wuju Bladesman",
      "champion": "Master Yi, Tempered"
+    }
+   ]
+  },
+  {
+   "slug": "mirage",
+   "name": "mirage",
+   "handles": [
+    "mirage"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 283,
+     "legend": "",
+     "champion": "",
+     "record": "0-1-0",
+     "points": 0
     }
    ]
   },
@@ -9394,6 +12667,20 @@
      "points": 27
     },
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 85,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "6-6-0",
+     "points": 18
+    },
+    {
      "eventSlug": "hartford-rq",
      "eventName": "Hartford Regional Qualifier",
      "date": "2026-06-24",
@@ -9404,6 +12691,29 @@
      "overallRank": 8,
      "legend": "Pyke, Bloodharbor Ripper",
      "champion": "Pyke, Dockside Butcher"
+    }
+   ]
+  },
+  {
+   "slug": "misterbear1",
+   "name": "MisterBear1",
+   "handles": [
+    "MisterBear1"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 157,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
     }
    ]
   },
@@ -9429,6 +12739,29 @@
    ]
   },
   {
+   "slug": "mistik",
+   "name": "MISTIK",
+   "handles": [
+    "MISTIK"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 55,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "7-4-1",
+     "points": 22
+    }
+   ]
+  },
+  {
    "slug": "mito",
    "name": "mito",
    "handles": [
@@ -9448,6 +12781,29 @@
      "champion": "Master Yi, Tempered",
      "record": "1-2-1",
      "points": 4
+    }
+   ]
+  },
+  {
+   "slug": "mmtcg-tinodluffy",
+   "name": "MMTCG TinoDLuffy",
+   "handles": [
+    "MMTCG TinoDLuffy"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 310,
+     "legend": "Irelia, Blade Dancer",
+     "champion": "",
+     "record": "0-4-0",
+     "points": 0
     }
    ]
   },
@@ -9506,6 +12862,29 @@
    ]
   },
   {
+   "slug": "morpice121",
+   "name": "Morpice121",
+   "handles": [
+    "Morpice121"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 300,
+     "legend": "LeBlanc, Deceiver",
+     "champion": "",
+     "record": "0-3-0",
+     "points": 0
+    }
+   ]
+  },
+  {
    "slug": "motionless",
    "name": "Motionless",
    "handles": [
@@ -9523,6 +12902,29 @@
      "overallRank": 41,
      "legend": "Lucian, Purifier",
      "champion": "Lucian, Merciless"
+    }
+   ]
+  },
+  {
+   "slug": "mowse",
+   "name": "Mowse",
+   "handles": [
+    "Mowse"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 286,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "0-3-0",
+     "points": 0
     }
    ]
   },
@@ -9571,6 +12973,29 @@
    ]
   },
   {
+   "slug": "mrretsoor",
+   "name": "MrRetsoor",
+   "handles": [
+    "MrRetsoor"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 108,
+     "legend": "Rengar, Pridestalker",
+     "champion": "",
+     "record": "3-2-1",
+     "points": 10
+    }
+   ]
+  },
+  {
    "slug": "mtyalley-kuroji",
    "name": "MtyAlley Kuroji",
    "handles": [
@@ -9588,6 +13013,29 @@
      "overallRank": 12,
      "legend": "Kha'Zix, Voidreaver",
      "champion": "Kha'Zix, Mutating Horror"
+    }
+   ]
+  },
+  {
+   "slug": "muc-natureal",
+   "name": "MUC Natureal",
+   "handles": [
+    "MUC Natureal"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 206,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "2-4-0",
+     "points": 6
     }
    ]
   },
@@ -9699,6 +13147,20 @@
      "champion": "Nasus, Ascended",
      "record": "6-5-1",
      "points": 19
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Top 16",
+     "tier": "t16",
+     "overallRank": 11,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "8-2-2",
+     "points": 26
     },
     {
      "eventSlug": "los-angeles-rq",
@@ -9884,6 +13346,29 @@
    ]
   },
   {
+   "slug": "nbc-prohell",
+   "name": "NBC Prohell",
+   "handles": [
+    "NBC Prohell"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 246,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "1-3-0",
+     "points": 3
+    }
+   ]
+  },
+  {
    "slug": "nbc-tawkos",
    "name": "NBC Tawkos",
    "handles": [
@@ -9916,14 +13401,16 @@
     {
      "eventSlug": "stuttgart-rc",
      "eventName": "European Regional Championship",
-     "date": "2026-11-11",
+     "date": "2026-11-06",
      "kind": "RC",
      "deckId": "stuttgart-rc-0",
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 297,
      "legend": "Evelynn, Agony's Embrace",
-     "champion": "Evelynn, Entrancing"
+     "champion": "Evelynn, Entrancing",
+     "record": "0-3-0",
+     "points": 0
     }
    ]
   },
@@ -10058,6 +13545,20 @@
    ],
    "results": [
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 45,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "7-4-1",
+     "points": 22
+    },
+    {
      "eventSlug": "lille-rq",
      "eventName": "Lille Regional Qualifier",
      "date": "2026-04-22",
@@ -10139,6 +13640,20 @@
      "points": 3
     },
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 81,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "6-6-0",
+     "points": 18
+    },
+    {
      "eventSlug": "hartford-rq",
      "eventName": "Hartford Regional Qualifier",
      "date": "2026-06-24",
@@ -10209,6 +13724,43 @@
      "champion": "Diana, Lunari",
      "record": "6-6-0",
      "points": 18
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 127,
+     "legend": "Akali, Rogue Assassin",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
+    }
+   ]
+  },
+  {
+   "slug": "nrw-eric",
+   "name": "Nrw Eric",
+   "handles": [
+    "Nrw Eric"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 54,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "6-2-4",
+     "points": 22
     }
    ]
   },
@@ -10232,6 +13784,66 @@
      "champion": "Rek'Sai, Breacher",
      "record": "7-5-0",
      "points": 21
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 233,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "2-3-0",
+     "points": 6
+    }
+   ]
+  },
+  {
+   "slug": "nuge",
+   "name": "Nuge",
+   "handles": [
+    "Nuge"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 174,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
+    }
+   ]
+  },
+  {
+   "slug": "nuitwltuiazewikx",
+   "name": "nUitWlTuiAZEWIKX",
+   "handles": [
+    "nUitWlTuiAZEWIKX"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 221,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "2-4-0",
+     "points": 6
     }
    ]
   },
@@ -10278,6 +13890,29 @@
      "champion": "Irelia, Fervent",
      "record": "7-5-0",
      "points": 21
+    }
+   ]
+  },
+  {
+   "slug": "o551",
+   "name": "O551",
+   "handles": [
+    "O551"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 269,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "1-3-0",
+     "points": 3
     }
    ]
   },
@@ -10371,20 +14006,23 @@
    "slug": "on-curve-willy",
    "name": "On  Curve  Willy",
    "handles": [
+    "On Curve Willy",
     "On  Curve  Willy"
    ],
    "results": [
     {
      "eventSlug": "stuttgart-rc",
      "eventName": "European Regional Championship",
-     "date": "2026-11-11",
+     "date": "2026-11-06",
      "kind": "RC",
      "deckId": "stuttgart-rc-16",
      "placement": "Top 8",
      "tier": "t8",
      "overallRank": 8,
      "legend": "Kennen, Heart of the Tempest",
-     "champion": "Kennen, Storm of Shuriken"
+     "champion": "Kennen, Storm of Shuriken",
+     "record": "9-3-0",
+     "points": 27
     }
    ]
   },
@@ -10431,6 +14069,20 @@
      "champion": "Kennen, Storm of Shuriken",
      "record": "7-3-2",
      "points": 23
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 44,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "7-4-1",
+     "points": 22
     }
    ]
   },
@@ -10493,6 +14145,29 @@
    ]
   },
   {
+   "slug": "paco-paquez",
+   "name": "Paco Paquez",
+   "handles": [
+    "Paco Paquez"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 147,
+     "legend": "Master Yi, Wuju Bladesman",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
+    }
+   ]
+  },
+  {
    "slug": "paggro",
    "name": "Paggro",
    "handles": [
@@ -10535,6 +14210,43 @@
      "champion": "irelia, Fervent",
      "record": "2-3-0",
      "points": 6
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 48,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "7-4-1",
+     "points": 22
+    }
+   ]
+  },
+  {
+   "slug": "parzival",
+   "name": "ParZival",
+   "handles": [
+    "ParZival"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 261,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "1-5-0",
+     "points": 3
     }
    ]
   },
@@ -10602,6 +14314,20 @@
      "champion": "Fiora, Victorious",
      "record": "6-6-0",
      "points": 18
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 218,
+     "legend": "Irelia, Blade Dancer",
+     "champion": "",
+     "record": "2-3-0",
+     "points": 6
     }
    ]
   },
@@ -10652,6 +14378,29 @@
    ]
   },
   {
+   "slug": "pewq",
+   "name": "PewQ",
+   "handles": [
+    "PewQ"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 258,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "1-5-0",
+     "points": 3
+    }
+   ]
+  },
+  {
    "slug": "pieisgood15",
    "name": "pieisgood15",
    "handles": [
@@ -10671,6 +14420,29 @@
      "champion": "Azir, Sovereign",
      "record": "9-1-2",
      "points": 29
+    }
+   ]
+  },
+  {
+   "slug": "pikkels",
+   "name": "Pikkels",
+   "handles": [
+    "Pikkels"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 106,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "3-2-1",
+     "points": 10
     }
    ]
   },
@@ -10749,14 +14521,39 @@
     {
      "eventSlug": "stuttgart-rc",
      "eventName": "European Regional Championship",
-     "date": "2026-11-11",
+     "date": "2026-11-06",
      "kind": "RC",
      "deckId": "stuttgart-rc-13",
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 27,
      "legend": "Jayce, Defender of Tomorrow",
-     "champion": "Jayce, Brilliant Inventor"
+     "champion": "Jayce, Brilliant Inventor",
+     "record": "7-3-2",
+     "points": 23
+    }
+   ]
+  },
+  {
+   "slug": "pkpikmin",
+   "name": "PKPikmin",
+   "handles": [
+    "PKPikmin"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 211,
+     "legend": "Orianna, Lady of Clockwork",
+     "champion": "",
+     "record": "2-4-0",
+     "points": 6
     }
    ]
   },
@@ -10807,6 +14604,52 @@
    ]
   },
   {
+   "slug": "pow-kapi",
+   "name": "PoW Kapi",
+   "handles": [
+    "PoW Kapi"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 143,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
+    }
+   ]
+  },
+  {
+   "slug": "pow-kubakulp",
+   "name": "PoW kubakulp",
+   "handles": [
+    "PoW kubakulp"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 28,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "7-3-2",
+     "points": 23
+    }
+   ]
+  },
+  {
    "slug": "pow-montecapana",
    "name": "PoW MonteCapana",
    "handles": [
@@ -10826,6 +14669,20 @@
      "champion": "Ornn, Blacksmith",
      "record": "3-2-1",
      "points": 10
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 314,
+     "legend": "",
+     "champion": "",
+     "record": "0-1-0",
+     "points": 0
     }
    ]
   },
@@ -10836,6 +14693,20 @@
     "PoW SpaghetiCode"
    ],
    "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 72,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "6-5-1",
+     "points": 19
+    },
     {
      "eventSlug": "barcelona-rq",
      "eventName": "Barcelona Regional Qualifier",
@@ -10870,6 +14741,20 @@
      "champion": "Ornn, Blacksmith",
      "record": "3-3-0",
      "points": 9
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 109,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "3-2-1",
+     "points": 10
     }
    ]
   },
@@ -10998,6 +14883,20 @@
      "champion": "Rengar, Trophy Hunter",
      "record": "7-5-0",
      "points": 21
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 171,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
     },
     {
      "eventSlug": "los-angeles-rq",
@@ -11269,6 +15168,20 @@
    ],
    "results": [
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 99,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "3-2-1",
+     "points": 10
+    },
+    {
      "eventSlug": "lille-rq",
      "eventName": "Lille Regional Qualifier",
      "date": "2026-04-22",
@@ -11352,12 +15265,49 @@
    ]
   },
   {
+   "slug": "railz0",
+   "name": "railz0",
+   "handles": [
+    "railz0"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 116,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
+    }
+   ]
+  },
+  {
    "slug": "ramekiano",
    "name": "MICE Ramekiano",
    "handles": [
     "MICE Ramekiano"
    ],
    "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 167,
+     "legend": "Rek'Sai, Void Burrower",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
+    },
     {
      "eventSlug": "utrecht-rq",
      "eventName": "Utrecht Regional Qualifier",
@@ -11392,6 +15342,20 @@
      "champion": "Lillia, Fae Fawn",
      "record": "2-3-0",
      "points": 6
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 77,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "6-6-0",
+     "points": 18
     },
     {
      "eventSlug": "los-angeles-rq",
@@ -11604,6 +15568,98 @@
    ]
   },
   {
+   "slug": "re-fisica",
+   "name": "RE Fisica",
+   "handles": [
+    "RE Fisica"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 192,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "2-3-0",
+     "points": 6
+    }
+   ]
+  },
+  {
+   "slug": "re-mrsquatt",
+   "name": "RE MrSquatt",
+   "handles": [
+    "RE MrSquatt"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 152,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
+    }
+   ]
+  },
+  {
+   "slug": "re-tok",
+   "name": "RE TOK",
+   "handles": [
+    "RE TOK"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 94,
+     "legend": "Master Yi, Wuju Bladesman",
+     "champion": "",
+     "record": "5-6-0",
+     "points": 15
+    }
+   ]
+  },
+  {
+   "slug": "reallybg",
+   "name": "ReallyBG",
+   "handles": [
+    "ReallyBG"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 315,
+     "legend": "Rengar, Pridestalker",
+     "champion": "",
+     "record": "0-0-0",
+     "points": 0
+    }
+   ]
+  },
+  {
    "slug": "redblar",
    "name": "Redblar",
    "handles": [
@@ -11632,6 +15688,20 @@
    ],
    "results": [
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 179,
+     "legend": "Viktor, Herald of the Arcane",
+     "champion": "",
+     "record": "2-2-1",
+     "points": 7
+    },
+    {
      "eventSlug": "utrecht-rq",
      "eventName": "Utrecht Regional Qualifier",
      "date": "2026-06-14",
@@ -11642,6 +15712,29 @@
      "overallRank": 2,
      "legend": "Viktor, Herald of the Arcane",
      "champion": "Viktor, Leader"
+    }
+   ]
+  },
+  {
+   "slug": "reliquary",
+   "name": "Reliquary",
+   "handles": [
+    "Reliquary"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 188,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "2-4-0",
+     "points": 6
     }
    ]
   },
@@ -11666,6 +15759,20 @@
      "champion": "Vex, Apathetic",
      "record": "7-5-0",
      "points": 21
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 26,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "7-3-2",
+     "points": 23
     },
     {
      "eventSlug": "hartford-rq",
@@ -11701,6 +15808,20 @@
      "champion": "",
      "record": "7-5-0",
      "points": 21
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 225,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "2-3-0",
+     "points": 6
     },
     {
      "eventSlug": "barcelona-rq",
@@ -11751,6 +15872,20 @@
      "points": 9
     },
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 166,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
+    },
+    {
      "eventSlug": "atlanta-rq",
      "eventName": "Atlanta Regional Qualifier",
      "date": "2026-05-01",
@@ -11784,6 +15919,20 @@
      "champion": "Vex, Apathetic",
      "record": "1-3-0",
      "points": 3
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 299,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "0-4-0",
+     "points": 0
     },
     {
      "eventSlug": "atlanta-rq",
@@ -11912,6 +16061,20 @@
    ],
    "results": [
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 287,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "0-3-0",
+     "points": 0
+    },
+    {
      "eventSlug": "lille-rq",
      "eventName": "Lille Regional Qualifier",
      "date": "2026-04-22",
@@ -12008,6 +16171,29 @@
    ]
   },
   {
+   "slug": "roblucci29",
+   "name": "RobLucci29",
+   "handles": [
+    "RobLucci29"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 214,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "2-4-0",
+     "points": 6
+    }
+   ]
+  },
+  {
    "slug": "rocklho",
    "name": "NRW Rocklho",
    "handles": [
@@ -12026,6 +16212,20 @@
      "overallRank": 46,
      "legend": "Irelia, Blade Dancer",
      "champion": "Irelia, Fervent",
+     "record": "7-3-2",
+     "points": 23
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 25,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
      "record": "7-3-2",
      "points": 23
     },
@@ -12092,6 +16292,29 @@
    ]
   },
   {
+   "slug": "rotoreto",
+   "name": "rotoreto",
+   "handles": [
+    "rotoreto"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 36,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "7-3-2",
+     "points": 23
+    }
+   ]
+  },
+  {
    "slug": "rowanno1",
    "name": "Rowanno1",
    "handles": [
@@ -12101,14 +16324,16 @@
     {
      "eventSlug": "stuttgart-rc",
      "eventName": "European Regional Championship",
-     "date": "2026-11-11",
+     "date": "2026-11-06",
      "kind": "RC",
      "deckId": "stuttgart-rc-1",
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 290,
      "legend": "Poppy, Keeper of the Hammer",
-     "champion": "Poppy, Paragon"
+     "champion": "Poppy, Paragon",
+     "record": "0-3-0",
+     "points": 0
     },
     {
      "eventSlug": "sydney-rq",
@@ -12121,6 +16346,29 @@
      "overallRank": 21,
      "legend": "Poppy, Keeper of the Hammer",
      "champion": "Poppy, Paragon"
+    }
+   ]
+  },
+  {
+   "slug": "roxie",
+   "name": "Roxie",
+   "handles": [
+    "Roxie"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 298,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "0-4-0",
+     "points": 0
     }
    ]
   },
@@ -12204,6 +16452,75 @@
    ]
   },
   {
+   "slug": "rubg",
+   "name": "RubG",
+   "handles": [
+    "RubG"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 104,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "3-2-1",
+     "points": 10
+    }
+   ]
+  },
+  {
+   "slug": "rudi-prangija",
+   "name": "Rudi Prangija",
+   "handles": [
+    "Rudi Prangija"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 23,
+     "legend": "Sett, The Boss",
+     "champion": "",
+     "record": "8-4-0",
+     "points": 24
+    }
+   ]
+  },
+  {
+   "slug": "rukaigi",
+   "name": "Rukaigi",
+   "handles": [
+    "Rukaigi"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 257,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "1-3-0",
+     "points": 3
+    }
+   ]
+  },
+  {
    "slug": "ryan",
    "name": "ASC Ryan",
    "handles": [
@@ -12246,6 +16563,20 @@
      "champion": "Nasus, Ascended",
      "record": "0-3-0",
      "points": 0
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 252,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "1-3-0",
+     "points": 3
     }
    ]
   },
@@ -12312,6 +16643,29 @@
      "champion": "Diana, Lunari",
      "record": "8-3-1",
      "points": 25
+    }
+   ]
+  },
+  {
+   "slug": "saens",
+   "name": "Saens",
+   "handles": [
+    "Saens"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 193,
+     "legend": "Viktor, Herald of the Arcane",
+     "champion": "",
+     "record": "2-3-0",
+     "points": 6
     }
    ]
   },
@@ -12397,6 +16751,20 @@
      "points": 25
     },
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 280,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "0-2-1",
+     "points": 1
+    },
+    {
      "eventSlug": "vancouver-rq",
      "eventName": "Vancouver Regional Qualifier",
      "date": "2026-06-04",
@@ -12435,6 +16803,29 @@
    ]
   },
   {
+   "slug": "samsans",
+   "name": "samsans",
+   "handles": [
+    "samsans"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 248,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "1-3-0",
+     "points": 3
+    }
+   ]
+  },
+  {
    "slug": "sanan",
    "name": "QCK Sanan",
    "handles": [
@@ -12459,14 +16850,16 @@
     {
      "eventSlug": "stuttgart-rc",
      "eventName": "European Regional Championship",
-     "date": "2026-11-11",
+     "date": "2026-11-06",
      "kind": "RC",
      "deckId": "stuttgart-rc-4",
      "placement": "Best of",
      "tier": "bo",
      "overallRank": 172,
      "legend": "Mordekaiser, Iron Revenant",
-     "champion": "Mordekaiser, Dominating"
+     "champion": "Mordekaiser, Dominating",
+     "record": "3-3-0",
+     "points": 9
     },
     {
      "eventSlug": "utrecht-rq",
@@ -12667,6 +17060,43 @@
      "champion": "Fiora, Victorious",
      "record": "1-3-0",
      "points": 3
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 98,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "3-2-1",
+     "points": 10
+    }
+   ]
+  },
+  {
+   "slug": "sd-lovelysnow",
+   "name": "SD LovelySnOw",
+   "handles": [
+    "SD LovelySnOw"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 306,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "0-3-0",
+     "points": 0
     }
    ]
   },
@@ -12677,6 +17107,20 @@
     "SD LynisAllegra"
    ],
    "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 291,
+     "legend": "LeBlanc, Deceiver",
+     "champion": "",
+     "record": "0-3-0",
+     "points": 0
+    },
     {
      "eventSlug": "singapore-rq",
      "eventName": "Singapore Regional Qualifier",
@@ -12745,6 +17189,20 @@
    ],
    "results": [
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 31,
+     "legend": "Jayce, Defender of Tomorrow",
+     "champion": "",
+     "record": "7-3-2",
+     "points": 23
+    },
+    {
      "eventSlug": "utrecht-rq",
      "eventName": "Utrecht Regional Qualifier",
      "date": "2026-06-14",
@@ -12774,7 +17232,8 @@
    "slug": "sehnbon",
    "name": "DSG Sehnbon",
    "handles": [
-    "DSG Sehnbon"
+    "DSG Sehnbon",
+    "Sehnbon"
    ],
    "results": [
     {
@@ -12790,6 +17249,20 @@
      "champion": "Diana, Lunari",
      "record": "6-6-0",
      "points": 18
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 250,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "1-3-0",
+     "points": 3
     }
    ]
   },
@@ -12926,6 +17399,20 @@
      "points": 23
     },
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Top 16",
+     "tier": "t16",
+     "overallRank": 13,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "8-3-1",
+     "points": 25
+    },
+    {
      "eventSlug": "barcelona-rq",
      "eventName": "Barcelona Regional Qualifier",
      "date": "2026-08-26",
@@ -12936,6 +17423,29 @@
      "overallRank": 7,
      "legend": "Master Yi, Wuju Bladesman",
      "champion": "Master Yi, Tempered"
+    }
+   ]
+  },
+  {
+   "slug": "sharksis",
+   "name": "Sharksis",
+   "handles": [
+    "Sharksis"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 312,
+     "legend": "Irelia, Blade Dancer",
+     "champion": "",
+     "record": "0-3-0",
+     "points": 0
     }
    ]
   },
@@ -12958,6 +17468,29 @@
      "legend": "Fiora, Grand Duelist",
      "champion": "Fiora, Victorious",
      "record": "0-3-0",
+     "points": 0
+    }
+   ]
+  },
+  {
+   "slug": "shiroi-namida",
+   "name": "Shiroi Namida",
+   "handles": [
+    "Shiroi Namida"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 308,
+     "legend": "",
+     "champion": "",
+     "record": "0-1-0",
      "points": 0
     }
    ]
@@ -13060,6 +17593,20 @@
      "champion": "Kai'Sa, Survivor",
      "record": "2-3-0",
      "points": 6
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 295,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "0-3-0",
+     "points": 0
     },
     {
      "eventSlug": "los-angeles-rq",
@@ -13306,14 +17853,16 @@
     {
      "eventSlug": "stuttgart-rc",
      "eventName": "European Regional Championship",
-     "date": "2026-11-11",
+     "date": "2026-11-06",
      "kind": "RC",
      "deckId": "stuttgart-rc-14",
      "placement": "Finalist",
      "tier": "t2",
      "overallRank": 2,
      "legend": "Riven, The Exile",
-     "champion": "Riven, Broken Blade"
+     "champion": "Riven, Broken Blade",
+     "record": "9-1-2",
+     "points": 29
     }
    ]
   },
@@ -13335,6 +17884,29 @@
      "overallRank": 177,
      "legend": "Ahri, Nine-Tailed Fox",
      "champion": "Ahri, Inquisitive"
+    }
+   ]
+  },
+  {
+   "slug": "sorry",
+   "name": "NRW sorry",
+   "handles": [
+    "NRW sorry"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 175,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "2-3-1",
+     "points": 7
     }
    ]
   },
@@ -13383,6 +17955,20 @@
      "points": 24
     },
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 194,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "2-3-0",
+     "points": 6
+    },
+    {
      "eventSlug": "sydney-rq",
      "eventName": "Sydney Regional Qualifier",
      "date": "2026-05-21",
@@ -13393,6 +17979,29 @@
      "overallRank": 2,
      "legend": "Sivir, Battle Mistress",
      "champion": "Sivir, Mercenary"
+    }
+   ]
+  },
+  {
+   "slug": "spaiikz",
+   "name": "Spaiikz",
+   "handles": [
+    "Spaiikz"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 114,
+     "legend": "Rek'Sai, Void Burrower",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
     }
    ]
   },
@@ -13439,6 +18048,29 @@
    ]
   },
   {
+   "slug": "spiritx13",
+   "name": "SpiriTx13",
+   "handles": [
+    "SpiriTx13"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 24,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "8-4-0",
+     "points": 24
+    }
+   ]
+  },
+  {
    "slug": "squirtle",
    "name": "MICE Squirtle",
    "handles": [
@@ -13457,6 +18089,20 @@
      "overallRank": 245,
      "legend": "Nasus, Curator of the Sands",
      "champion": "Nasus, Ascended",
+     "record": "2-3-0",
+     "points": 6
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 189,
+     "legend": "Riven, The Exile",
+     "champion": "",
      "record": "2-3-0",
      "points": 6
     },
@@ -13551,6 +18197,20 @@
    ],
    "results": [
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 228,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "2-3-0",
+     "points": 6
+    },
+    {
      "eventSlug": "sydney-rq",
      "eventName": "Sydney Regional Qualifier",
      "date": "2026-05-21",
@@ -13584,6 +18244,29 @@
      "champion": "Evelynn, Entrancing",
      "record": "2-4-0",
      "points": 6
+    }
+   ]
+  },
+  {
+   "slug": "starworso",
+   "name": "StarWOrso",
+   "handles": [
+    "StarWOrso"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 42,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "7-4-1",
+     "points": 22
     }
    ]
   },
@@ -13649,6 +18332,29 @@
      "overallRank": 226,
      "legend": "Kai'Sa, Daughter of the Void",
      "champion": "Kai'Sa, Survivor",
+     "record": "2-4-0",
+     "points": 6
+    }
+   ]
+  },
+  {
+   "slug": "stony",
+   "name": "stony",
+   "handles": [
+    "stony"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 209,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
      "record": "2-4-0",
      "points": 6
     }
@@ -13743,6 +18449,29 @@
    ]
   },
   {
+   "slug": "superjad",
+   "name": "Superjad",
+   "handles": [
+    "Superjad"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 277,
+     "legend": "Viktor, Herald of the Arcane",
+     "champion": "",
+     "record": "1-4-0",
+     "points": 3
+    }
+   ]
+  },
+  {
    "slug": "supreme",
    "name": "Supreme",
    "handles": [
@@ -13829,6 +18558,20 @@
    ],
    "results": [
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 251,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "1-3-0",
+     "points": 3
+    },
+    {
      "eventSlug": "barcelona-rq",
      "eventName": "Barcelona Regional Qualifier",
      "date": "2026-08-26",
@@ -13907,6 +18650,20 @@
      "champion": "Irelia, Fervent",
      "record": "3-3-0",
      "points": 9
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 56,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "7-4-1",
+     "points": 22
     }
    ]
   },
@@ -14018,6 +18775,20 @@
      "champion": "Fiora, Victorious",
      "record": "9-3-0",
      "points": 27
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 215,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "2-4-0",
+     "points": 6
     }
    ]
   },
@@ -14064,6 +18835,52 @@
      "champion": "Fiora, Victorious",
      "record": "8-3-1",
      "points": 25
+    }
+   ]
+  },
+  {
+   "slug": "tb-lordpicsou",
+   "name": "TB LordPicsou",
+   "handles": [
+    "TB LordPicsou"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 185,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "2-3-1",
+     "points": 7
+    }
+   ]
+  },
+  {
+   "slug": "tbb-mikulinek",
+   "name": "TBB Mikulinek",
+   "handles": [
+    "TBB Mikulinek"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 34,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "7-3-2",
+     "points": 23
     }
    ]
   },
@@ -14193,6 +19010,29 @@
    ]
   },
   {
+   "slug": "tcr-isekai-lover",
+   "name": "TCR Isekai Lover",
+   "handles": [
+    "TCR Isekai Lover"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 151,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
+    }
+   ]
+  },
+  {
    "slug": "tcr-jorge",
    "name": "TCR Jorge",
    "handles": [
@@ -14210,6 +19050,20 @@
      "overallRank": 177,
      "legend": "Vex, Gloomist",
      "champion": "Vex, Apathetic",
+     "record": "3-3-0",
+     "points": 9
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 148,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
      "record": "3-3-0",
      "points": 9
     }
@@ -14318,6 +19172,29 @@
    ]
   },
   {
+   "slug": "templar",
+   "name": "Templar",
+   "handles": [
+    "Templar"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 21,
+     "legend": "Jayce, Defender of Tomorrow",
+     "champion": "",
+     "record": "8-2-0",
+     "points": 24
+    }
+   ]
+  },
+  {
    "slug": "tenrjihs",
    "name": "TenrjiHS",
    "handles": [
@@ -14400,6 +19277,52 @@
      "champion": "",
      "record": "2-4-0",
      "points": 6
+    }
+   ]
+  },
+  {
+   "slug": "theduffin",
+   "name": "theDuffin",
+   "handles": [
+    "theDuffin"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 294,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "0-3-0",
+     "points": 0
+    }
+   ]
+  },
+  {
+   "slug": "thefboss",
+   "name": "thefboss",
+   "handles": [
+    "thefboss"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 113,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "3-2-1",
+     "points": 10
     }
    ]
   },
@@ -14491,6 +19414,20 @@
      "points": 7
     },
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 20,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "8-3-1",
+     "points": 25
+    },
+    {
      "eventSlug": "los-angeles-rq",
      "eventName": "Los Angeles Regional Qualifier",
      "date": "2026-09-30",
@@ -14569,6 +19506,29 @@
      "champion": "Volibear, Furious",
      "record": "1-3-0",
      "points": 3
+    }
+   ]
+  },
+  {
+   "slug": "therusted",
+   "name": "TheRusted",
+   "handles": [
+    "TheRusted"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 132,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
     }
    ]
   },
@@ -14655,6 +19615,52 @@
    ]
   },
   {
+   "slug": "thxlouifischboot",
+   "name": "THXLouifischboot",
+   "handles": [
+    "THXLouifischboot"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 83,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "6-6-0",
+     "points": 18
+    }
+   ]
+  },
+  {
+   "slug": "tilt1983",
+   "name": "Tilt1983",
+   "handles": [
+    "Tilt1983"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 86,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "6-6-0",
+     "points": 18
+    }
+   ]
+  },
+  {
    "slug": "tingfw",
    "name": "tingfw",
    "handles": [
@@ -14674,6 +19680,20 @@
      "champion": "Lux, Crownguard",
      "record": "0-3-0",
      "points": 0
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 227,
+     "legend": "Lux, Lady of Luminosity",
+     "champion": "",
+     "record": "2-3-0",
+     "points": 6
     },
     {
      "eventSlug": "vancouver-rq",
@@ -14795,6 +19815,20 @@
      "champion": "Irelia, Fervent",
      "record": "6-6-0",
      "points": 18
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 274,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "1-3-0",
+     "points": 3
     },
     {
      "eventSlug": "los-angeles-rq",
@@ -15014,6 +20048,29 @@
    ]
   },
   {
+   "slug": "tsisi-tsoker",
+   "name": "Tsisi Tsoker",
+   "handles": [
+    "Tsisi Tsoker"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 216,
+     "legend": "Master Yi, Wuju Bladesman",
+     "champion": "",
+     "record": "2-4-0",
+     "points": 6
+    }
+   ]
+  },
+  {
    "slug": "tss-merc-ve",
    "name": "CTCG TSS MERC Ve",
    "handles": [
@@ -15058,6 +20115,20 @@
      "points": 21
     },
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 32,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "7-3-2",
+     "points": 23
+    },
+    {
      "eventSlug": "vegas-rq",
      "eventName": "Las Vegas Regional Qualifier",
      "date": "2026-03-04",
@@ -15068,6 +20139,29 @@
      "overallRank": 2,
      "legend": "Draven, Glorious Executioner",
      "champion": "Draven, Vanquisher"
+    }
+   ]
+  },
+  {
+   "slug": "ttb-digggi",
+   "name": "TTB digggi",
+   "handles": [
+    "TTB digggi"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 262,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "1-5-0",
+     "points": 3
     }
    ]
   },
@@ -15118,6 +20212,29 @@
    ]
   },
   {
+   "slug": "uncle-iroh",
+   "name": "Uncle Iroh",
+   "handles": [
+    "Uncle Iroh"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 210,
+     "legend": "Vex, Gloomist",
+     "champion": "",
+     "record": "2-4-0",
+     "points": 6
+    }
+   ]
+  },
+  {
    "slug": "urlichmtg",
    "name": "urlichmtg",
    "handles": [
@@ -15135,6 +20252,20 @@
      "overallRank": 348,
      "legend": "Kai'Sa, Daughter of the Void",
      "champion": "Kai'Sa, Survivor",
+     "record": "0-3-0",
+     "points": 0
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 293,
+     "legend": "Riven, The Exile",
+     "champion": "",
      "record": "0-3-0",
      "points": 0
     },
@@ -15256,6 +20387,20 @@
    ],
    "results": [
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Top 16",
+     "tier": "t16",
+     "overallRank": 15,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "8-3-1",
+     "points": 25
+    },
+    {
      "eventSlug": "bologna-rq",
      "eventName": "Bologna Regional Qualifier",
      "date": "2026-02-25",
@@ -15360,6 +20505,20 @@
      "points": 9
     },
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 19,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "8-3-1",
+     "points": 25
+    },
+    {
      "eventSlug": "utrecht-rq",
      "eventName": "Utrecht Regional Qualifier",
      "date": "2026-06-14",
@@ -15441,6 +20600,20 @@
      "champion": "Diana, Lunari",
      "record": "3-3-0",
      "points": 9
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Top 16",
+     "tier": "t16",
+     "overallRank": 14,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "8-3-1",
+     "points": 25
     },
     {
      "eventSlug": "los-angeles-rq",
@@ -15529,6 +20702,20 @@
    ],
    "results": [
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 235,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "2-4-0",
+     "points": 6
+    },
+    {
      "eventSlug": "los-angeles-rq",
      "eventName": "Los Angeles Regional Qualifier",
      "date": "2026-09-30",
@@ -15551,6 +20738,29 @@
      "overallRank": 43,
      "legend": "Fiora, Grand Duelist",
      "champion": "Fiora, Victorious"
+    }
+   ]
+  },
+  {
+   "slug": "wantendo",
+   "name": "Wantendo",
+   "handles": [
+    "Wantendo"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 224,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "2-3-0",
+     "points": 6
     }
    ]
   },
@@ -15581,7 +20791,8 @@
    "slug": "wasianswag",
    "name": "CATL WasianSwag",
    "handles": [
-    "CATL WasianSwag"
+    "CATL WasianSwag",
+    "WasianSwag"
    ],
    "results": [
     {
@@ -15595,6 +20806,20 @@
      "overallRank": 138,
      "legend": "Nasus, Curator of the Sands",
      "champion": "Nasus, Ascended",
+     "record": "3-3-0",
+     "points": 9
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 141,
+     "legend": "Riven, The Exile",
+     "champion": "",
      "record": "3-3-0",
      "points": 9
     }
@@ -15620,6 +20845,20 @@
      "champion": "Nasus, Ascended",
      "record": "10-2-0",
      "points": 30
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 107,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "3-2-1",
+     "points": 10
     }
    ]
   },
@@ -15647,6 +20886,29 @@
    ]
   },
   {
+   "slug": "willy",
+   "name": "Willy",
+   "handles": [
+    "Willy"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 181,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "2-3-1",
+     "points": 7
+    }
+   ]
+  },
+  {
    "slug": "wojtek",
    "name": "wojtek",
    "handles": [
@@ -15666,6 +20928,20 @@
      "champion": "Nasus, Ascended",
      "record": "6-6-0",
      "points": 18
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 112,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "3-2-1",
+     "points": 10
     },
     {
      "eventSlug": "bologna-rq",
@@ -15703,6 +20979,75 @@
    ]
   },
   {
+   "slug": "wooneg",
+   "name": "Wooneg",
+   "handles": [
+    "Wooneg"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 102,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "3-2-1",
+     "points": 10
+    }
+   ]
+  },
+  {
+   "slug": "woutsie007",
+   "name": "Woutsie007",
+   "handles": [
+    "Woutsie007"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 279,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "0-1-2",
+     "points": 2
+    }
+   ]
+  },
+  {
+   "slug": "wscieklyarbuz",
+   "name": "WscieklyArbuz",
+   "handles": [
+    "WscieklyArbuz"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Top 16",
+     "tier": "t16",
+     "overallRank": 12,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "8-3-1",
+     "points": 25
+    }
+   ]
+  },
+  {
    "slug": "wugtrio",
    "name": "Wugtrio",
    "handles": [
@@ -15721,6 +21066,29 @@
      "legend": "Irelia, Blade Dancer",
      "champion": "Irelia, Fervent",
      "record": "2-3-0",
+     "points": 6
+    }
+   ]
+  },
+  {
+   "slug": "x2y1-zotta",
+   "name": "X2Y1 Zotta",
+   "handles": [
+    "X2Y1 Zotta"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 220,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "2-4-0",
      "points": 6
     }
    ]
@@ -15828,6 +21196,29 @@
    ]
   },
   {
+   "slug": "xenonwon",
+   "name": "XeNonWoN",
+   "handles": [
+    "XeNonWoN"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 60,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "7-5-0",
+     "points": 21
+    }
+   ]
+  },
+  {
    "slug": "xjonag",
    "name": "xjonag",
    "handles": [
@@ -15871,6 +21262,20 @@
      "champion": "Rek'Sai, Breacher",
      "record": "5-3-0",
      "points": 15
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 52,
+     "legend": "Rek'Sai, Void Burrower",
+     "champion": "",
+     "record": "7-4-1",
+     "points": 22
     },
     {
      "eventSlug": "lille-rq",
@@ -15943,6 +21348,29 @@
    ]
   },
   {
+   "slug": "ybe-cziker",
+   "name": "YBE cziker",
+   "handles": [
+    "YBE cziker"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 53,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "7-4-1",
+     "points": 22
+    }
+   ]
+  },
+  {
    "slug": "ybe-fsk-piorro",
    "name": "YBE FSK piorro",
    "handles": [
@@ -15962,6 +21390,52 @@
      "champion": "Azir, Sovereign",
      "record": "8-4-0",
      "points": 24
+    }
+   ]
+  },
+  {
+   "slug": "ybe-piorro",
+   "name": "YBE piorro",
+   "handles": [
+    "YBE piorro"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 125,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
+    }
+   ]
+  },
+  {
+   "slug": "ycastor",
+   "name": "TSS YCastor",
+   "handles": [
+    "TSS YCastor"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 119,
+     "legend": "Kai'Sa, Daughter of the Void",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
     }
    ]
   },
@@ -16006,6 +21480,20 @@
      "champion": "Rengar, Trophy Hunter",
      "record": "1-3-0",
      "points": 3
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 278,
+     "legend": "Rengar, Pridestalker",
+     "champion": "",
+     "record": "0-1-2",
+     "points": 2
     }
    ]
   },
@@ -16062,6 +21550,29 @@
      "overallRank": 41,
      "legend": "Master Yi, Wuju Master",
      "champion": "Master Yi, Tempered"
+    }
+   ]
+  },
+  {
+   "slug": "yuuto",
+   "name": "TSS Yuuto",
+   "handles": [
+    "TSS Yuuto"
+   ],
+   "results": [
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 2",
+     "tier": "d2",
+     "overallRank": 40,
+     "legend": "Kennen, Heart of the Tempest",
+     "champion": "",
+     "record": "7-3-2",
+     "points": 23
     }
    ]
   },
@@ -16200,6 +21711,20 @@
    ],
    "results": [
     {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 244,
+     "legend": "Viktor, Herald of the Arcane",
+     "champion": "",
+     "record": "1-4-0",
+     "points": 3
+    },
+    {
      "eventSlug": "barcelona-rq",
      "eventName": "Barcelona Regional Qualifier",
      "date": "2026-08-26",
@@ -16269,6 +21794,20 @@
      "champion": "Fiora, Victorious",
      "record": "2-4-0",
      "points": 6
+    },
+    {
+     "eventSlug": "stuttgart-rc",
+     "eventName": "European Regional Championship",
+     "date": "2026-11-06",
+     "kind": "RC",
+     "deckId": null,
+     "placement": "Day 1",
+     "tier": "d1",
+     "overallRank": 164,
+     "legend": "Riven, The Exile",
+     "champion": "",
+     "record": "3-3-0",
+     "points": 9
     },
     {
      "eventSlug": "vancouver-rq",
