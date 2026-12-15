@@ -3209,7 +3209,7 @@
    "id": "barcelona-rq-22",
    "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png",
    "championImg": "3e284397713abb21d2c8d9b85202ab65d21689e9-744x1039.png",
-   "playerSlug": "dhawally",
+   "playerSlug": "gg-dhawally",
    "placement": "Best of",
    "tier": "bo",
    "price": {
@@ -3594,7 +3594,7 @@
    "id": "barcelona-rq-20",
    "legendImg": "b01b2d0454ceeffdc106c4c64a390b275ebf390b-744x1039.png",
    "championImg": "7600d6cea66e8146ea2202f72cb9035cb44608a3-744x1039.png",
-   "playerSlug": "v0lkata2",
+   "playerSlug": "glt-v0lkata2",
    "placement": "Best of",
    "tier": "bo",
    "price": {
@@ -5039,7 +5039,7 @@
    "id": "barcelona-rq-12",
    "legendImg": "aa316eb1b01c8d036eaba84b03909027fe69f6e2-744x1039.png",
    "championImg": "be97ca6a33e25b85a04ec1b3a163b31f141776cf-744x1039.png",
-   "playerSlug": "ghosterdriver",
+   "playerSlug": "nrwghosterdriver",
    "placement": "Best of",
    "tier": "bo",
    "price": {
@@ -10453,7 +10453,7 @@
    "day2": true,
    "placement": "Day 2",
    "tier": "d2",
-   "deckId": null,
+   "deckId": "barcelona-rq-22",
    "matches": [
     {
      "stage": "swiss",
@@ -11172,7 +11172,7 @@
    "day2": true,
    "placement": "Day 2",
    "tier": "d2",
-   "deckId": null,
+   "deckId": "barcelona-rq-20",
    "matches": [
     {
      "stage": "swiss",
@@ -26866,7 +26866,7 @@
    "day2": true,
    "placement": "Day 2",
    "tier": "d2",
-   "deckId": null,
+   "deckId": "barcelona-rq-12",
    "matches": [
     {
      "stage": "swiss",

@@ -1563,7 +1563,7 @@
    "id": "vegas-rq-26",
    "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
    "championImg": "fe05fa55781f8036f8bfc9c10bba94326a0c8cc9-744x1039.png",
-   "playerSlug": "deluxephilcheese",
+   "playerSlug": "deluxephilcheeze",
    "placement": "Top 8",
    "tier": "t8",
    "price": {
@@ -3113,7 +3113,7 @@
    "id": "vegas-rq-17",
    "legendImg": "2db78549c30d8f9012af797fe075c4dc2355ec5d-744x1039.png",
    "championImg": "5470aaad3bdb7ff5d2e605b07d93cedb7254c54d-744x1039.png",
-   "playerSlug": "vouz",
+   "playerSlug": "cb-vouz",
    "placement": "Best of",
    "tier": "bo",
    "price": {
@@ -3668,7 +3668,7 @@
    "id": "vegas-rq-14",
    "legendImg": "9723181e3392bb61c2aabc804a44f7b0558cedf1-744x1039.png",
    "championImg": "ca8a2e11dd78dd09ad1c9ad3a23e5699254b947e-744x1039.png",
-   "playerSlug": "fly-t1-ls",
+   "playerSlug": "t1-ls",
    "placement": "Best of",
    "tier": "bo",
    "price": {
@@ -3833,7 +3833,7 @@
    "id": "vegas-rq-13",
    "legendImg": "44885d811b70621b188d9813b2b10b5cff1b81e6-744x1039.png",
    "championImg": "17d0793ad495727e67bb1c94ae0e11cd4705870f-744x1039.png",
-   "playerSlug": "vekx3r",
+   "playerSlug": "cb-vekx3r",
    "placement": "Best of",
    "tier": "bo",
    "price": {
@@ -5038,7 +5038,7 @@
    "id": "vegas-rq-6",
    "legendImg": "e0635cebc3dd8ee5355dbbc090ca27ebeacebad7-744x1039.png",
    "championImg": "3c7b219245cd6c6ee835974dd74771bc605289de-744x1039.png",
-   "playerSlug": "sly",
+   "playerSlug": "pp-sly",
    "placement": "Best of",
    "tier": "bo",
    "price": {
@@ -6083,7 +6083,7 @@
    "id": "vegas-rq-0",
    "legendImg": "e7185deb46f17770802d06aeddfe3b929afff880-744x1039.png",
    "championImg": "cbf2c12d69a86566e4cda07050b2d4495e40187e-744x1039.png",
-   "playerSlug": "duality",
+   "playerSlug": "jonathan-o",
    "placement": "Best of",
    "tier": "bo",
    "price": {
@@ -6801,7 +6801,7 @@
    "day2": true,
    "placement": "Top 8",
    "tier": "t8",
-   "deckId": null,
+   "deckId": "vegas-rq-26",
    "matches": [
     {
      "stage": "swiss",
@@ -7049,7 +7049,8 @@
    "rank": 8,
    "player": "DSG Alanzq",
    "playerSlug": "alanzq",
-   "legend": null,
+   "legend": "Ezreal, Prodigal Explorer",
+   "legendImg": "d0e143d9edbc14971b2a7b463b3c25b2b6a0c098-744x1039.png",
    "record": "11-2-0",
    "points": 33,
    "day2": true,
@@ -11969,7 +11970,7 @@
    "day2": true,
    "placement": "Day 2",
    "tier": "d2",
-   "deckId": null,
+   "deckId": "vegas-rq-17",
    "matches": [
     {
      "stage": "swiss",
@@ -13643,7 +13644,7 @@
    "day2": true,
    "placement": "Day 2",
    "tier": "d2",
-   "deckId": null,
+   "deckId": "vegas-rq-14",
    "matches": [
     {
      "stage": "swiss",
@@ -14122,7 +14123,7 @@
    "day2": true,
    "placement": "Day 2",
    "tier": "d2",
-   "deckId": null,
+   "deckId": "vegas-rq-13",
    "matches": [
     {
      "stage": "swiss",
@@ -22137,7 +22138,7 @@
    "day2": true,
    "placement": "Day 2",
    "tier": "d2",
-   "deckId": null,
+   "deckId": "vegas-rq-6",
    "matches": [
     {
      "stage": "swiss",
@@ -43461,7 +43462,7 @@
    "day2": false,
    "placement": "Day 1",
    "tier": "d1",
-   "deckId": null,
+   "deckId": "vegas-rq-0",
    "matches": [
     {
      "stage": "swiss",
@@ -115701,7 +115702,8 @@
    "rank": 1602,
    "player": "Prismaticismism",
    "playerSlug": "prismaticismism",
-   "legend": null,
+   "legend": "Draven, Glorious Executioner",
+   "legendImg": "b01b2d0454ceeffdc106c4c64a390b275ebf390b-744x1039.png",
    "record": "0-1-0",
    "points": 0,
    "day2": false,
@@ -117067,8 +117069,9 @@
        "wins": 0,
        "winner": false,
        "playerSlug": "alanzq",
-       "legend": null,
-       "deckId": "vegas-rq-24"
+       "legend": "Ezreal, Prodigal Explorer",
+       "deckId": "vegas-rq-24",
+       "legendImg": "d0e143d9edbc14971b2a7b463b3c25b2b6a0c098-744x1039.png"
       }
      ]
     },
@@ -117082,7 +117085,7 @@
        "winner": false,
        "playerSlug": "deluxephilcheeze",
        "legend": "Irelia, Blade Dancer",
-       "deckId": null,
+       "deckId": "vegas-rq-26",
        "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png"
       },
       {

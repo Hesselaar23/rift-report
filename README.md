@@ -28,7 +28,8 @@ data/legends.json               legend card codes ("unl-193") → names ("Vex, G
         ▼
 pipeline/lib/site.mjs           events + players (+ legends filled in from champions)
         ▼
-web/src/data/site.json          bundled: event list + every player's results
+web/src/data/site.json          bundled: event list, legend art, player count
+web/public/data/players.json    fetched by the home, players and player pages: every player's results
 web/public/data/events/*.json   fetched per event: decks, legend table, roster
 ```
 

@@ -1402,7 +1402,7 @@
    "id": "sydney-rq-41",
    "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
    "championImg": "fe05fa55781f8036f8bfc9c10bba94326a0c8cc9-744x1039.png",
-   "playerSlug": "ghosterdriver",
+   "playerSlug": "nrwghosterdriver",
    "placement": "Top 8",
    "tier": "t8",
    "price": {
@@ -2257,7 +2257,7 @@
    "id": "sydney-rq-32",
    "legendImg": "b01b2d0454ceeffdc106c4c64a390b275ebf390b-744x1039.png",
    "championImg": "7600d6cea66e8146ea2202f72cb9035cb44608a3-744x1039.png",
-   "playerSlug": "micah-catelan",
+   "playerSlug": "abysstcg-micah",
    "placement": "Top 16",
    "tier": "t16",
    "price": {
@@ -3623,7 +3623,7 @@
    "id": "sydney-rq-24",
    "legendImg": "0472274c49f6540858758ebf9bd2f107a601541a-744x1039.png",
    "championImg": "088970936fc800bd2c4b36636734e16c83e1c8f9-744x1039.png",
-   "playerSlug": "yellow-castor",
+   "playerSlug": "ycastor",
    "placement": "Best of",
    "tier": "bo",
    "price": {
@@ -6133,7 +6133,7 @@
    "id": "sydney-rq-9",
    "legendImg": "44885d811b70621b188d9813b2b10b5cff1b81e6-744x1039.png",
    "championImg": "17d0793ad495727e67bb1c94ae0e11cd4705870f-744x1039.png",
-   "playerSlug": "obscurity",
+   "playerSlug": "ryzepeanuthead",
    "placement": "Best of",
    "tier": "bo",
    "price": {
@@ -7693,7 +7693,7 @@
    "id": "sydney-rq-0",
    "legendImg": "e7185deb46f17770802d06aeddfe3b929afff880-744x1039.png",
    "championImg": "cbf2c12d69a86566e4cda07050b2d4495e40187e-744x1039.png",
-   "playerSlug": "duality",
+   "playerSlug": "tlp-duality",
    "placement": "Best of",
    "tier": "bo",
    "price": {
@@ -8275,13 +8275,14 @@
    "rank": 5,
    "player": "NRWGhosterdriver",
    "playerSlug": "nrwghosterdriver",
-   "legend": null,
+   "legend": "Irelia, Blade Dancer",
+   "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
    "record": "11-1-1",
    "points": 34,
    "day2": true,
    "placement": "Top 8",
    "tier": "t8",
-   "deckId": null,
+   "deckId": "sydney-rq-41",
    "matches": [
     {
      "stage": "swiss",
@@ -8657,7 +8658,8 @@
    "rank": 8,
    "player": "DSG Alanzq",
    "playerSlug": "alanzq",
-   "legend": null,
+   "legend": "Diana, Scorn of the Moon",
+   "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png",
    "record": "11-2-0",
    "points": 33,
    "day2": true,
@@ -8911,7 +8913,7 @@
    "day2": true,
    "placement": "Top 16",
    "tier": "t16",
-   "deckId": null,
+   "deckId": "sydney-rq-32",
    "matches": [
     {
      "stage": "swiss",
@@ -10704,7 +10706,7 @@
    "day2": true,
    "placement": "Day 2",
    "tier": "d2",
-   "deckId": null,
+   "deckId": "sydney-rq-24",
    "matches": [
     {
      "stage": "swiss",
@@ -26140,7 +26142,7 @@
    "day2": true,
    "placement": "Day 2",
    "tier": "d2",
-   "deckId": null,
+   "deckId": "sydney-rq-9",
    "matches": [
     {
      "stage": "swiss",
@@ -38118,7 +38120,7 @@
    "day2": false,
    "placement": "Day 1",
    "tier": "d1",
-   "deckId": null,
+   "deckId": "sydney-rq-0",
    "matches": [
     {
      "stage": "swiss",
@@ -97733,7 +97735,8 @@
    "rank": 1198,
    "player": "Ppoong",
    "playerSlug": "ppoong",
-   "legend": null,
+   "legend": "Kha'Zix, Voidreaver",
+   "legendImg": "a5db0b3340a189de1cf9d8174b11eb583f19ea28-744x1039.png",
    "record": "1-3-0",
    "points": 3,
    "day2": false,
@@ -103635,8 +103638,9 @@
        "wins": 0,
        "winner": false,
        "playerSlug": "alanzq",
-       "legend": null,
-       "deckId": "sydney-rq-40"
+       "legend": "Diana, Scorn of the Moon",
+       "deckId": "sydney-rq-40",
+       "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png"
       }
      ]
     },
@@ -103649,8 +103653,9 @@
        "wins": 0,
        "winner": false,
        "playerSlug": "nrwghosterdriver",
-       "legend": null,
-       "deckId": null
+       "legend": "Irelia, Blade Dancer",
+       "deckId": "sydney-rq-41",
+       "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png"
       },
       {
        "name": "EEP Bonk Repeat",

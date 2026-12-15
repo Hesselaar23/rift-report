@@ -698,7 +698,7 @@
    "id": "lille-rq-26",
    "legendImg": "8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png",
    "championImg": "0e16976cd6d7ee5a874be9351b428671990fbd25-744x1039.png",
-   "playerSlug": "schorn",
+   "playerSlug": "404-schorn",
    "placement": "Finalist",
    "tier": "t2",
    "price": {
@@ -1228,7 +1228,7 @@
    "id": "lille-rq-23",
    "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
    "championImg": "fe05fa55781f8036f8bfc9c10bba94326a0c8cc9-744x1039.png",
-   "playerSlug": "natureal",
+   "playerSlug": "muc-natureal",
    "placement": "Top 8",
    "tier": "t8",
    "price": {
@@ -1583,7 +1583,7 @@
    "id": "lille-rq-29",
    "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
    "championImg": "fe05fa55781f8036f8bfc9c10bba94326a0c8cc9-744x1039.png",
-   "playerSlug": "tinodluffy",
+   "playerSlug": "mmtcg-tinodluffy",
    "placement": "Top 8",
    "tier": "t8",
    "price": {
@@ -1758,7 +1758,7 @@
    "id": "lille-rq-28",
    "legendImg": "8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png",
    "championImg": "0e16976cd6d7ee5a874be9351b428671990fbd25-744x1039.png",
-   "playerSlug": "barczek",
+   "playerSlug": "jstr-barczek",
    "placement": "Top 8",
    "tier": "t8",
    "price": {
@@ -2118,7 +2118,7 @@
    "id": "lille-rq-21",
    "legendImg": "33e3d5596de0f560087d40414d62b8245d1dbb0d-744x1039.png",
    "championImg": "f5ba378ce4dad16d17e001814e091d5f484f2681-744x1039.png",
-   "playerSlug": "boky",
+   "playerSlug": "gg-boky",
    "placement": "Best of",
    "tier": "bo",
    "price": {
@@ -2488,7 +2488,7 @@
    "id": "lille-rq-19",
    "legendImg": "d0e143d9edbc14971b2a7b463b3c25b2b6a0c098-744x1039.png",
    "championImg": "b48d6242ceb84c3eae7109317d51efaf1e56c9c3-744x1039.png",
-   "playerSlug": "afrozial",
+   "playerSlug": "ft-afrozial",
    "placement": "Best of",
    "tier": "bo",
    "price": {
@@ -4018,7 +4018,7 @@
    "id": "lille-rq-10",
    "legendImg": "c6ddf49d7249bc8ac194fd9b194bfcb8857a4466-744x1039.png",
    "championImg": "3d425589c74dbff818fa09db134fdd8bb7136420-744x1039.png",
-   "playerSlug": "tempetedelaneige",
+   "playerSlug": "hxn-tempete",
    "placement": "Best of",
    "tier": "bo",
    "price": {
@@ -4178,7 +4178,7 @@
    "id": "lille-rq-9",
    "legendImg": "fd060882c32a8deac04aea4241c6ab7b97236a05-744x1039.png",
    "championImg": "cb07b4adc6e301fae973ab13156028390facbad2-744x1039.png",
-   "playerSlug": "tenrjihs",
+   "playerSlug": "lnd-brainu",
    "placement": "Best of",
    "tier": "bo",
    "price": {
@@ -5922,7 +5922,7 @@
    "day2": true,
    "placement": "Finalist",
    "tier": "t2",
-   "deckId": null,
+   "deckId": "lille-rq-26",
    "matches": [
     {
      "stage": "swiss",
@@ -6338,7 +6338,7 @@
    "day2": true,
    "placement": "Top 8",
    "tier": "t8",
-   "deckId": null,
+   "deckId": "lille-rq-23",
    "matches": [
     {
      "stage": "swiss",
@@ -6594,7 +6594,7 @@
    "day2": true,
    "placement": "Top 8",
    "tier": "t8",
-   "deckId": null,
+   "deckId": "lille-rq-29",
    "matches": [
     {
      "stage": "swiss",
@@ -6722,7 +6722,7 @@
    "day2": true,
    "placement": "Top 8",
    "tier": "t8",
-   "deckId": null,
+   "deckId": "lille-rq-28",
    "matches": [
     {
      "stage": "swiss",
@@ -7929,7 +7929,7 @@
    "day2": true,
    "placement": "Day 2",
    "tier": "d2",
-   "deckId": null,
+   "deckId": "lille-rq-21",
    "matches": [
     {
      "stage": "swiss",
@@ -8768,7 +8768,7 @@
    "day2": true,
    "placement": "Day 2",
    "tier": "d2",
-   "deckId": null,
+   "deckId": "lille-rq-19",
    "matches": [
     {
      "stage": "swiss",
@@ -9839,7 +9839,8 @@
    "rank": 34,
    "player": "MICE xTacio",
    "playerSlug": "xtacio",
-   "legend": null,
+   "legend": "Rek'Sai, Void Burrower",
+   "legendImg": "2db78549c30d8f9012af797fe075c4dc2355ec5d-744x1039.png",
    "record": "10-3-0",
    "points": 30,
    "day2": true,
@@ -22061,7 +22062,7 @@
    "day2": true,
    "placement": "Day 2",
    "tier": "d2",
-   "deckId": null,
+   "deckId": "lille-rq-10",
    "matches": [
     {
      "stage": "swiss",
@@ -24455,7 +24456,7 @@
    "day2": true,
    "placement": "Day 2",
    "tier": "d2",
-   "deckId": null,
+   "deckId": "lille-rq-9",
    "matches": [
     {
      "stage": "swiss",
@@ -31706,7 +31707,8 @@
    "rank": 217,
    "player": "Noobvengador",
    "playerSlug": "noobvengador",
-   "legend": null,
+   "legend": "Garen, Might of Demacia",
+   "legendImg": "e7185deb46f17770802d06aeddfe3b929afff880-744x1039.png",
    "record": "8-5-0",
    "points": 24,
    "day2": true,
@@ -147606,7 +147608,7 @@
        "winner": false,
        "playerSlug": "jstr-barczek",
        "legend": "Master Yi, Wuju Bladesman",
-       "deckId": null,
+       "deckId": "lille-rq-28",
        "legendImg": "8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png"
       }
      ]
@@ -147646,7 +147648,7 @@
        "winner": false,
        "playerSlug": "muc-natureal",
        "legend": "Irelia, Blade Dancer",
-       "deckId": null,
+       "deckId": "lille-rq-23",
        "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png"
       },
       {
@@ -147656,7 +147658,7 @@
        "winner": true,
        "playerSlug": "404-schorn",
        "legend": "Master Yi, Wuju Bladesman",
-       "deckId": null,
+       "deckId": "lille-rq-26",
        "legendImg": "8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png"
       }
      ]
@@ -147681,7 +147683,7 @@
        "winner": false,
        "playerSlug": "mmtcg-tinodluffy",
        "legend": "Irelia, Blade Dancer",
-       "deckId": null,
+       "deckId": "lille-rq-29",
        "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png"
       }
      ]
@@ -147726,7 +147728,7 @@
        "winner": true,
        "playerSlug": "404-schorn",
        "legend": "Master Yi, Wuju Bladesman",
-       "deckId": null,
+       "deckId": "lille-rq-26",
        "legendImg": "8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png"
       },
       {
@@ -147766,7 +147768,7 @@
        "winner": false,
        "playerSlug": "404-schorn",
        "legend": "Master Yi, Wuju Bladesman",
-       "deckId": null,
+       "deckId": "lille-rq-26",
        "legendImg": "8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png"
       }
      ]

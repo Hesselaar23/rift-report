@@ -12,7 +12,7 @@
   "inProgress": false,
   "champion": {
    "player": "Gorica",
-   "playerSlug": "gorica",
+   "playerSlug": "nrg-gorica",
    "legend": "Akali, Rogue Assassin"
   },
   "sourceUrl": "https://playriftbound.com/en-us/news/organizedplay/singapores-top-decks/",
@@ -663,7 +663,7 @@
    "id": "singapore-rq-32",
    "legendImg": "0d53b477ed43fb9bbed84858443a606b2b51a2b5-744x1039.png",
    "championImg": "564e5f35ae39b6604290e83f39ffb61c2b2b9175-744x1039.png",
-   "playerSlug": "gorica",
+   "playerSlug": "nrg-gorica",
    "placement": "Champion",
    "tier": "t1",
    "price": {
@@ -2668,7 +2668,7 @@
    "id": "singapore-rq-26",
    "legendImg": "d0e143d9edbc14971b2a7b463b3c25b2b6a0c098-744x1039.png",
    "championImg": "b48d6242ceb84c3eae7109317d51efaf1e56c9c3-744x1039.png",
-   "playerSlug": "fafafgvcwrqrebcg",
+   "playerSlug": "camerenk",
    "placement": "Top 16",
    "tier": "t16",
    "price": {
@@ -2843,7 +2843,7 @@
    "id": "singapore-rq-25",
    "legendImg": "2db78549c30d8f9012af797fe075c4dc2355ec5d-744x1039.png",
    "championImg": "999e2d25ea32da971e7b99b6e75558286c17949e-744x1039.png",
-   "playerSlug": "sashkoenaislabiq",
+   "playerSlug": "glt-tsar",
    "placement": "Top 16",
    "tier": "t16",
    "price": {
@@ -3583,7 +3583,7 @@
    "id": "singapore-rq-21",
    "legendImg": "b01b2d0454ceeffdc106c4c64a390b275ebf390b-744x1039.png",
    "championImg": "7600d6cea66e8146ea2202f72cb9035cb44608a3-744x1039.png",
-   "playerSlug": "v0lkata2",
+   "playerSlug": "glt-v0lkata2",
    "placement": "Best of",
    "tier": "bo",
    "price": {
@@ -4153,7 +4153,7 @@
    "id": "singapore-rq-18",
    "legendImg": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
    "championImg": "fe05fa55781f8036f8bfc9c10bba94326a0c8cc9-744x1039.png",
-   "playerSlug": "big-willy-dfoe",
+   "playerSlug": "ipo-bigwillydfoe",
    "placement": "Best of",
    "tier": "bo",
    "price": {
@@ -7473,7 +7473,7 @@
    "day2": true,
    "placement": "Champion",
    "tier": "t1",
-   "deckId": null,
+   "deckId": "singapore-rq-32",
    "matches": [
     {
      "stage": "swiss",
@@ -9021,7 +9021,7 @@
    "day2": true,
    "placement": "Top 16",
    "tier": "t16",
-   "deckId": null,
+   "deckId": "singapore-rq-26",
    "matches": [
     {
      "stage": "swiss",
@@ -9141,7 +9141,7 @@
    "day2": true,
    "placement": "Top 16",
    "tier": "t16",
-   "deckId": null,
+   "deckId": "singapore-rq-25",
    "matches": [
     {
      "stage": "swiss",
@@ -10699,7 +10699,7 @@
    "day2": true,
    "placement": "Day 2",
    "tier": "d2",
-   "deckId": null,
+   "deckId": "singapore-rq-21",
    "matches": [
     {
      "stage": "swiss",
@@ -12016,7 +12016,7 @@
    "day2": true,
    "placement": "Day 2",
    "tier": "d2",
-   "deckId": null,
+   "deckId": "singapore-rq-18",
    "matches": [
     {
      "stage": "swiss",
@@ -152812,7 +152812,8 @@
    "rank": 2025,
    "player": "Ashenfaced",
    "playerSlug": "ashenfaced",
-   "legend": null,
+   "legend": "Ivern, Green Father",
+   "legendImg": "a2ca02d26c1e95db03690729bd31113bda7e4140-744x1039.png",
    "record": "0-4-0",
    "points": 0,
    "day2": false,
@@ -153990,7 +153991,7 @@
        "winner": true,
        "playerSlug": "nrg-gorica",
        "legend": "Akali, Rogue Assassin",
-       "deckId": null,
+       "deckId": "singapore-rq-32",
        "legendImg": "0d53b477ed43fb9bbed84858443a606b2b51a2b5-744x1039.png"
       }
      ]
@@ -154060,7 +154061,7 @@
        "winner": true,
        "playerSlug": "nrg-gorica",
        "legend": "Akali, Rogue Assassin",
-       "deckId": null,
+       "deckId": "singapore-rq-32",
        "legendImg": "0d53b477ed43fb9bbed84858443a606b2b51a2b5-744x1039.png"
       },
       {
@@ -154100,7 +154101,7 @@
        "winner": true,
        "playerSlug": "nrg-gorica",
        "legend": "Akali, Rogue Assassin",
-       "deckId": null,
+       "deckId": "singapore-rq-32",
        "legendImg": "0d53b477ed43fb9bbed84858443a606b2b51a2b5-744x1039.png"
       }
      ]

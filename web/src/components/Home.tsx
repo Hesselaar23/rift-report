@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
-import type { PlayerResult, Tier } from "@/types";
-import { SITE } from "@/lib/data";
+import type { PlayerResult, PlayerSummary, Tier } from "@/types";
+import { SITE, usePlayers } from "@/lib/data";
 import { artSrc } from "@/lib/cards";
 import { baseLegend, TIER_LABEL, TIER_ORDER } from "@/lib/format";
 import { href } from "@/lib/route";
@@ -15,11 +15,11 @@ const isTop8 = (r: PlayerResult) => TOP8.includes(r.tier);
 const byName = (a: string, b: string) => (a.toLowerCase() < b.toLowerCase() ? -1 : a.toLowerCase() > b.toLowerCase() ? 1 : 0);
 const LIST = 10;
 
-const results = SITE.players.flatMap((p) => p.results);
 const totalDecks = SITE.events.reduce((a, e) => a + e.deckCount, 0);
 
 /** Legends ranked by top-8 finishes across every event (then wins, then decks). */
-const META = (() => {
+function metaOf(players: PlayerSummary[]) {
+  const results = players.flatMap((p) => p.results);
   const m = new Map<string, { legend: string; top8: number; wins: number; decks: number }>();
   for (const r of results) {
     if (!r.legend) continue;
@@ -33,10 +33,10 @@ const META = (() => {
     .filter((s) => s.top8 > 0)
     .sort((a, b) => b.top8 - a.top8 || b.wins - a.wins || b.decks - a.decks || byName(a.legend, b.legend))
     .slice(0, LIST);
-})();
+}
 
 /** Players ranked by top-8 finishes (then wins, then events). */
-const CONSISTENT = SITE.players
+const consistentOf = (players: PlayerSummary[]) => players
   .map((p) => {
     const top8 = p.results.filter(isTop8).length;
     return {
@@ -52,20 +52,20 @@ const CONSISTENT = SITE.players
   .sort((a, b) => b.top8 - a.top8 || b.wins - a.wins || b.events - a.events || byName(a.p.name, b.p.name))
   .slice(0, LIST);
 
-function PlayerSearch() {
+function PlayerSearch({ players }: { players: PlayerSummary[] | null }) {
   const [q, setQ] = useState("");
   const hits = useMemo(() => {
     const n = q.trim().toLowerCase();
-    if (!n) return [];
-    return SITE.players.filter((p) => [p.name, ...p.handles].some((h) => h.toLowerCase().includes(n))).slice(0, 8);
-  }, [q]);
+    if (!n || !players) return [];
+    return players.filter((p) => [p.name, ...p.handles].some((h) => h.toLowerCase().includes(n))).slice(0, 8);
+  }, [q, players]);
   return (
     <div className="relative w-full sm:w-80">
       <Search className="absolute left-3 top-1/2 size-4 -translate-y-1/2 text-muted-foreground" />
       <Input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search players…" className="pl-9" aria-label="Search players" />
       {q.trim() && (
         <Card className="absolute inset-x-0 top-full z-20 mt-1 gap-0 p-1">
-          {hits.length ? hits.map((p) => (
+          {!players ? <div className="px-3 py-2 text-sm text-muted-foreground">Loading players…</div> : hits.length ? hits.map((p) => (
             <a key={p.slug} href={href({ name: "player", slug: p.slug })} className="rounded-md px-3 py-2 text-sm hover:bg-muted">
               {p.name}
             </a>
@@ -89,6 +89,10 @@ function SectionTitle({ title, sub, more }: { title: string; sub?: string; more?
 }
 
 export function Home() {
+  const { players, error } = usePlayers();
+  const META = useMemo(() => (players ? metaOf(players) : []), [players]);
+  const CONSISTENT = useMemo(() => (players ? consistentOf(players) : []), [players]);
+  const status = error ?? (players ? null : "Loading…");
   const maxTop8 = META[0]?.top8 ?? 1;
   return (
     <div className="space-y-12">
@@ -98,11 +102,11 @@ export function Home() {
           <h1 className="mt-2 text-4xl sm:text-5xl font-extrabold leading-none rb-title">Riftbound Regionals</h1>
           <p className="mt-3 text-sm text-muted-foreground">
             <b className="text-foreground">{SITE.events.length}</b> events ·{" "}
-            <b className="text-foreground">{SITE.players.length}</b> players ·{" "}
+            <b className="text-foreground">{SITE.playerCount}</b> players ·{" "}
             <b className="text-foreground">{totalDecks}</b> decklists. Updated every few hours from Riot's published results.
           </p>
         </div>
-        <PlayerSearch />
+        <PlayerSearch players={players} />
       </header>
 
       <section>
@@ -114,6 +118,7 @@ export function Home() {
         <section>
           <SectionTitle title="Meta across all events" sub="Legends by top-8 finishes" />
           <Card className="gap-0 p-2">
+            {status && <p className="px-2 py-1.5 text-sm text-muted-foreground">{status}</p>}
             {META.map((s) => {
               const art = SITE.legendArt[s.legend];
               return (
@@ -141,6 +146,7 @@ export function Home() {
         <section>
           <SectionTitle title="Most consistent players" sub="Most top-8 finishes" more={{ label: "All players", to: href({ name: "players" }) }} />
           <Card className="gap-0 p-2">
+            {status && <p className="px-2 py-1.5 text-sm text-muted-foreground">{status}</p>}
             {CONSISTENT.map(({ p, top8, wins, best, legends }, i) => (
               <a key={p.slug} href={href({ name: "player", slug: p.slug })} className="flex items-center gap-3 rounded-lg px-2 py-2 hover:bg-muted/50">
                 <span className="w-5 text-right text-xs tabular-nums text-muted-foreground">{i + 1}</span>

@@ -44,7 +44,8 @@ export type PlayerResult = {
 };
 
 export type PlayerSummary = { slug: string; name: string; handles: string[]; results: PlayerResult[] };
-export type SiteData = { events: EventSummary[]; players: PlayerSummary[]; legendArt: Record<string, string> };
+/** Bundled with the app; the player list itself is public/data/players.json (see loadPlayers). */
+export type SiteData = { events: EventSummary[]; playerCount: number; legendArt: Record<string, string> };
 
 export type Deck = {
   id: string;

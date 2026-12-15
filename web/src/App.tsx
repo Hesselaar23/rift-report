@@ -1,9 +1,9 @@
-import { eventBySlug, playerBySlug } from "@/lib/data";
+import { eventBySlug, usePlayers } from "@/lib/data";
 import { href } from "@/lib/route";
 import { useRoute } from "@/lib/useRoute";
 import { EventView } from "@/components/EventView";
 import { EventPlayerView } from "@/components/EventPlayerView";
-import { NotFound } from "@/components/NotFound";
+import { Loading, NotFound } from "@/components/NotFound";
 import { PlayersIndex } from "@/components/PlayersIndex";
 import { PlayerPage } from "@/components/PlayerPage";
 import { Home } from "@/components/Home";
@@ -19,6 +19,14 @@ const pill = (active: boolean) =>
       : "bg-card text-muted-foreground hover:text-foreground"
   );
 
+function PlayerRoute({ slug }: { slug: string }) {
+  const { players, error } = usePlayers();
+  if (error) return <p className="py-10 text-center text-muted-foreground">{error}</p>;
+  if (!players) return <Loading />;
+  const p = players.find((x) => x.slug === slug);
+  return p ? <PlayerPage player={p} /> : <NotFound what="player" />;
+}
+
 export default function App() {
   const route = useRoute();
 
@@ -33,8 +41,7 @@ export default function App() {
     page = e ? <EventPlayerView key={`${e.slug}/${route.player}`} event={e} playerSlug={route.player} /> : <NotFound what="event" />;
   } else if (route.name === "players") page = <PlayersIndex />;
   else if (route.name === "player") {
-    const p = playerBySlug(route.slug);
-    page = p ? <PlayerPage key={p.slug} player={p} /> : <NotFound what="player" />;
+    page = <PlayerRoute key={route.slug} slug={route.slug} />;
   }
   else page = <NotFound />;
 

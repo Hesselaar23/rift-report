@@ -1172,7 +1172,7 @@
    "id": "utrecht-rq-36",
    "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png",
    "championImg": "3e284397713abb21d2c8d9b85202ab65d21689e9-744x1039.png",
-   "playerSlug": "dhawally",
+   "playerSlug": "gg-dhawally",
    "placement": "Top 4",
    "tier": "t4",
    "price": {
@@ -1667,7 +1667,7 @@
    "id": "utrecht-rq-33",
    "legendImg": "8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png",
    "championImg": "a21feb3555825392fdb98f868840db3827ad0389-744x1039.png",
-   "playerSlug": "bakura",
+   "playerSlug": "bazilard",
    "placement": "Top 8",
    "tier": "t8",
    "price": {
@@ -5145,7 +5145,7 @@
    "id": "utrecht-rq-13",
    "legendImg": "f57c14381b126e9f5a7b5bc4913151cb24c14fc3-744x1039.png",
    "championImg": "d6cac988aa7798945e550eba6841d3993868c4a4-744x1039.png",
-   "playerSlug": "ghosterdriver",
+   "playerSlug": "nrwghosterdriver",
    "placement": "Best of",
    "tier": "bo",
    "price": {
@@ -6325,7 +6325,7 @@
    "id": "utrecht-rq-6",
    "legendImg": "450cfb71b8890904d48b37a24bbdc78f8d849614-744x1039.png",
    "championImg": "bc192b6e22e7a277c53f035809c59db4548a0fd5-744x1039.png",
-   "playerSlug": "chimarin",
+   "playerSlug": "rs-chimarin",
    "placement": "Best of",
    "tier": "bo",
    "price": {
@@ -7814,7 +7814,7 @@
    "day2": true,
    "placement": "Top 4",
    "tier": "t4",
-   "deckId": null,
+   "deckId": "utrecht-rq-36",
    "matches": [
     {
      "stage": "swiss",
@@ -8206,7 +8206,7 @@
    "day2": true,
    "placement": "Top 8",
    "tier": "t8",
-   "deckId": null,
+   "deckId": "utrecht-rq-33",
    "matches": [
     {
      "stage": "swiss",
@@ -8694,7 +8694,8 @@
    "rank": 11,
    "player": "GGNext00",
    "playerSlug": "ggnext00",
-   "legend": null,
+   "legend": "LeBlanc, Deceiver",
+   "legendImg": "c17d29602d61d6702372fec4db44c6fb2a29e8a2-744x1039.png",
    "record": "11-2-0",
    "points": 33,
    "day2": true,
@@ -27389,13 +27390,14 @@
    "rank": 167,
    "player": "NRWGhosterdriver",
    "playerSlug": "nrwghosterdriver",
-   "legend": null,
+   "legend": "Jinx, Loose Cannon",
+   "legendImg": "f57c14381b126e9f5a7b5bc4913151cb24c14fc3-744x1039.png",
    "record": "9-4-0",
    "points": 27,
    "day2": true,
    "placement": "Day 2",
    "tier": "d2",
-   "deckId": null,
+   "deckId": "utrecht-rq-13",
    "matches": [
     {
      "stage": "swiss",
@@ -27868,7 +27870,8 @@
    "rank": 171,
    "player": "Marshall",
    "playerSlug": "marshall",
-   "legend": null,
+   "legend": "Ivern, Green Father",
+   "legendImg": "a2ca02d26c1e95db03690729bd31113bda7e4140-744x1039.png",
    "record": "9-4-0",
    "points": 27,
    "day2": true,
@@ -37042,7 +37045,7 @@
    "day2": true,
    "placement": "Day 2",
    "tier": "d2",
-   "deckId": null,
+   "deckId": "utrecht-rq-6",
    "matches": [
     {
      "stage": "swiss",
@@ -57791,7 +57794,8 @@
    "rank": 481,
    "player": "Noobvengador",
    "playerSlug": "noobvengador",
-   "legend": null,
+   "legend": "Garen, Might of Demacia",
+   "legendImg": "e7185deb46f17770802d06aeddfe3b929afff880-744x1039.png",
    "record": "5-3-0",
    "points": 15,
    "day2": false,
@@ -149241,7 +149245,7 @@
        "winner": false,
        "playerSlug": "bazilard",
        "legend": "Master Yi, Wuju Bladesman",
-       "deckId": null,
+       "deckId": "utrecht-rq-33",
        "legendImg": "8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png"
       }
      ]
@@ -149291,7 +149295,7 @@
        "winner": true,
        "playerSlug": "gg-dhawally",
        "legend": "Diana, Scorn of the Moon",
-       "deckId": null,
+       "deckId": "utrecht-rq-36",
        "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png"
       }
      ]
@@ -149346,7 +149350,7 @@
        "winner": false,
        "playerSlug": "gg-dhawally",
        "legend": "Diana, Scorn of the Moon",
-       "deckId": null,
+       "deckId": "utrecht-rq-36",
        "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png"
       }
      ]

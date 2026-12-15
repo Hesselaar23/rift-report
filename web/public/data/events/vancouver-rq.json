@@ -1167,7 +1167,7 @@
    "id": "vancouver-rq-41",
    "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png",
    "championImg": "3e284397713abb21d2c8d9b85202ab65d21689e9-744x1039.png",
-   "playerSlug": "dhawally",
+   "playerSlug": "gg-dhawally",
    "placement": "Top 4",
    "tier": "t4",
    "price": {
@@ -3672,7 +3672,7 @@
    "id": "vancouver-rq-24",
    "legendImg": "e0635cebc3dd8ee5355dbbc090ca27ebeacebad7-744x1039.png",
    "championImg": "3c7b219245cd6c6ee835974dd74771bc605289de-744x1039.png",
-   "playerSlug": "matcharuzu",
+   "playerSlug": "abg-matcharuzu",
    "placement": "Best of",
    "tier": "bo",
    "price": {
@@ -5257,7 +5257,7 @@
    "id": "vancouver-rq-15",
    "legendImg": "450cfb71b8890904d48b37a24bbdc78f8d849614-744x1039.png",
    "championImg": "bc192b6e22e7a277c53f035809c59db4548a0fd5-744x1039.png",
-   "playerSlug": "blaedsounds",
+   "playerSlug": "cb-blaedsounds",
    "placement": "Best of",
    "tier": "bo",
    "price": {
@@ -6832,7 +6832,7 @@
    "id": "vancouver-rq-6",
    "legendImg": "d1e6947cf43a19488a2c31f71a4887aa0423a966-744x1039.png",
    "championImg": "8da724a842cf61cb24c3c02dd99adc93a9222e06-744x1039.png",
-   "playerSlug": "alienbed",
+   "playerSlug": "cb-alienbed",
    "placement": "Best of",
    "tier": "bo",
    "price": {
@@ -7720,7 +7720,7 @@
    "id": "vancouver-rq-1",
    "legendImg": "f311115e4c527ce82010596ce462d4050a9201b2-744x1039.png",
    "championImg": "e211311ecb1475e87d3d94eba4a6774b4e900091-744x1039.png",
-   "playerSlug": "nack",
+   "playerSlug": "merc-nack",
    "placement": "Best of",
    "tier": "bo",
    "price": {
@@ -8343,7 +8343,7 @@
    "day2": true,
    "placement": "Top 4",
    "tier": "t4",
-   "deckId": null,
+   "deckId": "vancouver-rq-41",
    "matches": [
     {
      "stage": "swiss",
@@ -12220,7 +12220,7 @@
    "day2": true,
    "placement": "Day 2",
    "tier": "d2",
-   "deckId": null,
+   "deckId": "vancouver-rq-24",
    "matches": [
     {
      "stage": "swiss",
@@ -15563,7 +15563,8 @@
    "rank": 64,
    "player": "lunasky",
    "playerSlug": "lunasky",
-   "legend": null,
+   "legend": "Teemo, Swift Scout",
+   "legendImg": "9723181e3392bb61c2aabc804a44f7b0558cedf1-744x1039.png",
    "record": "10-3-0",
    "points": 30,
    "day2": true,
@@ -18431,7 +18432,8 @@
    "rank": 88,
    "player": "Violetexe",
    "playerSlug": "violetexe",
-   "legend": null,
+   "legend": "Vi, Piltover Enforcer",
+   "legendImg": "b52fca3d644599008c4b1a67ffd359a9f9c4d8d7-744x1039.png",
    "record": "9-4-0",
    "points": 27,
    "day2": true,
@@ -22264,7 +22266,7 @@
    "day2": true,
    "placement": "Day 2",
    "tier": "d2",
-   "deckId": null,
+   "deckId": "vancouver-rq-15",
    "matches": [
     {
      "stage": "swiss",
@@ -38623,7 +38625,7 @@
    "day2": true,
    "placement": "Day 2",
    "tier": "d2",
-   "deckId": null,
+   "deckId": "vancouver-rq-6",
    "matches": [
     {
      "stage": "swiss",
@@ -48496,7 +48498,7 @@
    "day2": false,
    "placement": "Day 1",
    "tier": "d1",
-   "deckId": null,
+   "deckId": "vancouver-rq-1",
    "matches": [
     {
      "stage": "swiss",
@@ -128006,7 +128008,7 @@
        "winner": true,
        "playerSlug": "gg-dhawally",
        "legend": "Diana, Scorn of the Moon",
-       "deckId": null,
+       "deckId": "vancouver-rq-41",
        "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png"
       },
       {
@@ -128086,7 +128088,7 @@
        "winner": false,
        "playerSlug": "gg-dhawally",
        "legend": "Diana, Scorn of the Moon",
-       "deckId": null,
+       "deckId": "vancouver-rq-41",
        "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png"
       },
       {

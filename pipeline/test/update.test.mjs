@@ -85,7 +85,10 @@ test('happy path: caches articles, registers the new event, writes site data', a
   assert.ok(reg.entries.some((e) => e.slug === 'lille-rq'));
   const site = readJSON(join(dirs.outDir, 'src', 'data', 'site.json'));
   assert.deepEqual(site.events.map((e) => e.slug).sort(), ['lille-rq', 'vancouver-rq']);
-  assert.deepEqual(site.players.map((p) => p.slug), ['alanzq', 'collin-k']);
+  assert.equal(site.players, undefined);
+  assert.equal(site.playerCount, 2);
+  const players = readJSON(join(dirs.outDir, 'public', 'data', 'players.json'));
+  assert.deepEqual(players.map((p) => p.slug), ['alanzq', 'collin-k']);
   assert.ok(existsSync(join(dirs.outDir, 'public', 'data', 'events', 'lille-rq.json')));
   assert.ok(existsSync(join(dirs.outDir, 'public', 'data', 'events', 'vancouver-rq.json')));
 });

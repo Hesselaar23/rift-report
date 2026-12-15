@@ -12,7 +12,7 @@
   "inProgress": false,
   "champion": {
    "player": "Factor",
-   "playerSlug": "factor",
+   "playerSlug": "eclipsefactor",
    "legend": "Master Yi, Wuju Bladesman"
   },
   "sourceUrl": "https://playriftbound.com/en-us/news/hartfords-top-decks/",
@@ -647,7 +647,7 @@
    "id": "hartford-rq-39",
    "legendImg": "8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png",
    "championImg": "a21feb3555825392fdb98f868840db3827ad0389-744x1039.png",
-   "playerSlug": "factor",
+   "playerSlug": "eclipsefactor",
    "placement": "Champion",
    "tier": "t1",
    "price": {
@@ -2702,7 +2702,7 @@
    "id": "hartford-rq-28",
    "legendImg": "b3d3085f62aee993b9f5b80d4659a88439da83be-744x1039.png",
    "championImg": "8e159fd8aa9bb349e32bda6a10b0178cc28ca8dd-744x1039.png",
-   "playerSlug": "mom-sky",
+   "playerSlug": "john-riftbound",
    "placement": "Best of",
    "tier": "bo",
    "price": {
@@ -3537,7 +3537,7 @@
    "id": "hartford-rq-23",
    "legendImg": "a5db0b3340a189de1cf9d8174b11eb583f19ea28-744x1039.png",
    "championImg": "8306abc5ffce45add8c75c2e215162b2d1aed320-744x1039.png",
-   "playerSlug": "av-dantelush",
+   "playerSlug": "tcg-dantelush",
    "placement": "Best of",
    "tier": "bo",
    "price": {
@@ -6467,7 +6467,7 @@
    "id": "hartford-rq-6",
    "legendImg": "a2ca02d26c1e95db03690729bd31113bda7e4140-744x1039.png",
    "championImg": "a72b08dd57422d3441df88eb61c000cdb4ac688a-744x1039.png",
-   "playerSlug": "mr-raze",
+   "playerSlug": "raze",
    "placement": "Best of",
    "tier": "bo",
    "price": {
@@ -6802,7 +6802,7 @@
    "id": "hartford-rq-4",
    "legendImg": "e7185deb46f17770802d06aeddfe3b929afff880-744x1039.png",
    "championImg": "67c22dc29a7a28dabe0f169a7848c25bef1fbda4-744x1039.png",
-   "playerSlug": "lusavor",
+   "playerSlug": "mill-lusavor",
    "placement": "Best of",
    "tier": "bo",
    "price": {
@@ -7162,7 +7162,7 @@
    "id": "hartford-rq-3",
    "legendImg": "f57c14381b126e9f5a7b5bc4913151cb24c14fc3-744x1039.png",
    "championImg": "d6cac988aa7798945e550eba6841d3993868c4a4-744x1039.png",
-   "playerSlug": "freaknastyxphd",
+   "playerSlug": "tsd-freaknasty",
    "placement": "Best of",
    "tier": "bo",
    "price": {
@@ -7342,7 +7342,7 @@
    "id": "hartford-rq-0",
    "legendImg": "b52fca3d644599008c4b1a67ffd359a9f9c4d8d7-744x1039.png",
    "championImg": "51610bbdecd77b15f58b9a968611e536ebdf445e-744x1039.png",
-   "playerSlug": "ghost-of-fyrat",
+   "playerSlug": "hey-dnt-say-that",
    "placement": "Best of",
    "tier": "bo",
    "price": {
@@ -7692,7 +7692,7 @@
    "day2": true,
    "placement": "Champion",
    "tier": "t1",
-   "deckId": null,
+   "deckId": "hartford-rq-39",
    "matches": [
     {
      "stage": "swiss",
@@ -9961,7 +9961,7 @@
    "day2": true,
    "placement": "Day 2",
    "tier": "d2",
-   "deckId": null,
+   "deckId": "hartford-rq-28",
    "matches": [
     {
      "stage": "swiss",
@@ -14876,7 +14876,7 @@
    "day2": true,
    "placement": "Day 2",
    "tier": "d2",
-   "deckId": null,
+   "deckId": "hartford-rq-23",
    "matches": [
     {
      "stage": "swiss",
@@ -36309,7 +36309,7 @@
    "day2": true,
    "placement": "Day 2",
    "tier": "d2",
-   "deckId": null,
+   "deckId": "hartford-rq-6",
    "matches": [
     {
      "stage": "swiss",
@@ -42716,7 +42716,7 @@
    "day2": true,
    "placement": "Day 2",
    "tier": "d2",
-   "deckId": null,
+   "deckId": "hartford-rq-4",
    "matches": [
     {
      "stage": "swiss",
@@ -44868,7 +44868,7 @@
    "day2": false,
    "placement": "Day 1",
    "tier": "d1",
-   "deckId": null,
+   "deckId": "hartford-rq-3",
    "matches": [
     {
      "stage": "swiss",
@@ -51328,7 +51328,7 @@
    "day2": false,
    "placement": "Day 1",
    "tier": "d1",
-   "deckId": null,
+   "deckId": "hartford-rq-0",
    "matches": [
     {
      "stage": "swiss",
@@ -122764,13 +122764,14 @@
    "rank": 1464,
    "player": "John Riftbound",
    "playerSlug": "john-riftbound",
-   "legend": null,
+   "legend": "Rengar, Pridestalker",
+   "legendImg": "b3d3085f62aee993b9f5b80d4659a88439da83be-744x1039.png",
    "record": "1-1-0",
    "points": 3,
    "day2": false,
    "placement": "Day 1",
    "tier": "d1",
-   "deckId": null,
+   "deckId": "hartford-rq-28",
    "matches": [
     {
      "stage": "swiss",
@@ -139593,7 +139594,7 @@
        "winner": true,
        "playerSlug": "eclipsefactor",
        "legend": "Master Yi, Wuju Bladesman",
-       "deckId": null,
+       "deckId": "hartford-rq-39",
        "legendImg": "8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png"
       }
      ]
@@ -139673,7 +139674,7 @@
        "winner": true,
        "playerSlug": "eclipsefactor",
        "legend": "Master Yi, Wuju Bladesman",
-       "deckId": null,
+       "deckId": "hartford-rq-39",
        "legendImg": "8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png"
       }
      ]
@@ -139718,7 +139719,7 @@
        "winner": true,
        "playerSlug": "eclipsefactor",
        "legend": "Master Yi, Wuju Bladesman",
-       "deckId": null,
+       "deckId": "hartford-rq-39",
        "legendImg": "8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png"
       },
       {

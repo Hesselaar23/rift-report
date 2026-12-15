@@ -1044,7 +1044,7 @@
    "id": "bologna-rq-24",
    "legendImg": "913236dabf1e4f71650bbba46870fff8163e2eff-744x1039.png",
    "championImg": "ab390d6d074c3f07abba000cc166faa1796ec464-744x1039.png",
-   "playerSlug": "ghosterdriver",
+   "playerSlug": "nrwghosterdriver",
    "placement": "Top 4",
    "tier": "t4",
    "price": {
@@ -1586,7 +1586,7 @@
    "id": "bologna-rq-29",
    "legendImg": "b01b2d0454ceeffdc106c4c64a390b275ebf390b-744x1039.png",
    "championImg": "8fa3f1fe63392c4744152d98ff781497a4d17b74-744x1039.png",
-   "playerSlug": "m4rcus99",
+   "playerSlug": "marcus",
    "placement": "Top 8",
    "tier": "t8",
    "price": {
@@ -1755,7 +1755,7 @@
    "id": "bologna-rq-28",
    "legendImg": "d0e143d9edbc14971b2a7b463b3c25b2b6a0c098-744x1039.png",
    "championImg": "b48d6242ceb84c3eae7109317d51efaf1e56c9c3-744x1039.png",
-   "playerSlug": "themanlandrft",
+   "playerSlug": "themanland",
    "placement": "Top 8",
    "tier": "t8",
    "price": {
@@ -1914,7 +1914,7 @@
    "id": "bologna-rq-22",
    "legendImg": "3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png",
    "championImg": "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png",
-   "playerSlug": "fisica",
+   "playerSlug": "re-fisica",
    "placement": "Top 16",
    "tier": "t16",
    "price": {
@@ -3103,7 +3103,7 @@
    "id": "bologna-rq-15",
    "legendImg": "f57c14381b126e9f5a7b5bc4913151cb24c14fc3-744x1039.png",
    "championImg": "a7fe105f40df66525be51bd18e25506945a7b027-744x1039.png",
-   "playerSlug": "digggi",
+   "playerSlug": "ttb-digggi",
    "placement": "Best of",
    "tier": "bo",
    "price": {
@@ -4793,7 +4793,7 @@
    "id": "bologna-rq-5",
    "legendImg": "5b9a904048b7fb936377844ec2d31564b7fedf81-744x1039.png",
    "championImg": "bf7a4900fd2296972c1305a4707c23860bb0522e-744x1039.png",
-   "playerSlug": "asefron29",
+   "playerSlug": "tkd-asefron",
    "placement": "Best of",
    "tier": "bo",
    "price": {
@@ -5656,7 +5656,8 @@
    "rank": 1,
    "player": "DSG Alanzq",
    "playerSlug": "alanzq",
-   "legend": null,
+   "legend": "Ezreal, Prodigal Explorer",
+   "legendImg": "d0e143d9edbc14971b2a7b463b3c25b2b6a0c098-744x1039.png",
    "record": "12-0-1",
    "points": 37,
    "day2": true,
@@ -6079,13 +6080,14 @@
    "rank": 4,
    "player": "NRWGhosterdriver",
    "playerSlug": "nrwghosterdriver",
-   "legend": null,
+   "legend": "Viktor, Herald of the Arcane",
+   "legendImg": "913236dabf1e4f71650bbba46870fff8163e2eff-744x1039.png",
    "record": "11-1-1",
    "points": 34,
    "day2": true,
    "placement": "Top 4",
    "tier": "t4",
-   "deckId": null,
+   "deckId": "bologna-rq-24",
    "matches": [
     {
      "stage": "swiss",
@@ -6477,7 +6479,7 @@
    "day2": true,
    "placement": "Top 8",
    "tier": "t8",
-   "deckId": null,
+   "deckId": "bologna-rq-29",
    "matches": [
     {
      "stage": "swiss",
@@ -6605,7 +6607,7 @@
    "day2": true,
    "placement": "Top 8",
    "tier": "t8",
-   "deckId": null,
+   "deckId": "bologna-rq-28",
    "matches": [
     {
      "stage": "swiss",
@@ -6733,7 +6735,7 @@
    "day2": true,
    "placement": "Top 16",
    "tier": "t16",
-   "deckId": null,
+   "deckId": "bologna-rq-22",
    "matches": [
     {
      "stage": "swiss",
@@ -6845,7 +6847,8 @@
    "rank": 10,
    "player": "MICE xTacio",
    "playerSlug": "xtacio",
-   "legend": null,
+   "legend": "Sivir, Battle Mistress",
+   "legendImg": "fd060882c32a8deac04aea4241c6ab7b97236a05-744x1039.png",
    "record": "11-2-0",
    "points": 33,
    "day2": true,
@@ -10085,7 +10088,7 @@
    "day2": true,
    "placement": "Day 2",
    "tier": "d2",
-   "deckId": null,
+   "deckId": "bologna-rq-15",
    "matches": [
     {
      "stage": "swiss",
@@ -17378,7 +17381,8 @@
    "rank": 98,
    "player": "Bulat",
    "playerSlug": "bulat",
-   "legend": null,
+   "legend": "Rek'Sai, Void Burrower",
+   "legendImg": "2db78549c30d8f9012af797fe075c4dc2355ec5d-744x1039.png",
    "record": "9-4-0",
    "points": 27,
    "day2": true,
@@ -19535,7 +19539,7 @@
    "day2": true,
    "placement": "Day 2",
    "tier": "d2",
-   "deckId": null,
+   "deckId": "bologna-rq-5",
    "matches": [
     {
      "stage": "swiss",
@@ -128928,8 +128932,9 @@
        "wins": 2,
        "winner": true,
        "playerSlug": "alanzq",
-       "legend": null,
-       "deckId": "bologna-rq-27"
+       "legend": "Ezreal, Prodigal Explorer",
+       "deckId": "bologna-rq-27",
+       "legendImg": "d0e143d9edbc14971b2a7b463b3c25b2b6a0c098-744x1039.png"
       },
       {
        "name": "MICE TheManLand",
@@ -128938,7 +128943,7 @@
        "winner": false,
        "playerSlug": "themanland",
        "legend": "Ezreal, Prodigal Explorer",
-       "deckId": null,
+       "deckId": "bologna-rq-28",
        "legendImg": "d0e143d9edbc14971b2a7b463b3c25b2b6a0c098-744x1039.png"
       }
      ]
@@ -128988,7 +128993,7 @@
        "winner": false,
        "playerSlug": "marcus",
        "legend": "Draven, Glorious Executioner",
-       "deckId": null,
+       "deckId": "bologna-rq-29",
        "legendImg": "b01b2d0454ceeffdc106c4c64a390b275ebf390b-744x1039.png"
       }
      ]
@@ -129012,8 +129017,9 @@
        "wins": 2,
        "winner": true,
        "playerSlug": "nrwghosterdriver",
-       "legend": null,
-       "deckId": null
+       "legend": "Viktor, Herald of the Arcane",
+       "deckId": "bologna-rq-24",
+       "legendImg": "913236dabf1e4f71650bbba46870fff8163e2eff-744x1039.png"
       }
      ]
     }
@@ -129031,8 +129037,9 @@
        "wins": 2,
        "winner": true,
        "playerSlug": "alanzq",
-       "legend": null,
-       "deckId": "bologna-rq-27"
+       "legend": "Ezreal, Prodigal Explorer",
+       "deckId": "bologna-rq-27",
+       "legendImg": "d0e143d9edbc14971b2a7b463b3c25b2b6a0c098-744x1039.png"
       },
       {
        "name": "krowz",
@@ -129065,8 +129072,9 @@
        "wins": 1,
        "winner": false,
        "playerSlug": "nrwghosterdriver",
-       "legend": null,
-       "deckId": null
+       "legend": "Viktor, Herald of the Arcane",
+       "deckId": "bologna-rq-24",
+       "legendImg": "913236dabf1e4f71650bbba46870fff8163e2eff-744x1039.png"
       }
      ]
     }
@@ -129084,8 +129092,9 @@
        "wins": 2,
        "winner": true,
        "playerSlug": "alanzq",
-       "legend": null,
-       "deckId": "bologna-rq-27"
+       "legend": "Ezreal, Prodigal Explorer",
+       "deckId": "bologna-rq-27",
+       "legendImg": "d0e143d9edbc14971b2a7b463b3c25b2b6a0c098-744x1039.png"
       },
       {
        "name": "SEBIQQQQQQQQQQQQ",

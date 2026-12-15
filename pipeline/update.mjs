@@ -251,7 +251,10 @@ export async function runUpdate(deps) {
     }
   }
   const { site, details } = buildSite({ registry, articles, rosters, standings, eventDecks, legendCodes, aliases, prefixes, cards, prices });
-  writeJSON(join(outDir, 'src', 'data', 'site.json'), site);
+  // the player list is large (every entrant of every event with standings): fetched only by the pages that use it
+  const { players, ...bundled } = site;
+  writeJSON(join(outDir, 'src', 'data', 'site.json'), { ...bundled, playerCount: players.length });
+  writeJSON(join(outDir, 'public', 'data', 'players.json'), players);
   const eventsDir = join(outDir, 'public', 'data', 'events');
   mkdirSync(eventsDir, { recursive: true });
   const keep = new Set(details.map((d) => `${d.event.slug}.json`));

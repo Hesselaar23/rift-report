@@ -10,3 +10,7 @@ export function NotFound({ what = "page" }: { what?: string }) {
     </Card>
   );
 }
+
+export function Loading({ what = "players" }: { what?: string }) {
+  return <p className="py-10 text-center text-sm text-muted-foreground">Loading {what}…</p>;
+}

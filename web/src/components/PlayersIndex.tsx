@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import type { PlayerSummary } from "@/types";
-import { SITE } from "@/lib/data";
+import { SITE, usePlayers } from "@/lib/data";
 import { baseLegend, TIER_LABEL, TIER_ORDER } from "@/lib/format";
 import { href } from "@/lib/route";
 import { Card } from "@/components/ui/card";
@@ -12,7 +12,7 @@ const LIMIT = 200;
 
 type Row = { p: PlayerSummary; best: PlayerSummary["results"][number]; events: number; legends: string[]; search: string };
 
-const ROWS: Row[] = SITE.players
+const rowsOf = (players: PlayerSummary[]): Row[] => players
   .map((p) => {
     const best = [...p.results].sort((a, b) => TIER_ORDER[a.tier] - TIER_ORDER[b.tier])[0];
     return {
@@ -30,10 +30,12 @@ const ROWS: Row[] = SITE.players
 
 export function PlayersIndex() {
   const [q, setQ] = useState("");
+  const { players, error } = usePlayers();
+  const rows = useMemo(() => (players ? rowsOf(players) : []), [players]);
   const matches = useMemo(() => {
     const n = q.trim().toLowerCase();
-    return n ? ROWS.filter((r) => r.search.includes(n)) : ROWS;
-  }, [q]);
+    return n ? rows.filter((r) => r.search.includes(n)) : rows;
+  }, [q, rows]);
 
   return (
     <div className="space-y-6">
@@ -41,8 +43,8 @@ export function PlayersIndex() {
         <div className="text-xs font-bold uppercase tracking-[0.2em] rb-gold">Players</div>
         <h1 className="mt-2 text-3xl sm:text-4xl font-extrabold leading-none rb-title">Every published result</h1>
         <p className="mt-3 max-w-2xl text-sm text-muted-foreground">
-          Everyone with a published deck at a Regional Qualifier or Championship: {SITE.players.length} players
-          across {SITE.events.length} events. Riot publishes the top finishers and notable decks, not every entrant.
+          Everyone with a published deck or an official placement at a Regional Qualifier or Championship: {SITE.playerCount} players
+          across {SITE.events.length} events. Events with official standings list every entrant; the others only the top finishers and decks Riot published.
         </p>
       </header>
 
@@ -69,7 +71,8 @@ export function PlayersIndex() {
       {matches.length > LIMIT && (
         <p className="text-center text-sm text-muted-foreground">Showing {LIMIT} of {matches.length}; refine your search to see the rest.</p>
       )}
-      {matches.length === 0 && <p className="py-10 text-center text-muted-foreground">No players match.</p>}
+      {(error || !players) && <p className="py-10 text-center text-muted-foreground">{error ?? "Loading players…"}</p>}
+      {players && matches.length === 0 && <p className="py-10 text-center text-muted-foreground">No players match.</p>}
     </div>
   );
 }
