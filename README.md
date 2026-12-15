@@ -85,6 +85,14 @@ publishes decklists, and every player in it gets their placement on their player
 The standings also hold every match each player played (round, opponent, result, game score) and the
 top cut bracket.
 
+**Events on the old organized-play site.** Events from before Riot's own event platform (the
+European Regional Championship in Stuttgart, and most likely the Regional Qualifiers) ran on
+locator.riftbound.uvsgames.com. Add the id from its event page (`/events/<id>`) as
+`"locatorEventId"` to the registry entry. The next run fetches the same standings from that site's
+public API (`pipeline/lib/locator.mjs`) into `data/standings/<event>.json`, until the event is
+complete. Players are named by their event handle. The old site keeps decklists behind an organizer
+login, so these events have no decklists beyond Riot's article.
+
 **Decklists from event pages.** When an event is COMPLETED and its decks are public
 (`deckVisibility: FULL_LIST`), the updater fetches each player's deck once into
 `data/decklists/<event>.json`, as the text the player submitted. It goes through Riot's events API

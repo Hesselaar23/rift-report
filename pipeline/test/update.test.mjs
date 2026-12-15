@@ -5,6 +5,8 @@ import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { runUpdate } from '../update.mjs';
 import { tournament, eventPage, html as completedPage } from './fixtures/event-page.mjs';
+import { data as locatorData } from './fixtures/locator-event.mjs';
+import { LOCATOR_API } from '../lib/locator.mjs';
 
 const indexHtml = (paths) =>
   `<script id="__NEXT_DATA__" type="application/json">${JSON.stringify({ items: paths.map((url) => ({ url })), limit: 200, totalItems: 2 })}</script>`;
@@ -393,4 +395,68 @@ test('card prices are fetched when TCGCSV has new ones, priced into decks, and k
   await runUpdate(d3);
   assert.ok(d3.logs.some((m) => m.startsWith('card prices failed')));
   assert.equal(JSON.parse(readFileSync(join(dirs.dataDir, 'prices.json'), 'utf8')).updated, updated);
+});
+
+test('old event site standings: fetched until completed, then kept; the legend name and page link reach the site', async () => {
+  const dirs = setup({ registry: { entries: [
+    { slug: 'test-eu', name: 'Test European Championship', kind: 'RC', city: 'Stuttgart', location: 'Stuttgart', date: '2026-11-06', locatorEventId: '99' },
+  ] } });
+  let current = structuredClone(locatorData);
+  current.event.tournament_phases[2].status = 'IN_PROGRESS';
+  current.matches[13] = [];
+  const calls = [];
+  const fetchJSON = async (url) => {
+    calls.push(url);
+    const path = url.replace(LOCATOR_API, '');
+    if (path === '/events/99/') return current.event;
+    const round = Number(path.match(/tournament-rounds\/(\d+)/)[1]);
+    if (path.includes('/matches/')) return { results: current.matches[round], next: null };
+    return { results: round === 13 ? current.standings : current.swissStandings, next: null };
+  };
+  const fetchText = async () => { throw new Error('no network in this test'); };
+
+  const r1 = await runUpdate(deps(dirs, { fetchText, fetchJSON }));
+  assert.deepEqual(r1.standings, ['test-eu']);
+  const path = join(dirs.dataDir, 'standings', 'test-eu.json');
+  assert.equal(readJSON(path).status, 'IN_PROGRESS');
+
+  current = structuredClone(locatorData);
+  const r2 = await runUpdate(deps(dirs, { fetchText, fetchJSON }));
+  assert.deepEqual(r2.standings, ['test-eu']);
+  const saved = readJSON(path);
+  assert.equal(saved.status, 'COMPLETED');
+  assert.equal(saved.source, 'locator');
+  assert.equal(saved.eventId, '99');
+
+  const detail = readJSON(join(dirs.outDir, 'public', 'data', 'events', 'test-eu.json'));
+  assert.equal(detail.event.champion.player, 'Bob the Builder');
+  assert.equal(detail.event.champion.legend, 'Riven, The Exile');
+  assert.equal(detail.event.standingsUrl, 'https://locator.riftbound.uvsgames.com/events/99');
+  assert.equal(detail.standings.length, 5);
+  assert.equal(detail.bracket.length, 1);
+  // no decklists are asked for: the old site doesn't give them out
+  assert.ok(!calls.some((u) => u.includes('deck')));
+
+  const before = calls.length;
+  const r3 = await runUpdate(deps(dirs, { fetchText, fetchJSON }));
+  assert.deepEqual(r3.standings, []);
+  assert.equal(calls.length, before);
+});
+
+test('old event site: a failed fetch keeps the cached standings', async () => {
+  const dirs = setup({ registry: { entries: [
+    { slug: 'test-eu', name: 'Test European Championship', kind: 'RC', city: 'Stuttgart', location: 'Stuttgart', date: '2026-11-06', locatorEventId: '99' },
+  ] } });
+  const path = join(dirs.dataDir, 'standings', 'test-eu.json');
+  mkdirSync(join(dirs.dataDir, 'standings'), { recursive: true });
+  const cached = { eventId: '99', source: 'locator', version: 0, status: 'IN_PROGRESS', players: [], bracket: [] };
+  writeFileSync(path, JSON.stringify(cached));
+  const d = deps(dirs, {
+    fetchText: async () => { throw new Error('no network in this test'); },
+    fetchJSON: async () => ({ error: 'Failed to fetch data', status: 503 }),
+  });
+  const r = await runUpdate(d);
+  assert.deepEqual(r.standings, []);
+  assert.deepEqual(readJSON(path), cached);
+  assert.ok(d.logs.some((m) => m.includes('test-eu failed on the old event site')));
 });

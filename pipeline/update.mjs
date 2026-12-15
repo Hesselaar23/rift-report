@@ -13,6 +13,7 @@ import { GALLERY_URL, parseGallery, buildCardIndex, buildLegendCodes } from './l
 import { fetchPriceIndex, PRICES_UPDATED_URL } from './lib/prices.mjs';
 import { parseStandings, STANDINGS_VERSION } from './lib/standings.mjs';
 import { deckUrl, deckTextFrom, DECK_HEADERS } from './lib/eventdecks.mjs';
+import { fetchLocatorEvent, standingsFromLocator, LOCATOR_VERSION } from './lib/locator.mjs';
 
 /** Pause between deck requests, so a 400-player event doesn't hammer Riot's API. */
 const DECK_PAUSE_MS = 150;
@@ -137,6 +138,28 @@ export async function runUpdate(deps) {
           log(`standings: ${e.slug} (${parsed.status}, ${parsed.players.length} players)`);
         }
       }
+    }
+  }
+
+  // Events on the old organized-play site (hand-supplied locatorEventId): standings until completed.
+  for (const e of registry.entries) {
+    if (!e.locatorEventId || !deps.fetchJSON) continue;
+    const saved = standings[e.slug];
+    if (saved?.status === 'COMPLETED' && saved?.version === LOCATOR_VERSION) continue;
+    const standingsPath = join(dataDir, 'standings', `${e.slug}.json`);
+    try {
+      const parsed = standingsFromLocator(await fetchLocatorEvent(deps.fetchJSON, e.locatorEventId));
+      if (!parsed?.players.length) {
+        log(`standings: ${e.slug} has no finished round on the old event site yet`);
+        continue;
+      }
+      standings[e.slug] = { eventId: e.locatorEventId, source: 'locator', version: LOCATOR_VERSION, ...parsed };
+      if (writeJSON(standingsPath, standings[e.slug])) {
+        result.standings.push(e.slug);
+        log(`standings: ${e.slug} (${parsed.status}, ${parsed.players.length} players, old event site)`);
+      }
+    } catch (err) {
+      log(`standings: ${e.slug} failed on the old event site (${err.message}) — keeping the cached version`);
     }
   }
 

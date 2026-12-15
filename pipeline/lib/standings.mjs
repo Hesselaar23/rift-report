@@ -62,12 +62,14 @@ const isBye = (teamId) => typeof teamId === 'string' && teamId.startsWith('bye')
 /**
  * @typedef {{ stage: 'swiss'|'top', round: number, opponent: string|null, result: 'W'|'L'|'D',
  *   games: string, bye?: true }} PlayedMatch  games: games won-lost(-drawn) by this player, e.g. "2-1"
- * @typedef {{ name: string, playerId: string|null, legend: string|null, rank: number, wins: number, losses: number, draws: number,
+ * @typedef {{ name: string, playerId: string|null, legend: string|null, legendName?: string|null, rank: number, wins: number, losses: number, draws: number,
  *   points: number, day2: boolean, finish: 1|2|4|8|16|32|null, matches: PlayedMatch[] }} Standing
  * @typedef {{ name: string|null, seed: number|null, wins: number, winner: boolean }} BracketSide
  * @typedef {{ status: string, sides: BracketSide[] }} BracketMatch
  * @typedef {{ status: string, day1Rounds: number|null, swissRounds: number, topCut: number,
- *   players: Standing[], bracket: BracketMatch[][] }} Standings
+ *   players: Standing[], bracket: BracketMatch[][], url?: string }} Standings
+ *   legend: a legend code (Riot's event pages); legendName: the legend's name (the old event site, see locator.mjs);
+ *   url: the event's page, when it isn't on playriftbound.com
  */
 
 /**

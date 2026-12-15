@@ -180,7 +180,12 @@ export function buildSite({ registry, articles, rosters, standings = {}, eventDe
     const roster = rosters[entry.slug] ?? null;
     const st = standings[entry.slug]?.players?.length ? standings[entry.slug] : null;
     const ranked = st
-      ? st.players.map((p) => ({ ...p, legendName: (p.legend && legendCodes[p.legend]) || null, key: keyOf(p.name) }))
+      // Riot's event pages give a legend code; the old event site gives the legend's name
+      ? st.players.map((p) => ({
+        ...p,
+        legendName: (p.legend && legendCodes[p.legend]) || (p.legendName ? canonicalLegend(cards, p.legendName) : null) || null,
+        key: keyOf(p.name),
+      }))
       : [];
     // decks from the article; without one, the decks fetched from the event page (in standings order)
     const fetched = eventDecks[entry.slug]?.decks ?? {};
@@ -243,7 +248,7 @@ export function buildSite({ registry, articles, rosters, standings = {}, eventDe
       inProgress: Boolean(st && !completed),
       champion: champ ? { player: champ.player, playerSlug: slugs.get(champ.key), legend: champ.legend } : null,
       sourceUrl: okArt ? okArt.url : null,
-      standingsUrl: st?.eventId ? `https://playriftbound.com/en-US/events/${st.eventId}` : null,
+      standingsUrl: st?.url ?? (st?.eventId ? `https://playriftbound.com/en-US/events/${st.eventId}` : null),
     };
     summaries.push(summary);
 
