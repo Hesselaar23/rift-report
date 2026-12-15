@@ -10,6 +10,7 @@ import { Bracket } from "./Bracket";
 import { DeckDialog } from "./DeckDialog";
 import type { Deck } from "@/types";
 import { LegendMeta } from "./LegendMeta";
+import { Matchups } from "./Matchups";
 import { DeckGrid } from "./DeckGrid";
 import { CalendarDays, MapPin } from "lucide-react";
 import { PlayerLink } from "./PlayerLink";
@@ -93,6 +94,7 @@ export function EventView({ summary: e }: { summary: EventSummary }) {
         <>
           {detail.bracket && <Bracket rounds={detail.bracket} onOpenDeck={openDeck} />}
           {detail.legendMeta.length > 0 && <LegendMeta legendMeta={detail.legendMeta} />}
+          {detail.standings && <Matchups standings={detail.standings} />}
           {detail.decks.length > 0 && <DeckGrid decks={detail.decks} event={e} />}
           {detail.standings && <Standings detail={detail} onOpenDeck={openDeck} />}
           <DeckDialog deck={deck} event={e} open={deckOpen} onOpenChange={setDeckOpen} />
