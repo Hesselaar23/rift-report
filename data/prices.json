@@ -1,9 +1,9 @@
 {
  "source": "TCGplayer market price via tcgcsv.com",
- "updated": "2026-12-14T20:06:31+0000",
+ "updated": "2026-12-15T20:10:36+0000",
  "cards": {
   "abandon": {
-   "usd": 0.44,
+   "usd": 0.41,
    "url": "https://www.tcgplayer.com/product/684202/riftbound-league-of-legends-trading-card-game-unleashed-abandon"
   },
   "abandoned hall": {
@@ -11,15 +11,15 @@
    "url": "https://www.tcgplayer.com/product/685683/riftbound-league-of-legends-trading-card-game-unleashed-abandoned-hall"
   },
   "acceleration gate": {
-   "usd": 0.62,
+   "usd": 0.58,
    "url": "https://www.tcgplayer.com/product/707605/riftbound-league-of-legends-trading-card-game-vendetta-acceleration-gate"
   },
   "acceptable losses": {
-   "usd": 0.3,
+   "usd": 0.29,
    "url": "https://www.tcgplayer.com/product/652968/riftbound-league-of-legends-trading-card-game-origins-acceptable-losses"
   },
   "adaptatron": {
-   "usd": 0.2,
+   "usd": 0.21,
    "url": "https://www.tcgplayer.com/product/652832/riftbound-league-of-legends-trading-card-game-origins-adaptatron"
   },
   "affectionate poro": {
@@ -31,19 +31,19 @@
    "url": "https://www.tcgplayer.com/product/665140/riftbound-league-of-legends-trading-card-game-spiritforged-against-the-odds"
   },
   "ahri, alluring": {
-   "usd": 0.29,
+   "usd": 0.28,
    "url": "https://www.tcgplayer.com/product/652842/riftbound-league-of-legends-trading-card-game-origins-ahri-alluring"
   },
   "ahri, confident": {
-   "usd": 0.2,
+   "usd": 0.18,
    "url": "https://www.tcgplayer.com/product/722275/riftbound-league-of-legends-trading-card-game-radiance-ahri-confident"
   },
   "ahri, inquisitive": {
-   "usd": 1.58,
+   "usd": 1.71,
    "url": "https://www.tcgplayer.com/product/652901/riftbound-league-of-legends-trading-card-game-origins-ahri-inquisitive"
   },
   "ahri, nine-tailed fox": {
-   "usd": 0.59,
+   "usd": 0.6,
    "url": "https://www.tcgplayer.com/product/653053/riftbound-league-of-legends-trading-card-game-origins-ahri-nine-tailed-fox"
   },
   "ahri, nine-tailed fox (metal)": {
@@ -55,7 +55,7 @@
    "url": "https://www.tcgplayer.com/product/722846/riftbound-league-of-legends-trading-card-game-radiance-akali-brash"
   },
   "akali, deadly weapon": {
-   "usd": 0.66,
+   "usd": 0.65,
    "url": "https://www.tcgplayer.com/product/705998/riftbound-league-of-legends-trading-card-game-vendetta-akali-deadly-weapon"
   },
   "akali, rogue assassin": {
@@ -71,11 +71,11 @@
    "url": "https://www.tcgplayer.com/product/706000/riftbound-league-of-legends-trading-card-game-vendetta-akali-silent"
   },
   "akshan, mischievous": {
-   "usd": 0.22,
+   "usd": 0.23,
    "url": "https://www.tcgplayer.com/product/666888/riftbound-league-of-legends-trading-card-game-spiritforged-akshan-mischievous"
   },
   "albus ferros": {
-   "usd": 0.16,
+   "usd": 0.15,
    "url": "https://www.tcgplayer.com/product/653024/riftbound-league-of-legends-trading-card-game-origins-albus-ferros"
   },
   "allay, eager admirer": {
@@ -83,11 +83,11 @@
    "url": "https://www.tcgplayer.com/product/686316/riftbound-league-of-legends-trading-card-game-unleashed-allay-eager-admirer"
   },
   "alpha strike": {
-   "usd": 1.48,
+   "usd": 1.46,
    "url": "https://www.tcgplayer.com/product/684485/riftbound-league-of-legends-trading-card-game-unleashed-alpha-strike"
   },
   "alpha wildclaw": {
-   "usd": 0.56,
+   "usd": 0.55,
    "url": "https://www.tcgplayer.com/product/685945/riftbound-league-of-legends-trading-card-game-unleashed-alpha-wildclaw"
   },
   "altar of blood": {
@@ -95,11 +95,11 @@
    "url": "https://www.tcgplayer.com/product/685951/riftbound-league-of-legends-trading-card-game-unleashed-altar-of-blood"
   },
   "altar of memories": {
-   "usd": 0.15,
+   "usd": 0.16,
    "url": "https://www.tcgplayer.com/product/664966/riftbound-league-of-legends-trading-card-game-spiritforged-altar-of-memories"
   },
   "altar to unity": {
-   "usd": 0.09,
+   "usd": 0.1,
    "url": "https://www.tcgplayer.com/product/653069/riftbound-league-of-legends-trading-card-game-origins-altar-to-unity"
   },
   "amateur demolitionist": {
@@ -107,7 +107,7 @@
    "url": "https://www.tcgplayer.com/product/722276/riftbound-league-of-legends-trading-card-game-radiance-amateur-demolitionist"
   },
   "amateur recital": {
-   "usd": 0.06,
+   "usd": 0.07,
    "url": "https://www.tcgplayer.com/product/685952/riftbound-league-of-legends-trading-card-game-unleashed-amateur-recital"
   },
   "ambessa, matriarch of war": {
@@ -128,30 +128,30 @@
   },
   "ambessa, the wolf (t1 worlds champion signature edition bundle)": {
    "usd": 5000,
-   "url": "https://www.tcgplayer.com/product/716013/riftbound-league-of-legends-trading-card-game-t1-2025-worlds-champion-bundles-ambessa-the-wolf-t1-worlds-champion-signature-edition-bundle-serial-numbered"
+   "url": "https://www.tcgplayer.com/product/716013/riftbound-league-of-legends-trading-card-game-riftbound-bundles-ambessa-the-wolf-t1-worlds-champion-signature-edition-bundle-serial-numbered"
   },
   "an offer you cant refuse": {
-   "usd": 0.23,
+   "usd": 0.22,
    "url": "https://www.tcgplayer.com/product/723201/riftbound-league-of-legends-trading-card-game-radiance-an-offer-you-cant-refuse"
   },
   "ancient henge": {
-   "usd": 0.53,
+   "usd": 0.56,
    "url": "https://www.tcgplayer.com/product/666481/riftbound-league-of-legends-trading-card-game-spiritforged-ancient-henge"
   },
   "ancient warmonger": {
-   "usd": 0.1,
+   "usd": 0.11,
    "url": "https://www.tcgplayer.com/product/666834/riftbound-league-of-legends-trading-card-game-spiritforged-ancient-warmonger"
   },
   "angle shot": {
-   "usd": 0.11,
+   "usd": 0.12,
    "url": "https://www.tcgplayer.com/product/666801/riftbound-league-of-legends-trading-card-game-spiritforged-angle-shot"
   },
   "angler beast": {
-   "usd": 0.18,
+   "usd": 0.2,
    "url": "https://www.tcgplayer.com/product/686329/riftbound-league-of-legends-trading-card-game-unleashed-angler-beast"
   },
   "angler wyrm": {
-   "usd": 0.65,
+   "usd": 0.61,
    "url": "https://www.tcgplayer.com/product/723412/riftbound-league-of-legends-trading-card-game-radiance-angler-wyrm"
   },
   "anivia, primal": {
@@ -159,7 +159,7 @@
    "url": "https://www.tcgplayer.com/product/652932/riftbound-league-of-legends-trading-card-game-origins-anivia-primal"
   },
   "annie, dark child": {
-   "usd": 1.88,
+   "usd": 1.91,
    "url": "https://www.tcgplayer.com/product/653152/riftbound-league-of-legends-trading-card-game-origins-proving-grounds-annie-dark-child-starter"
   },
   "annie, dark child (metal)": {
@@ -167,7 +167,7 @@
    "url": "https://www.tcgplayer.com/product/689178/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-annie-dark-child-metal-prize-wall"
   },
   "annie, fiery": {
-   "usd": 3.94,
+   "usd": 3.89,
    "url": "https://www.tcgplayer.com/product/653136/riftbound-league-of-legends-trading-card-game-origins-proving-grounds-annie-fiery"
   },
   "annie, stubborn": {
@@ -179,11 +179,11 @@
    "url": "https://www.tcgplayer.com/product/723202/riftbound-league-of-legends-trading-card-game-radiance-antagonistic-apparatus"
   },
   "aphelios, exalted": {
-   "usd": 0.19,
+   "usd": 0.21,
    "url": "https://www.tcgplayer.com/product/665143/riftbound-league-of-legends-trading-card-game-spiritforged-aphelios-exalted"
   },
   "applied researchers": {
-   "usd": 0.08,
+   "usd": 0.09,
    "url": "https://www.tcgplayer.com/product/707610/riftbound-league-of-legends-trading-card-game-vendetta-applied-researchers"
   },
   "apprentice mage": {
@@ -191,19 +191,19 @@
    "url": "https://www.tcgplayer.com/product/706003/riftbound-league-of-legends-trading-card-game-vendetta-apprentice-mage"
   },
   "apprentice smith": {
-   "usd": 0.1,
+   "usd": 0.09,
    "url": "https://www.tcgplayer.com/product/666583/riftbound-league-of-legends-trading-card-game-spiritforged-apprentice-smith"
   },
   "arachnoid horror": {
-   "usd": 1.35,
+   "usd": 1.31,
    "url": "https://www.tcgplayer.com/product/686326/riftbound-league-of-legends-trading-card-game-unleashed-arachnoid-horror"
   },
   "arcane shift": {
-   "usd": 0.66,
+   "usd": 0.74,
    "url": "https://www.tcgplayer.com/product/666816/riftbound-league-of-legends-trading-card-game-spiritforged-arcane-shift"
   },
   "arena bar": {
-   "usd": 0.1,
+   "usd": 0.09,
    "url": "https://www.tcgplayer.com/product/652907/riftbound-league-of-legends-trading-card-game-origins-arena-bar"
   },
   "arena kingpin": {
@@ -211,7 +211,7 @@
    "url": "https://www.tcgplayer.com/product/685942/riftbound-league-of-legends-trading-card-game-unleashed-arena-kingpin"
   },
   "arise!": {
-   "usd": 20.79,
+   "usd": 20.68,
    "url": "https://www.tcgplayer.com/product/666812/riftbound-league-of-legends-trading-card-game-spiritforged-arise"
   },
   "armed assailant": {
@@ -223,11 +223,11 @@
    "url": "https://www.tcgplayer.com/product/723413/riftbound-league-of-legends-trading-card-game-radiance-armored-tusker"
   },
   "ashe, focused": {
-   "usd": 0.46,
+   "usd": 0.45,
    "url": "https://www.tcgplayer.com/product/684497/riftbound-league-of-legends-trading-card-game-unleashed-ashe-focused"
   },
   "aspirants climb": {
-   "usd": 0.17,
+   "usd": 0.18,
    "url": "https://www.tcgplayer.com/product/653070/riftbound-league-of-legends-trading-card-game-origins-aspirants-climb"
   },
   "aspiring engineer": {
@@ -239,15 +239,15 @@
    "url": "https://www.tcgplayer.com/product/666811/riftbound-league-of-legends-trading-card-game-spiritforged-assembly-rig"
   },
   "astral heron": {
-   "usd": 28.15,
+   "usd": 27.46,
    "url": "https://www.tcgplayer.com/product/707611/riftbound-league-of-legends-trading-card-game-vendetta-astral-heron"
   },
   "atakhan": {
-   "usd": 0.21,
+   "usd": 0.23,
    "url": "https://www.tcgplayer.com/product/684498/riftbound-league-of-legends-trading-card-game-unleashed-atakhan"
   },
   "aurok general": {
-   "usd": 0.11,
+   "usd": 0.13,
    "url": "https://www.tcgplayer.com/product/707612/riftbound-league-of-legends-trading-card-game-vendetta-aurok-general"
   },
   "ava achiever": {
@@ -255,11 +255,11 @@
    "url": "https://www.tcgplayer.com/product/652888/riftbound-league-of-legends-trading-card-game-origins-ava-achiever"
   },
   "avalanche": {
-   "usd": 0.1,
+   "usd": 0.11,
    "url": "https://www.tcgplayer.com/product/722848/riftbound-league-of-legends-trading-card-game-radiance-avalanche"
   },
   "azir, ascendant": {
-   "usd": 0.18,
+   "usd": 0.17,
    "url": "https://www.tcgplayer.com/product/666398/riftbound-league-of-legends-trading-card-game-spiritforged-azir-ascendant"
   },
   "azir, emperor of the sands": {
@@ -271,11 +271,11 @@
    "url": "https://www.tcgplayer.com/product/689183/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-azir-emperor-of-the-sands-metal-prize-wall"
   },
   "azir, sovereign": {
-   "usd": 4.16,
+   "usd": 4.14,
    "url": "https://www.tcgplayer.com/product/666473/riftbound-league-of-legends-trading-card-game-spiritforged-azir-sovereign"
   },
   "b.f. sword": {
-   "usd": 0.29,
+   "usd": 0.26,
    "url": "https://www.tcgplayer.com/product/664970/riftbound-league-of-legends-trading-card-game-spiritforged-bf-sword"
   },
   "baccai reaper": {
@@ -291,7 +291,7 @@
    "url": "https://www.tcgplayer.com/product/707614/riftbound-league-of-legends-trading-card-game-vendetta-baccai-witherclaw"
   },
   "back off": {
-   "usd": 0.29,
+   "usd": 0.23,
    "url": "https://www.tcgplayer.com/product/684651/riftbound-league-of-legends-trading-card-game-unleashed-back-off"
   },
   "back to back": {
@@ -299,11 +299,11 @@
    "url": "https://www.tcgplayer.com/product/652999/riftbound-league-of-legends-trading-card-game-origins-back-to-back"
   },
   "back-alley bar": {
-   "usd": 0.11,
+   "usd": 0.12,
    "url": "https://www.tcgplayer.com/product/653071/riftbound-league-of-legends-trading-card-game-origins-back-alley-bar"
   },
   "baited hook": {
-   "usd": 4.06,
+   "usd": 3.95,
    "url": "https://www.tcgplayer.com/product/653038/riftbound-league-of-legends-trading-card-game-origins-baited-hook"
   },
   "bandle scouts academy": {
@@ -315,23 +315,23 @@
    "url": "https://www.tcgplayer.com/product/686333/riftbound-league-of-legends-trading-card-game-unleashed-bandle-soldier"
   },
   "bandle tree": {
-   "usd": 0.13,
+   "usd": 0.12,
    "url": "https://www.tcgplayer.com/product/653072/riftbound-league-of-legends-trading-card-game-origins-bandle-tree"
   },
   "banner of conquest": {
-   "usd": 0.07,
+   "usd": 0.06,
    "url": "https://www.tcgplayer.com/product/722277/riftbound-league-of-legends-trading-card-game-radiance-banner-of-conquest"
   },
   "bard, mercurial": {
-   "usd": 0.14,
+   "usd": 0.13,
    "url": "https://www.tcgplayer.com/product/666442/riftbound-league-of-legends-trading-card-game-spiritforged-bard-mercurial"
   },
   "baron nashor": {
-   "usd": 54.27,
-   "url": "https://www.tcgplayer.com/product/684211/riftbound-league-of-legends-trading-card-game-unleashed-baron-nashor-alternate-art"
+   "usd": 53.68,
+   "url": "https://www.tcgplayer.com/product/683790/riftbound-league-of-legends-trading-card-game-unleashed-baron-nashor"
   },
   "baron pit // gold": {
-   "usd": 0.14,
+   "usd": 0.15,
    "url": "https://www.tcgplayer.com/product/695879/riftbound-league-of-legends-trading-card-game-unleashed-baron-pit-gold"
   },
   "battering ram": {
@@ -339,7 +339,7 @@
    "url": "https://www.tcgplayer.com/product/666802/riftbound-league-of-legends-trading-card-game-spiritforged-battering-ram"
   },
   "battle preparations": {
-   "usd": 0.15,
+   "usd": 0.16,
    "url": "https://www.tcgplayer.com/product/723414/riftbound-league-of-legends-trading-card-game-radiance-battle-preparations"
   },
   "battlefield armorer": {
@@ -351,15 +351,15 @@
    "url": "https://www.tcgplayer.com/product/666836/riftbound-league-of-legends-trading-card-game-spiritforged-beast-below"
   },
   "bedeviling stranger": {
-   "usd": 0.82,
+   "usd": 0.77,
    "url": "https://www.tcgplayer.com/product/722851/riftbound-league-of-legends-trading-card-game-radiance-bedeviling-stranger"
   },
   "bellows breath": {
-   "usd": 4.58,
+   "usd": 4.26,
    "url": "https://www.tcgplayer.com/product/665009/riftbound-league-of-legends-trading-card-game-spiritforged-bellows-breath"
   },
   "bewitching spirit": {
-   "usd": 0.11,
+   "usd": 0.12,
    "url": "https://www.tcgplayer.com/product/685592/riftbound-league-of-legends-trading-card-game-unleashed-bewitching-spirit"
   },
   "bilgewater bully": {
@@ -375,7 +375,7 @@
    "url": "https://www.tcgplayer.com/product/728162/riftbound-league-of-legends-trading-card-game-radiance-bird-bomb"
   },
   "bird // brush": {
-   "usd": 1.67,
+   "usd": 1.68,
    "url": "https://www.tcgplayer.com/product/702608/riftbound-league-of-legends-trading-card-game-riftbound-promotional-cards-bird-brush"
   },
   "bird // buff": {
@@ -391,7 +391,7 @@
    "url": "https://www.tcgplayer.com/product/685493/riftbound-league-of-legends-trading-card-game-unleashed-black-flame-altar"
   },
   "black market": {
-   "usd": 0.09,
+   "usd": 0.1,
    "url": "https://www.tcgplayer.com/product/722852/riftbound-league-of-legends-trading-card-game-radiance-black-market"
   },
   "black market broker": {
@@ -407,11 +407,11 @@
    "url": "https://www.tcgplayer.com/product/722853/riftbound-league-of-legends-trading-card-game-radiance-black-rose-sanctum"
   },
   "blade of the exile": {
-   "usd": 7.43,
+   "usd": 6.9,
    "url": "https://www.tcgplayer.com/product/722279/riftbound-league-of-legends-trading-card-game-radiance-blade-of-the-exile"
   },
   "blade of the ruined king": {
-   "usd": 2.39,
+   "usd": 2.37,
    "url": "https://www.tcgplayer.com/product/663432/riftbound-league-of-legends-trading-card-game-spiritforged-blade-of-the-ruined-king"
   },
   "blade twirler": {
@@ -439,7 +439,7 @@
    "url": "https://www.tcgplayer.com/product/652771/riftbound-league-of-legends-trading-card-game-origins-blazing-scorcher"
   },
   "blighted battleaxe": {
-   "usd": 0.27,
+   "usd": 0.29,
    "url": "https://www.tcgplayer.com/product/684668/riftbound-league-of-legends-trading-card-game-unleashed-blighted-battleaxe"
   },
   "blind fury": {
@@ -447,19 +447,19 @@
    "url": "https://www.tcgplayer.com/product/652796/riftbound-league-of-legends-trading-card-game-origins-blind-fury"
   },
   "blitzcrank, impassive": {
-   "usd": 1.62,
+   "usd": 1.71,
    "url": "https://www.tcgplayer.com/product/652844/riftbound-league-of-legends-trading-card-game-origins-blitzcrank-impassive"
   },
   "block": {
-   "usd": 0.2,
+   "usd": 0.21,
    "url": "https://www.tcgplayer.com/product/652833/riftbound-league-of-legends-trading-card-game-origins-block"
   },
   "blood money": {
-   "usd": 0.14,
+   "usd": 0.15,
    "url": "https://www.tcgplayer.com/product/666862/riftbound-league-of-legends-trading-card-game-spiritforged-blood-money"
   },
   "blood rose": {
-   "usd": 0.13,
+   "usd": 0.15,
    "url": "https://www.tcgplayer.com/product/685203/riftbound-league-of-legends-trading-card-game-unleashed-blood-rose"
   },
   "blood rush": {
@@ -475,7 +475,7 @@
    "url": "https://www.tcgplayer.com/product/722280/riftbound-league-of-legends-trading-card-game-radiance-blossoming-dreamroot"
   },
   "blue sentinel": {
-   "usd": 1.94,
+   "usd": 1.9,
    "url": "https://www.tcgplayer.com/product/684592/riftbound-league-of-legends-trading-card-game-unleashed-blue-sentinel"
   },
   "body rune": {
@@ -491,23 +491,23 @@
    "url": "https://www.tcgplayer.com/product/666500/riftbound-league-of-legends-trading-card-game-spiritforged-bonds-of-strength"
   },
   "bone skewer": {
-   "usd": 0.3,
+   "usd": 0.35,
    "url": "https://www.tcgplayer.com/product/685535/riftbound-league-of-legends-trading-card-game-unleashed-bone-skewer"
   },
   "boneshiver": {
-   "usd": 1.34,
+   "usd": 1.42,
    "url": "https://www.tcgplayer.com/product/665138/riftbound-league-of-legends-trading-card-game-spiritforged-boneshiver"
   },
   "boots of swiftness": {
-   "usd": 0.85,
+   "usd": 0.77,
    "url": "https://www.tcgplayer.com/product/665019/riftbound-league-of-legends-trading-card-game-spiritforged-boots-of-swiftness"
   },
   "bottled constellation": {
-   "usd": 0.35,
+   "usd": 0.39,
    "url": "https://www.tcgplayer.com/product/706007/riftbound-league-of-legends-trading-card-game-vendetta-bottled-constellation"
   },
   "brawl": {
-   "usd": 0.06,
+   "usd": 0.05,
    "url": "https://www.tcgplayer.com/product/722857/riftbound-league-of-legends-trading-card-game-radiance-brawl"
   },
   "brazen buccaneer": {
@@ -531,11 +531,11 @@
    "url": "https://www.tcgplayer.com/product/707616/riftbound-league-of-legends-trading-card-game-vendetta-brutal-hunter"
   },
   "brutalizer": {
-   "usd": 0.56,
+   "usd": 0.57,
    "url": "https://www.tcgplayer.com/product/666373/riftbound-league-of-legends-trading-card-game-spiritforged-brutalizer"
   },
   "brynhir thundersong": {
-   "usd": 0.28,
+   "usd": 0.25,
    "url": "https://www.tcgplayer.com/product/652797/riftbound-league-of-legends-trading-card-game-origins-brynhir-thundersong"
   },
   "bubble bot": {
@@ -547,11 +547,11 @@
    "url": "https://www.tcgplayer.com/product/728167/riftbound-league-of-legends-trading-card-game-radiance-buff-recruit"
   },
   "buhru captain": {
-   "usd": 0.05,
+   "usd": 0.06,
    "url": "https://www.tcgplayer.com/product/664953/riftbound-league-of-legends-trading-card-game-spiritforged-buhru-captain"
   },
   "bullet time": {
-   "usd": 1.55,
+   "usd": 1.6,
    "url": "https://www.tcgplayer.com/product/653066/riftbound-league-of-legends-trading-card-game-origins-bullet-time"
   },
   "burn away": {
@@ -567,7 +567,7 @@
    "url": "https://www.tcgplayer.com/product/723203/riftbound-league-of-legends-trading-card-game-radiance-bushwhack-trap"
   },
   "caitlyn, patrolling": {
-   "usd": 0.26,
+   "usd": 0.27,
    "url": "https://www.tcgplayer.com/product/652845/riftbound-league-of-legends-trading-card-game-origins-caitlyn-patrolling"
   },
   "call to battle": {
@@ -587,7 +587,7 @@
    "url": "https://www.tcgplayer.com/product/722281/riftbound-league-of-legends-trading-card-game-radiance-calm-rune"
   },
   "cannon barrage": {
-   "usd": 0.11,
+   "usd": 0.12,
    "url": "https://www.tcgplayer.com/product/652911/riftbound-league-of-legends-trading-card-game-origins-cannon-barrage"
   },
   "captain farron": {
@@ -595,23 +595,23 @@
    "url": "https://www.tcgplayer.com/product/652786/riftbound-league-of-legends-trading-card-game-origins-captain-farron"
   },
   "card sharp": {
-   "usd": 0.25,
+   "usd": 0.24,
    "url": "https://www.tcgplayer.com/product/666587/riftbound-league-of-legends-trading-card-game-spiritforged-card-sharp"
   },
   "carnivorous snapvine": {
-   "usd": 0.17,
+   "usd": 0.21,
    "url": "https://www.tcgplayer.com/product/652933/riftbound-league-of-legends-trading-card-game-origins-carnivorous-snapvine"
   },
   "carrion dredger": {
-   "usd": 0.08,
+   "usd": 0.09,
    "url": "https://www.tcgplayer.com/product/686334/riftbound-league-of-legends-trading-card-game-unleashed-carrion-dredger"
   },
   "cataclysm": {
-   "usd": 0.18,
+   "usd": 0.19,
    "url": "https://www.tcgplayer.com/product/722858/riftbound-league-of-legends-trading-card-game-radiance-cataclysm"
   },
   "cataclysmic duel": {
-   "usd": 0.27,
+   "usd": 0.28,
    "url": "https://www.tcgplayer.com/product/707617/riftbound-league-of-legends-trading-card-game-vendetta-cataclysmic-duel"
   },
   "catalyst of aeons": {
@@ -631,7 +631,7 @@
    "url": "https://www.tcgplayer.com/product/652912/riftbound-league-of-legends-trading-card-game-origins-challenge"
   },
   "chaos rune": {
-   "usd": 0.09,
+   "usd": 0.08,
    "url": "https://www.tcgplayer.com/product/706011/riftbound-league-of-legends-trading-card-game-vendetta-chaos-rune"
   },
   "charm": {
@@ -639,7 +639,7 @@
    "url": "https://www.tcgplayer.com/product/652819/riftbound-league-of-legends-trading-card-game-origins-charm"
   },
   "chemtech cask": {
-   "usd": 0.04,
+   "usd": 0.03,
    "url": "https://www.tcgplayer.com/product/666430/riftbound-league-of-legends-trading-card-game-spiritforged-chemtech-cask"
   },
   "chemtech enforcer": {
@@ -647,7 +647,7 @@
    "url": "https://www.tcgplayer.com/product/652773/riftbound-league-of-legends-trading-card-game-origins-chemtech-enforcer"
   },
   "chronobreak": {
-   "usd": 0.6,
+   "usd": 0.73,
    "url": "https://www.tcgplayer.com/product/722283/riftbound-league-of-legends-trading-card-game-radiance-chronobreak"
   },
   "cithria of cloudfield": {
@@ -671,7 +671,7 @@
    "url": "https://www.tcgplayer.com/product/652774/riftbound-league-of-legends-trading-card-game-origins-cleave"
   },
   "clocktower guardian": {
-   "usd": 0.93,
+   "usd": 1.02,
    "url": "https://www.tcgplayer.com/product/722285/riftbound-league-of-legends-trading-card-game-radiance-clocktower-guardian"
   },
   "clockwork keeper": {
@@ -679,15 +679,15 @@
    "url": "https://www.tcgplayer.com/product/652820/riftbound-league-of-legends-trading-card-game-origins-clockwork-keeper"
   },
   "cloth armor": {
-   "usd": 0.1,
+   "usd": 0.09,
    "url": "https://www.tcgplayer.com/product/666852/riftbound-league-of-legends-trading-card-game-spiritforged-cloth-armor"
   },
   "cloud drake": {
-   "usd": 0.06,
+   "usd": 0.05,
    "url": "https://www.tcgplayer.com/product/706012/riftbound-league-of-legends-trading-card-game-vendetta-cloud-drake"
   },
   "coalesced energy": {
-   "usd": 0.19,
+   "usd": 0.18,
    "url": "https://www.tcgplayer.com/product/722861/riftbound-league-of-legends-trading-card-game-radiance-coalesced-energy"
   },
   "combat chef": {
@@ -711,7 +711,7 @@
    "url": "https://www.tcgplayer.com/product/685200/riftbound-league-of-legends-trading-card-game-unleashed-concentrate"
   },
   "concert poster": {
-   "usd": 0.09,
+   "usd": 0.08,
    "url": "https://www.tcgplayer.com/product/722287/riftbound-league-of-legends-trading-card-game-radiance-concert-poster"
   },
   "confront": {
@@ -731,7 +731,7 @@
    "url": "https://www.tcgplayer.com/product/652863/riftbound-league-of-legends-trading-card-game-origins-consult-the-past"
   },
   "consuming curse": {
-   "usd": 0.09,
+   "usd": 0.08,
    "url": "https://www.tcgplayer.com/product/707619/riftbound-league-of-legends-trading-card-game-vendetta-consuming-curse"
   },
   "convergent mutation": {
@@ -739,7 +739,7 @@
    "url": "https://www.tcgplayer.com/product/652889/riftbound-league-of-legends-trading-card-game-origins-convergent-mutation"
   },
   "corina veraza": {
-   "usd": 2.01,
+   "usd": 1.92,
    "url": "https://www.tcgplayer.com/product/666471/riftbound-league-of-legends-trading-card-game-spiritforged-corina-veraza"
   },
   "corrupt enforcer": {
@@ -747,7 +747,7 @@
    "url": "https://www.tcgplayer.com/product/666827/riftbound-league-of-legends-trading-card-game-spiritforged-corrupt-enforcer"
   },
   "corrupted dragon": {
-   "usd": 0.47,
+   "usd": 0.45,
    "url": "https://www.tcgplayer.com/product/706013/riftbound-league-of-legends-trading-card-game-vendetta-corrupted-dragon"
   },
   "cosmic vista": {
@@ -755,7 +755,7 @@
    "url": "https://www.tcgplayer.com/product/722288/riftbound-league-of-legends-trading-card-game-radiance-cosmic-vista"
   },
   "counter strike": {
-   "usd": 0.74,
+   "usd": 0.72,
    "url": "https://www.tcgplayer.com/product/666808/riftbound-league-of-legends-trading-card-game-spiritforged-counter-strike"
   },
   "covert informant": {
@@ -787,7 +787,7 @@
    "url": "https://www.tcgplayer.com/product/653001/riftbound-league-of-legends-trading-card-game-origins-cruel-patron"
   },
   "crumbling sands": {
-   "usd": 0.17,
+   "usd": 0.14,
    "url": "https://www.tcgplayer.com/product/707621/riftbound-league-of-legends-trading-card-game-vendetta-crumbling-sands"
   },
   "cull": {
@@ -803,15 +803,15 @@
    "url": "https://www.tcgplayer.com/product/684609/riftbound-league-of-legends-trading-card-game-unleashed-cursed-sarcophagus"
   },
   "curtain call": {
-   "usd": 0.69,
+   "usd": 0.81,
    "url": "https://www.tcgplayer.com/product/684477/riftbound-league-of-legends-trading-card-game-unleashed-curtain-call"
   },
   "daisy!": {
-   "usd": 0.86,
+   "usd": 0.89,
    "url": "https://www.tcgplayer.com/product/685599/riftbound-league-of-legends-trading-card-game-unleashed-daisy"
   },
   "dame the despoiler": {
-   "usd": 0.07,
+   "usd": 0.06,
    "url": "https://www.tcgplayer.com/product/706016/riftbound-league-of-legends-trading-card-game-vendetta-dame-the-despoiler"
   },
   "dancing grenade": {
@@ -819,7 +819,7 @@
    "url": "https://www.tcgplayer.com/product/684488/riftbound-league-of-legends-trading-card-game-unleashed-dancing-grenade"
   },
   "danger zone": {
-   "usd": 0.41,
+   "usd": 0.42,
    "url": "https://www.tcgplayer.com/product/664918/riftbound-league-of-legends-trading-card-game-spiritforged-danger-zone"
   },
   "dangerous duo": {
@@ -831,12 +831,16 @@
    "url": "https://www.tcgplayer.com/product/653003/riftbound-league-of-legends-trading-card-game-origins-daring-poro"
   },
   "darius, executioner": {
-   "usd": 0.56,
+   "usd": 0.57,
    "url": "https://www.tcgplayer.com/product/653039/riftbound-league-of-legends-trading-card-game-origins-darius-executioner"
   },
   "darius, hand of noxus": {
    "usd": 0.19,
    "url": "https://www.tcgplayer.com/product/653051/riftbound-league-of-legends-trading-card-game-origins-darius-hand-of-noxus"
+  },
+  "darius, hand of noxus (metal)": {
+   "usd": 1199.99,
+   "url": "https://www.tcgplayer.com/product/689169/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-darius-hand-of-noxus-metal-prize-wall"
   },
   "darius, trifarian": {
    "usd": 0.56,
@@ -847,11 +851,11 @@
    "url": "https://www.tcgplayer.com/product/664952/riftbound-league-of-legends-trading-card-game-spiritforged-dauntless-vanguard"
   },
   "dazzling aurora": {
-   "usd": 4.42,
+   "usd": 4.3,
    "url": "https://www.tcgplayer.com/product/652946/riftbound-league-of-legends-trading-card-game-origins-dazzling-aurora"
   },
   "deadbloom predator": {
-   "usd": 1.21,
+   "usd": 1.28,
    "url": "https://www.tcgplayer.com/product/652947/riftbound-league-of-legends-trading-card-game-origins-deadbloom-predator"
   },
   "deadly flourish": {
@@ -859,11 +863,11 @@
    "url": "https://www.tcgplayer.com/product/684655/riftbound-league-of-legends-trading-card-game-unleashed-deadly-flourish"
   },
   "death from below": {
-   "usd": 0.49,
+   "usd": 0.59,
    "url": "https://www.tcgplayer.com/product/685675/riftbound-league-of-legends-trading-card-game-unleashed-death-from-below"
   },
   "death mark": {
-   "usd": 0.43,
+   "usd": 0.46,
    "url": "https://www.tcgplayer.com/product/706017/riftbound-league-of-legends-trading-card-game-vendetta-death-mark"
   },
   "deathgrip": {
@@ -875,35 +879,35 @@
    "url": "https://www.tcgplayer.com/product/653159/riftbound-league-of-legends-trading-card-game-origins-proving-grounds-decisive-strike"
   },
   "decree of discord": {
-   "usd": 0.17,
+   "usd": 0.18,
    "url": "https://www.tcgplayer.com/product/706018/riftbound-league-of-legends-trading-card-game-vendetta-decree-of-discord"
   },
   "decree of focus": {
-   "usd": 0.59,
+   "usd": 0.6,
    "url": "https://www.tcgplayer.com/product/707622/riftbound-league-of-legends-trading-card-game-vendetta-decree-of-focus"
   },
   "decree of insight": {
-   "usd": 0.65,
+   "usd": 0.63,
    "url": "https://www.tcgplayer.com/product/706019/riftbound-league-of-legends-trading-card-game-vendetta-decree-of-insight"
   },
   "decree of rage": {
-   "usd": 0.3,
+   "usd": 0.29,
    "url": "https://www.tcgplayer.com/product/707623/riftbound-league-of-legends-trading-card-game-vendetta-decree-of-rage"
   },
   "decree of strength": {
-   "usd": 0.34,
+   "usd": 0.29,
    "url": "https://www.tcgplayer.com/product/707624/riftbound-league-of-legends-trading-card-game-vendetta-decree-of-strength"
   },
   "decree of unity": {
-   "usd": 0.49,
+   "usd": 0.5,
    "url": "https://www.tcgplayer.com/product/707625/riftbound-league-of-legends-trading-card-game-vendetta-decree-of-unity"
   },
   "defiant dance": {
-   "usd": 11.92,
+   "usd": 11.97,
    "url": "https://www.tcgplayer.com/product/664926/riftbound-league-of-legends-trading-card-game-spiritforged-defiant-dance"
   },
   "defy": {
-   "usd": 1.1,
+   "usd": 0.92,
    "url": "https://www.tcgplayer.com/product/652821/riftbound-league-of-legends-trading-card-game-origins-defy"
   },
   "demacian diplomat": {
@@ -915,7 +919,7 @@
    "url": "https://www.tcgplayer.com/product/722863/riftbound-league-of-legends-trading-card-game-radiance-demacian-illuminators"
   },
   "demacian standard": {
-   "usd": 1.77,
+   "usd": 1.78,
    "url": "https://www.tcgplayer.com/product/722289/riftbound-league-of-legends-trading-card-game-radiance-demacian-standard"
   },
   "demon shade": {
@@ -927,31 +931,35 @@
    "url": "https://www.tcgplayer.com/product/666830/riftbound-league-of-legends-trading-card-game-spiritforged-deserts-call"
   },
   "determined sentry": {
-   "usd": 0.19,
+   "usd": 0.18,
    "url": "https://www.tcgplayer.com/product/685538/riftbound-league-of-legends-trading-card-game-unleashed-determined-sentry"
   },
   "detonate": {
-   "usd": 0.12,
+   "usd": 0.13,
    "url": "https://www.tcgplayer.com/product/666794/riftbound-league-of-legends-trading-card-game-spiritforged-detonate"
   },
   "detonation amplifier": {
-   "usd": 0.13,
+   "usd": 0.12,
    "url": "https://www.tcgplayer.com/product/722864/riftbound-league-of-legends-trading-card-game-radiance-detonation-amplifier"
   },
   "diana, lunari": {
-   "usd": 0.21,
+   "usd": 0.22,
    "url": "https://www.tcgplayer.com/product/684512/riftbound-league-of-legends-trading-card-game-unleashed-diana-lunari"
   },
   "diana, no longer human": {
-   "usd": 0.58,
+   "usd": 0.69,
    "url": "https://www.tcgplayer.com/product/684495/riftbound-league-of-legends-trading-card-game-unleashed-diana-no-longer-human"
   },
   "diana, scorn of the moon": {
-   "usd": 0.19,
+   "usd": 0.2,
    "url": "https://www.tcgplayer.com/product/684103/riftbound-league-of-legends-trading-card-game-unleashed-diana-scorn-of-the-moon"
   },
+  "diana, scorn of the moon (metal)": {
+   "usd": 1899.99,
+   "url": "https://www.tcgplayer.com/product/696689/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-diana-scorn-of-the-moon-metal-prize-wall"
+  },
   "direwing": {
-   "usd": 0.08,
+   "usd": 0.07,
    "url": "https://www.tcgplayer.com/product/666880/riftbound-league-of-legends-trading-card-game-spiritforged-direwing"
   },
   "disarming rake": {
@@ -959,11 +967,11 @@
    "url": "https://www.tcgplayer.com/product/666580/riftbound-league-of-legends-trading-card-game-spiritforged-disarming-rake"
   },
   "disciple of shen": {
-   "usd": 0.03,
+   "usd": 0.04,
    "url": "https://www.tcgplayer.com/product/707628/riftbound-league-of-legends-trading-card-game-vendetta-disciple-of-shen"
   },
   "discipline": {
-   "usd": 1,
+   "usd": 0.88,
    "url": "https://www.tcgplayer.com/product/652834/riftbound-league-of-legends-trading-card-game-origins-discipline"
   },
   "disintegrate": {
@@ -975,7 +983,7 @@
    "url": "https://www.tcgplayer.com/product/722290/riftbound-league-of-legends-trading-card-game-radiance-disposal-expert"
   },
   "disposal order": {
-   "usd": 0.16,
+   "usd": 0.17,
    "url": "https://www.tcgplayer.com/product/685573/riftbound-league-of-legends-trading-card-game-unleashed-disposal-order"
   },
   "divine judgment": {
@@ -983,19 +991,19 @@
    "url": "https://www.tcgplayer.com/product/653041/riftbound-league-of-legends-trading-card-game-origins-divine-judgment"
   },
   "divining shells": {
-   "usd": 0.16,
+   "usd": 0.18,
    "url": "https://www.tcgplayer.com/product/685936/riftbound-league-of-legends-trading-card-game-unleashed-divining-shells"
   },
   "dockside lock-up": {
-   "usd": 1.04,
+   "usd": 1.02,
    "url": "https://www.tcgplayer.com/product/721334/riftbound-league-of-legends-trading-card-game-radiance-dockside-lock-up"
   },
   "dominus": {
-   "usd": 0.4,
+   "usd": 0.45,
    "url": "https://www.tcgplayer.com/product/706021/riftbound-league-of-legends-trading-card-game-vendetta-dominus"
   },
   "dorans blade": {
-   "usd": 0.08,
+   "usd": 0.09,
    "url": "https://www.tcgplayer.com/product/664887/riftbound-league-of-legends-trading-card-game-spiritforged-dorans-blade"
   },
   "dorans ring": {
@@ -1015,19 +1023,19 @@
    "url": "https://www.tcgplayer.com/product/684201/riftbound-league-of-legends-trading-card-game-unleashed-downstage-dramatics"
   },
   "downwell": {
-   "usd": 2.88,
+   "usd": 2.97,
    "url": "https://www.tcgplayer.com/product/666477/riftbound-league-of-legends-trading-card-game-spiritforged-downwell"
   },
   "dr. mundo, expert": {
-   "usd": 0.24,
+   "usd": 0.23,
    "url": "https://www.tcgplayer.com/product/652890/riftbound-league-of-legends-trading-card-game-origins-dr-mundo-expert"
   },
   "drag under": {
-   "usd": 0.15,
+   "usd": 0.14,
    "url": "https://www.tcgplayer.com/product/666497/riftbound-league-of-legends-trading-card-game-spiritforged-drag-under"
   },
   "dragon form": {
-   "usd": 0.07,
+   "usd": 0.06,
    "url": "https://www.tcgplayer.com/product/707629/riftbound-league-of-legends-trading-card-game-vendetta-dragon-form"
   },
   "dragon roost": {
@@ -1035,11 +1043,11 @@
    "url": "https://www.tcgplayer.com/product/707630/riftbound-league-of-legends-trading-card-game-vendetta-dragon-roost"
   },
   "dragons rage": {
-   "usd": 0.57,
+   "usd": 0.67,
    "url": "https://www.tcgplayer.com/product/653056/riftbound-league-of-legends-trading-card-game-origins-dragons-rage"
   },
   "dragonsoul sage": {
-   "usd": 0.09,
+   "usd": 0.1,
    "url": "https://www.tcgplayer.com/product/685681/riftbound-league-of-legends-trading-card-game-unleashed-dragonsoul-sage"
   },
   "drakehound packmaster": {
@@ -1055,7 +1063,7 @@
    "url": "https://www.tcgplayer.com/product/665027/riftbound-league-of-legends-trading-card-game-spiritforged-draven-audacious"
   },
   "draven, glorious executioner": {
-   "usd": 0.17,
+   "usd": 0.18,
    "url": "https://www.tcgplayer.com/product/663442/riftbound-league-of-legends-trading-card-game-spiritforged-draven-glorious-executioner"
   },
   "draven, glorious executioner (metal)": {
@@ -1063,11 +1071,11 @@
    "url": "https://www.tcgplayer.com/product/689184/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-draven-glorious-executioner-metal-prize-wall"
   },
   "draven, showboat": {
-   "usd": 0.22,
+   "usd": 0.24,
    "url": "https://www.tcgplayer.com/product/652800/riftbound-league-of-legends-trading-card-game-origins-draven-showboat"
   },
   "draven, vanquisher": {
-   "usd": 0.17,
+   "usd": 0.15,
    "url": "https://www.tcgplayer.com/product/663445/riftbound-league-of-legends-trading-card-game-spiritforged-draven-vanquisher"
   },
   "dredge up": {
@@ -1075,7 +1083,7 @@
    "url": "https://www.tcgplayer.com/product/707632/riftbound-league-of-legends-trading-card-game-vendetta-dredge-up"
   },
   "dropboarder": {
-   "usd": 0.11,
+   "usd": 0.1,
    "url": "https://www.tcgplayer.com/product/666860/riftbound-league-of-legends-trading-card-game-spiritforged-dropboarder"
   },
   "dune devourer": {
@@ -1091,7 +1099,7 @@
    "url": "https://www.tcgplayer.com/product/707633/riftbound-league-of-legends-trading-card-game-vendetta-dune-surfer"
   },
   "dunebreaker": {
-   "usd": 1.58,
+   "usd": 1.54,
    "url": "https://www.tcgplayer.com/product/666368/riftbound-league-of-legends-trading-card-game-spiritforged-dunebreaker"
   },
   "durand memorial": {
@@ -1099,7 +1107,7 @@
    "url": "https://www.tcgplayer.com/product/722292/riftbound-league-of-legends-trading-card-game-radiance-durand-memorial"
   },
   "dusk rose lab": {
-   "usd": 0.09,
+   "usd": 0.1,
    "url": "https://www.tcgplayer.com/product/685021/riftbound-league-of-legends-trading-card-game-unleashed-dusk-rose-lab"
   },
   "eager apprentice": {
@@ -1111,23 +1119,23 @@
    "url": "https://www.tcgplayer.com/product/666795/riftbound-league-of-legends-trading-card-game-spiritforged-eager-drakehound"
   },
   "eclipse": {
-   "usd": 0.12,
+   "usd": 0.13,
    "url": "https://www.tcgplayer.com/product/685679/riftbound-league-of-legends-trading-card-game-unleashed-eclipse"
   },
   "eclipse dragon": {
-   "usd": 0.14,
+   "usd": 0.13,
    "url": "https://www.tcgplayer.com/product/706022/riftbound-league-of-legends-trading-card-game-vendetta-eclipse-dragon"
   },
   "eclipse herald": {
-   "usd": 0.11,
+   "usd": 0.1,
    "url": "https://www.tcgplayer.com/product/652835/riftbound-league-of-legends-trading-card-game-origins-eclipse-herald"
   },
   "edge of night": {
-   "usd": 2.11,
+   "usd": 2.13,
    "url": "https://www.tcgplayer.com/product/666598/riftbound-league-of-legends-trading-card-game-spiritforged-edge-of-night"
   },
   "ekko, boy who shattered time": {
-   "usd": 0.13,
+   "usd": 0.12,
    "url": "https://www.tcgplayer.com/product/722293/riftbound-league-of-legends-trading-card-game-radiance-ekko-boy-who-shattered-time"
   },
   "ekko, ingenious": {
@@ -1139,11 +1147,11 @@
    "url": "https://www.tcgplayer.com/product/652891/riftbound-league-of-legends-trading-card-game-origins-ekko-recurrent"
   },
   "ekko, revolutionary": {
-   "usd": 0.8,
+   "usd": 0.76,
    "url": "https://www.tcgplayer.com/product/722867/riftbound-league-of-legends-trading-card-game-radiance-ekko-revolutionary"
   },
   "elder dragon": {
-   "usd": 23.17,
+   "usd": 24.01,
    "url": "https://www.tcgplayer.com/product/685007/riftbound-league-of-legends-trading-card-game-unleashed-elder-dragon"
   },
   "elnuk herd": {
@@ -1163,7 +1171,7 @@
    "url": "https://www.tcgplayer.com/product/666869/riftbound-league-of-legends-trading-card-game-spiritforged-emperors-dais"
   },
   "emperors divide": {
-   "usd": 0.27,
+   "usd": 0.28,
    "url": "https://www.tcgplayer.com/product/666839/riftbound-league-of-legends-trading-card-game-spiritforged-emperors-divide"
   },
   "empowered // gold": {
@@ -1179,15 +1187,15 @@
    "url": "https://www.tcgplayer.com/product/728168/riftbound-league-of-legends-trading-card-game-radiance-empowered-recruit"
   },
   "en garde": {
-   "usd": 0.15,
+   "usd": 0.14,
    "url": "https://www.tcgplayer.com/product/652822/riftbound-league-of-legends-trading-card-game-origins-en-garde"
   },
   "encore": {
-   "usd": 1.23,
+   "usd": 1.21,
    "url": "https://www.tcgplayer.com/product/722868/riftbound-league-of-legends-trading-card-game-radiance-encore"
   },
   "endless riches": {
-   "usd": 0.43,
+   "usd": 0.48,
    "url": "https://www.tcgplayer.com/product/707634/riftbound-league-of-legends-trading-card-game-vendetta-endless-riches"
   },
   "energy conduit": {
@@ -1207,11 +1215,11 @@
    "url": "https://www.tcgplayer.com/product/722869/riftbound-league-of-legends-trading-card-game-radiance-entrenched-boar"
   },
   "ephemeral ward": {
-   "usd": 0.11,
+   "usd": 0.13,
    "url": "https://www.tcgplayer.com/product/722870/riftbound-league-of-legends-trading-card-game-radiance-ephemeral-ward"
   },
   "escaped grayback": {
-   "usd": 0.11,
+   "usd": 0.12,
    "url": "https://www.tcgplayer.com/product/707635/riftbound-league-of-legends-trading-card-game-vendetta-escaped-grayback"
   },
   "esteemed hierophant": {
@@ -1219,7 +1227,7 @@
    "url": "https://www.tcgplayer.com/product/706023/riftbound-league-of-legends-trading-card-game-vendetta-esteemed-hierophant"
   },
   "evelynn, agonys embrace": {
-   "usd": 0.13,
+   "usd": 0.12,
    "url": "https://www.tcgplayer.com/product/722844/riftbound-league-of-legends-trading-card-game-radiance-evelynn-agonys-embrace"
   },
   "evelynn, consuming": {
@@ -1227,7 +1235,7 @@
    "url": "https://www.tcgplayer.com/product/722297/riftbound-league-of-legends-trading-card-game-radiance-evelynn-consuming"
   },
   "evelynn, entrancing": {
-   "usd": 0.58,
+   "usd": 0.61,
    "url": "https://www.tcgplayer.com/product/685664/riftbound-league-of-legends-trading-card-game-unleashed-evelynn-entrancing"
   },
   "evelynn, in control": {
@@ -1251,11 +1259,11 @@
    "url": "https://www.tcgplayer.com/product/723417/riftbound-league-of-legends-trading-card-game-radiance-explosimian"
   },
   "eye of the herald": {
-   "usd": 0.11,
+   "usd": 0.12,
    "url": "https://www.tcgplayer.com/product/666849/riftbound-league-of-legends-trading-card-game-spiritforged-eye-of-the-herald"
   },
   "ezreal, dashing": {
-   "usd": 0.14,
+   "usd": 0.15,
    "url": "https://www.tcgplayer.com/product/665487/riftbound-league-of-legends-trading-card-game-spiritforged-ezreal-dashing"
   },
   "ezreal, prodigal explorer": {
@@ -1267,11 +1275,11 @@
    "url": "https://www.tcgplayer.com/product/689185/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-ezreal-prodigal-explorer-metal-prize-wall"
   },
   "ezreal, prodigy": {
-   "usd": 9.37,
+   "usd": 9.4,
    "url": "https://www.tcgplayer.com/product/666825/riftbound-league-of-legends-trading-card-game-spiritforged-ezreal-prodigy"
   },
   "facebreaker": {
-   "usd": 0.12,
+   "usd": 0.13,
    "url": "https://www.tcgplayer.com/product/653014/riftbound-league-of-legends-trading-card-game-origins-facebreaker"
   },
   "factory recall": {
@@ -1287,15 +1295,15 @@
    "url": "https://www.tcgplayer.com/product/666883/riftbound-league-of-legends-trading-card-game-spiritforged-fae-dragon"
   },
   "fae porter": {
-   "usd": 0.05,
+   "usd": 0.06,
    "url": "https://www.tcgplayer.com/product/666829/riftbound-league-of-legends-trading-card-game-spiritforged-fae-porter"
   },
   "faithful manufactor": {
-   "usd": 0.16,
+   "usd": 0.14,
    "url": "https://www.tcgplayer.com/product/653004/riftbound-league-of-legends-trading-card-game-origins-faithful-manufactor"
   },
   "fallen feline": {
-   "usd": 0.17,
+   "usd": 0.19,
    "url": "https://www.tcgplayer.com/product/707636/riftbound-league-of-legends-trading-card-game-vendetta-fallen-feline"
   },
   "falling comet": {
@@ -1303,7 +1311,7 @@
    "url": "https://www.tcgplayer.com/product/652865/riftbound-league-of-legends-trading-card-game-origins-falling-comet"
   },
   "falling star": {
-   "usd": 16.12,
+   "usd": 16.08,
    "url": "https://www.tcgplayer.com/product/652801/riftbound-league-of-legends-trading-card-game-origins-falling-star"
   },
   "fanfare": {
@@ -1319,15 +1327,15 @@
    "url": "https://www.tcgplayer.com/product/663446/riftbound-league-of-legends-trading-card-game-spiritforged-feral-strength"
   },
   "ferrous forerunner": {
-   "usd": 3.87,
+   "usd": 3.68,
    "url": "https://www.tcgplayer.com/product/666364/riftbound-league-of-legends-trading-card-game-spiritforged-ferrous-forerunner"
   },
   "field musicians": {
-   "usd": 0.04,
+   "usd": 0.03,
    "url": "https://www.tcgplayer.com/product/706027/riftbound-league-of-legends-trading-card-game-vendetta-field-musicians"
   },
   "fight or flight": {
-   "usd": 0.08,
+   "usd": 0.09,
    "url": "https://www.tcgplayer.com/product/652957/riftbound-league-of-legends-trading-card-game-origins-fight-or-flight"
   },
   "final spark": {
@@ -1339,7 +1347,7 @@
    "url": "https://www.tcgplayer.com/product/652823/riftbound-league-of-legends-trading-card-game-origins-find-your-center"
   },
   "fiora, grand duelist": {
-   "usd": 0.12,
+   "usd": 0.13,
    "url": "https://www.tcgplayer.com/product/664928/riftbound-league-of-legends-trading-card-game-spiritforged-fiora-grand-duelist"
   },
   "fiora, grand duelist (metal)": {
@@ -1351,11 +1359,11 @@
    "url": "https://www.tcgplayer.com/product/666594/riftbound-league-of-legends-trading-card-game-spiritforged-fiora-peerless"
   },
   "fiora, victorious": {
-   "usd": 1.69,
+   "usd": 1.74,
    "url": "https://www.tcgplayer.com/product/653026/riftbound-league-of-legends-trading-card-game-origins-fiora-victorious"
   },
   "fiora, worthy": {
-   "usd": 0.52,
+   "usd": 0.53,
    "url": "https://www.tcgplayer.com/product/665033/riftbound-league-of-legends-trading-card-game-spiritforged-fiora-worthy"
   },
   "firebrand raider": {
@@ -1363,7 +1371,7 @@
    "url": "https://www.tcgplayer.com/product/723205/riftbound-league-of-legends-trading-card-game-radiance-firebrand-raider"
   },
   "firelights hideout": {
-   "usd": 0.1,
+   "usd": 0.09,
    "url": "https://www.tcgplayer.com/product/722875/riftbound-league-of-legends-trading-card-game-radiance-firelights-hideout"
   },
   "firestorm": {
@@ -1371,7 +1379,7 @@
    "url": "https://www.tcgplayer.com/product/653137/riftbound-league-of-legends-trading-card-game-origins-proving-grounds-firestorm"
   },
   "first mate": {
-   "usd": 0.19,
+   "usd": 0.18,
    "url": "https://www.tcgplayer.com/product/652916/riftbound-league-of-legends-trading-card-game-origins-first-mate"
   },
   "fizz, trickster": {
@@ -1379,7 +1387,7 @@
    "url": "https://www.tcgplayer.com/product/666489/riftbound-league-of-legends-trading-card-game-spiritforged-fizz-trickster"
   },
   "flame chompers": {
-   "usd": 0.09,
+   "usd": 0.1,
    "url": "https://www.tcgplayer.com/product/652776/riftbound-league-of-legends-trading-card-game-origins-flame-chompers"
   },
   "flash": {
@@ -1403,11 +1411,11 @@
    "url": "https://www.tcgplayer.com/product/723418/riftbound-league-of-legends-trading-card-game-radiance-forbidden-technique"
   },
   "forbidding waste": {
-   "usd": 0.12,
+   "usd": 0.11,
    "url": "https://www.tcgplayer.com/product/685022/riftbound-league-of-legends-trading-card-game-unleashed-forbidding-waste"
   },
   "forecaster": {
-   "usd": 0.08,
+   "usd": 0.09,
    "url": "https://www.tcgplayer.com/product/666853/riftbound-league-of-legends-trading-card-game-spiritforged-forecaster"
   },
   "forge of the fluft": {
@@ -1419,7 +1427,7 @@
    "url": "https://www.tcgplayer.com/product/653005/riftbound-league-of-legends-trading-card-game-origins-forge-of-the-future"
   },
   "forgefire cape": {
-   "usd": 0.66,
+   "usd": 0.53,
    "url": "https://www.tcgplayer.com/product/666791/riftbound-league-of-legends-trading-card-game-spiritforged-forgefire-cape"
   },
   "forgotten library": {
@@ -1431,7 +1439,7 @@
    "url": "https://www.tcgplayer.com/product/666871/riftbound-league-of-legends-trading-card-game-spiritforged-forgotten-monument"
   },
   "forgotten relic": {
-   "usd": 0.15,
+   "usd": 0.12,
    "url": "https://www.tcgplayer.com/product/707637/riftbound-league-of-legends-trading-card-game-vendetta-forgotten-relic"
   },
   "forgotten signpost": {
@@ -1447,7 +1455,7 @@
    "url": "https://www.tcgplayer.com/product/653073/riftbound-league-of-legends-trading-card-game-origins-fortified-position"
   },
   "fox-fire": {
-   "usd": 3.64,
+   "usd": 3.85,
    "url": "https://www.tcgplayer.com/product/653054/riftbound-league-of-legends-trading-card-game-origins-fox-fire"
   },
   "fresh beans": {
@@ -1459,7 +1467,7 @@
    "url": "https://www.tcgplayer.com/product/707639/riftbound-league-of-legends-trading-card-game-vendetta-fretful-feline"
   },
   "friendship": {
-   "usd": 0.16,
+   "usd": 0.15,
    "url": "https://www.tcgplayer.com/product/684652/riftbound-league-of-legends-trading-card-game-unleashed-friendship"
   },
   "frigid jewel": {
@@ -1487,19 +1495,19 @@
    "url": "https://www.tcgplayer.com/product/684678/riftbound-league-of-legends-trading-card-game-unleashed-frozen-fortress"
   },
   "fury rune": {
-   "usd": 0.06,
+   "usd": 0.05,
    "url": "https://www.tcgplayer.com/product/722878/riftbound-league-of-legends-trading-card-game-radiance-fury-rune"
   },
   "galio, indefatigable": {
-   "usd": 0.2,
+   "usd": 0.22,
    "url": "https://www.tcgplayer.com/product/685026/riftbound-league-of-legends-trading-card-game-unleashed-galio-indefatigable"
   },
   "galio, indefatigable (t1 worlds champion signature edition bundle)": {
    "usd": 14000,
-   "url": "https://www.tcgplayer.com/product/716022/riftbound-league-of-legends-trading-card-game-t1-2025-worlds-champion-bundles-galio-indefatigable-t1-worlds-champion-signature-edition-bundle-serial-numbered"
+   "url": "https://www.tcgplayer.com/product/716022/riftbound-league-of-legends-trading-card-game-riftbound-bundles-galio-indefatigable-t1-worlds-champion-signature-edition-bundle-serial-numbered"
   },
   "gangplank, naval": {
-   "usd": 0.17,
+   "usd": 0.2,
    "url": "https://www.tcgplayer.com/product/706030/riftbound-league-of-legends-trading-card-game-vendetta-gangplank-naval"
   },
   "garbage grabber": {
@@ -1511,7 +1519,7 @@
    "url": "https://www.tcgplayer.com/product/684675/riftbound-league-of-legends-trading-card-game-unleashed-gardens-of-becoming"
   },
   "garen, commander": {
-   "usd": 0.36,
+   "usd": 0.38,
    "url": "https://www.tcgplayer.com/product/653148/riftbound-league-of-legends-trading-card-game-origins-proving-grounds-garen-commander"
   },
   "garen, might of demacia": {
@@ -1535,7 +1543,7 @@
    "url": "https://www.tcgplayer.com/product/652881/riftbound-league-of-legends-trading-card-game-origins-gemcraft-seer"
   },
   "gemhand hunter": {
-   "usd": 0.06,
+   "usd": 0.05,
    "url": "https://www.tcgplayer.com/product/684206/riftbound-league-of-legends-trading-card-game-unleashed-gemhand-hunter"
   },
   "gentle gemdragon": {
@@ -1547,15 +1555,15 @@
    "url": "https://www.tcgplayer.com/product/653143/riftbound-league-of-legends-trading-card-game-origins-proving-grounds-gentlemens-duel"
   },
   "get excited!": {
-   "usd": 0.07,
+   "usd": 0.08,
    "url": "https://www.tcgplayer.com/product/652779/riftbound-league-of-legends-trading-card-game-origins-get-excited"
   },
   "glasc mixologist": {
-   "usd": 0.19,
+   "usd": 0.18,
    "url": "https://www.tcgplayer.com/product/666495/riftbound-league-of-legends-trading-card-game-spiritforged-glasc-mixologist"
   },
   "glowstone": {
-   "usd": 0.12,
+   "usd": 0.15,
    "url": "https://www.tcgplayer.com/product/706031/riftbound-league-of-legends-trading-card-game-vendetta-glowstone"
   },
   "gold // buff": {
@@ -1563,19 +1571,19 @@
    "url": "https://www.tcgplayer.com/product/678188/riftbound-league-of-legends-trading-card-game-spiritforged-gold-buff"
   },
   "gold // mech": {
-   "usd": 0.16,
+   "usd": 0.15,
    "url": "https://www.tcgplayer.com/product/728169/riftbound-league-of-legends-trading-card-game-radiance-gold-mech"
   },
   "grand strategem": {
-   "usd": 0.29,
+   "usd": 0.26,
    "url": "https://www.tcgplayer.com/product/653027/riftbound-league-of-legends-trading-card-game-origins-grand-strategem"
   },
   "graves, blasting through": {
-   "usd": 0.3,
+   "usd": 0.33,
    "url": "https://www.tcgplayer.com/product/722879/riftbound-league-of-legends-trading-card-game-radiance-graves-blasting-through"
   },
   "gravity field": {
-   "usd": 0.16,
+   "usd": 0.18,
    "url": "https://www.tcgplayer.com/product/723206/riftbound-league-of-legends-trading-card-game-radiance-gravity-field"
   },
   "grim apothecary": {
@@ -1595,7 +1603,7 @@
    "url": "https://www.tcgplayer.com/product/707641/riftbound-league-of-legends-trading-card-game-vendetta-grumpy-rockbear"
   },
   "guardian angel": {
-   "usd": 2.32,
+   "usd": 2.41,
    "url": "https://www.tcgplayer.com/product/663435/riftbound-league-of-legends-trading-card-game-spiritforged-guardian-angel"
   },
   "guardian of the passage": {
@@ -1607,11 +1615,11 @@
    "url": "https://www.tcgplayer.com/product/666850/riftbound-league-of-legends-trading-card-game-spiritforged-guards"
   },
   "guerilla warfare": {
-   "usd": 2.07,
+   "usd": 1.83,
    "url": "https://www.tcgplayer.com/product/653062/riftbound-league-of-legends-trading-card-game-origins-guerilla-warfare"
   },
   "gust": {
-   "usd": 0.18,
+   "usd": 0.17,
    "url": "https://www.tcgplayer.com/product/652958/riftbound-league-of-legends-trading-card-game-origins-gust"
   },
   "gust monk": {
@@ -1623,11 +1631,11 @@
    "url": "https://www.tcgplayer.com/product/685196/riftbound-league-of-legends-trading-card-game-unleashed-gustwalker"
   },
   "gutter guardian": {
-   "usd": 0.14,
+   "usd": 0.15,
    "url": "https://www.tcgplayer.com/product/723419/riftbound-league-of-legends-trading-card-game-radiance-gutter-guardian"
   },
   "gutter palace": {
-   "usd": 0.66,
+   "usd": 0.65,
    "url": "https://www.tcgplayer.com/product/684596/riftbound-league-of-legends-trading-card-game-unleashed-gutter-palace"
   },
   "guttural roar": {
@@ -1643,23 +1651,23 @@
    "url": "https://www.tcgplayer.com/product/653075/riftbound-league-of-legends-trading-card-game-origins-hallowed-tomb"
   },
   "hand hammer": {
-   "usd": 0.06,
+   "usd": 0.07,
    "url": "https://www.tcgplayer.com/product/707643/riftbound-league-of-legends-trading-card-game-vendetta-hand-hammer"
   },
   "hard bargain": {
-   "usd": 0.56,
+   "usd": 0.61,
    "url": "https://www.tcgplayer.com/product/666501/riftbound-league-of-legends-trading-card-game-spiritforged-hard-bargain"
   },
   "harnessed dragon": {
-   "usd": 0.71,
+   "usd": 0.63,
    "url": "https://www.tcgplayer.com/product/653028/riftbound-league-of-legends-trading-card-game-origins-harnessed-dragon"
   },
   "harpoon squad": {
-   "usd": 0.06,
+   "usd": 0.07,
    "url": "https://www.tcgplayer.com/product/666840/riftbound-league-of-legends-trading-card-game-spiritforged-harpoon-squad"
   },
   "heart of dark ice": {
-   "usd": 0.22,
+   "usd": 0.24,
    "url": "https://www.tcgplayer.com/product/666847/riftbound-league-of-legends-trading-card-game-spiritforged-heart-of-dark-ice"
   },
   "heartening soul": {
@@ -1667,15 +1675,15 @@
    "url": "https://www.tcgplayer.com/product/723207/riftbound-league-of-legends-trading-card-game-radiance-heartening-soul"
   },
   "heedless resurrection": {
-   "usd": 0.28,
+   "usd": 0.3,
    "url": "https://www.tcgplayer.com/product/684478/riftbound-league-of-legends-trading-card-game-unleashed-heedless-resurrection"
   },
   "heimerdinger, academy instructor": {
-   "usd": 0.12,
+   "usd": 0.11,
    "url": "https://www.tcgplayer.com/product/722299/riftbound-league-of-legends-trading-card-game-radiance-heimerdinger-academy-instructor"
   },
   "heimerdinger, inventor": {
-   "usd": 0.28,
+   "usd": 0.26,
    "url": "https://www.tcgplayer.com/product/652892/riftbound-league-of-legends-trading-card-game-origins-heimerdinger-inventor"
   },
   "heisho, shell of the world": {
@@ -1687,11 +1695,11 @@
    "url": "https://www.tcgplayer.com/product/707644/riftbound-league-of-legends-trading-card-game-vendetta-helm-of-suppression"
   },
   "herald of scales": {
-   "usd": 0.2,
+   "usd": 0.21,
    "url": "https://www.tcgplayer.com/product/652924/riftbound-league-of-legends-trading-card-game-origins-herald-of-scales"
   },
   "herald of spring": {
-   "usd": 0.08,
+   "usd": 0.07,
    "url": "https://www.tcgplayer.com/product/685198/riftbound-league-of-legends-trading-card-game-unleashed-herald-of-spring"
   },
   "herald of the emperor": {
@@ -1699,7 +1707,7 @@
    "url": "https://www.tcgplayer.com/product/722880/riftbound-league-of-legends-trading-card-game-radiance-herald-of-the-emperor"
   },
   "here to help": {
-   "usd": 0.25,
+   "usd": 0.22,
    "url": "https://www.tcgplayer.com/product/664888/riftbound-league-of-legends-trading-card-game-spiritforged-here-to-help"
   },
   "heroic charge": {
@@ -1707,11 +1715,11 @@
    "url": "https://www.tcgplayer.com/product/685594/riftbound-league-of-legends-trading-card-game-unleashed-heroic-charge"
   },
   "hexdrinker": {
-   "usd": 0.1,
+   "usd": 0.12,
    "url": "https://www.tcgplayer.com/product/666885/riftbound-league-of-legends-trading-card-game-spiritforged-hexdrinker"
   },
   "hexplosive minefield": {
-   "usd": 1.11,
+   "usd": 1.13,
    "url": "https://www.tcgplayer.com/product/722300/riftbound-league-of-legends-trading-card-game-radiance-hexplosive-minefield"
   },
   "hextech anomaly": {
@@ -1719,23 +1727,23 @@
    "url": "https://www.tcgplayer.com/product/666588/riftbound-league-of-legends-trading-card-game-spiritforged-hextech-anomaly"
   },
   "hextech disc": {
-   "usd": 0.13,
+   "usd": 0.11,
    "url": "https://www.tcgplayer.com/product/706036/riftbound-league-of-legends-trading-card-game-vendetta-hextech-disc"
   },
   "hextech formula": {
-   "usd": 0.1,
+   "usd": 0.09,
    "url": "https://www.tcgplayer.com/product/706037/riftbound-league-of-legends-trading-card-game-vendetta-hextech-formula"
   },
   "hextech gauntlets": {
-   "usd": 0.54,
+   "usd": 0.6,
    "url": "https://www.tcgplayer.com/product/684657/riftbound-league-of-legends-trading-card-game-unleashed-hextech-gauntlets"
   },
   "hextech ray": {
-   "usd": 0.1,
+   "usd": 0.11,
    "url": "https://www.tcgplayer.com/product/652780/riftbound-league-of-legends-trading-card-game-origins-hextech-ray"
   },
   "hidden blade": {
-   "usd": 0.34,
+   "usd": 0.35,
    "url": "https://www.tcgplayer.com/product/653006/riftbound-league-of-legends-trading-card-game-origins-hidden-blade"
   },
   "high note": {
@@ -1743,7 +1751,7 @@
    "url": "https://www.tcgplayer.com/product/722881/riftbound-league-of-legends-trading-card-game-radiance-high-note"
   },
   "highlander": {
-   "usd": 0.58,
+   "usd": 0.6,
    "url": "https://www.tcgplayer.com/product/653155/riftbound-league-of-legends-trading-card-game-origins-proving-grounds-highlander"
   },
   "hold em": {
@@ -1755,7 +1763,7 @@
    "url": "https://www.tcgplayer.com/product/664946/riftbound-league-of-legends-trading-card-game-spiritforged-honest-broker"
   },
   "honeyfruit": {
-   "usd": 0.18,
+   "usd": 0.16,
    "url": "https://www.tcgplayer.com/product/685658/riftbound-league-of-legends-trading-card-game-unleashed-honeyfruit"
   },
   "horns of the dragon": {
@@ -1763,7 +1771,7 @@
    "url": "https://www.tcgplayer.com/product/706038/riftbound-league-of-legends-trading-card-game-vendetta-horns-of-the-dragon"
   },
   "hostile takeover": {
-   "usd": 0.63,
+   "usd": 0.65,
    "url": "https://www.tcgplayer.com/product/666821/riftbound-league-of-legends-trading-card-game-spiritforged-hostile-takeover"
   },
   "hungry wolf": {
@@ -1771,7 +1779,7 @@
    "url": "https://www.tcgplayer.com/product/707645/riftbound-league-of-legends-trading-card-game-vendetta-hungry-wolf"
   },
   "hunker down": {
-   "usd": 0.15,
+   "usd": 0.14,
    "url": "https://www.tcgplayer.com/product/722302/riftbound-league-of-legends-trading-card-game-radiance-hunker-down"
   },
   "hunters circle": {
@@ -1783,7 +1791,7 @@
    "url": "https://www.tcgplayer.com/product/684484/riftbound-league-of-legends-trading-card-game-unleashed-hunters-machete"
   },
   "hunting blind": {
-   "usd": 0.97,
+   "usd": 1.27,
    "url": "https://www.tcgplayer.com/product/723420/riftbound-league-of-legends-trading-card-game-radiance-hunting-blind"
   },
   "hunting dog": {
@@ -1791,11 +1799,11 @@
    "url": "https://www.tcgplayer.com/product/722883/riftbound-league-of-legends-trading-card-game-radiance-hunting-dog"
   },
   "hush": {
-   "usd": 0.38,
+   "usd": 0.32,
    "url": "https://www.tcgplayer.com/product/723208/riftbound-league-of-legends-trading-card-game-radiance-hush"
   },
   "hwei, brooding painter": {
-   "usd": 1.51,
+   "usd": 1.49,
    "url": "https://www.tcgplayer.com/product/684474/riftbound-league-of-legends-trading-card-game-unleashed-hwei-brooding-painter"
   },
   "iascylla": {
@@ -1803,7 +1811,7 @@
    "url": "https://www.tcgplayer.com/product/684483/riftbound-league-of-legends-trading-card-game-unleashed-iascylla"
   },
   "icathian rain": {
-   "usd": 4.24,
+   "usd": 4.25,
    "url": "https://www.tcgplayer.com/product/653046/riftbound-league-of-legends-trading-card-game-origins-icathian-rain"
   },
   "icevale archer": {
@@ -1811,15 +1819,15 @@
    "url": "https://www.tcgplayer.com/product/684590/riftbound-league-of-legends-trading-card-game-unleashed-icevale-archer"
   },
   "illaoi, prophet of the great kraken": {
-   "usd": 0.2,
+   "usd": 0.35,
    "url": "https://www.tcgplayer.com/product/706040/riftbound-league-of-legends-trading-card-game-vendetta-illaoi-prophet-of-the-great-kraken"
   },
   "immortal phoenix": {
-   "usd": 7.13,
+   "usd": 7.02,
    "url": "https://www.tcgplayer.com/product/652810/riftbound-league-of-legends-trading-card-game-origins-immortal-phoenix"
   },
   "imperial decree": {
-   "usd": 1.79,
+   "usd": 2.12,
    "url": "https://www.tcgplayer.com/product/653015/riftbound-league-of-legends-trading-card-game-origins-imperial-decree"
   },
   "imposing challenger": {
@@ -1835,7 +1843,7 @@
    "url": "https://www.tcgplayer.com/product/653138/riftbound-league-of-legends-trading-card-game-origins-proving-grounds-incinerate"
   },
   "incorrigible construct": {
-   "usd": 0.09,
+   "usd": 0.08,
    "url": "https://www.tcgplayer.com/product/723421/riftbound-league-of-legends-trading-card-game-radiance-incorrigible-construct"
   },
   "industrious mechsmith": {
@@ -1843,7 +1851,7 @@
    "url": "https://www.tcgplayer.com/product/722884/riftbound-league-of-legends-trading-card-game-radiance-industrious-mechsmith"
   },
   "inferna": {
-   "usd": 0.1,
+   "usd": 0.13,
    "url": "https://www.tcgplayer.com/product/684213/riftbound-league-of-legends-trading-card-game-unleashed-inferna"
   },
   "insightful investigator": {
@@ -1851,15 +1859,15 @@
    "url": "https://www.tcgplayer.com/product/684494/riftbound-league-of-legends-trading-card-game-unleashed-insightful-investigator"
   },
   "invert timelines": {
-   "usd": 2.82,
+   "usd": 2.45,
    "url": "https://www.tcgplayer.com/product/652992/riftbound-league-of-legends-trading-card-game-origins-invert-timelines"
   },
   "invigorating bloom": {
-   "usd": 0.09,
+   "usd": 0.08,
    "url": "https://www.tcgplayer.com/product/722304/riftbound-league-of-legends-trading-card-game-radiance-invigorating-bloom"
   },
   "inviolus vox": {
-   "usd": 0.42,
+   "usd": 0.41,
    "url": "https://www.tcgplayer.com/product/684510/riftbound-league-of-legends-trading-card-game-unleashed-inviolus-vox"
   },
   "irelia, blade dancer": {
@@ -1871,7 +1879,7 @@
    "url": "https://www.tcgplayer.com/product/689187/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-irelia-blade-dancer-metal-prize-wall"
   },
   "irelia, fervent": {
-   "usd": 32.9,
+   "usd": 32.13,
    "url": "https://www.tcgplayer.com/product/664885/riftbound-league-of-legends-trading-card-game-spiritforged-irelia-fervent"
   },
   "irelia, graceful": {
@@ -1879,19 +1887,19 @@
    "url": "https://www.tcgplayer.com/product/664891/riftbound-league-of-legends-trading-card-game-spiritforged-irelia-graceful"
   },
   "iridescent avian": {
-   "usd": 0.06,
+   "usd": 0.05,
    "url": "https://www.tcgplayer.com/product/722885/riftbound-league-of-legends-trading-card-game-radiance-iridescent-avian"
   },
   "iron ballista": {
-   "usd": 0.12,
+   "usd": 0.13,
    "url": "https://www.tcgplayer.com/product/652788/riftbound-league-of-legends-trading-card-game-origins-iron-ballista"
   },
   "irresistible faefolk": {
-   "usd": 4.12,
+   "usd": 4.06,
    "url": "https://www.tcgplayer.com/product/686325/riftbound-league-of-legends-trading-card-game-unleashed-irresistible-faefolk"
   },
   "isolate": {
-   "usd": 0.1,
+   "usd": 0.12,
    "url": "https://www.tcgplayer.com/product/685530/riftbound-league-of-legends-trading-card-game-unleashed-isolate"
   },
   "iterative design": {
@@ -1899,7 +1907,7 @@
    "url": "https://www.tcgplayer.com/product/707647/riftbound-league-of-legends-trading-card-game-vendetta-iterative-design"
   },
   "ivern, friend to all": {
-   "usd": 0.88,
+   "usd": 0.87,
    "url": "https://www.tcgplayer.com/product/684204/riftbound-league-of-legends-trading-card-game-unleashed-ivern-friend-to-all"
   },
   "ivern, green father": {
@@ -1911,7 +1919,7 @@
    "url": "https://www.tcgplayer.com/product/696690/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-ivern-green-father-metal-prize-wall"
   },
   "ivern, nurturer": {
-   "usd": 0.18,
+   "usd": 0.19,
    "url": "https://www.tcgplayer.com/product/684511/riftbound-league-of-legends-trading-card-game-unleashed-ivern-nurturer"
   },
   "jae medarda": {
@@ -1923,7 +1931,7 @@
    "url": "https://www.tcgplayer.com/product/706041/riftbound-league-of-legends-trading-card-game-vendetta-jagged-cutlass"
   },
   "janna, savior": {
-   "usd": 0.45,
+   "usd": 0.46,
    "url": "https://www.tcgplayer.com/product/666585/riftbound-league-of-legends-trading-card-game-spiritforged-janna-savior"
   },
   "jarvan iv, exemplar of demacia": {
@@ -1931,7 +1939,7 @@
    "url": "https://www.tcgplayer.com/product/722305/riftbound-league-of-legends-trading-card-game-radiance-jarvan-iv-exemplar-of-demacia"
   },
   "jarvan iv, martial paragon": {
-   "usd": 0.35,
+   "usd": 0.38,
    "url": "https://www.tcgplayer.com/product/722889/riftbound-league-of-legends-trading-card-game-radiance-jarvan-iv-martial-paragon"
   },
   "jarvan iv, royal heir": {
@@ -1951,15 +1959,15 @@
    "url": "https://www.tcgplayer.com/product/689188/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-jax-grandmaster-at-arms-metal-prize-wall"
   },
   "jax, unmatched": {
-   "usd": 0.18,
+   "usd": 0.2,
    "url": "https://www.tcgplayer.com/product/666402/riftbound-league-of-legends-trading-card-game-spiritforged-jax-unmatched"
   },
   "jax, unrelenting": {
-   "usd": 0.57,
+   "usd": 0.6,
    "url": "https://www.tcgplayer.com/product/665011/riftbound-league-of-legends-trading-card-game-spiritforged-jax-unrelenting"
   },
   "jayce, brilliant inventor": {
-   "usd": 0.36,
+   "usd": 0.4,
    "url": "https://www.tcgplayer.com/product/706042/riftbound-league-of-legends-trading-card-game-vendetta-jayce-brilliant-inventor"
   },
   "jayce, defender of tomorrow": {
@@ -1967,11 +1975,11 @@
    "url": "https://www.tcgplayer.com/product/706020/riftbound-league-of-legends-trading-card-game-vendetta-jayce-defender-of-tomorrow"
   },
   "jayce, hammer in hand": {
-   "usd": 0.14,
+   "usd": 0.13,
    "url": "https://www.tcgplayer.com/product/706044/riftbound-league-of-legends-trading-card-game-vendetta-jayce-hammer-in-hand"
   },
   "jayce, man of progress": {
-   "usd": 0.32,
+   "usd": 0.3,
    "url": "https://www.tcgplayer.com/product/666454/riftbound-league-of-legends-trading-card-game-spiritforged-jayce-man-of-progress"
   },
   "jeweled colossus": {
@@ -1979,15 +1987,15 @@
    "url": "https://www.tcgplayer.com/product/652866/riftbound-league-of-legends-trading-card-game-origins-jeweled-colossus"
   },
   "jhin, meticulous killer": {
-   "usd": 1.22,
+   "usd": 1.21,
    "url": "https://www.tcgplayer.com/product/684481/riftbound-league-of-legends-trading-card-game-unleashed-jhin-meticulous-killer"
   },
   "jhin, murderous artist": {
-   "usd": 0.34,
+   "usd": 0.32,
    "url": "https://www.tcgplayer.com/product/684489/riftbound-league-of-legends-trading-card-game-unleashed-jhin-murderous-artist"
   },
   "jhin, virtuoso": {
-   "usd": 0.13,
+   "usd": 0.14,
    "url": "https://www.tcgplayer.com/product/684500/riftbound-league-of-legends-trading-card-game-unleashed-jhin-virtuoso"
   },
   "jhin, virtuoso (metal)": {
@@ -1995,23 +2003,23 @@
    "url": "https://www.tcgplayer.com/product/696691/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-jhin-virtuoso-metal-prize-wall"
   },
   "jinx, demolitionist": {
-   "usd": 0.22,
+   "usd": 0.21,
    "url": "https://www.tcgplayer.com/product/652802/riftbound-league-of-legends-trading-card-game-origins-jinx-demolitionist"
   },
   "jinx, loose cannon": {
-   "usd": 0.23,
+   "usd": 0.22,
    "url": "https://www.tcgplayer.com/product/653049/riftbound-league-of-legends-trading-card-game-origins-jinx-loose-cannon"
   },
   "jinx, rebel": {
-   "usd": 1.54,
+   "usd": 1.29,
    "url": "https://www.tcgplayer.com/product/652994/riftbound-league-of-legends-trading-card-game-origins-jinx-rebel-alternate-art"
   },
   "kadregrin the infernal": {
-   "usd": 8.26,
+   "usd": 7.94,
    "url": "https://www.tcgplayer.com/product/652811/riftbound-league-of-legends-trading-card-game-origins-kadregrin-the-infernal"
   },
   "kaisa, daughter of the void": {
-   "usd": 0.28,
+   "usd": 0.27,
    "url": "https://www.tcgplayer.com/product/653045/riftbound-league-of-legends-trading-card-game-origins-kaisa-daughter-of-the-void"
   },
   "kaisa, daughter of the void (metal)": {
@@ -2023,23 +2031,23 @@
    "url": "https://www.tcgplayer.com/product/652893/riftbound-league-of-legends-trading-card-game-origins-kaisa-evolutionary"
   },
   "kaisa, rebel": {
-   "usd": 0.19,
+   "usd": 0.18,
    "url": "https://www.tcgplayer.com/product/721337/riftbound-league-of-legends-trading-card-game-radiance-kaisa-rebel"
   },
   "kaisa, survivor": {
-   "usd": 49.09,
+   "usd": 48.55,
    "url": "https://www.tcgplayer.com/product/652813/riftbound-league-of-legends-trading-card-game-origins-kaisa-survivor-alternate-art"
   },
   "karma, channeler": {
-   "usd": 0.16,
+   "usd": 0.17,
    "url": "https://www.tcgplayer.com/product/653029/riftbound-league-of-legends-trading-card-game-origins-karma-channeler"
   },
   "karthus, eternal": {
-   "usd": 0.97,
+   "usd": 1.06,
    "url": "https://www.tcgplayer.com/product/653030/riftbound-league-of-legends-trading-card-game-origins-karthus-eternal"
   },
   "katarina, reckless": {
-   "usd": 0.26,
+   "usd": 0.27,
    "url": "https://www.tcgplayer.com/product/686314/riftbound-league-of-legends-trading-card-game-unleashed-katarina-reckless"
   },
   "kato the arm": {
@@ -2047,11 +2055,11 @@
    "url": "https://www.tcgplayer.com/product/664948/riftbound-league-of-legends-trading-card-game-spiritforged-kato-the-arm"
   },
   "kayle, justified": {
-   "usd": 0.27,
+   "usd": 0.26,
    "url": "https://www.tcgplayer.com/product/707649/riftbound-league-of-legends-trading-card-game-vendetta-kayle-justified"
   },
   "kayn, unleashed": {
-   "usd": 0.22,
+   "usd": 0.21,
    "url": "https://www.tcgplayer.com/product/652978/riftbound-league-of-legends-trading-card-game-origins-kayn-unleashed"
   },
   "keeper of law": {
@@ -2063,11 +2071,11 @@
    "url": "https://www.tcgplayer.com/product/686319/riftbound-league-of-legends-trading-card-game-unleashed-keeper-of-masks"
   },
   "keepers verdict": {
-   "usd": 0.45,
+   "usd": 0.52,
    "url": "https://www.tcgplayer.com/product/684625/riftbound-league-of-legends-trading-card-game-unleashed-keepers-verdict"
   },
   "kennen, heart of the tempest": {
-   "usd": 0.16,
+   "usd": 0.15,
    "url": "https://www.tcgplayer.com/product/706034/riftbound-league-of-legends-trading-card-game-vendetta-kennen-heart-of-the-tempest"
   },
   "kennen, heart of the tempest (metal)": {
@@ -2075,15 +2083,15 @@
    "url": "https://www.tcgplayer.com/product/722810/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-kennen-heart-of-the-tempest-metal-prize-wall"
   },
   "kennen, keeper of balance": {
-   "usd": 0.23,
+   "usd": 0.27,
    "url": "https://www.tcgplayer.com/product/706050/riftbound-league-of-legends-trading-card-game-vendetta-kennen-keeper-of-balance"
   },
   "kennen, storm of shuriken": {
-   "usd": 0.69,
+   "usd": 0.76,
    "url": "https://www.tcgplayer.com/product/706051/riftbound-league-of-legends-trading-card-game-vendetta-kennen-storm-of-shuriken"
   },
   "kharox": {
-   "usd": 6.07,
+   "usd": 6.2,
    "url": "https://www.tcgplayer.com/product/707652/riftbound-league-of-legends-trading-card-game-vendetta-kharox"
   },
   "khazix, evolving hunter": {
@@ -2091,15 +2099,19 @@
    "url": "https://www.tcgplayer.com/product/684602/riftbound-league-of-legends-trading-card-game-unleashed-khazix-evolving-hunter"
   },
   "khazix, mutating horror": {
-   "usd": 0.3,
+   "usd": 0.28,
    "url": "https://www.tcgplayer.com/product/685027/riftbound-league-of-legends-trading-card-game-unleashed-khazix-mutating-horror"
   },
   "khazix, voidreaver": {
    "usd": 0.11,
    "url": "https://www.tcgplayer.com/product/684104/riftbound-league-of-legends-trading-card-game-unleashed-khazix-voidreaver"
   },
+  "khazix, voidreaver (metal)": {
+   "usd": 2400,
+   "url": "https://www.tcgplayer.com/product/696692/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-khazix-voidreaver-metal-prize-wall"
+  },
   "ki barrier": {
-   "usd": 0.12,
+   "usd": 0.1,
    "url": "https://www.tcgplayer.com/product/706053/riftbound-league-of-legends-trading-card-game-vendetta-ki-barrier"
   },
   "ki burst": {
@@ -2111,7 +2123,7 @@
    "url": "https://www.tcgplayer.com/product/653031/riftbound-league-of-legends-trading-card-game-origins-kings-edict"
   },
   "kinkou initiate": {
-   "usd": 0.14,
+   "usd": 0.15,
    "url": "https://www.tcgplayer.com/product/685938/riftbound-league-of-legends-trading-card-game-unleashed-kinkou-initiate"
   },
   "kinkou lifeblade": {
@@ -2119,7 +2131,7 @@
    "url": "https://www.tcgplayer.com/product/706054/riftbound-league-of-legends-trading-card-game-vendetta-kinkou-lifeblade"
   },
   "kinkou monk": {
-   "usd": 0.12,
+   "usd": 0.13,
    "url": "https://www.tcgplayer.com/product/652925/riftbound-league-of-legends-trading-card-game-origins-kinkou-monk"
   },
   "kinkou temple": {
@@ -2135,7 +2147,7 @@
    "url": "https://www.tcgplayer.com/product/652934/riftbound-league-of-legends-trading-card-game-origins-kraken-hunter"
   },
   "ksante, courageous": {
-   "usd": 0.18,
+   "usd": 0.19,
    "url": "https://www.tcgplayer.com/product/722307/riftbound-league-of-legends-trading-card-game-radiance-ksante-courageous"
   },
   "ksante, dauntless": {
@@ -2151,19 +2163,19 @@
    "url": "https://www.tcgplayer.com/product/706055/riftbound-league-of-legends-trading-card-game-vendetta-lacerate"
   },
   "last breath": {
-   "usd": 0.6,
+   "usd": 0.71,
    "url": "https://www.tcgplayer.com/product/653058/riftbound-league-of-legends-trading-card-game-origins-last-breath"
   },
   "last caress": {
-   "usd": 1.43,
+   "usd": 1.39,
    "url": "https://www.tcgplayer.com/product/722891/riftbound-league-of-legends-trading-card-game-radiance-last-caress"
   },
   "last rites": {
-   "usd": 13.65,
+   "usd": 12.69,
    "url": "https://www.tcgplayer.com/product/665029/riftbound-league-of-legends-trading-card-game-spiritforged-last-rites"
   },
   "last stand": {
-   "usd": 0.19,
+   "usd": 0.2,
    "url": "https://www.tcgplayer.com/product/652846/riftbound-league-of-legends-trading-card-game-origins-last-stand"
   },
   "laurent bladekeeper": {
@@ -2175,7 +2187,7 @@
    "url": "https://www.tcgplayer.com/product/666851/riftbound-league-of-legends-trading-card-game-spiritforged-laurent-duelist"
   },
   "leblanc, deceiver": {
-   "usd": 0.12,
+   "usd": 0.13,
    "url": "https://www.tcgplayer.com/product/684208/riftbound-league-of-legends-trading-card-game-unleashed-leblanc-deceiver"
   },
   "leblanc, deceiver (metal)": {
@@ -2183,11 +2195,11 @@
    "url": "https://www.tcgplayer.com/product/696693/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-leblanc-deceiver-metal-prize-wall"
   },
   "leblanc, everywhere at once": {
-   "usd": 2.01,
+   "usd": 2.06,
    "url": "https://www.tcgplayer.com/product/684476/riftbound-league-of-legends-trading-card-game-unleashed-leblanc-everywhere-at-once"
   },
   "leblanc, fragmented": {
-   "usd": 0.27,
+   "usd": 0.28,
    "url": "https://www.tcgplayer.com/product/685568/riftbound-league-of-legends-trading-card-game-unleashed-leblanc-fragmented"
   },
   "lecturing yordle": {
@@ -2195,7 +2207,7 @@
    "url": "https://www.tcgplayer.com/product/652867/riftbound-league-of-legends-trading-card-game-origins-lecturing-yordle"
   },
   "lee sin, ascetic": {
-   "usd": 0.37,
+   "usd": 0.52,
    "url": "https://www.tcgplayer.com/product/652856/riftbound-league-of-legends-trading-card-game-origins-lee-sin-ascetic"
   },
   "lee sin, blind monk": {
@@ -2215,7 +2227,7 @@
    "url": "https://www.tcgplayer.com/product/707654/riftbound-league-of-legends-trading-card-game-vendetta-legion-marauder"
   },
   "legion quartermaster": {
-   "usd": 0.09,
+   "usd": 0.1,
    "url": "https://www.tcgplayer.com/product/666584/riftbound-league-of-legends-trading-card-game-spiritforged-legion-quartermaster"
   },
   "legion rearguard": {
@@ -2223,11 +2235,11 @@
    "url": "https://www.tcgplayer.com/product/652781/riftbound-league-of-legends-trading-card-game-origins-legion-rearguard"
   },
   "leona, determined": {
-   "usd": 0.28,
+   "usd": 0.29,
    "url": "https://www.tcgplayer.com/product/653032/riftbound-league-of-legends-trading-card-game-origins-leona-determined"
   },
   "leona, radiant dawn": {
-   "usd": 0.27,
+   "usd": 0.26,
    "url": "https://www.tcgplayer.com/product/653059/riftbound-league-of-legends-trading-card-game-origins-leona-radiant-dawn"
   },
   "leona, radiant dawn (metal)": {
@@ -2235,7 +2247,7 @@
    "url": "https://www.tcgplayer.com/product/689173/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-leona-radiant-dawn-metal-prize-wall"
   },
   "leona, zealot": {
-   "usd": 1.16,
+   "usd": 1.11,
    "url": "https://www.tcgplayer.com/product/652858/riftbound-league-of-legends-trading-card-game-origins-leona-zealot"
   },
   "life from stone": {
@@ -2243,15 +2255,15 @@
    "url": "https://www.tcgplayer.com/product/723211/riftbound-league-of-legends-trading-card-game-radiance-life-from-stone"
   },
   "lightning rush": {
-   "usd": 7.56,
+   "usd": 8.47,
    "url": "https://www.tcgplayer.com/product/706056/riftbound-league-of-legends-trading-card-game-vendetta-lightning-rush"
   },
   "lillia, bashful bloom": {
-   "usd": 0.16,
+   "usd": 0.15,
    "url": "https://www.tcgplayer.com/product/684102/riftbound-league-of-legends-trading-card-game-unleashed-lillia-bashful-bloom"
   },
   "lillia, fae fawn": {
-   "usd": 0.33,
+   "usd": 0.36,
    "url": "https://www.tcgplayer.com/product/686320/riftbound-league-of-legends-trading-card-game-unleashed-lillia-fae-fawn"
   },
   "lillia, protector of dreams": {
@@ -2259,7 +2271,7 @@
    "url": "https://www.tcgplayer.com/product/684589/riftbound-league-of-legends-trading-card-game-unleashed-lillia-protector-of-dreams"
   },
   "lilting lullaby": {
-   "usd": 1.8,
+   "usd": 1.84,
    "url": "https://www.tcgplayer.com/product/684203/riftbound-league-of-legends-trading-card-game-unleashed-lilting-lullaby"
   },
   "lingering animus": {
@@ -2267,11 +2279,11 @@
    "url": "https://www.tcgplayer.com/product/722892/riftbound-league-of-legends-trading-card-game-radiance-lingering-animus"
   },
   "lonely poro": {
-   "usd": 0.18,
+   "usd": 0.17,
    "url": "https://www.tcgplayer.com/product/666582/riftbound-league-of-legends-trading-card-game-spiritforged-lonely-poro"
   },
   "long sword": {
-   "usd": 0.75,
+   "usd": 0.72,
    "url": "https://www.tcgplayer.com/product/663436/riftbound-league-of-legends-trading-card-game-spiritforged-long-sword"
   },
   "lord broadmane": {
@@ -2279,7 +2291,7 @@
    "url": "https://www.tcgplayer.com/product/685676/riftbound-league-of-legends-trading-card-game-unleashed-lord-broadmane"
   },
   "lost to the sands": {
-   "usd": 0.11,
+   "usd": 0.12,
    "url": "https://www.tcgplayer.com/product/722314/riftbound-league-of-legends-trading-card-game-radiance-lost-to-the-sands"
   },
   "lotus trap": {
@@ -2287,7 +2299,7 @@
    "url": "https://www.tcgplayer.com/product/685586/riftbound-league-of-legends-trading-card-game-unleashed-lotus-trap"
   },
   "loyal poro": {
-   "usd": 0.08,
+   "usd": 0.09,
    "url": "https://www.tcgplayer.com/product/684611/riftbound-league-of-legends-trading-card-game-unleashed-loyal-poro"
   },
   "loyal pup": {
@@ -2295,15 +2307,15 @@
    "url": "https://www.tcgplayer.com/product/665017/riftbound-league-of-legends-trading-card-game-spiritforged-loyal-pup"
   },
   "lucian, gunslinger": {
-   "usd": 0.45,
+   "usd": 0.44,
    "url": "https://www.tcgplayer.com/product/666720/riftbound-league-of-legends-trading-card-game-spiritforged-lucian-gunslinger"
   },
   "lucian, merciless": {
-   "usd": 0.31,
+   "usd": 0.29,
    "url": "https://www.tcgplayer.com/product/663444/riftbound-league-of-legends-trading-card-game-spiritforged-lucian-merciless"
   },
   "lucian, purifier": {
-   "usd": 0.12,
+   "usd": 0.13,
    "url": "https://www.tcgplayer.com/product/664920/riftbound-league-of-legends-trading-card-game-spiritforged-lucian-purifier"
   },
   "lucian, purifier (metal)": {
@@ -2319,7 +2331,7 @@
    "url": "https://www.tcgplayer.com/product/686327/riftbound-league-of-legends-trading-card-game-unleashed-lunar-boon"
   },
   "lux, crownguard": {
-   "usd": 1.6,
+   "usd": 1.61,
    "url": "https://www.tcgplayer.com/product/653149/riftbound-league-of-legends-trading-card-game-origins-proving-grounds-lux-crownguard"
   },
   "lux, illuminated": {
@@ -2327,7 +2339,7 @@
    "url": "https://www.tcgplayer.com/product/653141/riftbound-league-of-legends-trading-card-game-origins-proving-grounds-lux-illuminated"
   },
   "lux, lady of luminosity": {
-   "usd": 7.25,
+   "usd": 7.19,
    "url": "https://www.tcgplayer.com/product/653156/riftbound-league-of-legends-trading-card-game-origins-proving-grounds-lux-lady-of-luminosity-starter"
   },
   "lux, lady of luminosity (metal)": {
@@ -2339,11 +2351,11 @@
    "url": "https://www.tcgplayer.com/product/653034/riftbound-league-of-legends-trading-card-game-origins-machine-evangel"
   },
   "maddened marauder": {
-   "usd": 0.2,
+   "usd": 0.22,
    "url": "https://www.tcgplayer.com/product/652980/riftbound-league-of-legends-trading-card-game-origins-maddened-marauder"
   },
   "maduli the gatekeeper": {
-   "usd": 0.07,
+   "usd": 0.08,
    "url": "https://www.tcgplayer.com/product/685948/riftbound-league-of-legends-trading-card-game-unleashed-maduli-the-gatekeeper"
   },
   "mageseeker investigator": {
@@ -2351,7 +2363,7 @@
    "url": "https://www.tcgplayer.com/product/684654/riftbound-league-of-legends-trading-card-game-unleashed-mageseeker-investigator"
   },
   "mageseeker warden": {
-   "usd": 0.21,
+   "usd": 0.22,
    "url": "https://www.tcgplayer.com/product/652847/riftbound-league-of-legends-trading-card-game-origins-mageseeker-warden"
   },
   "magma wurm": {
@@ -2367,7 +2379,7 @@
    "url": "https://www.tcgplayer.com/product/666873/riftbound-league-of-legends-trading-card-game-spiritforged-marai-spire"
   },
   "marching orders": {
-   "usd": 0.14,
+   "usd": 0.13,
    "url": "https://www.tcgplayer.com/product/666490/riftbound-league-of-legends-trading-card-game-spiritforged-marching-orders"
   },
   "masa, crashing thunder": {
@@ -2379,7 +2391,7 @@
    "url": "https://www.tcgplayer.com/product/707657/riftbound-league-of-legends-trading-card-game-vendetta-mask-mother"
   },
   "mask of foresight": {
-   "usd": 0.79,
+   "usd": 0.76,
    "url": "https://www.tcgplayer.com/product/652836/riftbound-league-of-legends-trading-card-game-origins-mask-of-foresight"
   },
   "master bingwen": {
@@ -2399,11 +2411,11 @@
    "url": "https://www.tcgplayer.com/product/684600/riftbound-league-of-legends-trading-card-game-unleashed-master-yi-tempered"
   },
   "master yi, unstoppable": {
-   "usd": 1.05,
+   "usd": 1.15,
    "url": "https://www.tcgplayer.com/product/684205/riftbound-league-of-legends-trading-card-game-unleashed-master-yi-unstoppable"
   },
   "master yi, wuju bladesman": {
-   "usd": 12.23,
+   "usd": 12.2,
    "url": "https://www.tcgplayer.com/product/653154/riftbound-league-of-legends-trading-card-game-origins-proving-grounds-master-yi-wuju-bladesman-starter"
   },
   "master yi, wuju bladesman (metal)": {
@@ -2435,7 +2447,7 @@
    "url": "https://www.tcgplayer.com/product/652824/riftbound-league-of-legends-trading-card-game-origins-meditation"
   },
   "mega-mech": {
-   "usd": 0.08,
+   "usd": 0.07,
    "url": "https://www.tcgplayer.com/product/652868/riftbound-league-of-legends-trading-card-game-origins-mega-mech"
   },
   "megatusk": {
@@ -2447,11 +2459,11 @@
    "url": "https://www.tcgplayer.com/product/706063/riftbound-league-of-legends-trading-card-game-vendetta-mel-defiant-soul"
   },
   "mel, newly awakened": {
-   "usd": 0.53,
+   "usd": 0.5,
    "url": "https://www.tcgplayer.com/product/706064/riftbound-league-of-legends-trading-card-game-vendetta-mel-newly-awakened"
   },
   "mel, souls reflection": {
-   "usd": 0.15,
+   "usd": 0.14,
    "url": "https://www.tcgplayer.com/product/706112/riftbound-league-of-legends-trading-card-game-vendetta-mel-souls-reflection"
   },
   "mel, souls reflection (metal)": {
@@ -2467,7 +2479,7 @@
    "url": "https://www.tcgplayer.com/product/722894/riftbound-league-of-legends-trading-card-game-radiance-meticulous-restorationist"
   },
   "minah swiftfoot": {
-   "usd": 0.07,
+   "usd": 0.08,
    "url": "https://www.tcgplayer.com/product/707659/riftbound-league-of-legends-trading-card-game-vendetta-minah-swiftfoot"
   },
   "mind rune": {
@@ -2475,7 +2487,7 @@
    "url": "https://www.tcgplayer.com/product/722315/riftbound-league-of-legends-trading-card-game-radiance-mind-rune"
   },
   "mindsplitter": {
-   "usd": 0.41,
+   "usd": 0.36,
    "url": "https://www.tcgplayer.com/product/652981/riftbound-league-of-legends-trading-card-game-origins-mindsplitter"
   },
   "minefield": {
@@ -2487,15 +2499,15 @@
    "url": "https://www.tcgplayer.com/product/666804/riftbound-league-of-legends-trading-card-game-spiritforged-minotaur-reckoner"
   },
   "mirror image": {
-   "usd": 3.93,
+   "usd": 4.06,
    "url": "https://www.tcgplayer.com/product/684209/riftbound-league-of-legends-trading-card-game-unleashed-mirror-image"
   },
   "mischievous marai": {
-   "usd": 0.03,
+   "usd": 0.04,
    "url": "https://www.tcgplayer.com/product/684584/riftbound-league-of-legends-trading-card-game-unleashed-mischievous-marai"
   },
   "miss fortune, bounty hunter": {
-   "usd": 0.28,
+   "usd": 0.26,
    "url": "https://www.tcgplayer.com/product/653065/riftbound-league-of-legends-trading-card-game-origins-miss-fortune-bounty-hunter"
   },
   "miss fortune, bounty hunter (metal)": {
@@ -2503,19 +2515,19 @@
    "url": "https://www.tcgplayer.com/product/689176/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-miss-fortune-bounty-hunter-metal-prize-wall"
   },
   "miss fortune, buccaneer": {
-   "usd": 0.31,
+   "usd": 0.33,
    "url": "https://www.tcgplayer.com/product/652982/riftbound-league-of-legends-trading-card-game-origins-miss-fortune-buccaneer"
   },
   "miss fortune, buccaneer (t1 worlds champion signature edition bundle)": {
    "usd": 8468.1,
-   "url": "https://www.tcgplayer.com/product/716028/riftbound-league-of-legends-trading-card-game-t1-2025-worlds-champion-bundles-miss-fortune-buccaneer-t1-worlds-champion-signature-edition-bundle-serial-numbered"
+   "url": "https://www.tcgplayer.com/product/716028/riftbound-league-of-legends-trading-card-game-riftbound-bundles-miss-fortune-buccaneer-t1-worlds-champion-signature-edition-bundle-serial-numbered"
   },
   "miss fortune, captain": {
-   "usd": 1.83,
+   "usd": 1.9,
    "url": "https://www.tcgplayer.com/product/652948/riftbound-league-of-legends-trading-card-game-origins-miss-fortune-captain"
   },
   "mister root": {
-   "usd": 0.07,
+   "usd": 0.06,
    "url": "https://www.tcgplayer.com/product/685583/riftbound-league-of-legends-trading-card-game-unleashed-mister-root"
   },
   "mistfall": {
@@ -2523,7 +2535,7 @@
    "url": "https://www.tcgplayer.com/product/652937/riftbound-league-of-legends-trading-card-game-origins-mistfall"
   },
   "mobilize": {
-   "usd": 0.13,
+   "usd": 0.14,
    "url": "https://www.tcgplayer.com/product/652918/riftbound-league-of-legends-trading-card-game-origins-mobilize"
   },
   "momentary companion": {
@@ -2531,7 +2543,7 @@
    "url": "https://www.tcgplayer.com/product/722317/riftbound-league-of-legends-trading-card-game-radiance-momentary-companion"
   },
   "monastery of hirana": {
-   "usd": 0.13,
+   "usd": 0.14,
    "url": "https://www.tcgplayer.com/product/653076/riftbound-league-of-legends-trading-card-game-origins-monastery-of-hirana"
   },
   "monch": {
@@ -2543,7 +2555,7 @@
    "url": "https://www.tcgplayer.com/product/685944/riftbound-league-of-legends-trading-card-game-unleashed-monster-harpoon"
   },
   "moonfall": {
-   "usd": 12.06,
+   "usd": 12.25,
    "url": "https://www.tcgplayer.com/product/684527/riftbound-league-of-legends-trading-card-game-unleashed-moonfall"
   },
   "moonlight affliction": {
@@ -2555,11 +2567,11 @@
    "url": "https://www.tcgplayer.com/product/652959/riftbound-league-of-legends-trading-card-game-origins-morbid-return"
   },
   "mordekaiser, dominating": {
-   "usd": 17.38,
+   "usd": 17.27,
    "url": "https://www.tcgplayer.com/product/722318/riftbound-league-of-legends-trading-card-game-radiance-mordekaiser-dominating"
   },
   "mordekaiser, iron revenant": {
-   "usd": 0.13,
+   "usd": 0.12,
    "url": "https://www.tcgplayer.com/product/722886/riftbound-league-of-legends-trading-card-game-radiance-mordekaiser-iron-revenant"
   },
   "mordekaiser, twice slain": {
@@ -2567,7 +2579,7 @@
    "url": "https://www.tcgplayer.com/product/723213/riftbound-league-of-legends-trading-card-game-radiance-mordekaiser-twice-slain"
   },
   "morgana, vindictive": {
-   "usd": 0.14,
+   "usd": 0.16,
    "url": "https://www.tcgplayer.com/product/706068/riftbound-league-of-legends-trading-card-game-vendetta-morgana-vindictive"
   },
   "mosstomper": {
@@ -2587,7 +2599,7 @@
    "url": "https://www.tcgplayer.com/product/706069/riftbound-league-of-legends-trading-card-game-vendetta-mournful-witness"
   },
   "mushroom pouch": {
-   "usd": 0.07,
+   "usd": 0.08,
    "url": "https://www.tcgplayer.com/product/652882/riftbound-league-of-legends-trading-card-game-origins-mushroom-pouch"
   },
   "mutated mouser": {
@@ -2599,15 +2611,15 @@
    "url": "https://www.tcgplayer.com/product/722895/riftbound-league-of-legends-trading-card-game-radiance-mysterious-chronomancer"
   },
   "mystic poro": {
-   "usd": 0.06,
+   "usd": 0.08,
    "url": "https://www.tcgplayer.com/product/652960/riftbound-league-of-legends-trading-card-game-origins-mystic-poro"
   },
   "mystic reversal": {
-   "usd": 0.42,
+   "usd": 0.39,
    "url": "https://www.tcgplayer.com/product/652860/riftbound-league-of-legends-trading-card-game-origins-mystic-reversal"
   },
   "mystic vortex": {
-   "usd": 0.07,
+   "usd": 0.06,
    "url": "https://www.tcgplayer.com/product/707661/riftbound-league-of-legends-trading-card-game-vendetta-mystic-vortex"
   },
   "nami, headstrong": {
@@ -2615,7 +2627,7 @@
    "url": "https://www.tcgplayer.com/product/685947/riftbound-league-of-legends-trading-card-game-unleashed-nami-headstrong"
   },
   "nasus, ascended": {
-   "usd": 0.42,
+   "usd": 0.48,
    "url": "https://www.tcgplayer.com/product/706070/riftbound-league-of-legends-trading-card-game-vendetta-nasus-ascended"
   },
   "nasus, curator of the sands": {
@@ -2623,43 +2635,43 @@
    "url": "https://www.tcgplayer.com/product/706015/riftbound-league-of-legends-trading-card-game-vendetta-nasus-curator-of-the-sands"
   },
   "nasus, guardian of knowledge": {
-   "usd": 0.15,
+   "usd": 0.16,
    "url": "https://www.tcgplayer.com/product/706072/riftbound-league-of-legends-trading-card-game-vendetta-nasus-guardian-of-knowledge"
   },
   "navori fighting pit": {
-   "usd": 0.12,
+   "usd": 0.11,
    "url": "https://www.tcgplayer.com/product/653077/riftbound-league-of-legends-trading-card-game-origins-navori-fighting-pit"
   },
   "navori scout": {
-   "usd": 0.04,
+   "usd": 0.03,
    "url": "https://www.tcgplayer.com/product/666832/riftbound-league-of-legends-trading-card-game-spiritforged-navori-scout"
   },
   "nazuman ntofo": {
-   "usd": 0.11,
+   "usd": 0.12,
    "url": "https://www.tcgplayer.com/product/722896/riftbound-league-of-legends-trading-card-game-radiance-nazuman-ntofo"
   },
   "needlessly large yordle": {
-   "usd": 0.19,
+   "usd": 0.15,
    "url": "https://www.tcgplayer.com/product/666410/riftbound-league-of-legends-trading-card-game-spiritforged-needlessly-large-yordle"
   },
   "neeko, blending in": {
-   "usd": 3.86,
+   "usd": 3.73,
    "url": "https://www.tcgplayer.com/product/722321/riftbound-league-of-legends-trading-card-game-radiance-neeko-blending-in"
   },
   "nidalee, cat form": {
-   "usd": 2.67,
+   "usd": 2.52,
    "url": "https://www.tcgplayer.com/product/684207/riftbound-league-of-legends-trading-card-game-unleashed-nidalee-cat-form"
   },
   "nilah, joyful ascetic": {
-   "usd": 0.14,
+   "usd": 0.15,
    "url": "https://www.tcgplayer.com/product/684486/riftbound-league-of-legends-trading-card-game-unleashed-nilah-joyful-ascetic"
   },
   "nocturne, horrifying": {
-   "usd": 0.42,
+   "usd": 0.38,
    "url": "https://www.tcgplayer.com/product/652984/riftbound-league-of-legends-trading-card-game-origins-nocturne-horrifying"
   },
   "not so fast": {
-   "usd": 1.34,
+   "usd": 1.27,
    "url": "https://www.tcgplayer.com/product/665592/riftbound-league-of-legends-trading-card-game-spiritforged-not-so-fast"
   },
   "noxian demolitionist": {
@@ -2675,27 +2687,27 @@
    "url": "https://www.tcgplayer.com/product/707663/riftbound-league-of-legends-trading-card-game-vendetta-noxian-emissary"
   },
   "noxian guillotine": {
-   "usd": 0.6,
+   "usd": 0.61,
    "url": "https://www.tcgplayer.com/product/653052/riftbound-league-of-legends-trading-card-game-origins-noxian-guillotine"
   },
   "noxus hopeful": {
-   "usd": 0.42,
+   "usd": 0.47,
    "url": "https://www.tcgplayer.com/product/652783/riftbound-league-of-legends-trading-card-game-origins-noxus-hopeful"
   },
   "noxus saboteur": {
-   "usd": 0.14,
+   "usd": 0.15,
    "url": "https://www.tcgplayer.com/product/652789/riftbound-league-of-legends-trading-card-game-origins-noxus-saboteur"
   },
   "ntofo strikes": {
-   "usd": 1.04,
+   "usd": 1.08,
    "url": "https://www.tcgplayer.com/product/722322/riftbound-league-of-legends-trading-card-game-radiance-ntofo-strikes"
   },
   "oasis raider": {
-   "usd": 0.05,
+   "usd": 0.04,
    "url": "https://www.tcgplayer.com/product/706075/riftbound-league-of-legends-trading-card-game-vendetta-oasis-raider"
   },
   "obelisk of power": {
-   "usd": 0.09,
+   "usd": 0.1,
    "url": "https://www.tcgplayer.com/product/653078/riftbound-league-of-legends-trading-card-game-origins-obelisk-of-power"
   },
   "ocean drake": {
@@ -2707,7 +2719,7 @@
    "url": "https://www.tcgplayer.com/product/706077/riftbound-league-of-legends-trading-card-game-vendetta-ol-poro"
   },
   "on the hunt": {
-   "usd": 0.47,
+   "usd": 0.45,
    "url": "https://www.tcgplayer.com/product/666824/riftbound-league-of-legends-trading-card-game-spiritforged-on-the-hunt"
   },
   "one-two punch": {
@@ -2731,11 +2743,11 @@
    "url": "https://www.tcgplayer.com/product/723422/riftbound-league-of-legends-trading-card-game-radiance-orianna-exquisite"
   },
   "orianna, lady of clockwork": {
-   "usd": 0.11,
+   "usd": 0.1,
    "url": "https://www.tcgplayer.com/product/721340/riftbound-league-of-legends-trading-card-game-radiance-orianna-lady-of-clockwork"
   },
   "orianna, mechanical marvel": {
-   "usd": 0.4,
+   "usd": 0.49,
    "url": "https://www.tcgplayer.com/product/722324/riftbound-league-of-legends-trading-card-game-radiance-orianna-mechanical-marvel"
   },
   "ornn, blacksmith": {
@@ -2751,7 +2763,7 @@
    "url": "https://www.tcgplayer.com/product/689190/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-ornn-fire-below-the-mountain-metal-prize-wall"
   },
   "ornn, forge god": {
-   "usd": 0.22,
+   "usd": 0.24,
    "url": "https://www.tcgplayer.com/product/666459/riftbound-league-of-legends-trading-card-game-spiritforged-ornn-forge-god"
   },
   "ornns forge": {
@@ -2759,7 +2771,7 @@
    "url": "https://www.tcgplayer.com/product/666492/riftbound-league-of-legends-trading-card-game-spiritforged-ornns-forge"
   },
   "otterpus": {
-   "usd": 0.06,
+   "usd": 0.05,
    "url": "https://www.tcgplayer.com/product/707665/riftbound-league-of-legends-trading-card-game-vendetta-otterpus"
   },
   "overloaded traveler": {
@@ -2767,7 +2779,7 @@
    "url": "https://www.tcgplayer.com/product/722899/riftbound-league-of-legends-trading-card-game-radiance-overloaded-traveler"
   },
   "overt operation": {
-   "usd": 0.26,
+   "usd": 0.18,
    "url": "https://www.tcgplayer.com/product/652938/riftbound-league-of-legends-trading-card-game-origins-overt-operation"
   },
   "overzealous fan": {
@@ -2775,7 +2787,7 @@
    "url": "https://www.tcgplayer.com/product/663443/riftbound-league-of-legends-trading-card-game-spiritforged-overzealous-fan"
   },
   "pack of wonders": {
-   "usd": 0.5,
+   "usd": 0.49,
    "url": "https://www.tcgplayer.com/product/652970/riftbound-league-of-legends-trading-card-game-origins-pack-of-wonders"
   },
   "packed amphitheater": {
@@ -2803,7 +2815,7 @@
    "url": "https://www.tcgplayer.com/product/652848/riftbound-league-of-legends-trading-card-game-origins-party-favors"
   },
   "patched porobot": {
-   "usd": 0.19,
+   "usd": 0.18,
    "url": "https://www.tcgplayer.com/product/706079/riftbound-league-of-legends-trading-card-game-vendetta-patched-porobot"
   },
   "peak guardian": {
@@ -2819,7 +2831,7 @@
    "url": "https://www.tcgplayer.com/product/666805/riftbound-league-of-legends-trading-card-game-spiritforged-perched-grimwyrm"
   },
   "perfect execution": {
-   "usd": 0.08,
+   "usd": 0.11,
    "url": "https://www.tcgplayer.com/product/706080/riftbound-league-of-legends-trading-card-game-vendetta-perfect-execution"
   },
   "petal pixie": {
@@ -2843,7 +2855,7 @@
    "url": "https://www.tcgplayer.com/product/665012/riftbound-league-of-legends-trading-card-game-spiritforged-piercing-light"
   },
   "pillaged armory": {
-   "usd": 0.08,
+   "usd": 0.1,
    "url": "https://www.tcgplayer.com/product/722327/riftbound-league-of-legends-trading-card-game-radiance-pillaged-armory"
   },
   "piltovan forge": {
@@ -2855,11 +2867,11 @@
    "url": "https://www.tcgplayer.com/product/722901/riftbound-league-of-legends-trading-card-game-radiance-piltovan-guidebot"
   },
   "pirates haven": {
-   "usd": 0.14,
+   "usd": 0.15,
    "url": "https://www.tcgplayer.com/product/652927/riftbound-league-of-legends-trading-card-game-origins-pirates-haven"
   },
   "pit crew": {
-   "usd": 0.16,
+   "usd": 0.17,
    "url": "https://www.tcgplayer.com/product/652872/riftbound-league-of-legends-trading-card-game-origins-pit-crew"
   },
   "pit rookie": {
@@ -2871,7 +2883,7 @@
    "url": "https://www.tcgplayer.com/product/723424/riftbound-league-of-legends-trading-card-game-radiance-pitiless-stalker"
   },
   "platewyrm egg": {
-   "usd": 0.06,
+   "usd": 0.05,
    "url": "https://www.tcgplayer.com/product/707668/riftbound-league-of-legends-trading-card-game-vendetta-platewyrm-egg"
   },
   "playful phantom": {
@@ -2887,7 +2899,7 @@
    "url": "https://www.tcgplayer.com/product/664934/riftbound-league-of-legends-trading-card-game-spiritforged-plundering-poro"
   },
   "poppy, defender of the meek": {
-   "usd": 0.4,
+   "usd": 0.42,
    "url": "https://www.tcgplayer.com/product/685597/riftbound-league-of-legends-trading-card-game-unleashed-poppy-defender-of-the-meek"
   },
   "poppy, keeper of the hammer": {
@@ -2899,7 +2911,7 @@
    "url": "https://www.tcgplayer.com/product/696696/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-poppy-keeper-of-the-hammer-metal-prize-wall"
   },
   "poppy, paragon": {
-   "usd": 0.28,
+   "usd": 0.26,
    "url": "https://www.tcgplayer.com/product/685520/riftbound-league-of-legends-trading-card-game-unleashed-poppy-paragon"
   },
   "poro herder": {
@@ -2907,11 +2919,11 @@
    "url": "https://www.tcgplayer.com/product/652837/riftbound-league-of-legends-trading-card-game-origins-poro-herder"
   },
   "poro snax": {
-   "usd": 0.19,
+   "usd": 0.18,
    "url": "https://www.tcgplayer.com/product/666842/riftbound-league-of-legends-trading-card-game-spiritforged-poro-snax"
   },
   "portable portal": {
-   "usd": 0.24,
+   "usd": 0.23,
    "url": "https://www.tcgplayer.com/product/722902/riftbound-league-of-legends-trading-card-game-radiance-portable-portal"
   },
   "portal rescue": {
@@ -2919,7 +2931,7 @@
    "url": "https://www.tcgplayer.com/product/652883/riftbound-league-of-legends-trading-card-game-origins-portal-rescue"
   },
   "possession": {
-   "usd": 0.63,
+   "usd": 0.6,
    "url": "https://www.tcgplayer.com/product/652995/riftbound-league-of-legends-trading-card-game-origins-possession"
   },
   "pouty poro": {
@@ -2927,11 +2939,11 @@
    "url": "https://www.tcgplayer.com/product/652784/riftbound-league-of-legends-trading-card-game-origins-pouty-poro"
   },
   "power nexus": {
-   "usd": 0.09,
+   "usd": 0.1,
    "url": "https://www.tcgplayer.com/product/665144/riftbound-league-of-legends-trading-card-game-spiritforged-power-nexus"
   },
   "premonition": {
-   "usd": 1.98,
+   "usd": 1.93,
    "url": "https://www.tcgplayer.com/product/665014/riftbound-league-of-legends-trading-card-game-spiritforged-premonition"
   },
   "prepared neophyte": {
@@ -2939,11 +2951,11 @@
    "url": "https://www.tcgplayer.com/product/685537/riftbound-league-of-legends-trading-card-game-unleashed-prepared-neophyte"
   },
   "primal strength": {
-   "usd": 0.23,
+   "usd": 0.24,
    "url": "https://www.tcgplayer.com/product/652939/riftbound-league-of-legends-trading-card-game-origins-primal-strength"
   },
   "primordial roar": {
-   "usd": 0.07,
+   "usd": 0.08,
    "url": "https://www.tcgplayer.com/product/722328/riftbound-league-of-legends-trading-card-game-radiance-primordial-roar"
   },
   "prize of progress": {
@@ -2959,11 +2971,11 @@
    "url": "https://www.tcgplayer.com/product/707670/riftbound-league-of-legends-trading-card-game-vendetta-profiteer"
   },
   "progress day": {
-   "usd": 0.39,
+   "usd": 0.36,
    "url": "https://www.tcgplayer.com/product/652896/riftbound-league-of-legends-trading-card-game-origins-progress-day"
   },
   "promising future": {
-   "usd": 0.31,
+   "usd": 0.29,
    "url": "https://www.tcgplayer.com/product/652897/riftbound-league-of-legends-trading-card-game-origins-promising-future"
   },
   "protective sands": {
@@ -2975,11 +2987,11 @@
    "url": "https://www.tcgplayer.com/product/723425/riftbound-league-of-legends-trading-card-game-radiance-protectors-shield"
   },
   "public execution": {
-   "usd": 0.61,
+   "usd": 0.76,
    "url": "https://www.tcgplayer.com/product/707672/riftbound-league-of-legends-trading-card-game-vendetta-public-execution"
   },
   "punch first": {
-   "usd": 0.23,
+   "usd": 0.22,
    "url": "https://www.tcgplayer.com/product/666504/riftbound-league-of-legends-trading-card-game-spiritforged-punch-first"
   },
   "punching poro": {
@@ -2991,15 +3003,15 @@
    "url": "https://www.tcgplayer.com/product/684619/riftbound-league-of-legends-trading-card-game-unleashed-pyke-bloodharbor-ripper"
   },
   "pyke, dockside butcher": {
-   "usd": 11.24,
+   "usd": 11.71,
    "url": "https://www.tcgplayer.com/product/685003/riftbound-league-of-legends-trading-card-game-unleashed-pyke-dockside-butcher"
   },
   "pyke, returned": {
-   "usd": 3.65,
+   "usd": 3.54,
    "url": "https://www.tcgplayer.com/product/684509/riftbound-league-of-legends-trading-card-game-unleashed-pyke-returned"
   },
   "qiyana, victorious": {
-   "usd": 0.38,
+   "usd": 0.41,
    "url": "https://www.tcgplayer.com/product/652940/riftbound-league-of-legends-trading-card-game-origins-qiyana-victorious"
   },
   "questionable tome": {
@@ -3007,15 +3019,15 @@
    "url": "https://www.tcgplayer.com/product/706083/riftbound-league-of-legends-trading-card-game-vendetta-questionable-tome"
   },
   "rabadons deathcrown": {
-   "usd": 0.49,
+   "usd": 0.33,
    "url": "https://www.tcgplayer.com/product/666796/riftbound-league-of-legends-trading-card-game-spiritforged-rabadons-deathcrown"
   },
   "rage amplifier": {
-   "usd": 0.15,
+   "usd": 0.17,
    "url": "https://www.tcgplayer.com/product/706084/riftbound-league-of-legends-trading-card-game-vendetta-rage-amplifier"
   },
   "raging firebrand": {
-   "usd": 0.18,
+   "usd": 0.19,
    "url": "https://www.tcgplayer.com/product/652804/riftbound-league-of-legends-trading-card-game-origins-raging-firebrand"
   },
   "raging soul": {
@@ -3035,7 +3047,7 @@
    "url": "https://www.tcgplayer.com/product/666865/riftbound-league-of-legends-trading-card-game-spiritforged-rally-the-troops"
   },
   "rampage": {
-   "usd": 0.32,
+   "usd": 0.3,
    "url": "https://www.tcgplayer.com/product/706085/riftbound-league-of-legends-trading-card-game-vendetta-rampage"
   },
   "raucous anthem": {
@@ -3043,15 +3055,15 @@
    "url": "https://www.tcgplayer.com/product/723426/riftbound-league-of-legends-trading-card-game-radiance-raucous-anthem"
   },
   "ravenbloom conservatory": {
-   "usd": 0.11,
+   "usd": 0.1,
    "url": "https://www.tcgplayer.com/product/665593/riftbound-league-of-legends-trading-card-game-spiritforged-ravenbloom-conservatory"
   },
   "ravenbloom prefect": {
-   "usd": 0.15,
+   "usd": 0.17,
    "url": "https://www.tcgplayer.com/product/706086/riftbound-league-of-legends-trading-card-game-vendetta-ravenbloom-prefect"
   },
   "ravenbloom student": {
-   "usd": 0.26,
+   "usd": 0.24,
    "url": "https://www.tcgplayer.com/product/652884/riftbound-league-of-legends-trading-card-game-origins-ravenbloom-student"
   },
   "ravenborn tome": {
@@ -3063,27 +3075,27 @@
    "url": "https://www.tcgplayer.com/product/722904/riftbound-league-of-legends-trading-card-game-radiance-raving-witness"
   },
   "realm of death": {
-   "usd": 5.53,
+   "usd": 5.32,
    "url": "https://www.tcgplayer.com/product/722905/riftbound-league-of-legends-trading-card-game-radiance-realm-of-death"
   },
   "reavers row": {
-   "usd": 0.1,
+   "usd": 0.11,
    "url": "https://www.tcgplayer.com/product/653079/riftbound-league-of-legends-trading-card-game-origins-reavers-row"
   },
   "rebuke": {
-   "usd": 0.22,
+   "usd": 0.23,
    "url": "https://www.tcgplayer.com/product/652961/riftbound-league-of-legends-trading-card-game-origins-rebuke"
   },
   "rebuttal": {
-   "usd": 1,
+   "usd": 0.9,
    "url": "https://www.tcgplayer.com/product/706087/riftbound-league-of-legends-trading-card-game-vendetta-rebuttal"
   },
   "reckless innovator": {
-   "usd": 0.15,
+   "usd": 0.16,
    "url": "https://www.tcgplayer.com/product/722330/riftbound-league-of-legends-trading-card-game-radiance-reckless-innovator"
   },
   "reckoners arena": {
-   "usd": 0.16,
+   "usd": 0.15,
    "url": "https://www.tcgplayer.com/product/653080/riftbound-league-of-legends-trading-card-game-origins-reckoners-arena"
   },
   "recruit (271) // buff": {
@@ -3103,7 +3115,7 @@
    "url": "https://www.tcgplayer.com/product/723243/riftbound-league-of-legends-trading-card-game-vendetta-recruit-empowered"
   },
   "recruit the vanguard": {
-   "usd": 0.43,
+   "usd": 0.44,
    "url": "https://www.tcgplayer.com/product/653150/riftbound-league-of-legends-trading-card-game-origins-proving-grounds-recruit-the-vanguard"
   },
   "recurve bow": {
@@ -3115,7 +3127,7 @@
    "url": "https://www.tcgplayer.com/product/685516/riftbound-league-of-legends-trading-card-game-unleashed-red-brambleback"
   },
   "reflection // buff": {
-   "usd": 0.09,
+   "usd": 0.1,
    "url": "https://www.tcgplayer.com/product/695874/riftbound-league-of-legends-trading-card-game-unleashed-reflection-buff"
   },
   "reflection // gold": {
@@ -3127,15 +3139,15 @@
    "url": "https://www.tcgplayer.com/product/652838/riftbound-league-of-legends-trading-card-game-origins-reinforce"
   },
   "reksai, breacher": {
-   "usd": 7.03,
+   "usd": 7.69,
    "url": "https://www.tcgplayer.com/product/666493/riftbound-league-of-legends-trading-card-game-spiritforged-reksai-breacher"
   },
   "reksai, swarm queen": {
-   "usd": 0.14,
+   "usd": 0.15,
    "url": "https://www.tcgplayer.com/product/665031/riftbound-league-of-legends-trading-card-game-spiritforged-reksai-swarm-queen"
   },
   "reksai, void burrower": {
-   "usd": 0.14,
+   "usd": 0.15,
    "url": "https://www.tcgplayer.com/product/664922/riftbound-league-of-legends-trading-card-game-spiritforged-reksai-void-burrower"
   },
   "reksai, void burrower (metal)": {
@@ -3143,7 +3155,7 @@
    "url": "https://www.tcgplayer.com/product/689191/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-reksai-void-burrower-metal-prize-wall"
   },
   "relentless pursuit": {
-   "usd": 0.78,
+   "usd": 0.82,
    "url": "https://www.tcgplayer.com/product/664921/riftbound-league-of-legends-trading-card-game-spiritforged-relentless-pursuit"
   },
   "rell, magnetic": {
@@ -3159,7 +3171,7 @@
    "url": "https://www.tcgplayer.com/product/723427/riftbound-league-of-legends-trading-card-game-radiance-remember-the-fallen"
   },
   "renata glasc, chem-baroness": {
-   "usd": 0.12,
+   "usd": 0.13,
    "url": "https://www.tcgplayer.com/product/663439/riftbound-league-of-legends-trading-card-game-spiritforged-renata-glasc-chem-baroness"
   },
   "renata glasc, chem-baroness (metal)": {
@@ -3171,11 +3183,11 @@
    "url": "https://www.tcgplayer.com/product/665139/riftbound-league-of-legends-trading-card-game-spiritforged-renata-glasc-industrialist"
   },
   "renata glasc, mastermind": {
-   "usd": 0.78,
+   "usd": 0.82,
    "url": "https://www.tcgplayer.com/product/666866/riftbound-league-of-legends-trading-card-game-spiritforged-renata-glasc-mastermind"
   },
   "renekton, brute": {
-   "usd": 0.25,
+   "usd": 0.27,
    "url": "https://www.tcgplayer.com/product/707674/riftbound-league-of-legends-trading-card-game-vendetta-renekton-brute"
   },
   "renekton, butcher of the sands": {
@@ -3191,11 +3203,11 @@
    "url": "https://www.tcgplayer.com/product/706089/riftbound-league-of-legends-trading-card-game-vendetta-renekton-rage-fueled"
   },
   "rengar, pouncing": {
-   "usd": 0.78,
+   "usd": 0.75,
    "url": "https://www.tcgplayer.com/product/666365/riftbound-league-of-legends-trading-card-game-spiritforged-rengar-pouncing"
   },
   "rengar, pridestalker": {
-   "usd": 0.11,
+   "usd": 0.12,
    "url": "https://www.tcgplayer.com/product/684618/riftbound-league-of-legends-trading-card-game-unleashed-rengar-pridestalker"
   },
   "rengar, pridestalker (metal)": {
@@ -3203,11 +3215,11 @@
    "url": "https://www.tcgplayer.com/product/696698/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-rengar-pridestalker-metal-prize-wall"
   },
   "rengar, trophy hunter": {
-   "usd": 43.5,
+   "usd": 41.23,
    "url": "https://www.tcgplayer.com/product/684215/riftbound-league-of-legends-trading-card-game-unleashed-rengar-trophy-hunter"
   },
   "rengar, unseen": {
-   "usd": 0.31,
+   "usd": 0.33,
    "url": "https://www.tcgplayer.com/product/685487/riftbound-league-of-legends-trading-card-game-unleashed-rengar-unseen"
   },
   "repair specialist": {
@@ -3215,11 +3227,11 @@
    "url": "https://www.tcgplayer.com/product/707676/riftbound-league-of-legends-trading-card-game-vendetta-repair-specialist"
   },
   "repulse": {
-   "usd": 0.43,
+   "usd": 0.42,
    "url": "https://www.tcgplayer.com/product/686323/riftbound-league-of-legends-trading-card-game-unleashed-repulse"
   },
   "resonating strike": {
-   "usd": 0.07,
+   "usd": 0.08,
    "url": "https://www.tcgplayer.com/product/707677/riftbound-league-of-legends-trading-card-game-vendetta-resonating-strike"
   },
   "resource extractor": {
@@ -3235,23 +3247,23 @@
    "url": "https://www.tcgplayer.com/product/652885/riftbound-league-of-legends-trading-card-game-origins-retreat"
   },
   "revna the lorekeeper": {
-   "usd": 0.08,
+   "usd": 0.09,
    "url": "https://www.tcgplayer.com/product/685528/riftbound-league-of-legends-trading-card-game-unleashed-revna-the-lorekeeper"
   },
   "rhasa the sunderer": {
-   "usd": 0.35,
+   "usd": 0.32,
    "url": "https://www.tcgplayer.com/product/652985/riftbound-league-of-legends-trading-card-game-origins-rhasa-the-sunderer"
   },
   "ribbon dancer": {
-   "usd": 0.05,
+   "usd": 0.06,
    "url": "https://www.tcgplayer.com/product/666835/riftbound-league-of-legends-trading-card-game-spiritforged-ribbon-dancer"
   },
   "ride the wind": {
-   "usd": 0.29,
+   "usd": 0.3,
    "url": "https://www.tcgplayer.com/product/652962/riftbound-league-of-legends-trading-card-game-origins-ride-the-wind"
   },
   "rift herald": {
-   "usd": 21.84,
+   "usd": 22.8,
    "url": "https://www.tcgplayer.com/product/684546/riftbound-league-of-legends-trading-card-game-unleashed-rift-herald"
   },
   "right of conquest": {
@@ -3259,35 +3271,35 @@
    "url": "https://www.tcgplayer.com/product/685584/riftbound-league-of-legends-trading-card-game-unleashed-right-of-conquest"
   },
   "riposte": {
-   "usd": 3.01,
+   "usd": 3.19,
    "url": "https://www.tcgplayer.com/product/666828/riftbound-league-of-legends-trading-card-game-spiritforged-riposte"
   },
   "rippers bay": {
-   "usd": 0.11,
+   "usd": 0.12,
    "url": "https://www.tcgplayer.com/product/684677/riftbound-league-of-legends-trading-card-game-unleashed-rippers-bay"
   },
   "riptide mage": {
-   "usd": 0.07,
+   "usd": 0.09,
    "url": "https://www.tcgplayer.com/product/722906/riftbound-league-of-legends-trading-card-game-radiance-riptide-mage"
   },
   "riptide rex": {
-   "usd": 0.13,
+   "usd": 0.14,
    "url": "https://www.tcgplayer.com/product/652873/riftbound-league-of-legends-trading-card-game-origins-riptide-rex"
   },
   "risen altar": {
-   "usd": 0.07,
+   "usd": 0.08,
    "url": "https://www.tcgplayer.com/product/706092/riftbound-league-of-legends-trading-card-game-vendetta-risen-altar"
   },
   "riven, broken blade": {
-   "usd": 0.14,
+   "usd": 0.15,
    "url": "https://www.tcgplayer.com/product/722907/riftbound-league-of-legends-trading-card-game-radiance-riven-broken-blade"
   },
   "riven, deserter": {
-   "usd": 0.89,
+   "usd": 0.86,
    "url": "https://www.tcgplayer.com/product/723219/riftbound-league-of-legends-trading-card-game-radiance-riven-deserter"
   },
   "riven, shattered": {
-   "usd": 0.18,
+   "usd": 0.19,
    "url": "https://www.tcgplayer.com/product/706093/riftbound-league-of-legends-trading-card-game-vendetta-riven-shattered"
   },
   "riven, the exile": {
@@ -3299,7 +3311,7 @@
    "url": "https://www.tcgplayer.com/product/666506/riftbound-league-of-legends-trading-card-game-spiritforged-rocket-barrage"
   },
   "rockfall path": {
-   "usd": 0.15,
+   "usd": 0.14,
    "url": "https://www.tcgplayer.com/product/666875/riftbound-league-of-legends-trading-card-game-spiritforged-rockfall-path"
   },
   "rousing display": {
@@ -3331,7 +3343,7 @@
    "url": "https://www.tcgplayer.com/product/666813/riftbound-league-of-legends-trading-card-game-spiritforged-rumble-hotheaded"
   },
   "rumble, mechanized menace": {
-   "usd": 0.09,
+   "usd": 0.11,
    "url": "https://www.tcgplayer.com/product/664915/riftbound-league-of-legends-trading-card-game-spiritforged-rumble-mechanized-menace"
   },
   "rumble, mechanized menace (metal)": {
@@ -3339,7 +3351,7 @@
    "url": "https://www.tcgplayer.com/product/689192/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-rumble-mechanized-menace-metal-prize-wall"
   },
   "rumble, scrapper": {
-   "usd": 0.55,
+   "usd": 0.46,
    "url": "https://www.tcgplayer.com/product/666589/riftbound-league-of-legends-trading-card-game-spiritforged-rumble-scrapper"
   },
   "rune prison": {
@@ -3355,11 +3367,11 @@
    "url": "https://www.tcgplayer.com/product/707679/riftbound-league-of-legends-trading-card-game-vendetta-ruthless-strike"
   },
   "sabotage": {
-   "usd": 4.08,
+   "usd": 4.23,
    "url": "https://www.tcgplayer.com/product/652941/riftbound-league-of-legends-trading-card-game-origins-sabotage"
   },
   "sacred protector": {
-   "usd": 0.05,
+   "usd": 0.04,
    "url": "https://www.tcgplayer.com/product/706096/riftbound-league-of-legends-trading-card-game-vendetta-sacred-protector"
   },
   "sacred shears": {
@@ -3367,7 +3379,7 @@
    "url": "https://www.tcgplayer.com/product/666487/riftbound-league-of-legends-trading-card-game-spiritforged-sacred-shears"
   },
   "sacrifice": {
-   "usd": 3.76,
+   "usd": 3.41,
    "url": "https://www.tcgplayer.com/product/684479/riftbound-league-of-legends-trading-card-game-unleashed-sacrifice"
   },
   "safety inspector": {
@@ -3379,7 +3391,7 @@
    "url": "https://www.tcgplayer.com/product/652963/riftbound-league-of-legends-trading-card-game-origins-sai-scout"
   },
   "salvage": {
-   "usd": 1.48,
+   "usd": 1.6,
    "url": "https://www.tcgplayer.com/product/653018/riftbound-league-of-legends-trading-card-game-origins-salvage"
   },
   "sanction": {
@@ -3407,7 +3419,7 @@
    "url": "https://www.tcgplayer.com/product/706097/riftbound-league-of-legends-trading-card-game-vendetta-sandswept-tomb"
   },
   "satchel charge": {
-   "usd": 0.08,
+   "usd": 0.07,
    "url": "https://www.tcgplayer.com/product/722334/riftbound-league-of-legends-trading-card-game-radiance-satchel-charge"
   },
   "scorchclaw": {
@@ -3439,35 +3451,35 @@
    "url": "https://www.tcgplayer.com/product/686330/riftbound-league-of-legends-trading-card-game-unleashed-scryers-bloom"
   },
   "scuttle crab": {
-   "usd": 4.54,
+   "usd": 4.42,
    "url": "https://www.tcgplayer.com/product/685519/riftbound-league-of-legends-trading-card-game-unleashed-scuttle-crab"
   },
   "sea monkey": {
-   "usd": 0.08,
+   "usd": 0.09,
    "url": "https://www.tcgplayer.com/product/666882/riftbound-league-of-legends-trading-card-game-spiritforged-sea-monkey"
   },
   "seal of discord": {
-   "usd": 13.53,
+   "usd": 13.3,
    "url": "https://www.tcgplayer.com/product/652996/riftbound-league-of-legends-trading-card-game-origins-seal-of-discord"
   },
   "seal of focus": {
-   "usd": 13.27,
+   "usd": 13.06,
    "url": "https://www.tcgplayer.com/product/652861/riftbound-league-of-legends-trading-card-game-origins-seal-of-focus"
   },
   "seal of insight": {
-   "usd": 5.08,
+   "usd": 4.96,
    "url": "https://www.tcgplayer.com/product/652902/riftbound-league-of-legends-trading-card-game-origins-seal-of-insight"
   },
   "seal of rage": {
-   "usd": 9.64,
+   "usd": 9.33,
    "url": "https://www.tcgplayer.com/product/652814/riftbound-league-of-legends-trading-card-game-origins-seal-of-rage"
   },
   "seal of strength": {
-   "usd": 4.01,
+   "usd": 4.48,
    "url": "https://www.tcgplayer.com/product/652950/riftbound-league-of-legends-trading-card-game-origins-seal-of-strength"
   },
   "seal of unity": {
-   "usd": 9.4,
+   "usd": 8.75,
    "url": "https://www.tcgplayer.com/product/653042/riftbound-league-of-legends-trading-card-game-origins-seal-of-unity"
   },
   "seat of power": {
@@ -3479,7 +3491,7 @@
    "url": "https://www.tcgplayer.com/product/666797/riftbound-league-of-legends-trading-card-game-spiritforged-sentinel-adept"
   },
   "seraphic wyvern": {
-   "usd": 3.5,
+   "usd": 3.21,
    "url": "https://www.tcgplayer.com/product/723428/riftbound-league-of-legends-trading-card-game-radiance-seraphic-wyvern"
   },
   "seraphine, inspiring": {
@@ -3487,11 +3499,11 @@
    "url": "https://www.tcgplayer.com/product/723430/riftbound-league-of-legends-trading-card-game-radiance-seraphine-inspiring"
   },
   "seraphine, not alone": {
-   "usd": 0.31,
+   "usd": 0.3,
    "url": "https://www.tcgplayer.com/product/722335/riftbound-league-of-legends-trading-card-game-radiance-seraphine-not-alone"
   },
   "seraphine, starry-eyed songstress": {
-   "usd": 0.15,
+   "usd": 0.17,
    "url": "https://www.tcgplayer.com/product/721345/riftbound-league-of-legends-trading-card-game-radiance-seraphine-starry-eyed-songstress"
   },
   "serene ascetic": {
@@ -3503,7 +3515,7 @@
    "url": "https://www.tcgplayer.com/product/666800/riftbound-league-of-legends-trading-card-game-spiritforged-serrated-dirk"
   },
   "sett, brawler": {
-   "usd": 2.28,
+   "usd": 2.17,
    "url": "https://www.tcgplayer.com/product/652951/riftbound-league-of-legends-trading-card-game-origins-sett-brawler"
   },
   "sett, kingpin": {
@@ -3511,7 +3523,7 @@
    "url": "https://www.tcgplayer.com/product/653035/riftbound-league-of-legends-trading-card-game-origins-sett-kingpin"
   },
   "sett, the boss": {
-   "usd": 0.24,
+   "usd": 0.23,
    "url": "https://www.tcgplayer.com/product/653067/riftbound-league-of-legends-trading-card-game-origins-sett-the-boss"
   },
   "sett, the boss (metal)": {
@@ -3519,7 +3531,7 @@
    "url": "https://www.tcgplayer.com/product/689177/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-sett-the-boss-metal-prize-wall"
   },
   "shadow": {
-   "usd": 0.32,
+   "usd": 0.34,
    "url": "https://www.tcgplayer.com/product/685673/riftbound-league-of-legends-trading-card-game-unleashed-shadow"
   },
   "shadow assassin": {
@@ -3527,11 +3539,11 @@
    "url": "https://www.tcgplayer.com/product/706099/riftbound-league-of-legends-trading-card-game-vendetta-shadow-assassin"
   },
   "shadow clone // tentacle": {
-   "usd": 0.15,
+   "usd": 0.14,
    "url": "https://www.tcgplayer.com/product/709916/riftbound-league-of-legends-trading-card-game-vendetta-shadow-clone-tentacle"
   },
   "shadow dash": {
-   "usd": 0.26,
+   "usd": 0.3,
    "url": "https://www.tcgplayer.com/product/707683/riftbound-league-of-legends-trading-card-game-vendetta-shadow-dash"
   },
   "shadow fiend": {
@@ -3539,11 +3551,11 @@
    "url": "https://www.tcgplayer.com/product/707684/riftbound-league-of-legends-trading-card-game-vendetta-shadow-fiend"
   },
   "shadow order disciple": {
-   "usd": 0.05,
+   "usd": 0.04,
    "url": "https://www.tcgplayer.com/product/706100/riftbound-league-of-legends-trading-card-game-vendetta-shadow-order-disciple"
   },
   "shadow temple": {
-   "usd": 0.08,
+   "usd": 0.07,
    "url": "https://www.tcgplayer.com/product/707685/riftbound-league-of-legends-trading-card-game-vendetta-shadow-temple"
   },
   "shadow watcher": {
@@ -3563,11 +3575,11 @@
    "url": "https://www.tcgplayer.com/product/706101/riftbound-league-of-legends-trading-card-game-vendetta-shadows-of-the-past"
   },
   "shady spectacles": {
-   "usd": 4.81,
+   "usd": 4.66,
    "url": "https://www.tcgplayer.com/product/706102/riftbound-league-of-legends-trading-card-game-vendetta-shady-spectacles"
   },
   "shakedown": {
-   "usd": 0.22,
+   "usd": 0.21,
    "url": "https://www.tcgplayer.com/product/652806/riftbound-league-of-legends-trading-card-game-origins-shakedown"
   },
   "shard of undoing": {
@@ -3587,11 +3599,11 @@
    "url": "https://www.tcgplayer.com/product/722829/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-shen-eye-of-twilight-metal-prize-wall"
   },
   "shen, kinkou": {
-   "usd": 0.38,
+   "usd": 0.39,
    "url": "https://www.tcgplayer.com/product/653037/riftbound-league-of-legends-trading-card-game-origins-shen-kinkou"
   },
   "shen, leader of the kinkou order": {
-   "usd": 0.27,
+   "usd": 0.32,
    "url": "https://www.tcgplayer.com/product/706104/riftbound-league-of-legends-trading-card-game-vendetta-shen-leader-of-the-kinkou-order"
   },
   "shen, scourge of shadows": {
@@ -3607,11 +3619,11 @@
    "url": "https://www.tcgplayer.com/product/722910/riftbound-league-of-legends-trading-card-game-radiance-shimmering-swimmer"
   },
   "shipyard skulker": {
-   "usd": 0.02,
+   "usd": 0.03,
    "url": "https://www.tcgplayer.com/product/652964/riftbound-league-of-legends-trading-card-game-origins-shipyard-skulker"
   },
   "shock blast": {
-   "usd": 0.08,
+   "usd": 0.09,
    "url": "https://www.tcgplayer.com/product/707688/riftbound-league-of-legends-trading-card-game-vendetta-shock-blast"
   },
   "show of strength": {
@@ -3619,27 +3631,27 @@
    "url": "https://www.tcgplayer.com/product/666887/riftbound-league-of-legends-trading-card-game-spiritforged-show-of-strength"
   },
   "showstopper": {
-   "usd": 13.94,
+   "usd": 15.43,
    "url": "https://www.tcgplayer.com/product/653068/riftbound-league-of-legends-trading-card-game-origins-showstopper"
   },
   "shurelyas requiem": {
-   "usd": 0.43,
+   "usd": 0.4,
    "url": "https://www.tcgplayer.com/product/666799/riftbound-league-of-legends-trading-card-game-spiritforged-shurelyas-requiem"
   },
   "shuriken flip": {
-   "usd": 5.87,
+   "usd": 5.9,
    "url": "https://www.tcgplayer.com/product/706107/riftbound-league-of-legends-trading-card-game-vendetta-shuriken-flip"
   },
   "sigil of the storm": {
-   "usd": 0.15,
+   "usd": 0.16,
    "url": "https://www.tcgplayer.com/product/653081/riftbound-league-of-legends-trading-card-game-origins-sigil-of-the-storm"
   },
   "simian ancestor": {
-   "usd": 0.05,
+   "usd": 0.06,
    "url": "https://www.tcgplayer.com/product/666845/riftbound-league-of-legends-trading-card-game-spiritforged-simian-ancestor"
   },
   "singularity": {
-   "usd": 0.41,
+   "usd": 0.39,
    "url": "https://www.tcgplayer.com/product/652886/riftbound-league-of-legends-trading-card-game-origins-singularity"
   },
   "sinister poro": {
@@ -3647,7 +3659,7 @@
    "url": "https://www.tcgplayer.com/product/684606/riftbound-league-of-legends-trading-card-game-unleashed-sinister-poro"
   },
   "siphon power": {
-   "usd": 0.57,
+   "usd": 0.61,
    "url": "https://www.tcgplayer.com/product/653064/riftbound-league-of-legends-trading-card-game-origins-siphon-power"
   },
   "siphoning strike": {
@@ -3675,19 +3687,19 @@
    "url": "https://www.tcgplayer.com/product/689193/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-sivir-battle-mistress-metal-prize-wall"
   },
   "sivir, mercenary": {
-   "usd": 0.2,
+   "usd": 0.21,
    "url": "https://www.tcgplayer.com/product/666600/riftbound-league-of-legends-trading-card-game-spiritforged-sivir-mercenary"
   },
   "sky cruiser": {
-   "usd": 0.08,
+   "usd": 0.07,
    "url": "https://www.tcgplayer.com/product/706109/riftbound-league-of-legends-trading-card-game-vendetta-sky-cruiser"
   },
   "sky splitter": {
-   "usd": 0.14,
+   "usd": 0.15,
    "url": "https://www.tcgplayer.com/product/652785/riftbound-league-of-legends-trading-card-game-origins-sky-splitter"
   },
   "skyfall of areion": {
-   "usd": 3.18,
+   "usd": 3.36,
    "url": "https://www.tcgplayer.com/product/666817/riftbound-league-of-legends-trading-card-game-spiritforged-skyfall-of-areion"
   },
   "skystrike squadron": {
@@ -3695,7 +3707,7 @@
    "url": "https://www.tcgplayer.com/product/722913/riftbound-league-of-legends-trading-card-game-radiance-skystrike-squadron"
   },
   "skyward strike": {
-   "usd": 0.07,
+   "usd": 0.06,
    "url": "https://www.tcgplayer.com/product/685941/riftbound-league-of-legends-trading-card-game-unleashed-skyward-strike"
   },
   "smite": {
@@ -3703,7 +3715,7 @@
    "url": "https://www.tcgplayer.com/product/684480/riftbound-league-of-legends-trading-card-game-unleashed-smite"
   },
   "smoke and mirrors": {
-   "usd": 1.05,
+   "usd": 1.04,
    "url": "https://www.tcgplayer.com/product/685946/riftbound-league-of-legends-trading-card-game-unleashed-smoke-and-mirrors"
   },
   "smoke screen": {
@@ -3723,7 +3735,7 @@
    "url": "https://www.tcgplayer.com/product/653010/riftbound-league-of-legends-trading-card-game-origins-soaring-scout"
   },
   "solari chief": {
-   "usd": 0.13,
+   "usd": 0.14,
    "url": "https://www.tcgplayer.com/product/653019/riftbound-league-of-legends-trading-card-game-origins-solari-chief"
   },
   "solari shieldbearer": {
@@ -3739,7 +3751,7 @@
    "url": "https://www.tcgplayer.com/product/707689/riftbound-league-of-legends-trading-card-game-vendetta-solari-sunhawk"
   },
   "sona, harmonious": {
-   "usd": 0.71,
+   "usd": 0.74,
    "url": "https://www.tcgplayer.com/product/652850/riftbound-league-of-legends-trading-card-game-origins-sona-harmonious"
   },
   "soraka, wanderer": {
@@ -3755,11 +3767,11 @@
    "url": "https://www.tcgplayer.com/product/684649/riftbound-league-of-legends-trading-card-game-unleashed-soul-shepherd"
   },
   "soul sword": {
-   "usd": 0.06,
+   "usd": 0.07,
    "url": "https://www.tcgplayer.com/product/685197/riftbound-league-of-legends-trading-card-game-unleashed-soul-sword"
   },
   "soulgorger": {
-   "usd": 0.43,
+   "usd": 0.42,
    "url": "https://www.tcgplayer.com/product/652986/riftbound-league-of-legends-trading-card-game-origins-soulgorger"
   },
   "soulspinner": {
@@ -3779,15 +3791,15 @@
    "url": "https://www.tcgplayer.com/product/707691/riftbound-league-of-legends-trading-card-game-vendetta-spiderling"
   },
   "spinning axe": {
-   "usd": 1.26,
+   "usd": 1.34,
    "url": "https://www.tcgplayer.com/product/663431/riftbound-league-of-legends-trading-card-game-spiritforged-spinning-axe"
   },
   "spirit of the forge": {
-   "usd": 0.11,
+   "usd": 0.12,
    "url": "https://www.tcgplayer.com/product/723431/riftbound-league-of-legends-trading-card-game-radiance-spirit-of-the-forge"
   },
   "spirit wheel": {
-   "usd": 0.14,
+   "usd": 0.13,
    "url": "https://www.tcgplayer.com/product/666822/riftbound-league-of-legends-trading-card-game-spiritforged-spirit-wheel"
   },
   "spirits refuge": {
@@ -3811,15 +3823,15 @@
    "url": "https://www.tcgplayer.com/product/695877/riftbound-league-of-legends-trading-card-game-unleashed-sprite-gold"
   },
   "sprite burst": {
-   "usd": 0.13,
+   "usd": 0.12,
    "url": "https://www.tcgplayer.com/product/685933/riftbound-league-of-legends-trading-card-game-unleashed-sprite-burst"
   },
   "sprite call": {
-   "usd": 0.12,
+   "usd": 0.13,
    "url": "https://www.tcgplayer.com/product/652875/riftbound-league-of-legends-trading-card-game-origins-sprite-call"
   },
   "sprite fountain": {
-   "usd": 5.15,
+   "usd": 5.21,
    "url": "https://www.tcgplayer.com/product/685589/riftbound-league-of-legends-trading-card-game-unleashed-sprite-fountain"
   },
   "sprite mother": {
@@ -3827,7 +3839,7 @@
    "url": "https://www.tcgplayer.com/product/652887/riftbound-league-of-legends-trading-card-game-origins-sprite-mother"
   },
   "sprite queen": {
-   "usd": 0.28,
+   "usd": 0.24,
    "url": "https://www.tcgplayer.com/product/685666/riftbound-league-of-legends-trading-card-game-unleashed-sprite-queen"
   },
   "square up": {
@@ -3835,7 +3847,7 @@
    "url": "https://www.tcgplayer.com/product/686270/riftbound-league-of-legends-trading-card-game-unleashed-square-up"
   },
   "stacked deck": {
-   "usd": 0.27,
+   "usd": 0.26,
    "url": "https://www.tcgplayer.com/product/652972/riftbound-league-of-legends-trading-card-game-origins-stacked-deck"
   },
   "stalking wolf": {
@@ -3851,15 +3863,15 @@
    "url": "https://www.tcgplayer.com/product/652828/riftbound-league-of-legends-trading-card-game-origins-stalwart-poro"
   },
   "stand united": {
-   "usd": 0.12,
+   "usd": 0.08,
    "url": "https://www.tcgplayer.com/product/652829/riftbound-league-of-legends-trading-card-game-origins-stand-united"
   },
   "star spring": {
-   "usd": 0.16,
+   "usd": 0.15,
    "url": "https://www.tcgplayer.com/product/685601/riftbound-league-of-legends-trading-card-game-unleashed-star-spring"
   },
   "star-crossed": {
-   "usd": 0.21,
+   "usd": 0.2,
    "url": "https://www.tcgplayer.com/product/684604/riftbound-league-of-legends-trading-card-game-unleashed-star-crossed"
   },
   "stare down": {
@@ -3875,7 +3887,7 @@
    "url": "https://www.tcgplayer.com/product/685529/riftbound-league-of-legends-trading-card-game-unleashed-starhound"
   },
   "startipped peak": {
-   "usd": 0.16,
+   "usd": 0.17,
    "url": "https://www.tcgplayer.com/product/653082/riftbound-league-of-legends-trading-card-game-origins-startipped-peak"
   },
   "staunch survivor": {
@@ -3895,11 +3907,11 @@
    "url": "https://www.tcgplayer.com/product/706113/riftbound-league-of-legends-trading-card-game-vendetta-steel-paws"
   },
   "stellacorn herder": {
-   "usd": 0.26,
+   "usd": 0.25,
    "url": "https://www.tcgplayer.com/product/665141/riftbound-league-of-legends-trading-card-game-spiritforged-stellacorn-herder"
   },
   "steraks gage": {
-   "usd": 0.58,
+   "usd": 0.5,
    "url": "https://www.tcgplayer.com/product/663434/riftbound-league-of-legends-trading-card-game-spiritforged-steraks-gage"
   },
   "stoic ferryman": {
@@ -3935,15 +3947,15 @@
    "url": "https://www.tcgplayer.com/product/722917/riftbound-league-of-legends-trading-card-game-radiance-suave-negotiator"
   },
   "sudden storm": {
-   "usd": 0.11,
+   "usd": 0.1,
    "url": "https://www.tcgplayer.com/product/666809/riftbound-league-of-legends-trading-card-game-spiritforged-sudden-storm"
   },
   "sumpworks map": {
-   "usd": 0.11,
+   "usd": 0.1,
    "url": "https://www.tcgplayer.com/product/685572/riftbound-league-of-legends-trading-card-game-unleashed-sumpworks-map"
   },
   "sun disc": {
-   "usd": 0.14,
+   "usd": 0.15,
    "url": "https://www.tcgplayer.com/product/652792/riftbound-league-of-legends-trading-card-game-origins-sun-disc"
   },
   "sunken temple": {
@@ -3955,7 +3967,7 @@
    "url": "https://www.tcgplayer.com/product/652830/riftbound-league-of-legends-trading-card-game-origins-sunlit-guardian"
   },
   "super mega death rocket!": {
-   "usd": 1.79,
+   "usd": 1.68,
    "url": "https://www.tcgplayer.com/product/653050/riftbound-league-of-legends-trading-card-game-origins-super-mega-death-rocket"
   },
   "supernova": {
@@ -3963,15 +3975,15 @@
    "url": "https://www.tcgplayer.com/product/722340/riftbound-league-of-legends-trading-card-game-radiance-supernova"
   },
   "svellsongur": {
-   "usd": 6.83,
+   "usd": 7.08,
    "url": "https://www.tcgplayer.com/product/663433/riftbound-league-of-legends-trading-card-game-spiritforged-svellsongur"
   },
   "swain, visionary": {
-   "usd": 0.13,
+   "usd": 0.15,
    "url": "https://www.tcgplayer.com/product/707694/riftbound-league-of-legends-trading-card-game-vendetta-swain-visionary"
   },
   "switcheroo": {
-   "usd": 2.9,
+   "usd": 3.15,
    "url": "https://www.tcgplayer.com/product/665023/riftbound-league-of-legends-trading-card-game-spiritforged-switcheroo"
   },
   "symbol of the solari": {
@@ -3979,11 +3991,11 @@
    "url": "https://www.tcgplayer.com/product/653021/riftbound-league-of-legends-trading-card-game-origins-symbol-of-the-solari"
   },
   "syndra, transcendent": {
-   "usd": 0.18,
+   "usd": 0.22,
    "url": "https://www.tcgplayer.com/product/686332/riftbound-league-of-legends-trading-card-game-unleashed-syndra-transcendent"
   },
   "tactical retreat": {
-   "usd": 0.22,
+   "usd": 0.24,
    "url": "https://www.tcgplayer.com/product/685668/riftbound-league-of-legends-trading-card-game-unleashed-tactical-retreat"
   },
   "tail-cloaked matriarch": {
@@ -3995,27 +4007,27 @@
    "url": "https://www.tcgplayer.com/product/685536/riftbound-league-of-legends-trading-card-game-unleashed-targonian-visionary"
   },
   "targons peak": {
-   "usd": 0.19,
+   "usd": 0.2,
    "url": "https://www.tcgplayer.com/product/653083/riftbound-league-of-legends-trading-card-game-origins-targons-peak"
   },
   "taric, protector": {
-   "usd": 0.23,
+   "usd": 0.25,
    "url": "https://www.tcgplayer.com/product/652851/riftbound-league-of-legends-trading-card-game-origins-taric-protector"
   },
   "tasty faefolk": {
-   "usd": 0.34,
+   "usd": 0.36,
    "url": "https://www.tcgplayer.com/product/652852/riftbound-league-of-legends-trading-card-game-origins-tasty-faefolk"
   },
   "teemo, scout": {
-   "usd": 0.34,
+   "usd": 0.45,
    "url": "https://www.tcgplayer.com/product/652987/riftbound-league-of-legends-trading-card-game-origins-teemo-scout"
   },
   "teemo, strategist": {
-   "usd": 1.55,
+   "usd": 1.54,
    "url": "https://www.tcgplayer.com/product/652903/riftbound-league-of-legends-trading-card-game-origins-teemo-strategist"
   },
   "teemo, swift scout": {
-   "usd": 0.31,
+   "usd": 0.33,
    "url": "https://www.tcgplayer.com/product/653061/riftbound-league-of-legends-trading-card-game-origins-teemo-swift-scout"
   },
   "teemo, swift scout (metal)": {
@@ -4023,7 +4035,7 @@
    "url": "https://www.tcgplayer.com/product/689174/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-teemo-swift-scout-metal-prize-wall"
   },
   "temporal breach": {
-   "usd": 0.67,
+   "usd": 0.75,
    "url": "https://www.tcgplayer.com/product/706114/riftbound-league-of-legends-trading-card-game-vendetta-temporal-breach"
   },
   "temporal portal": {
@@ -4031,7 +4043,7 @@
    "url": "https://www.tcgplayer.com/product/666863/riftbound-league-of-legends-trading-card-game-spiritforged-temporal-portal"
   },
   "temptation": {
-   "usd": 0.06,
+   "usd": 0.07,
    "url": "https://www.tcgplayer.com/product/666833/riftbound-league-of-legends-trading-card-game-spiritforged-temptation"
   },
   "the academy": {
@@ -4043,19 +4055,19 @@
    "url": "https://www.tcgplayer.com/product/653084/riftbound-league-of-legends-trading-card-game-origins-the-arenas-greatest"
   },
   "the ball": {
-   "usd": 3.05,
+   "usd": 2.67,
    "url": "https://www.tcgplayer.com/product/722918/riftbound-league-of-legends-trading-card-game-radiance-the-ball"
   },
   "the candlelit sanctum": {
-   "usd": 0.2,
+   "usd": 0.17,
    "url": "https://www.tcgplayer.com/product/653085/riftbound-league-of-legends-trading-card-game-origins-the-candlelit-sanctum"
   },
   "the dreaming tree": {
-   "usd": 0.12,
+   "usd": 0.13,
    "url": "https://www.tcgplayer.com/product/653086/riftbound-league-of-legends-trading-card-game-origins-the-dreaming-tree"
   },
   "the empyrean": {
-   "usd": 0.19,
+   "usd": 0.16,
    "url": "https://www.tcgplayer.com/product/722919/riftbound-league-of-legends-trading-card-game-radiance-the-empyrean"
   },
   "the good stuff": {
@@ -4067,11 +4079,11 @@
    "url": "https://www.tcgplayer.com/product/653087/riftbound-league-of-legends-trading-card-game-origins-the-grand-plaza"
   },
   "the harrowing": {
-   "usd": 0.78,
+   "usd": 0.66,
    "url": "https://www.tcgplayer.com/product/652989/riftbound-league-of-legends-trading-card-game-origins-the-harrowing"
   },
   "the list": {
-   "usd": 0.2,
+   "usd": 0.21,
    "url": "https://www.tcgplayer.com/product/684607/riftbound-league-of-legends-trading-card-game-unleashed-the-list"
   },
   "the papertree": {
@@ -4079,7 +4091,7 @@
    "url": "https://www.tcgplayer.com/product/666878/riftbound-league-of-legends-trading-card-game-spiritforged-the-papertree"
   },
   "the ruination": {
-   "usd": 13.68,
+   "usd": 13.99,
    "url": "https://www.tcgplayer.com/product/685492/riftbound-league-of-legends-trading-card-game-unleashed-the-ruination"
   },
   "the syren": {
@@ -4091,15 +4103,15 @@
    "url": "https://www.tcgplayer.com/product/722920/riftbound-league-of-legends-trading-card-game-radiance-the-waters-wage"
   },
   "the zero drive": {
-   "usd": 1.39,
+   "usd": 1.42,
    "url": "https://www.tcgplayer.com/product/666592/riftbound-league-of-legends-trading-card-game-spiritforged-the-zero-drive"
   },
   "thermo beam": {
-   "usd": 0.25,
+   "usd": 0.23,
    "url": "https://www.tcgplayer.com/product/652793/riftbound-league-of-legends-trading-card-game-origins-thermo-beam"
   },
   "thousand-tailed watcher": {
-   "usd": 17.43,
+   "usd": 17.2,
    "url": "https://www.tcgplayer.com/product/652898/riftbound-league-of-legends-trading-card-game-origins-thousand-tailed-watcher"
   },
   "threshold of the gray": {
@@ -4107,7 +4119,7 @@
    "url": "https://www.tcgplayer.com/product/707696/riftbound-league-of-legends-trading-card-game-vendetta-threshold-of-the-gray"
   },
   "thrill of the hunt": {
-   "usd": 4.16,
+   "usd": 4.05,
    "url": "https://www.tcgplayer.com/product/685233/riftbound-league-of-legends-trading-card-game-unleashed-thrill-of-the-hunt"
   },
   "thwonk!": {
@@ -4115,7 +4127,7 @@
    "url": "https://www.tcgplayer.com/product/666369/riftbound-league-of-legends-trading-card-game-spiritforged-thwonk"
   },
   "tianna crownguard": {
-   "usd": 1.07,
+   "usd": 1.01,
    "url": "https://www.tcgplayer.com/product/666425/riftbound-league-of-legends-trading-card-game-spiritforged-tianna-crownguard"
   },
   "tibbers": {
@@ -4123,19 +4135,19 @@
    "url": "https://www.tcgplayer.com/product/653153/riftbound-league-of-legends-trading-card-game-origins-proving-grounds-tibbers"
   },
   "tideturner": {
-   "usd": 1.24,
+   "usd": 1.3,
    "url": "https://www.tcgplayer.com/product/652990/riftbound-league-of-legends-trading-card-game-origins-tideturner"
   },
   "time warp": {
-   "usd": 47.29,
+   "usd": 47.2,
    "url": "https://www.tcgplayer.com/product/652905/riftbound-league-of-legends-trading-card-game-origins-time-warp"
   },
   "titanic shrine": {
-   "usd": 0.15,
+   "usd": 0.13,
    "url": "https://www.tcgplayer.com/product/723224/riftbound-league-of-legends-trading-card-game-radiance-titanic-shrine"
   },
   "tomb-raider barbara": {
-   "usd": 0.2,
+   "usd": 0.15,
    "url": "https://www.tcgplayer.com/product/706115/riftbound-league-of-legends-trading-card-game-vendetta-tomb-raider-barbara"
   },
   "tools of empire": {
@@ -4143,7 +4155,7 @@
    "url": "https://www.tcgplayer.com/product/706116/riftbound-league-of-legends-trading-card-game-vendetta-tools-of-empire"
   },
   "tornado warrior": {
-   "usd": 0.09,
+   "usd": 0.08,
    "url": "https://www.tcgplayer.com/product/707697/riftbound-league-of-legends-trading-card-game-vendetta-tornado-warrior"
   },
   "towering combatant": {
@@ -4163,7 +4175,7 @@
    "url": "https://www.tcgplayer.com/product/685193/riftbound-league-of-legends-trading-card-game-unleashed-trapping-grounds"
   },
   "traveling merchant": {
-   "usd": 0.18,
+   "usd": 0.21,
    "url": "https://www.tcgplayer.com/product/652974/riftbound-league-of-legends-trading-card-game-origins-traveling-merchant"
   },
   "treasure hoard": {
@@ -4171,15 +4183,15 @@
    "url": "https://www.tcgplayer.com/product/665035/riftbound-league-of-legends-trading-card-game-spiritforged-treasure-hoard"
   },
   "treasure hunter": {
-   "usd": 0.14,
+   "usd": 0.15,
    "url": "https://www.tcgplayer.com/product/664945/riftbound-league-of-legends-trading-card-game-spiritforged-treasure-hunter"
   },
   "treasure trove": {
-   "usd": 0.41,
+   "usd": 0.39,
    "url": "https://www.tcgplayer.com/product/652975/riftbound-league-of-legends-trading-card-game-origins-treasure-trove"
   },
   "trevor snoozebottom": {
-   "usd": 0.11,
+   "usd": 0.12,
    "url": "https://www.tcgplayer.com/product/686273/riftbound-league-of-legends-trading-card-game-unleashed-trevor-snoozebottom"
   },
   "tricksy tentacles": {
@@ -4187,7 +4199,7 @@
    "url": "https://www.tcgplayer.com/product/685570/riftbound-league-of-legends-trading-card-game-unleashed-tricksy-tentacles"
   },
   "trifarian captain": {
-   "usd": 0.5,
+   "usd": 0.47,
    "url": "https://www.tcgplayer.com/product/722921/riftbound-league-of-legends-trading-card-game-radiance-trifarian-captain"
   },
   "trifarian gloryseeker": {
@@ -4195,11 +4207,11 @@
    "url": "https://www.tcgplayer.com/product/653011/riftbound-league-of-legends-trading-card-game-origins-trifarian-gloryseeker"
   },
   "trifarian war camp": {
-   "usd": 0.22,
+   "usd": 0.24,
    "url": "https://www.tcgplayer.com/product/653088/riftbound-league-of-legends-trading-card-game-origins-trifarian-war-camp"
   },
   "trinity force": {
-   "usd": 0.3,
+   "usd": 0.32,
    "url": "https://www.tcgplayer.com/product/663430/riftbound-league-of-legends-trading-card-game-spiritforged-trinity-force"
   },
   "trinket peddler": {
@@ -4227,11 +4239,11 @@
    "url": "https://www.tcgplayer.com/product/707698/riftbound-league-of-legends-trading-card-game-vendetta-twilight-reveler"
   },
   "twilight shroud": {
-   "usd": 0.1,
+   "usd": 0.09,
    "url": "https://www.tcgplayer.com/product/706117/riftbound-league-of-legends-trading-card-game-vendetta-twilight-shroud"
   },
   "twilight step": {
-   "usd": 0.09,
+   "usd": 0.1,
    "url": "https://www.tcgplayer.com/product/707699/riftbound-league-of-legends-trading-card-game-vendetta-twilight-step"
   },
   "twisted fate, gambler": {
@@ -4239,7 +4251,7 @@
    "url": "https://www.tcgplayer.com/product/652991/riftbound-league-of-legends-trading-card-game-origins-twisted-fate-gambler"
   },
   "udyr, wildman": {
-   "usd": 0.18,
+   "usd": 0.17,
    "url": "https://www.tcgplayer.com/product/652942/riftbound-league-of-legends-trading-card-game-origins-udyr-wildman"
   },
   "ultrasoft poro": {
@@ -4247,7 +4259,7 @@
    "url": "https://www.tcgplayer.com/product/684613/riftbound-league-of-legends-trading-card-game-unleashed-ultrasoft-poro"
   },
   "unchecked power": {
-   "usd": 25.67,
+   "usd": 26.1,
    "url": "https://www.tcgplayer.com/product/652906/riftbound-league-of-legends-trading-card-game-origins-unchecked-power"
   },
   "undercover agent": {
@@ -4255,11 +4267,11 @@
    "url": "https://www.tcgplayer.com/product/652967/riftbound-league-of-legends-trading-card-game-origins-undercover-agent"
   },
   "undertitan": {
-   "usd": 0.41,
+   "usd": 0.51,
    "url": "https://www.tcgplayer.com/product/666484/riftbound-league-of-legends-trading-card-game-spiritforged-undertitan"
   },
   "undying legion": {
-   "usd": 0.16,
+   "usd": 0.17,
    "url": "https://www.tcgplayer.com/product/685571/riftbound-league-of-legends-trading-card-game-unleashed-undying-legion"
   },
   "undying loyalty": {
@@ -4267,27 +4279,27 @@
    "url": "https://www.tcgplayer.com/product/684650/riftbound-league-of-legends-trading-card-game-unleashed-undying-loyalty"
   },
   "unlicensed armory": {
-   "usd": 0.13,
+   "usd": 0.12,
    "url": "https://www.tcgplayer.com/product/652794/riftbound-league-of-legends-trading-card-game-origins-unlicensed-armory"
   },
   "unsung hero": {
-   "usd": 0.18,
+   "usd": 0.17,
    "url": "https://www.tcgplayer.com/product/664950/riftbound-league-of-legends-trading-card-game-spiritforged-unsung-hero"
   },
   "unyielding spirit": {
-   "usd": 0.33,
+   "usd": 0.31,
    "url": "https://www.tcgplayer.com/product/652929/riftbound-league-of-legends-trading-card-game-origins-unyielding-spirit"
   },
   "up from the deep": {
-   "usd": 0.14,
+   "usd": 0.11,
    "url": "https://www.tcgplayer.com/product/707700/riftbound-league-of-legends-trading-card-game-vendetta-up-from-the-deep"
   },
   "upstage comedy": {
-   "usd": 0.05,
+   "usd": 0.04,
    "url": "https://www.tcgplayer.com/product/684487/riftbound-league-of-legends-trading-card-game-unleashed-upstage-comedy"
   },
   "valley of idols": {
-   "usd": 0.09,
+   "usd": 0.08,
    "url": "https://www.tcgplayer.com/product/686338/riftbound-league-of-legends-trading-card-game-unleashed-valley-of-idols"
   },
   "vanguard armory": {
@@ -4299,7 +4311,7 @@
    "url": "https://www.tcgplayer.com/product/653151/riftbound-league-of-legends-trading-card-game-origins-proving-grounds-vanguard-attendant"
   },
   "vanguard captain": {
-   "usd": 0.15,
+   "usd": 0.16,
    "url": "https://www.tcgplayer.com/product/653012/riftbound-league-of-legends-trading-card-game-origins-vanguard-captain"
   },
   "vanguard helm": {
@@ -4331,19 +4343,19 @@
    "url": "https://www.tcgplayer.com/product/653023/riftbound-league-of-legends-trading-card-game-origins-vengeance"
   },
   "veteran poro": {
-   "usd": 0.08,
+   "usd": 0.06,
    "url": "https://www.tcgplayer.com/product/664951/riftbound-league-of-legends-trading-card-game-spiritforged-veteran-poro"
   },
   "vex, apathetic": {
-   "usd": 23.11,
+   "usd": 24.19,
    "url": "https://www.tcgplayer.com/product/685949/riftbound-league-of-legends-trading-card-game-unleashed-vex-apathetic"
   },
   "vex, cheerless": {
-   "usd": 0.29,
+   "usd": 0.28,
    "url": "https://www.tcgplayer.com/product/665486/riftbound-league-of-legends-trading-card-game-spiritforged-vex-cheerless"
   },
   "vex, gloomist": {
-   "usd": 0.16,
+   "usd": 0.15,
    "url": "https://www.tcgplayer.com/product/684214/riftbound-league-of-legends-trading-card-game-unleashed-vex-gloomist"
   },
   "vex, gloomist (metal)": {
@@ -4355,19 +4367,19 @@
    "url": "https://www.tcgplayer.com/product/686317/riftbound-league-of-legends-trading-card-game-unleashed-vex-mocking"
   },
   "vi, destructive": {
-   "usd": 0.25,
+   "usd": 0.27,
    "url": "https://www.tcgplayer.com/product/652809/riftbound-league-of-legends-trading-card-game-origins-vi-destructive"
   },
   "vi, hotheaded": {
-   "usd": 0.33,
+   "usd": 0.34,
    "url": "https://www.tcgplayer.com/product/684585/riftbound-league-of-legends-trading-card-game-unleashed-vi-hotheaded"
   },
   "vi, peacekeeper": {
-   "usd": 2.64,
+   "usd": 2.48,
    "url": "https://www.tcgplayer.com/product/685595/riftbound-league-of-legends-trading-card-game-unleashed-vi-peacekeeper"
   },
   "vi, piltover enforcer": {
-   "usd": 0.15,
+   "usd": 0.16,
    "url": "https://www.tcgplayer.com/product/684475/riftbound-league-of-legends-trading-card-game-unleashed-vi-piltover-enforcer"
   },
   "vi, piltover enforcer (metal)": {
@@ -4375,7 +4387,7 @@
    "url": "https://www.tcgplayer.com/product/696701/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-vi-piltover-enforcer-metal-prize-wall"
   },
   "vicious snapjaws": {
-   "usd": 0.03,
+   "usd": 0.04,
    "url": "https://www.tcgplayer.com/product/686328/riftbound-league-of-legends-trading-card-game-unleashed-vicious-snapjaws"
   },
   "viktor, herald of the arcane": {
@@ -4387,15 +4399,15 @@
    "url": "https://www.tcgplayer.com/product/689175/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-viktor-herald-of-the-arcane-metal-prize-wall"
   },
   "viktor, innovator": {
-   "usd": 0.16,
+   "usd": 0.15,
    "url": "https://www.tcgplayer.com/product/652899/riftbound-league-of-legends-trading-card-game-origins-viktor-innovator"
   },
   "viktor, leader": {
-   "usd": 1.78,
+   "usd": 1.82,
    "url": "https://www.tcgplayer.com/product/653043/riftbound-league-of-legends-trading-card-game-origins-viktor-leader"
   },
   "vilemaw": {
-   "usd": 14.66,
+   "usd": 14.8,
    "url": "https://www.tcgplayer.com/product/684125/riftbound-league-of-legends-trading-card-game-unleashed-vilemaw"
   },
   "vilemaws lair": {
@@ -4403,7 +4415,7 @@
    "url": "https://www.tcgplayer.com/product/653089/riftbound-league-of-legends-trading-card-game-origins-vilemaws-lair"
   },
   "void assault": {
-   "usd": 2.04,
+   "usd": 2.07,
    "url": "https://www.tcgplayer.com/product/685600/riftbound-league-of-legends-trading-card-game-unleashed-void-assault"
   },
   "void drone": {
@@ -4419,7 +4431,7 @@
    "url": "https://www.tcgplayer.com/product/665142/riftbound-league-of-legends-trading-card-game-spiritforged-void-hatchling"
   },
   "void rush": {
-   "usd": 3.96,
+   "usd": 4.28,
    "url": "https://www.tcgplayer.com/product/664923/riftbound-league-of-legends-trading-card-game-spiritforged-void-rush"
   },
   "void seeker": {
@@ -4427,15 +4439,15 @@
    "url": "https://www.tcgplayer.com/product/652795/riftbound-league-of-legends-trading-card-game-origins-void-seeker"
   },
   "volibear, furious": {
-   "usd": 0.68,
+   "usd": 0.7,
    "url": "https://www.tcgplayer.com/product/652815/riftbound-league-of-legends-trading-card-game-origins-volibear-furious"
   },
   "volibear, imposing": {
-   "usd": 0.22,
+   "usd": 0.21,
    "url": "https://www.tcgplayer.com/product/652943/riftbound-league-of-legends-trading-card-game-origins-volibear-imposing"
   },
   "volibear, relentless storm": {
-   "usd": 0.2,
+   "usd": 0.21,
    "url": "https://www.tcgplayer.com/product/653047/riftbound-league-of-legends-trading-card-game-origins-volibear-relentless-storm"
   },
   "volibear, relentless storm (metal)": {
@@ -4447,7 +4459,7 @@
    "url": "https://www.tcgplayer.com/product/685590/riftbound-league-of-legends-trading-card-game-unleashed-voracious-gromp"
   },
   "wages of pain": {
-   "usd": 0.15,
+   "usd": 0.16,
    "url": "https://www.tcgplayer.com/product/666858/riftbound-league-of-legends-trading-card-game-spiritforged-wages-of-pain"
   },
   "walking roost": {
@@ -4463,11 +4475,11 @@
    "url": "https://www.tcgplayer.com/product/723225/riftbound-league-of-legends-trading-card-game-radiance-war-scout"
   },
   "warmogs armor": {
-   "usd": 0.09,
+   "usd": 0.1,
    "url": "https://www.tcgplayer.com/product/664969/riftbound-league-of-legends-trading-card-game-spiritforged-warmogs-armor"
   },
   "warwick, hunter": {
-   "usd": 0.26,
+   "usd": 0.27,
    "url": "https://www.tcgplayer.com/product/652945/riftbound-league-of-legends-trading-card-game-origins-warwick-hunter"
   },
   "watchful curator": {
@@ -4475,19 +4487,19 @@
    "url": "https://www.tcgplayer.com/product/722922/riftbound-league-of-legends-trading-card-game-radiance-watchful-curator"
   },
   "watchful sentry": {
-   "usd": 0.12,
+   "usd": 0.13,
    "url": "https://www.tcgplayer.com/product/652877/riftbound-league-of-legends-trading-card-game-origins-watchful-sentry"
   },
   "whirling twirligig": {
-   "usd": 0.35,
+   "usd": 0.39,
    "url": "https://www.tcgplayer.com/product/723437/riftbound-league-of-legends-trading-card-game-radiance-whirling-twirligig"
   },
   "whirlwind": {
-   "usd": 0.17,
+   "usd": 0.18,
    "url": "https://www.tcgplayer.com/product/652976/riftbound-league-of-legends-trading-card-game-origins-whirlwind"
   },
   "whiteflame protector": {
-   "usd": 2.07,
+   "usd": 2.21,
    "url": "https://www.tcgplayer.com/product/652862/riftbound-league-of-legends-trading-card-game-origins-whiteflame-protector"
   },
   "wielder of water": {
@@ -4515,11 +4527,11 @@
    "url": "https://www.tcgplayer.com/product/652840/riftbound-league-of-legends-trading-card-game-origins-wind-wall"
   },
   "windsinger": {
-   "usd": 0.15,
+   "usd": 0.16,
    "url": "https://www.tcgplayer.com/product/665020/riftbound-league-of-legends-trading-card-game-spiritforged-windsinger"
   },
   "windswept hillock": {
-   "usd": 0.22,
+   "usd": 0.21,
    "url": "https://www.tcgplayer.com/product/653091/riftbound-league-of-legends-trading-card-game-origins-windswept-hillock"
   },
   "wizened elder": {
@@ -4539,11 +4551,11 @@
    "url": "https://www.tcgplayer.com/product/723226/riftbound-league-of-legends-trading-card-game-radiance-wrath-of-the-freljord"
   },
   "wuju apprentice": {
-   "usd": 0.06,
+   "usd": 0.07,
    "url": "https://www.tcgplayer.com/product/686315/riftbound-league-of-legends-trading-card-game-unleashed-wuju-apprentice"
   },
   "xerath, freed": {
-   "usd": 0.13,
+   "usd": 0.14,
    "url": "https://www.tcgplayer.com/product/685587/riftbound-league-of-legends-trading-card-game-unleashed-xerath-freed"
   },
   "xin zhao, vigilant": {
@@ -4559,7 +4571,7 @@
    "url": "https://www.tcgplayer.com/product/696620/riftbound-league-of-legends-trading-card-game-unleashed-xp-tracker-gold"
   },
   "yasuo, remorseful": {
-   "usd": 0.27,
+   "usd": 0.26,
    "url": "https://www.tcgplayer.com/product/652853/riftbound-league-of-legends-trading-card-game-origins-yasuo-remorseful"
   },
   "yasuo, unforgiven": {
@@ -4571,7 +4583,7 @@
    "url": "https://www.tcgplayer.com/product/689172/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-yasuo-unforgiven-metal-prize-wall"
   },
   "yasuo, windrider": {
-   "usd": 0.65,
+   "usd": 0.66,
    "url": "https://www.tcgplayer.com/product/652997/riftbound-league-of-legends-trading-card-game-origins-yasuo-windrider"
   },
   "yeti brawler": {
@@ -4579,7 +4591,7 @@
    "url": "https://www.tcgplayer.com/product/685655/riftbound-league-of-legends-trading-card-game-unleashed-yeti-brawler"
   },
   "yone, blademaster": {
-   "usd": 0.15,
+   "usd": 0.13,
    "url": "https://www.tcgplayer.com/product/664972/riftbound-league-of-legends-trading-card-game-spiritforged-yone-blademaster"
   },
   "yordle explorer": {
@@ -4587,7 +4599,7 @@
    "url": "https://www.tcgplayer.com/product/666463/riftbound-league-of-legends-trading-card-game-spiritforged-yordle-explorer"
   },
   "yuumi, magical cat": {
-   "usd": 0.22,
+   "usd": 0.23,
    "url": "https://www.tcgplayer.com/product/684538/riftbound-league-of-legends-trading-card-game-unleashed-yuumi-magical-cat"
   },
   "zaun punk": {
@@ -4603,7 +4615,7 @@
    "url": "https://www.tcgplayer.com/product/652977/riftbound-league-of-legends-trading-card-game-origins-zaunite-bouncer"
   },
   "zed, from the shadows": {
-   "usd": 0.27,
+   "usd": 0.34,
    "url": "https://www.tcgplayer.com/product/706122/riftbound-league-of-legends-trading-card-game-vendetta-zed-from-the-shadows"
   },
   "zed, master of shadows": {
@@ -4611,11 +4623,11 @@
    "url": "https://www.tcgplayer.com/product/706058/riftbound-league-of-legends-trading-card-game-vendetta-zed-master-of-shadows"
   },
   "zed, without a sound": {
-   "usd": 0.16,
+   "usd": 0.18,
    "url": "https://www.tcgplayer.com/product/706125/riftbound-league-of-legends-trading-card-game-vendetta-zed-without-a-sound"
   },
   "zenith blade": {
-   "usd": 3.6,
+   "usd": 3.68,
    "url": "https://www.tcgplayer.com/product/653060/riftbound-league-of-legends-trading-card-game-origins-zenith-blade"
   },
   "zephyr sage": {
@@ -4623,15 +4635,15 @@
    "url": "https://www.tcgplayer.com/product/653140/riftbound-league-of-legends-trading-card-game-origins-proving-grounds-zephyr-sage"
   },
   "zero point inflection": {
-   "usd": 0.34,
+   "usd": 0.38,
    "url": "https://www.tcgplayer.com/product/722343/riftbound-league-of-legends-trading-card-game-radiance-zero-point-inflection"
   },
   "zhonyas hourglass": {
-   "usd": 0.34,
+   "usd": 0.35,
    "url": "https://www.tcgplayer.com/product/652855/riftbound-league-of-legends-trading-card-game-origins-zhonyas-hourglass"
   },
   "ziggs, explosive": {
-   "usd": 0.13,
+   "usd": 0.14,
    "url": "https://www.tcgplayer.com/product/723228/riftbound-league-of-legends-trading-card-game-radiance-ziggs-explosive"
   },
   "ziggs, hexplosives expert": {
@@ -4639,7 +4651,7 @@
    "url": "https://www.tcgplayer.com/product/722344/riftbound-league-of-legends-trading-card-game-radiance-ziggs-hexplosives-expert"
   },
   "ziggs, short-fused": {
-   "usd": 0.56,
+   "usd": 0.55,
    "url": "https://www.tcgplayer.com/product/722346/riftbound-league-of-legends-trading-card-game-radiance-ziggs-short-fused"
   },
   "zilean, time mage": {
