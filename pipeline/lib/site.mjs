@@ -156,6 +156,38 @@ export function deckPrice(d, index) {
   return { usd: round(usd), sideboardUsd: round(sideboardUsd), missing: missingDeck, missingSideboard: missing - missingDeck };
 }
 
+const squash = (s) => s.normalize('NFKD').toLowerCase().replace(/[^a-z0-9]/g, '');
+
+/**
+ * Article decks whose name matches nobody in the standings (the article spells it differently,
+ * e.g. "Factor" for "EclipseFactor") are linked to the standings row with the same final rank,
+ * but only when that row has no deck of its own and the legend agrees. A row without a legend
+ * needs the names to contain one another instead. The row then gets the deck's legend when it
+ * had none. Mutates decks[].key and ranked[].legendName.
+ * @param {{key: string, player: string, legend?: string, overallRank?: number|null}[]} decks
+ * @param {{key: string, name: string, rank: number, legendName: string|null}[]} ranked
+ */
+export function linkDecksByRank(decks, ranked) {
+  const rowKeys = new Set(ranked.map((p) => p.key));
+  const claimed = new Set(decks.map((d) => d.key).filter((k) => rowKeys.has(k)));
+  for (const d of decks) {
+    if (rowKeys.has(d.key) || d.overallRank == null) continue;
+    const row = ranked.find((p) => p.rank === d.overallRank);
+    if (!row || claimed.has(row.key)) continue;
+    const a = squash(d.player);
+    const b = squash(row.name);
+    const agrees = row.legendName
+      ? Boolean(d.legend) && row.legendName === d.legend
+      : Boolean(a && b) && (a.includes(b) || b.includes(a));
+    if (!agrees) continue;
+    d.key = row.key;
+    claimed.add(row.key);
+  }
+  // a row without a legend takes the one from its deck
+  const legendOf = new Map(decks.filter((d) => d.legend).map((d) => [d.key, d.legend]));
+  for (const p of ranked) if (!p.legendName && legendOf.has(p.key)) p.legendName = legendOf.get(p.key);
+}
+
 export function buildSite({ registry, articles, rosters, standings = {}, eventDecks = {}, legendCodes = {}, aliases, prefixes, cards, prices = null }) {
   /** card line + its art (when the official gallery knows it) */
   const withArt = (l) => {
@@ -208,6 +240,7 @@ export function buildSite({ registry, articles, rosters, standings = {}, eventDe
       .map((d, i) => ({ d, i }))
       .sort((x, y) => (x.d.overallRank ?? Infinity) - (y.d.overallRank ?? Infinity) || x.i - y.i)
       .map(({ d, i }) => ({ ...d, id: `${entry.slug}-${i}`, key: keyOf(d.player) }));
+    if (st?.status === 'COMPLETED') linkDecksByRank(decks, ranked);
     events.push({
       entry, okArt, roster, decks, st, ranked,
       date: entry.date ?? okArt?.published ?? null,

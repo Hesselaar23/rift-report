@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { placement, standingPlacement, bracketRoundName, fillMissingLegends, buildSite } from '../lib/site.mjs';
+import { placement, standingPlacement, bracketRoundName, fillMissingLegends, buildSite, linkDecksByRank } from '../lib/site.mjs';
 
 const P = ['CTCG'];
 const mk = (player, legend, champion, overallRank = null, extra = {}) => ({
@@ -360,4 +360,37 @@ test('decks fetched from the event page become the event\'s decklists, linked fr
   const q = site.players.find((p) => p.slug === 'q');
   assert.deepEqual(q.results.map((r) => [r.eventSlug, r.deckId, r.placement, r.record]), [['ddd-rc', 'ddd-rc-0', 'Champion', '5-1-0']]);
   assert.equal(site.players.find((p) => p.slug === 'nodeck').results[0].deckId, null);
+});
+
+test('linkDecksByRank: an article name that matches nobody links to the same rank when the legend agrees', () => {
+  const ranked = [
+    { key: 'eclipsefactor', name: 'EclipseFactor', rank: 1, legendName: 'Master Yi, Wuju Bladesman' },
+    { key: 'gormfaobhar', name: 'Gormfaobhar', rank: 2, legendName: 'Draven, Glorious Executioner' },
+    { key: 'nrwghosterdriver', name: 'NRWGhosterdriver', rank: 3, legendName: null },
+    { key: 'someone', name: 'Someone', rank: 4, legendName: null },
+    { key: 'alanzq', name: 'DSG Alanzq', rank: 5, legendName: null },
+  ];
+  const decks = [
+    { key: 'factor', player: 'Factor', legend: 'Master Yi, Wuju Bladesman', overallRank: 1 },
+    { key: 'mom sky', player: 'mom sky', legend: 'Yasuo, Unforgiven', overallRank: 2 },
+    { key: 'ghosterdriver', player: 'Ghosterdriver', legend: 'Viktor, Herald of the Arcane', overallRank: 3 },
+    { key: 'unrelated', player: 'Unrelated', legend: 'Jinx, Loose Cannon', overallRank: 4 },
+    { key: 'alanzq', player: 'Alanzq1', legend: 'Lux, Lady of Luminosity', overallRank: 5 },
+  ];
+  linkDecksByRank(decks, ranked);
+  assert.deepEqual(decks.map((d) => d.key), ['eclipsefactor', 'mom sky', 'nrwghosterdriver', 'unrelated', 'alanzq']);
+  // rows without a legend take their deck's
+  assert.deepEqual(ranked.map((p) => p.legendName), [
+    'Master Yi, Wuju Bladesman', 'Draven, Glorious Executioner', 'Viktor, Herald of the Arcane', null, 'Lux, Lady of Luminosity',
+  ]);
+});
+
+test('linkDecksByRank: a row that already has its own deck is not taken by another', () => {
+  const ranked = [{ key: 'samdsherman', name: 'ASC samdsherman', rank: 1, legendName: 'Teemo, Swift Scout' }];
+  const decks = [
+    { key: 'samdsherman', player: 'SAMDSHERMAN', legend: 'Teemo, Swift Scout', overallRank: 1 },
+    { key: 'amdsherman', player: 'AMDSHERMAN', legend: 'Teemo, Swift Scout', overallRank: 1 },
+  ];
+  linkDecksByRank(decks, ranked);
+  assert.deepEqual(decks.map((d) => d.key), ['samdsherman', 'amdsherman']);
 });
