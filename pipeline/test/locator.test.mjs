@@ -82,3 +82,17 @@ test('fetchLocatorEvent: reads every page of every round, and both standings', a
 test('fetchLocatorEvent: an API error is thrown, not read as an empty event', async () => {
   await assert.rejects(fetchLocatorEvent(async () => ({ error: 'Failed to fetch data', status: 401 }), 99), /Failed to fetch data/);
 });
+
+test('standingsFromLocator: a finished round with no result in any match was never played and is left out', () => {
+  const d = structuredClone(data);
+  d.event.tournament_phases[0].rounds.unshift({ id: 10, round_number: 0, status: 'COMPLETE' });
+  const unreported = (a, b) => ({ ...structuredClone(d.matches[12][0]), players: [a, b], winning_player: null,
+    games_won_by_winner: 0, games_won_by_loser: 0, games_drawn: 0, match_is_intentional_draw: false });
+  // the odd player out still got a loss in it
+  d.matches[10] = [unreported(1, 2), unreported(3, 4), { ...structuredClone(d.matches[11][2]), match_is_bye: false, match_is_loss: true, winning_player: null }];
+  const s = standingsFromLocator(d);
+  assert.equal(s.swissRounds, 2);
+  assert.equal(s.day1Rounds, 1);
+  assert.deepEqual(s.players.map((p) => `${p.wins}-${p.losses}-${p.draws}`), ['1-1-0', '2-0-0', '1-0-0', '0-1-1', '0-1-1']);
+  assert.equal(s.players.find((p) => p.name === 'Alice').matches[0].round, 1);
+});

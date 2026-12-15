@@ -66,6 +66,10 @@ function seedOrder(size) {
   return order;
 }
 
+/** A match with any result in it: a winner, a draw, a bye, a no-show or a game played. */
+const reported = (m) => m.winning_player != null || m.match_is_intentional_draw || m.match_is_unintentional_draw
+  || m.match_is_bye || m.match_is_loss || (m.games_won_by_winner ?? 0) + (m.games_won_by_loser ?? 0) + (m.games_drawn ?? 0) > 0;
+
 /** A player's event handle, with runs of spaces collapsed ("On  Curve  Willy"). */
 const handle = (rel) => rel?.user_event_status?.best_identifier?.replace(/\s+/g, ' ').trim() || null;
 
@@ -79,7 +83,14 @@ export function standingsFromLocator({ event, matches, standings, swissStandings
   const phases = event.tournament_phases ?? [];
   const swissPhases = phases.filter((p) => p.round_type === 'SWISS');
   const elimPhases = phases.filter((p) => p.round_type !== 'SWISS');
-  const roundsOf = (ps) => ps.flatMap((p) => p.rounds ?? []).sort((a, b) => a.round_number - b.round_number);
+  // A finished round in which no match has a result was never played: the pairings were thrown away
+  // and made again (the Nation Clash's round "0"). It is left out, so it doesn't count as a round of draws.
+  // (A lone player's match doesn't count: the odd player out gets a bye or a loss with no game played.)
+  const voided = (r) => {
+    const paired = (matches[r.id] ?? []).filter((m) => (m.player_match_relationships ?? []).length === 2);
+    return r.status === 'COMPLETE' && paired.length > 0 && !paired.some(reported);
+  };
+  const roundsOf = (ps) => ps.flatMap((p) => p.rounds ?? []).filter((r) => !voided(r)).sort((a, b) => a.round_number - b.round_number);
   const swiss = roundsOf(swissPhases);
   const elim = roundsOf(elimPhases);
   const played = [...swiss, ...elim].filter((r) => matches[r.id]?.length);
@@ -142,7 +153,7 @@ export function standingsFromLocator({ event, matches, standings, swissStandings
   elim.forEach((r, i) => addRound(r, 'top', i + 1));
 
   // Day 2: whoever played a match after the first Swiss phase.
-  const day1Rounds = swissPhases.length > 1 ? (swissPhases[0].rounds ?? []).length : null;
+  const day1Rounds = swissPhases.length > 1 ? roundsOf([swissPhases[0]]).length : null;
   const day2 = new Set();
   if (day1Rounds != null) {
     for (const r of swiss.slice(day1Rounds)) for (const m of matches[r.id] ?? []) for (const id of m.players ?? []) day2.add(id);
