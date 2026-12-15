@@ -415,13 +415,13 @@ test('old event site standings: fetched until completed, then kept; the legend n
   };
   const fetchText = async () => { throw new Error('no network in this test'); };
 
-  const r1 = await runUpdate(deps(dirs, { fetchText, fetchJSON }));
+  const r1 = await runUpdate(deps(dirs, { fetchText, fetchJSON, sleep: async () => {} }));
   assert.deepEqual(r1.standings, ['test-eu']);
   const path = join(dirs.dataDir, 'standings', 'test-eu.json');
   assert.equal(readJSON(path).status, 'IN_PROGRESS');
 
   current = structuredClone(locatorData);
-  const r2 = await runUpdate(deps(dirs, { fetchText, fetchJSON }));
+  const r2 = await runUpdate(deps(dirs, { fetchText, fetchJSON, sleep: async () => {} }));
   assert.deepEqual(r2.standings, ['test-eu']);
   const saved = readJSON(path);
   assert.equal(saved.status, 'COMPLETED');
@@ -438,7 +438,7 @@ test('old event site standings: fetched until completed, then kept; the legend n
   assert.ok(!calls.some((u) => u.includes('deck')));
 
   const before = calls.length;
-  const r3 = await runUpdate(deps(dirs, { fetchText, fetchJSON }));
+  const r3 = await runUpdate(deps(dirs, { fetchText, fetchJSON, sleep: async () => {} }));
   assert.deepEqual(r3.standings, []);
   assert.equal(calls.length, before);
 });

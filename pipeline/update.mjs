@@ -141,6 +141,8 @@ export async function runUpdate(deps) {
     }
   }
 
+  const sleep = deps.sleep ?? ((ms) => new Promise((done) => setTimeout(done, ms)));
+
   // Events on the old organized-play site (hand-supplied locatorEventId): standings until completed.
   for (const e of registry.entries) {
     if (!e.locatorEventId || !deps.fetchJSON) continue;
@@ -148,7 +150,11 @@ export async function runUpdate(deps) {
     if (saved?.status === 'COMPLETED' && saved?.version === LOCATOR_VERSION) continue;
     const standingsPath = join(dataDir, 'standings', `${e.slug}.json`);
     try {
-      const parsed = standingsFromLocator(await fetchLocatorEvent(deps.fetchJSON, e.locatorEventId));
+      // a pause after every request: a 2000-player event takes ~40 of them
+      const politely = async (url, headers) => {
+        try { return await deps.fetchJSON(url, headers); } finally { await sleep(DECK_PAUSE_MS); }
+      };
+      const parsed = standingsFromLocator(await fetchLocatorEvent(politely, e.locatorEventId));
       if (!parsed?.players.length) {
         log(`standings: ${e.slug} has no finished round on the old event site yet`);
         continue;
@@ -165,7 +171,6 @@ export async function runUpdate(deps) {
 
   // Decklists of completed events whose decks Riot made public: each missing deck is fetched once.
   const eventDecks = {};
-  const sleep = deps.sleep ?? ((ms) => new Promise((done) => setTimeout(done, ms)));
   for (const e of registry.entries) {
     const path = join(dataDir, 'decklists', `${e.slug}.json`);
     const saved = readJSON(path, null);
