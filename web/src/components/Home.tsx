@@ -14,12 +14,14 @@ const TOP8: Tier[] = ["t1", "t2", "t4", "t8"];
 const isTop8 = (r: PlayerResult) => TOP8.includes(r.tier);
 const byName = (a: string, b: string) => (a.toLowerCase() < b.toLowerCase() ? -1 : a.toLowerCase() > b.toLowerCase() ? 1 : 0);
 const LIST = 10;
+/** The rankings count Qualifiers and Championships only, not side events like the Nation Clash. */
+const ranked = (p: PlayerSummary) => p.results.filter((r) => r.kind !== "SIDE");
 
 const totalDecks = SITE.events.reduce((a, e) => a + e.deckCount, 0);
 
 /** Legends ranked by top-8 finishes across every event (then wins, then decks). */
 function metaOf(players: PlayerSummary[]) {
-  const results = players.flatMap((p) => p.results);
+  const results = players.flatMap(ranked);
   const m = new Map<string, { legend: string; top8: number; wins: number; decks: number }>();
   for (const r of results) {
     if (!r.legend) continue;
@@ -37,15 +39,17 @@ function metaOf(players: PlayerSummary[]) {
 
 /** Players ranked by top-8 finishes (then wins, then events). */
 const consistentOf = (players: PlayerSummary[]) => players
-  .map((p) => {
-    const top8 = p.results.filter(isTop8).length;
+  .map((p) => ({ p, results: ranked(p) }))
+  .filter(({ results }) => results.length > 0)
+  .map(({ p, results }) => {
+    const top8 = results.filter(isTop8).length;
     return {
       p,
       top8,
-      wins: p.results.filter((r) => r.tier === "t1").length,
-      events: new Set(p.results.map((r) => r.eventSlug)).size,
-      best: [...p.results].sort((a, b) => TIER_ORDER[a.tier] - TIER_ORDER[b.tier])[0].tier,
-      legends: [...new Set(p.results.map((r) => baseLegend(r.legend)).filter(Boolean))].slice(0, 3),
+      wins: results.filter((r) => r.tier === "t1").length,
+      events: new Set(results.map((r) => r.eventSlug)).size,
+      best: [...results].sort((a, b) => TIER_ORDER[a.tier] - TIER_ORDER[b.tier])[0].tier,
+      legends: [...new Set(results.map((r) => baseLegend(r.legend)).filter(Boolean))].slice(0, 3),
     };
   })
   .filter((x) => x.top8 > 0)
