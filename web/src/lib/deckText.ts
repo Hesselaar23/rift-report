@@ -18,5 +18,8 @@ export function deckText(deck: Pick<Deck, "legend" | "champion" | "main" | "batt
     .join("\n\n") + "\n";
 }
 
+export const eur = (x: number) =>
+  x.toLocaleString("en-IE", { style: "currency", currency: "EUR", maximumFractionDigits: x >= 100 ? 0 : 2 });
+
 export const usd = (x: number) =>
   x.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: x >= 100 ? 0 : 2 });

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { buildPriceIndex, fetchPriceIndex, groupsUrl, productsUrl, pricesUrl } from '../lib/prices.mjs';
+import { buildPriceIndex, fetchPriceIndex, groupsUrl, productsUrl, pricesUrl, parseEcbUsdRate } from '../lib/prices.mjs';
 import { deckPrice } from '../lib/site.mjs';
 
 const card = (productId, name, number = '001/221') => ({
@@ -47,4 +47,10 @@ test('deckPrice adds up legend, champion, main, battlefields and runes; sideboar
     sideboard: [{ n: 4, name: 'Gust' }, { n: 1, name: 'Another Fake' }],
   }, index);
   assert.deepEqual(price, { usd: 21.2, sideboardUsd: 1, missing: 2, missingSideboard: 1 });
+});
+
+test('parseEcbUsdRate reads the USD rate and its date; nonsense gives null', () => {
+  assert.deepEqual(parseEcbUsdRate("<Cube time='2026-12-15'>\n<Cube currency='USD' rate='1.0733'/>"), { date: '2026-12-15', usdPerEur: 1.0733 });
+  assert.equal(parseEcbUsdRate("<Cube time='2026-12-15'><Cube currency='USD' rate='107.33'/>"), null);
+  assert.equal(parseEcbUsdRate(''), null);
 });

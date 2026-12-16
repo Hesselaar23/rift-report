@@ -359,5 +359,9 @@
   "Zed, Master of Shadows": "aa316eb1b01c8d036eaba84b03909027fe69f6e2-744x1039.png",
   "Ziggs, Hexplosives Expert": "69899f4d5e05ff0a060b9f38894cd77f9e17d195-744x1039.png"
  },
- "playerCount": 15054
+ "playerCount": 15054,
+ "fx": {
+  "date": "2026-12-15",
+  "usdPerEur": 1.0733
+ }
 }

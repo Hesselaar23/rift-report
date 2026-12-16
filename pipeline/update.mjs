@@ -12,7 +12,7 @@ import { buildSite } from './lib/site.mjs';
 import { GALLERY_URL, parseGallery, buildCardIndex, buildLegendCodes, buildCardDetails } from './lib/cards.mjs';
 import { RULES_NEWS_URL, findErrataArticles, parseErrataArticle } from './lib/errata.mjs';
 import { cardsForSite } from './lib/cardinfo.mjs';
-import { fetchPriceIndex, PRICES_UPDATED_URL } from './lib/prices.mjs';
+import { fetchPriceIndex, PRICES_UPDATED_URL, ECB_RATES_URL, parseEcbUsdRate } from './lib/prices.mjs';
 import { parseStandings, STANDINGS_VERSION } from './lib/standings.mjs';
 import { deckUrl, deckTextFrom, DECK_HEADERS } from './lib/eventdecks.mjs';
 import { fetchLocatorEvent, standingsFromLocator, LOCATOR_VERSION } from './lib/locator.mjs';
@@ -263,6 +263,15 @@ export async function runUpdate(deps) {
   } catch (err) {
     log(`card prices failed (${err.message}) — keeping the cached prices`);
   }
+  // The dollar's rate in euros (ECB, daily), to show prices in euros; any problem keeps the cached rate.
+  const fxPath = join(dataDir, 'fx.json');
+  try {
+    const fx = parseEcbUsdRate(await fetchText(ECB_RATES_URL));
+    if (!fx) throw new Error('no USD rate in it');
+    writeJSON(fxPath, fx);
+  } catch (err) {
+    log(`exchange rate failed (${err.message}) — keeping the cached rate`);
+  }
   const prices = readJSON(pricesPath, null);
   const cards = readJSON(cardsPath, undefined);
   const legendCodes = readJSON(legendsPath, {});
@@ -278,7 +287,7 @@ export async function runUpdate(deps) {
   const { site, details } = buildSite({ registry, articles, rosters, standings, eventDecks, legendCodes, aliases, prefixes, cards, prices });
   // the player list is large (every entrant of every event with standings): fetched only by the pages that use it
   const { players, ...bundled } = site;
-  writeJSON(join(outDir, 'src', 'data', 'site.json'), { ...bundled, playerCount: players.length });
+  writeJSON(join(outDir, 'src', 'data', 'site.json'), { ...bundled, playerCount: players.length, fx: readJSON(fxPath, null) });
   writeJSON(join(outDir, 'public', 'data', 'players.json'), players);
   const eventsDir = join(outDir, 'public', 'data', 'events');
   mkdirSync(eventsDir, { recursive: true });

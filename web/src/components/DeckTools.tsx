@@ -1,8 +1,10 @@
 import { useEffect, useState } from "react";
 import { Check, Copy } from "lucide-react";
 import type { Deck } from "@/types";
-import { deckText, usd } from "@/lib/deckText";
+import { deckText } from "@/lib/deckText";
+import { SITE } from "@/lib/data";
 import { fmtDate } from "@/lib/format";
+import { Price } from "./Price";
 import { Button } from "@/components/ui/button";
 
 /** Copy the list as text, and what the deck costs at TCGplayer. */
@@ -32,10 +34,11 @@ export function DeckTools({ deck }: { deck: Deck }) {
       </Button>
       {p && p.usd > 0 && (
         <div className="text-sm">
-          <span className="font-bold rb-gold">≈ {usd(p.usd)}</span>
-          {p.sideboardUsd > 0 && <span className="text-muted-foreground"> + {usd(p.sideboardUsd)} sideboard</span>}
+          <span className="font-bold rb-gold">≈ <Price usd={p.usd} /></span>
+          {p.sideboardUsd > 0 && <span className="text-muted-foreground"> + <Price usd={p.sideboardUsd} /> sideboard</span>}
           <span className="ml-2 text-[11px] text-muted-foreground">
             cheapest copies at TCGplayer market price{p.asOf ? `, ${fmtDate(p.asOf.slice(0, 10))}` : ""}
+            {SITE.fx ? ` · euros at the ECB rate of ${fmtDate(SITE.fx.date)}` : ""}
             {p.missing + p.missingSideboard > 0 && ` · ${p.missing + p.missingSideboard} card${p.missing + p.missingSideboard === 1 ? "" : "s"} without a price`}
           </span>
         </div>

@@ -7,6 +7,7 @@ import { fmtDate } from "@/lib/format";
 import { cn } from "@/lib/utils";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { ExternalLink } from "lucide-react";
+import { Price } from "./Price";
 
 /** The art filling its frame; a battlefield stored as an upright file is turned to fill a landscape frame. */
 export function Art({ img, land, name, width, onError, hover }: {
@@ -168,7 +169,7 @@ function CardDetails({ c, refs, pricesUpdated }: { c: CardInfo; refs: CardData["
         <div className="flex items-center justify-between gap-3 rounded-lg bg-muted/60 px-3 py-2">
           <div>
             <Label>Market price{pricesUpdated ? ` · ${fmtDate(pricesUpdated.slice(0, 10))}` : ""}</Label>
-            <div className="text-base font-bold tabular-nums">${c.price.usd.toFixed(2)}</div>
+            <Price usd={c.price.usd} className="text-base font-bold" />
           </div>
           <a href={c.price.url} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-sm font-semibold rb-teal hover:underline">
             TCGplayer <ExternalLink className="size-3.5" />

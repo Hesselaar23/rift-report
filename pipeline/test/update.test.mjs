@@ -168,6 +168,7 @@ test('a registry event id fetches the roster once; an existing roster file is ke
     if (url.includes("card-gallery")) throw new Error("no gallery in this test");
     if (url.includes("tcgcsv")) throw new Error("no prices in this test");
     if (url.includes('rules-and-releases')) throw new Error('no errata in this test');
+    if (url.includes('ecb.europa.eu')) throw new Error('no exchange rate in this test');
     calls.push(url);
     return players.map((n) => `{\\"__typename\\":\\"CompetePlayer\\",\\"displayName\\":\\"${n}\\"}`).join('');
   };
@@ -193,6 +194,7 @@ test('event page standings are refetched until the event is completed, then kept
     if (url.includes('card-gallery')) throw new Error('no gallery in this test');
     if (url.includes("tcgcsv")) throw new Error("no prices in this test");
     if (url.includes('rules-and-releases')) throw new Error('no errata in this test');
+    if (url.includes('ecb.europa.eu')) throw new Error('no exchange rate in this test');
     calls.push(url);
     return current;
   };
@@ -374,6 +376,7 @@ test('card prices are fetched when TCGCSV has new ones, priced into decks, and k
   const fetchText = async (url) => {
     if (url.includes('card-gallery')) throw new Error('no gallery in this test');
     if (url.includes('rules-and-releases')) throw new Error('no errata in this test');
+    if (url.includes('ecb.europa.eu')) throw new Error('no exchange rate in this test');
     calls.push(url);
     if (down) throw new Error('HTTP 503');
     if (url.endsWith('last-updated.txt')) return `${updated}\n`;
@@ -494,4 +497,21 @@ test('errata articles are fetched once each and reach the site card file with th
   calls.length = 0;
   await runUpdate(deps(dirs, { fetchText }));
   assert.deepEqual(calls.filter((u) => u.includes('rules-and-releases')), ['https://playriftbound.com/en-us/news/rules-and-releases/']);
+});
+
+test('the ECB dollar rate is cached in data/fx.json and bundled with the site; a failure keeps it', async () => {
+  const dirs = setup();
+  let xml = "<Cube time='2026-12-15'><Cube currency='JPY' rate='160.1'/><Cube currency='USD' rate='1.0733'/></Cube>";
+  const fetchText = async (url) => {
+    if (url.includes('ecb.europa.eu')) return xml;
+    throw new Error('no network in tests');
+  };
+  await runUpdate(deps(dirs, { fetchText }));
+  assert.deepEqual(readJSON(join(dirs.dataDir, 'fx.json')), { date: '2026-12-15', usdPerEur: 1.0733 });
+  assert.deepEqual(readJSON(join(dirs.outDir, 'src', 'data', 'site.json')).fx, { date: '2026-12-15', usdPerEur: 1.0733 });
+  xml = '<html>maintenance</html>';
+  const d2 = deps(dirs, { fetchText });
+  await runUpdate(d2);
+  assert.ok(d2.logs.some((m) => m.startsWith('exchange rate failed')));
+  assert.equal(readJSON(join(dirs.dataDir, 'fx.json')).usdPerEur, 1.0733);
 });

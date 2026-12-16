@@ -55,3 +55,18 @@ export async function fetchPriceIndex(fetchText) {
   }
   return buildPriceIndex(sets);
 }
+
+/** The European Central Bank's reference rates of the last working day (public, no key needed). */
+export const ECB_RATES_URL = 'https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml';
+
+/**
+ * US dollars per euro from the ECB's daily rates, to show TCGplayer's dollar prices in euros.
+ * @param {string} xml @returns {{ date: string, usdPerEur: number } | null}
+ */
+export function parseEcbUsdRate(xml) {
+  const date = xml.match(/time=['"](\d{4}-\d\d-\d\d)['"]/)?.[1];
+  const rate = Number(xml.match(/currency=['"]USD['"]\s+rate=['"]([\d.]+)['"]/)?.[1]);
+  // a dollar has been worth between 0.8 and 1.6 euros for decades: anything else is a bad read
+  if (!date || !(rate > 0.6 && rate < 2)) return null;
+  return { date, usdPerEur: rate };
+}

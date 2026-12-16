@@ -48,7 +48,13 @@ export type PlayerResult = {
 
 export type PlayerSummary = { slug: string; name: string; handles: string[]; results: PlayerResult[] };
 /** Bundled with the app; the player list itself is public/data/players.json (see loadPlayers). */
-export type SiteData = { events: EventSummary[]; playerCount: number; legendArt: Record<string, string> };
+export type SiteData = {
+  events: EventSummary[];
+  playerCount: number;
+  legendArt: Record<string, string>;
+  /** ECB reference rate, to show dollar prices in euros */
+  fx: { date: string; usdPerEur: number } | null;
+};
 
 export type Deck = {
   id: string;
