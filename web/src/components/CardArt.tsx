@@ -1,57 +1,6 @@
 import { useState } from "react";
-import { artSrc, needsRotation } from "@/lib/cards";
 import { cn } from "@/lib/utils";
-import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
-
-/** The art filling its frame; a battlefield stored as an upright file is turned to fill a landscape frame. */
-function Art({ img, land, name, width, onError, hover }: {
-  img: string; land?: boolean; name: string; width: number; onError?: () => void; hover?: boolean;
-}) {
-  return (
-    <img
-      {...artSrc(img, width)}
-      alt={name}
-      loading="lazy"
-      decoding="async"
-      onError={onError}
-      className={
-        needsRotation(img, land)
-          ? // upright file in a landscape frame: pre-rotation box is (frame height × frame width)
-            "absolute left-1/2 top-1/2 h-[139.65%] w-[71.6%] max-w-none -translate-x-1/2 -translate-y-1/2 rotate-90 object-cover"
-          : cn("size-full object-cover", hover && "transition-transform duration-200 group-hover:scale-[1.03]")
-      }
-    />
-  );
-}
-
-/** The card at a readable size, over everything else (also over an open deck). */
-function CardZoom({ name, img, land, open, onOpenChange }: {
-  name: string; img: string; land?: boolean; open: boolean; onOpenChange: (open: boolean) => void;
-}) {
-  return (
-    <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent
-        aria-describedby={undefined}
-        // a click anywhere (or Escape) closes it: no close button over the card's corner
-        showCloseButton={false}
-        className="w-auto max-w-none bg-transparent p-0 ring-0 sm:max-w-none"
-        onClick={() => onOpenChange(false)}
-      >
-        <DialogTitle className="sr-only">{name}</DialogTitle>
-        <div
-          className={cn(
-            "relative overflow-hidden rounded-[4.5%/3.2%] bg-muted/40 shadow-2xl",
-            land
-              ? "aspect-[1039/744] w-[min(92vw,640px,calc(85dvh*1039/744))]"
-              : "aspect-[744/1039] w-[min(92vw,440px,calc(85dvh*744/1039))]"
-          )}
-        >
-          <Art img={img} land={land} name={name} width={land ? 640 : 440} />
-        </div>
-      </DialogContent>
-    </Dialog>
-  );
-}
+import { Art, CardZoom } from "./CardZoom";
 
 /**
  * One card: official art with a count badge; the name shows on hover/focus (tap on mobile).

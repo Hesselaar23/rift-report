@@ -5,7 +5,15 @@ import { cmp } from './identity.mjs';
 export const GALLERY_URL = 'https://riftbound.leagueoflegends.com/en-us/card-gallery/';
 export const IMG_BASE = 'https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/';
 
-/** @typedef {{ name: string, subtitle: string|null, type: string, orientation: string, code: string, img: string, tags?: string[] }} GalleryCard */
+/** @typedef {{ name: string, subtitle: string|null, type: string, orientation: string, code: string, img: string, tags?: string[], info?: CardInfo }} GalleryCard */
+/**
+ * Everything else the gallery says about a card, for the large card view. Icons are file names
+ * after IMG_BASE; text is plain text with line breaks, keeping the gallery's symbols (":rb_might:").
+ * @typedef {{ typeLabel: string, superType: string|null, rarity: Ref|null, domains: Ref[], set: string|null,
+ *   energy: number|null, power: number|null, might: number|null, mightBonus: number|null,
+ *   text: string, effect: string, artist: string|null, typeIcon: string|null }} CardInfo
+ * @typedef {{ id: string, label: string, icon: string|null }} Ref
+ */
 /** @typedef {{ img: string, land?: true }} CardArt */
 
 /** @param {string} html @returns {GalleryCard[]} */
@@ -32,9 +40,76 @@ export function parseGallery(html) {
       code: it.publicCode ?? it.id ?? '',
       img: url.slice(IMG_BASE.length).split('?')[0],
       tags: Array.isArray(it.tags?.tags) ? it.tags.tags.filter((t) => typeof t === 'string') : [],
+      info: cardInfo(it),
     });
   }
   return out;
+}
+
+/** an icon on the card CDN, as its file name; icons elsewhere are dropped */
+const iconOf = (icon) => {
+  const url = icon?.url;
+  return typeof url === 'string' && url.startsWith(IMG_BASE) ? url.slice(IMG_BASE.length).split('?')[0] : null;
+};
+const refOf = (v) => (v && typeof v.id === 'string' ? { id: v.id, label: String(v.label ?? v.id), icon: iconOf(v.icon) } : null);
+const numOf = (v) => (v && Number.isFinite(Number(v.id)) ? Number(v.id) : null);
+
+/** Rich text from the gallery or a news article → plain text, one paragraph or line per line. */
+export function htmlToText(html) {
+  if (typeof html !== 'string') return '';
+  return html
+    .replace(/<br\s*\/?>/gi, '\n')
+    .replace(/<\/(p|li|h\d)>\s*/gi, '\n')
+    .replace(/<li[^>]*>/gi, '• ')
+    .replace(/<[^>]+>/g, '')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;|&#x27;/g, "'")
+    .replace(/&amp;/g, '&')
+    .split('\n').map((l) => l.replace(/[ \t]+/g, ' ').trim()).filter(Boolean).join('\n');
+}
+
+/** @returns {CardInfo} */
+function cardInfo(it) {
+  const type = it.cardType?.type?.[0];
+  return {
+    typeLabel: String(type?.label ?? ''),
+    typeIcon: iconOf(type?.icon),
+    superType: it.cardType?.superType?.[0]?.label ?? null,
+    rarity: refOf(it.rarity?.value),
+    domains: (it.domain?.values ?? []).map(refOf).filter(Boolean),
+    set: it.set?.value?.label ?? null,
+    energy: numOf(it.energy?.value),
+    power: numOf(it.power?.value),
+    might: numOf(it.might?.value),
+    mightBonus: numOf(it.mightBonus?.value),
+    text: htmlToText(it.text?.richText?.body),
+    effect: htmlToText(it.effect?.richText?.body),
+    artist: (it.illustrator?.values ?? []).map((v) => v?.label).filter(Boolean).join(', ') || null,
+  };
+}
+
+/**
+ * Card details for the large card view, by image file (one entry per printing). Domains and
+ * rarities are ids into one shared table of labels and icons.
+ * @param {GalleryCard[]} cards
+ * @returns {{ refs: Record<string, { label: string, icon: string|null }>, cards: Record<string, object> }}
+ */
+export function buildCardDetails(cards) {
+  const refs = {};
+  const keep = (r) => {
+    if (!r) return null;
+    refs[r.id] ??= { label: r.label, icon: r.icon };
+    return r.id;
+  };
+  const out = {};
+  for (const c of [...cards].sort((a, b) => cmp(a.img, b.img))) {
+    if (!c.info || out[c.img]) continue;
+    const { rarity, domains, ...rest } = c.info;
+    const entry = { name: c.name, subtitle: c.subtitle, type: c.type, code: c.code, tags: c.tags ?? [], ...rest, rarity: keep(rarity), domains: domains.map(keep) };
+    // leave out empty fields: the file is downloaded whole
+    out[c.img] = Object.fromEntries(Object.entries(entry).filter(([, v]) => v != null && v !== '' && !(Array.isArray(v) && !v.length)));
+  }
+  return { refs: Object.fromEntries(Object.keys(refs).sort(cmp).map((k) => [k, refs[k]])), cards: out };
 }
 
 /** Case-, quote- and apostrophe-insensitive key ("Hunter's Circle" = "Hunters’ Circle"). */

@@ -122,3 +122,33 @@ export type EventDetail = {
   /** top cut, first round first */
   bracket: BracketRound[] | null;
 };
+
+/** One printing's details for the large card view (public/data/cards.json, keyed by image file). */
+export type CardInfo = {
+  name: string;
+  subtitle?: string;
+  type: string;
+  code: string;
+  tags?: string[];
+  typeLabel?: string;
+  typeIcon?: string;
+  superType?: string;
+  rarity?: string;
+  domains?: string[];
+  set?: string;
+  energy?: number;
+  power?: number;
+  might?: number;
+  mightBonus?: number;
+  text?: string;
+  effect?: string;
+  artist?: string;
+  errata?: { text: string; oldText: string; source: { title: string; url: string; published: string | null } };
+  price?: { usd: number; url: string };
+};
+export type CardData = {
+  /** domains and rarities: label and icon file */
+  refs: Record<string, { label: string; icon: string | null }>;
+  pricesUpdated: string | null;
+  cards: Record<string, CardInfo>;
+};

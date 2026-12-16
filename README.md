@@ -25,11 +25,15 @@ data/cards.json                 card art index from Riot's official card gallery
 data/decklists/<event>.json     each player's decklist text from the event page (see "Event pages" below)
 data/prices.json                card prices (TCGplayer market price via tcgcsv.com, refreshed when it publishes)
 data/legends.json               legend card codes ("unl-193") → names ("Vex, Gloomist"), from the same gallery
+data/card-details.json         each printing's type, rarity, domains, costs, text, set and artist, from the same gallery
+data/errata/*.json              official card errata (new and printed text), one file per errata article linked from
+                                playriftbound.com Rules and Releases; each article is fetched once
         ▼
 pipeline/lib/site.mjs           events + players (+ legends filled in from champions)
         ▼
 web/src/data/site.json          bundled: event list, legend art, player count
 web/public/data/players.json    fetched by the home, players and player pages: every player's results
+web/public/data/cards.json      fetched when a card is opened: its details, newest errata and market price
 web/public/data/events/*.json   fetched per event: decks, legend table, roster
 ```
 

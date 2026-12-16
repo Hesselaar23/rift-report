@@ -9,7 +9,9 @@ import { INDEX_URL, listResultsArticles, indexTruncated, parseRoster, contentHas
 import { playerKey, suspectDuplicates } from './lib/identity.mjs';
 import { upsertFromArticle } from './lib/registry.mjs';
 import { buildSite } from './lib/site.mjs';
-import { GALLERY_URL, parseGallery, buildCardIndex, buildLegendCodes } from './lib/cards.mjs';
+import { GALLERY_URL, parseGallery, buildCardIndex, buildLegendCodes, buildCardDetails } from './lib/cards.mjs';
+import { RULES_NEWS_URL, findErrataArticles, parseErrataArticle } from './lib/errata.mjs';
+import { cardsForSite } from './lib/cardinfo.mjs';
 import { fetchPriceIndex, PRICES_UPDATED_URL } from './lib/prices.mjs';
 import { parseStandings, STANDINGS_VERSION } from './lib/standings.mjs';
 import { deckUrl, deckTextFrom, DECK_HEADERS } from './lib/eventdecks.mjs';
@@ -209,6 +211,7 @@ export async function runUpdate(deps) {
   // Card art from the official gallery; any problem keeps the cached index (art is never wiped).
   const cardsPath = join(dataDir, 'cards.json');
   const legendsPath = join(dataDir, 'legends.json');
+  const detailsPath = join(dataDir, 'card-details.json');
   try {
     const gallery = parseGallery(await fetchText(GALLERY_URL));
     const legends = gallery.filter((c) => c.type === 'legend').length;
@@ -216,12 +219,34 @@ export async function runUpdate(deps) {
     if (gallery.length >= MIN_GALLERY_CARDS && legends >= MIN_GALLERY_LEGENDS && landscape >= MIN_GALLERY_LANDSCAPE) {
       if (writeJSON(cardsPath, buildCardIndex(gallery))) log(`card gallery: updated (${gallery.length} cards)`);
       writeJSON(legendsPath, buildLegendCodes(gallery));
+      writeJSON(detailsPath, buildCardDetails(gallery));
     } else {
       log(`card gallery: unexpected shape (${gallery.length} cards, ${legends} legends, ${landscape} landscape) — keeping the cached art`);
     }
   } catch (err) {
     log(`card gallery failed (${err.message}) — keeping the cached art`);
   }
+  // Official errata: each errata article linked from Rules and Releases is fetched once and kept.
+  const errataDir = join(dataDir, 'errata');
+  try {
+    const urls = findErrataArticles(await fetchText(RULES_NEWS_URL));
+    if (!urls.length) throw new Error('no errata articles listed (page layout changed?)');
+    for (const url of urls) {
+      const path = join(errataDir, `${url.split('/').filter(Boolean).pop()}.json`);
+      if (existsSync(path)) continue;
+      try {
+        const article = parseErrataArticle(await fetchText(url), url);
+        if (!article?.cards.length) throw new Error('no card errata found in it');
+        writeJSON(path, article);
+        log(`errata: ${article.title} (${article.cards.length} cards)`);
+      } catch (err) {
+        log(`errata: ${url} failed (${err.message}) — will try again next run`);
+      }
+    }
+  } catch (err) {
+    log(`errata: the article list failed (${err.message}) — keeping the cached errata`);
+  }
+
   // Card prices (TCGplayer, via TCGCSV's daily copy): fetched only when TCGCSV has published new ones;
   // any problem keeps the cached prices.
   const pricesPath = join(dataDir, 'prices.json');
@@ -260,6 +285,15 @@ export async function runUpdate(deps) {
   const keep = new Set(details.map((d) => `${d.event.slug}.json`));
   for (const f of readdirSync(eventsDir)) if (!keep.has(f)) rmSync(join(eventsDir, f));
   for (const d of details) writeJSON(join(eventsDir, `${d.event.slug}.json`), d);
+
+  // card details for the large card view: gallery + errata + prices
+  const cardDetails = readJSON(detailsPath, null);
+  if (cardDetails) {
+    const errata = existsSync(errataDir)
+      ? readdirSync(errataDir).filter((f) => f.endsWith('.json')).sort().map((f) => readJSON(join(errataDir, f)))
+      : [];
+    writeJSON(join(outDir, 'public', 'data', 'cards.json'), cardsForSite(cardDetails, errata, prices));
+  }
 
   const keys = Object.values(articles)
     .filter((a) => a.status === 'ok')

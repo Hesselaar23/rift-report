@@ -24,7 +24,9 @@ const ITEMS = [
 test('parseGallery reads every card with its image path', () => {
   const cards = parseGallery(gallery(ITEMS));
   assert.equal(cards.length, 6);
-  assert.deepEqual(cards[0], { name: 'Vex', subtitle: 'Cheerless', type: 'unit', orientation: 'portrait', code: 'SFD-146/221', img: 'vexbase-744x1039.png', tags: [] });
+  const { info, ...first } = cards[0];
+  assert.ok(info);
+  assert.deepEqual(first, { name: 'Vex', subtitle: 'Cheerless', type: 'unit', orientation: 'portrait', code: 'SFD-146/221', img: 'vexbase-744x1039.png', tags: [] });
 });
 
 test('parseGallery returns [] when the page has no card list', () => {

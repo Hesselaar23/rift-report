@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import type { EventDetail, PlayerSummary, SiteData } from "@/types";
+import type { CardData, EventDetail, PlayerSummary, SiteData } from "@/types";
 import site from "@/data/site.json";
 
 export const SITE = site as SiteData;
@@ -47,4 +47,14 @@ export function usePlayers(): { players: PlayerSummary[] | null; error: string |
     return () => { live = false; };
   }, []);
   return state;
+}
+
+let cards: Promise<CardData> | null = null;
+/** Card details (text, errata, domains, price), fetched the first time someone opens a card. */
+export function loadCards(): Promise<CardData> {
+  if (!cards) {
+    cards = fetchJSON<CardData>("./data/cards.json");
+    cards.catch(() => { cards = null; });
+  }
+  return cards;
 }

@@ -167,6 +167,7 @@ test('a registry event id fetches the roster once; an existing roster file is ke
   const fetchText = async (url) => {
     if (url.includes("card-gallery")) throw new Error("no gallery in this test");
     if (url.includes("tcgcsv")) throw new Error("no prices in this test");
+    if (url.includes('rules-and-releases')) throw new Error('no errata in this test');
     calls.push(url);
     return players.map((n) => `{\\"__typename\\":\\"CompetePlayer\\",\\"displayName\\":\\"${n}\\"}`).join('');
   };
@@ -191,6 +192,7 @@ test('event page standings are refetched until the event is completed, then kept
   const fetchText = async (url) => {
     if (url.includes('card-gallery')) throw new Error('no gallery in this test');
     if (url.includes("tcgcsv")) throw new Error("no prices in this test");
+    if (url.includes('rules-and-releases')) throw new Error('no errata in this test');
     calls.push(url);
     return current;
   };
@@ -371,6 +373,7 @@ test('card prices are fetched when TCGCSV has new ones, priced into decks, and k
   let down = false;
   const fetchText = async (url) => {
     if (url.includes('card-gallery')) throw new Error('no gallery in this test');
+    if (url.includes('rules-and-releases')) throw new Error('no errata in this test');
     calls.push(url);
     if (down) throw new Error('HTTP 503');
     if (url.endsWith('last-updated.txt')) return `${updated}\n`;
@@ -462,4 +465,33 @@ test('old event site: a failed fetch keeps the cached standings', async () => {
   assert.deepEqual(r.standings, []);
   assert.deepEqual(readJSON(path), cached);
   assert.ok(d.logs.some((m) => m.includes('test-eu failed on the old event site')));
+});
+
+test('errata articles are fetched once each and reach the site card file with the gallery details', async () => {
+  const dirs = setup();
+  const errataPage = `<script id="__NEXT_DATA__" type="application/json">${JSON.stringify({ blades: [
+    { type: 'articleMasthead', title: 'Some Errata', publishDate: '2026-01-14T02:00:00.000Z' },
+    { richText: { body: '<h2>Moonfall</h2><h5>[NEW TEXT]</h5><p>New words.</p><h4>▲</h4><h5>[OLD TEXT]</h5><p>Old words.</p>' } },
+  ] })}</script>`;
+  const calls = [];
+  const fetchText = async (url) => {
+    if (url.includes('card-gallery')) return galleryHtml(600);
+    calls.push(url);
+    if (url.endsWith('/rules-and-releases/')) return '<a href="/en-us/news/rules-and-releases/some-errata">';
+    if (url.endsWith('/some-errata/')) return errataPage;
+    throw new Error('no network in tests');
+  };
+  await runUpdate(deps(dirs, { fetchText }));
+  assert.equal(readJSON(join(dirs.dataDir, 'errata', 'some-errata.json')).cards[0].text, 'New words.');
+  const site = readJSON(join(dirs.outDir, 'public', 'data', 'cards.json'));
+  assert.equal(site.cards['moonfall.png'].name, 'Moonfall');
+  assert.deepEqual(site.cards['moonfall.png'].errata, {
+    text: 'New words.', oldText: 'Old words.',
+    source: { title: 'Some Errata', url: 'https://playriftbound.com/en-us/news/rules-and-releases/some-errata/', published: '2026-01-14' },
+  });
+
+  // a second run only checks the list
+  calls.length = 0;
+  await runUpdate(deps(dirs, { fetchText }));
+  assert.deepEqual(calls.filter((u) => u.includes('rules-and-releases')), ['https://playriftbound.com/en-us/news/rules-and-releases/']);
 });
