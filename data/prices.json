@@ -11608,5 +11608,811 @@
    "usd": 0.14,
    "url": "https://www.tcgplayer.com/product/709916/riftbound-league-of-legends-trading-card-game-vendetta-shadow-clone-tentacle"
   }
+ },
+ "runeVersions": {
+  "body rune": [
+   {
+    "id": 652910,
+    "number": "126a/298",
+    "abbr": "OGN",
+    "set": "Origins",
+    "published": "2025-10-31",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/652910_in_1000x1000.jpg",
+    "usd": 1.46,
+    "url": "https://www.tcgplayer.com/product/652910/riftbound-league-of-legends-trading-card-game-origins-body-rune-a"
+   },
+   {
+    "id": 662903,
+    "number": "126b/298",
+    "abbr": "OGN",
+    "set": "Origins",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662903_in_1000x1000.jpg",
+    "usd": 2.62,
+    "url": "https://www.tcgplayer.com/product/662903/riftbound-league-of-legends-trading-card-game-origins-body-rune-b"
+   },
+   {
+    "id": 678231,
+    "number": "R04a",
+    "abbr": "SFD",
+    "set": "Spiritforged",
+    "published": "2026-02-13",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/678231_in_1000x1000.jpg",
+    "usd": 2.32,
+    "url": "https://www.tcgplayer.com/product/678231/riftbound-league-of-legends-trading-card-game-spiritforged-body-rune-r04a"
+   },
+   {
+    "id": 680347,
+    "number": "R04b",
+    "abbr": "SFD",
+    "set": "Spiritforged",
+    "published": "2026-02-13",
+    "rarity": "Promo",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680347_in_1000x1000.jpg",
+    "usd": 5.03,
+    "url": "https://www.tcgplayer.com/product/680347/riftbound-league-of-legends-trading-card-game-spiritforged-body-rune-r04b"
+   },
+   {
+    "id": 692935,
+    "number": "R04a",
+    "abbr": "UNL",
+    "set": "Unleashed",
+    "published": "2026-05-08",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/692935_in_1000x1000.jpg",
+    "usd": 4.97,
+    "url": "https://www.tcgplayer.com/product/692935/riftbound-league-of-legends-trading-card-game-unleashed-body-rune-r04a"
+   },
+   {
+    "id": 694646,
+    "number": "R04b",
+    "abbr": "UNL",
+    "set": "Unleashed",
+    "published": "2026-05-08",
+    "rarity": "Promo",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/694646_in_1000x1000.jpg",
+    "usd": 3.91,
+    "url": "https://www.tcgplayer.com/product/694646/riftbound-league-of-legends-trading-card-game-unleashed-body-rune-r04b"
+   },
+   {
+    "id": 697495,
+    "number": "R04c",
+    "abbr": "UNL",
+    "set": "Unleashed",
+    "published": "2026-05-08",
+    "rarity": "Promo",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/697495_in_1000x1000.jpg",
+    "usd": 7.9,
+    "url": "https://www.tcgplayer.com/product/697495/riftbound-league-of-legends-trading-card-game-unleashed-body-rune-r04c"
+   },
+   {
+    "id": 709309,
+    "number": "R04a",
+    "abbr": "VEN",
+    "set": "Vendetta",
+    "published": "2026-07-31",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/709309_in_1000x1000.jpg",
+    "usd": 4.56,
+    "url": "https://www.tcgplayer.com/product/709309/riftbound-league-of-legends-trading-card-game-vendetta-body-rune-r04a"
+   },
+   {
+    "id": 709745,
+    "number": "R04b",
+    "abbr": "VEN",
+    "set": "Vendetta",
+    "published": "2026-07-31",
+    "rarity": "Common",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/709745_in_1000x1000.jpg",
+    "usd": 1.67,
+    "url": "https://www.tcgplayer.com/product/709745/riftbound-league-of-legends-trading-card-game-vendetta-body-rune-r04b"
+   },
+   {
+    "id": 722854,
+    "number": "R04a",
+    "abbr": "RAD",
+    "set": "Radiance",
+    "published": "2026-10-23",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/722854_in_1000x1000.jpg",
+    "usd": 2.1,
+    "url": "https://www.tcgplayer.com/product/722854/riftbound-league-of-legends-trading-card-game-radiance-body-rune-r04a"
+   },
+   {
+    "id": 732643,
+    "number": "R04b",
+    "abbr": "RAD",
+    "set": "Radiance",
+    "published": "2026-10-23",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/732643_in_1000x1000.jpg",
+    "usd": 3.17,
+    "url": "https://www.tcgplayer.com/product/732643/riftbound-league-of-legends-trading-card-game-radiance-body-rune-r04b"
+   },
+   {
+    "id": 737987,
+    "number": "R04c",
+    "abbr": "GRFT",
+    "set": "Gift of the Rift Bundle",
+    "published": "2026-12-04",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/737987_in_1000x1000.jpg",
+    "usd": 0.79,
+    "url": "https://www.tcgplayer.com/product/737987/riftbound-league-of-legends-trading-card-game-gift-of-the-rift-bundle-body-rune-r04c"
+   }
+  ],
+  "calm rune": [
+   {
+    "id": 652818,
+    "number": "042a/298",
+    "abbr": "OGN",
+    "set": "Origins",
+    "published": "2025-10-31",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/652818_in_1000x1000.jpg",
+    "usd": 3.17,
+    "url": "https://www.tcgplayer.com/product/652818/riftbound-league-of-legends-trading-card-game-origins-calm-rune-a"
+   },
+   {
+    "id": 662902,
+    "number": "042b/298",
+    "abbr": "OGN",
+    "set": "Origins",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662902_in_1000x1000.jpg",
+    "usd": 3.7,
+    "url": "https://www.tcgplayer.com/product/662902/riftbound-league-of-legends-trading-card-game-origins-calm-rune-b"
+   },
+   {
+    "id": 678227,
+    "number": "R02a",
+    "abbr": "SFD",
+    "set": "Spiritforged",
+    "published": "2026-02-13",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/678227_in_1000x1000.jpg",
+    "usd": 4.41,
+    "url": "https://www.tcgplayer.com/product/678227/riftbound-league-of-legends-trading-card-game-spiritforged-calm-rune-r02a"
+   },
+   {
+    "id": 680304,
+    "number": "R02b",
+    "abbr": "SFD",
+    "set": "Spiritforged",
+    "published": "2026-02-13",
+    "rarity": "Promo",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680304_in_1000x1000.jpg",
+    "usd": 12.21,
+    "url": "https://www.tcgplayer.com/product/680304/riftbound-league-of-legends-trading-card-game-spiritforged-calm-rune-r02b"
+   },
+   {
+    "id": 692933,
+    "number": "R02a",
+    "abbr": "UNL",
+    "set": "Unleashed",
+    "published": "2026-05-08",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/692933_in_1000x1000.jpg",
+    "usd": 9.61,
+    "url": "https://www.tcgplayer.com/product/692933/riftbound-league-of-legends-trading-card-game-unleashed-calm-rune-r02a"
+   },
+   {
+    "id": 694647,
+    "number": "R02b",
+    "abbr": "UNL",
+    "set": "Unleashed",
+    "published": "2026-05-08",
+    "rarity": "Promo",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/694647_in_1000x1000.jpg",
+    "usd": 7.45,
+    "url": "https://www.tcgplayer.com/product/694647/riftbound-league-of-legends-trading-card-game-unleashed-calm-rune-r02b"
+   },
+   {
+    "id": 697497,
+    "number": "R02c",
+    "abbr": "UNL",
+    "set": "Unleashed",
+    "published": "2026-05-08",
+    "rarity": "Promo",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/697497_in_1000x1000.jpg",
+    "usd": 5.02,
+    "url": "https://www.tcgplayer.com/product/697497/riftbound-league-of-legends-trading-card-game-unleashed-calm-rune-r02c"
+   },
+   {
+    "id": 709310,
+    "number": "R02a",
+    "abbr": "VEN",
+    "set": "Vendetta",
+    "published": "2026-07-31",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/709310_in_1000x1000.jpg",
+    "usd": 4.95,
+    "url": "https://www.tcgplayer.com/product/709310/riftbound-league-of-legends-trading-card-game-vendetta-calm-rune-r02a"
+   },
+   {
+    "id": 709746,
+    "number": "R02b",
+    "abbr": "VEN",
+    "set": "Vendetta",
+    "published": "2026-07-31",
+    "rarity": "Promo",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/709746_in_1000x1000.jpg",
+    "usd": 7.5,
+    "url": "https://www.tcgplayer.com/product/709746/riftbound-league-of-legends-trading-card-game-vendetta-calm-rune-r02b"
+   },
+   {
+    "id": 722282,
+    "number": "R02a",
+    "abbr": "RAD",
+    "set": "Radiance",
+    "published": "2026-10-23",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/722282_in_1000x1000.jpg",
+    "usd": 2.61,
+    "url": "https://www.tcgplayer.com/product/722282/riftbound-league-of-legends-trading-card-game-radiance-calm-rune-r02a"
+   },
+   {
+    "id": 732647,
+    "number": "R02b",
+    "abbr": "RAD",
+    "set": "Radiance",
+    "published": "2026-10-23",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/732647_in_1000x1000.jpg",
+    "usd": 5.56,
+    "url": "https://www.tcgplayer.com/product/732647/riftbound-league-of-legends-trading-card-game-radiance-calm-rune-r02b"
+   },
+   {
+    "id": 737988,
+    "number": "R02c",
+    "abbr": "GRFT",
+    "set": "Gift of the Rift Bundle",
+    "published": "2026-12-04",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/737988_in_1000x1000.jpg",
+    "usd": 0.79,
+    "url": "https://www.tcgplayer.com/product/737988/riftbound-league-of-legends-trading-card-game-gift-of-the-rift-bundle-calm-rune-r02c"
+   }
+  ],
+  "chaos rune": [
+   {
+    "id": 652955,
+    "number": "166a/298",
+    "abbr": "OGN",
+    "set": "Origins",
+    "published": "2025-10-31",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/652955_in_1000x1000.jpg",
+    "usd": 3.33,
+    "url": "https://www.tcgplayer.com/product/652955/riftbound-league-of-legends-trading-card-game-origins-chaos-rune-a"
+   },
+   {
+    "id": 662904,
+    "number": "166b/298",
+    "abbr": "OGN",
+    "set": "Origins",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662904_in_1000x1000.jpg",
+    "usd": 4.93,
+    "url": "https://www.tcgplayer.com/product/662904/riftbound-league-of-legends-trading-card-game-origins-chaos-rune-b"
+   },
+   {
+    "id": 678232,
+    "number": "R05a",
+    "abbr": "SFD",
+    "set": "Spiritforged",
+    "published": "2026-02-13",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/678232_in_1000x1000.jpg",
+    "usd": 3.43,
+    "url": "https://www.tcgplayer.com/product/678232/riftbound-league-of-legends-trading-card-game-spiritforged-chaos-rune-r05a"
+   },
+   {
+    "id": 680392,
+    "number": "R05b",
+    "abbr": "SFD",
+    "set": "Spiritforged",
+    "published": "2026-02-13",
+    "rarity": "Promo",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680392_in_1000x1000.jpg",
+    "usd": 12.5,
+    "url": "https://www.tcgplayer.com/product/680392/riftbound-league-of-legends-trading-card-game-spiritforged-chaos-rune-r05b"
+   },
+   {
+    "id": 692936,
+    "number": "R05a",
+    "abbr": "UNL",
+    "set": "Unleashed",
+    "published": "2026-05-08",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/692936_in_1000x1000.jpg",
+    "usd": 9.02,
+    "url": "https://www.tcgplayer.com/product/692936/riftbound-league-of-legends-trading-card-game-unleashed-chaos-rune-r05a"
+   },
+   {
+    "id": 694648,
+    "number": "R05b",
+    "abbr": "UNL",
+    "set": "Unleashed",
+    "published": "2026-05-08",
+    "rarity": "Promo",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/694648_in_1000x1000.jpg",
+    "usd": 9.44,
+    "url": "https://www.tcgplayer.com/product/694648/riftbound-league-of-legends-trading-card-game-unleashed-chaos-rune-r05b"
+   },
+   {
+    "id": 697493,
+    "number": "R05c",
+    "abbr": "UNL",
+    "set": "Unleashed",
+    "published": "2026-05-08",
+    "rarity": "Promo",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/697493_in_1000x1000.jpg",
+    "usd": 6.4,
+    "url": "https://www.tcgplayer.com/product/697493/riftbound-league-of-legends-trading-card-game-unleashed-chaos-rune-r05c"
+   },
+   {
+    "id": 709311,
+    "number": "R05a",
+    "abbr": "VEN",
+    "set": "Vendetta",
+    "published": "2026-07-31",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/709311_in_1000x1000.jpg",
+    "usd": 8.78,
+    "url": "https://www.tcgplayer.com/product/709311/riftbound-league-of-legends-trading-card-game-vendetta-chaos-rune-r05a"
+   },
+   {
+    "id": 709747,
+    "number": "R05b",
+    "abbr": "VEN",
+    "set": "Vendetta",
+    "published": "2026-07-31",
+    "rarity": "Common",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/709747_in_1000x1000.jpg",
+    "usd": 15.48,
+    "url": "https://www.tcgplayer.com/product/709747/riftbound-league-of-legends-trading-card-game-vendetta-chaos-rune-r05b"
+   },
+   {
+    "id": 722859,
+    "number": "R05a",
+    "abbr": "RAD",
+    "set": "Radiance",
+    "published": "2026-10-23",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/722859_in_1000x1000.jpg",
+    "usd": 3.71,
+    "url": "https://www.tcgplayer.com/product/722859/riftbound-league-of-legends-trading-card-game-radiance-chaos-rune-r05a"
+   },
+   {
+    "id": 732644,
+    "number": "R05b",
+    "abbr": "RAD",
+    "set": "Radiance",
+    "published": "2026-10-23",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/732644_in_1000x1000.jpg",
+    "usd": 4.57,
+    "url": "https://www.tcgplayer.com/product/732644/riftbound-league-of-legends-trading-card-game-radiance-chaos-rune-r05b"
+   },
+   {
+    "id": 737991,
+    "number": "R05c",
+    "abbr": "GRFT",
+    "set": "Gift of the Rift Bundle",
+    "published": "2026-12-04",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/737991_in_1000x1000.jpg",
+    "usd": 0.78,
+    "url": "https://www.tcgplayer.com/product/737991/riftbound-league-of-legends-trading-card-game-gift-of-the-rift-bundle-chaos-rune-r05c"
+   }
+  ],
+  "fury rune": [
+   {
+    "id": 652778,
+    "number": "007a/298",
+    "abbr": "OGN",
+    "set": "Origins",
+    "published": "2025-10-31",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/652778_in_1000x1000.jpg",
+    "usd": 1.37,
+    "url": "https://www.tcgplayer.com/product/652778/riftbound-league-of-legends-trading-card-game-origins-fury-rune-a"
+   },
+   {
+    "id": 662900,
+    "number": "007b/298",
+    "abbr": "OGN",
+    "set": "Origins",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662900_in_1000x1000.jpg",
+    "usd": 2.9,
+    "url": "https://www.tcgplayer.com/product/662900/riftbound-league-of-legends-trading-card-game-origins-fury-rune-b"
+   },
+   {
+    "id": 678224,
+    "number": "R01a",
+    "abbr": "SFD",
+    "set": "Spiritforged",
+    "published": "2026-02-13",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/678224_in_1000x1000.jpg",
+    "usd": 2.01,
+    "url": "https://www.tcgplayer.com/product/678224/riftbound-league-of-legends-trading-card-game-spiritforged-fury-rune-r01a"
+   },
+   {
+    "id": 680274,
+    "number": "R01b",
+    "abbr": "SFD",
+    "set": "Spiritforged",
+    "published": "2026-02-13",
+    "rarity": "Promo",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680274_in_1000x1000.jpg",
+    "usd": 9.64,
+    "url": "https://www.tcgplayer.com/product/680274/riftbound-league-of-legends-trading-card-game-spiritforged-fury-rune-r01b"
+   },
+   {
+    "id": 692932,
+    "number": "R01a",
+    "abbr": "UNL",
+    "set": "Unleashed",
+    "published": "2026-05-08",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/692932_in_1000x1000.jpg",
+    "usd": 3.64,
+    "url": "https://www.tcgplayer.com/product/692932/riftbound-league-of-legends-trading-card-game-unleashed-fury-rune-r01a"
+   },
+   {
+    "id": 694649,
+    "number": "R01b",
+    "abbr": "UNL",
+    "set": "Unleashed",
+    "published": "2026-05-08",
+    "rarity": "Promo",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/694649_in_1000x1000.jpg",
+    "usd": 6.52,
+    "url": "https://www.tcgplayer.com/product/694649/riftbound-league-of-legends-trading-card-game-unleashed-fury-rune-r01b"
+   },
+   {
+    "id": 697499,
+    "number": "R01c",
+    "abbr": "UNL",
+    "set": "Unleashed",
+    "published": "2026-05-08",
+    "rarity": "Promo",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/697499_in_1000x1000.jpg",
+    "usd": 4.78,
+    "url": "https://www.tcgplayer.com/product/697499/riftbound-league-of-legends-trading-card-game-unleashed-fury-rune-r01c"
+   },
+   {
+    "id": 709312,
+    "number": "R01a",
+    "abbr": "VEN",
+    "set": "Vendetta",
+    "published": "2026-07-31",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/709312_in_1000x1000.jpg",
+    "usd": 6.54,
+    "url": "https://www.tcgplayer.com/product/709312/riftbound-league-of-legends-trading-card-game-vendetta-fury-rune-r01a"
+   },
+   {
+    "id": 709748,
+    "number": "R01b",
+    "abbr": "VEN",
+    "set": "Vendetta",
+    "published": "2026-07-31",
+    "rarity": "Common",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/709748_in_1000x1000.jpg",
+    "usd": 7.59,
+    "url": "https://www.tcgplayer.com/product/709748/riftbound-league-of-legends-trading-card-game-vendetta-fury-rune-r01b"
+   },
+   {
+    "id": 722877,
+    "number": "R01a",
+    "abbr": "RAD",
+    "set": "Radiance",
+    "published": "2026-10-23",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/722877_in_1000x1000.jpg",
+    "usd": 2.23,
+    "url": "https://www.tcgplayer.com/product/722877/riftbound-league-of-legends-trading-card-game-radiance-fury-rune-r01a"
+   },
+   {
+    "id": 732648,
+    "number": "R01b",
+    "abbr": "RAD",
+    "set": "Radiance",
+    "published": "2026-10-23",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/732648_in_1000x1000.jpg",
+    "usd": 5.26,
+    "url": "https://www.tcgplayer.com/product/732648/riftbound-league-of-legends-trading-card-game-radiance-fury-rune-r01b"
+   },
+   {
+    "id": 737989,
+    "number": "R01c",
+    "abbr": "GRFT",
+    "set": "Gift of the Rift Bundle",
+    "published": "2026-12-04",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/737989_in_1000x1000.jpg",
+    "usd": 0.75,
+    "url": "https://www.tcgplayer.com/product/737989/riftbound-league-of-legends-trading-card-game-gift-of-the-rift-bundle-fury-rune-r01c"
+   }
+  ],
+  "mind rune": [
+   {
+    "id": 652870,
+    "number": "089a/298",
+    "abbr": "OGN",
+    "set": "Origins",
+    "published": "2025-10-31",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/652870_in_1000x1000.jpg",
+    "usd": 3.47,
+    "url": "https://www.tcgplayer.com/product/652870/riftbound-league-of-legends-trading-card-game-origins-mind-rune-a"
+   },
+   {
+    "id": 662899,
+    "number": "089b/298",
+    "abbr": "OGN",
+    "set": "Origins",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662899_in_1000x1000.jpg",
+    "usd": 3.81,
+    "url": "https://www.tcgplayer.com/product/662899/riftbound-league-of-legends-trading-card-game-origins-mind-rune-b"
+   },
+   {
+    "id": 678229,
+    "number": "R03a",
+    "abbr": "SFD",
+    "set": "Spiritforged",
+    "published": "2026-02-13",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/678229_in_1000x1000.jpg",
+    "usd": 4.54,
+    "url": "https://www.tcgplayer.com/product/678229/riftbound-league-of-legends-trading-card-game-spiritforged-mind-rune-r03a"
+   },
+   {
+    "id": 680331,
+    "number": "R03b",
+    "abbr": "SFD",
+    "set": "Spiritforged",
+    "published": "2026-02-13",
+    "rarity": "Promo",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680331_in_1000x1000.jpg",
+    "usd": 11.14,
+    "url": "https://www.tcgplayer.com/product/680331/riftbound-league-of-legends-trading-card-game-spiritforged-mind-rune-r03b"
+   },
+   {
+    "id": 692934,
+    "number": "R03a",
+    "abbr": "UNL",
+    "set": "Unleashed",
+    "published": "2026-05-08",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/692934_in_1000x1000.jpg",
+    "usd": 3.63,
+    "url": "https://www.tcgplayer.com/product/692934/riftbound-league-of-legends-trading-card-game-unleashed-mind-rune-r03a"
+   },
+   {
+    "id": 694650,
+    "number": "R03b",
+    "abbr": "UNL",
+    "set": "Unleashed",
+    "published": "2026-05-08",
+    "rarity": "Promo",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/694650_in_1000x1000.jpg",
+    "usd": 5.85,
+    "url": "https://www.tcgplayer.com/product/694650/riftbound-league-of-legends-trading-card-game-unleashed-mind-rune-r03b"
+   },
+   {
+    "id": 697496,
+    "number": "R03c",
+    "abbr": "UNL",
+    "set": "Unleashed",
+    "published": "2026-05-08",
+    "rarity": "Promo",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/697496_in_1000x1000.jpg",
+    "usd": 6.92,
+    "url": "https://www.tcgplayer.com/product/697496/riftbound-league-of-legends-trading-card-game-unleashed-mind-rune-r03c"
+   },
+   {
+    "id": 709313,
+    "number": "R03a",
+    "abbr": "VEN",
+    "set": "Vendetta",
+    "published": "2026-07-31",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/709313_in_1000x1000.jpg",
+    "usd": 3.96,
+    "url": "https://www.tcgplayer.com/product/709313/riftbound-league-of-legends-trading-card-game-vendetta-mind-rune-r03a"
+   },
+   {
+    "id": 709749,
+    "number": "R03b",
+    "abbr": "VEN",
+    "set": "Vendetta",
+    "published": "2026-07-31",
+    "rarity": "Common",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/709749_in_1000x1000.jpg",
+    "usd": 8.73,
+    "url": "https://www.tcgplayer.com/product/709749/riftbound-league-of-legends-trading-card-game-vendetta-mind-rune-r03b"
+   },
+   {
+    "id": 722316,
+    "number": "R03a",
+    "abbr": "RAD",
+    "set": "Radiance",
+    "published": "2026-10-23",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/722316_in_1000x1000.jpg",
+    "usd": 2.59,
+    "url": "https://www.tcgplayer.com/product/722316/riftbound-league-of-legends-trading-card-game-radiance-mind-rune-r03a"
+   },
+   {
+    "id": 732646,
+    "number": "R03b",
+    "abbr": "RAD",
+    "set": "Radiance",
+    "published": "2026-10-23",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/732646_in_1000x1000.jpg",
+    "usd": 5.37,
+    "url": "https://www.tcgplayer.com/product/732646/riftbound-league-of-legends-trading-card-game-radiance-mind-rune-r03b"
+   },
+   {
+    "id": 737990,
+    "number": "R03c",
+    "abbr": "GRFT",
+    "set": "Gift of the Rift Bundle",
+    "published": "2026-12-04",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/737990_in_1000x1000.jpg",
+    "usd": 0.75,
+    "url": "https://www.tcgplayer.com/product/737990/riftbound-league-of-legends-trading-card-game-gift-of-the-rift-bundle-mind-rune-r03c"
+   }
+  ],
+  "order rune": [
+   {
+    "id": 653008,
+    "number": "214a/298",
+    "abbr": "OGN",
+    "set": "Origins",
+    "published": "2025-10-31",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/653008_in_1000x1000.jpg",
+    "usd": 2.95,
+    "url": "https://www.tcgplayer.com/product/653008/riftbound-league-of-legends-trading-card-game-origins-order-rune-a"
+   },
+   {
+    "id": 662901,
+    "number": "214b/298",
+    "abbr": "OGN",
+    "set": "Origins",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662901_in_1000x1000.jpg",
+    "usd": 2.38,
+    "url": "https://www.tcgplayer.com/product/662901/riftbound-league-of-legends-trading-card-game-origins-order-rune-b"
+   },
+   {
+    "id": 678233,
+    "number": "R06a",
+    "abbr": "SFD",
+    "set": "Spiritforged",
+    "published": "2026-02-13",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/678233_in_1000x1000.jpg",
+    "usd": 3.4,
+    "url": "https://www.tcgplayer.com/product/678233/riftbound-league-of-legends-trading-card-game-spiritforged-order-rune-r06a"
+   },
+   {
+    "id": 680432,
+    "number": "R06b",
+    "abbr": "SFD",
+    "set": "Spiritforged",
+    "published": "2026-02-13",
+    "rarity": "Promo",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680432_in_1000x1000.jpg",
+    "usd": 5.6,
+    "url": "https://www.tcgplayer.com/product/680432/riftbound-league-of-legends-trading-card-game-spiritforged-order-rune-r06b"
+   },
+   {
+    "id": 692937,
+    "number": "R06a",
+    "abbr": "UNL",
+    "set": "Unleashed",
+    "published": "2026-05-08",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/692937_in_1000x1000.jpg",
+    "usd": 2.89,
+    "url": "https://www.tcgplayer.com/product/692937/riftbound-league-of-legends-trading-card-game-unleashed-order-rune-r06a"
+   },
+   {
+    "id": 694651,
+    "number": "R06b",
+    "abbr": "UNL",
+    "set": "Unleashed",
+    "published": "2026-05-08",
+    "rarity": "Promo",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/694651_in_1000x1000.jpg",
+    "usd": 3.49,
+    "url": "https://www.tcgplayer.com/product/694651/riftbound-league-of-legends-trading-card-game-unleashed-order-rune-r06b"
+   },
+   {
+    "id": 697492,
+    "number": "R06c",
+    "abbr": "UNL",
+    "set": "Unleashed",
+    "published": "2026-05-08",
+    "rarity": "Promo",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/697492_in_1000x1000.jpg",
+    "usd": 9.55,
+    "url": "https://www.tcgplayer.com/product/697492/riftbound-league-of-legends-trading-card-game-unleashed-order-rune-r06c"
+   },
+   {
+    "id": 709314,
+    "number": "R06a",
+    "abbr": "VEN",
+    "set": "Vendetta",
+    "published": "2026-07-31",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/709314_in_1000x1000.jpg",
+    "usd": 5.24,
+    "url": "https://www.tcgplayer.com/product/709314/riftbound-league-of-legends-trading-card-game-vendetta-order-rune-r06a"
+   },
+   {
+    "id": 709750,
+    "number": "R06b",
+    "abbr": "VEN",
+    "set": "Vendetta",
+    "published": "2026-07-31",
+    "rarity": "Common",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/709750_in_1000x1000.jpg",
+    "usd": 5.01,
+    "url": "https://www.tcgplayer.com/product/709750/riftbound-league-of-legends-trading-card-game-vendetta-order-rune-r06b"
+   },
+   {
+    "id": 722898,
+    "number": "R06a",
+    "abbr": "RAD",
+    "set": "Radiance",
+    "published": "2026-10-23",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/722898_in_1000x1000.jpg",
+    "usd": 2.28,
+    "url": "https://www.tcgplayer.com/product/722898/riftbound-league-of-legends-trading-card-game-radiance-order-rune-r06a"
+   },
+   {
+    "id": 732645,
+    "number": "R06b",
+    "abbr": "RAD",
+    "set": "Radiance",
+    "published": "2026-10-23",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/732645_in_1000x1000.jpg",
+    "usd": 4.25,
+    "url": "https://www.tcgplayer.com/product/732645/riftbound-league-of-legends-trading-card-game-radiance-order-rune-r06b"
+   },
+   {
+    "id": 737992,
+    "number": "R06c",
+    "abbr": "GRFT",
+    "set": "Gift of the Rift Bundle",
+    "published": "2026-12-04",
+    "rarity": "Showcase",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/737992_in_1000x1000.jpg",
+    "usd": 0.8,
+    "url": "https://www.tcgplayer.com/product/737992/riftbound-league-of-legends-trading-card-game-gift-of-the-rift-bundle-order-rune-r06c"
+   }
+  ]
  }
 }
