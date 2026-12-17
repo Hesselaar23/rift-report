@@ -1,9 +1,9 @@
-import { useEffect, useState } from "react";
-import type { EventDetail, EventSummary } from "@/types";
+import { useState } from "react";
+import type { EventSummary } from "@/types";
 import { Card } from "@/components/ui/card";
 import { cn } from "@/lib/utils";
 import { baseLegend, fmtDate, KIND_LABEL } from "@/lib/format";
-import { loadEvent } from "@/lib/data";
+import { useEventDetail } from "@/lib/data";
 import { Roster } from "./Roster";
 import { Standings } from "./Standings";
 import { Bracket } from "./Bracket";
@@ -35,24 +35,31 @@ export function Pill({ icon, children }: { icon: React.ReactNode; children: Reac
   );
 }
 
+/** "Live · updated 14:05": the page fetches the event again every few minutes while it's going on. */
+export function LivePill({ updatedAt }: { updatedAt: Date | null }) {
+  return (
+    <span className="inline-flex items-center gap-1.5 rounded-full border border-red-500/40 bg-red-500/10 px-3 py-1 text-xs font-semibold text-red-300"
+      title="This page refreshes the standings every 5 minutes while the event is going on">
+      <span className="size-1.5 animate-pulse rounded-full bg-red-400" />
+      Live{updatedAt && <span className="font-normal text-muted-foreground"> · updated {updatedAt.toLocaleTimeString(undefined, { hour: "2-digit", minute: "2-digit" })}</span>}
+    </span>
+  );
+}
+
 function ChampionValue({ e }: { e: EventSummary }) {
   return e.champion ? <PlayerLink name={e.champion.player} slug={e.champion.playerSlug} /> : <>—</>;
 }
 
-export function EventView({ summary: e }: { summary: EventSummary }) {
-  const [detail, setDetail] = useState<EventDetail | null>(null);
-  const [error, setError] = useState<string | null>(null);
+export function EventView({ summary }: { summary: EventSummary }) {
+  const { detail, error, live, updatedAt } = useEventDetail(summary);
+  // the event file is newer than the bundled summary while the event is going on
+  const e = detail?.event ?? summary;
   const [deck, setDeck] = useState<Deck | null>(null);
   const [deckOpen, setDeckOpen] = useState(false);
   const openDeck = (id: string) => {
     const d = detail?.decks.find((x) => x.id === id);
     if (d) { setDeck(d); setDeckOpen(true); }
   };
-  useEffect(() => {
-    let live = true;
-    loadEvent(e.slug).then((d) => live && setDetail(d), (err: Error) => live && setError(err.message));
-    return () => { live = false; };
-  }, [e.slug]);
 
   return (
     <EventContext.Provider value={e.slug}>
@@ -63,6 +70,7 @@ export function EventView({ summary: e }: { summary: EventSummary }) {
         <div className="mt-4 flex flex-wrap items-center gap-2">
           <Pill icon={<CalendarDays className="size-3.5" />}>{fmtDate(e.date)}</Pill>
           {e.location && <Pill icon={<MapPin className="size-3.5" />}>{e.location}</Pill>}
+          {live && <LivePill updatedAt={updatedAt} />}
         </div>
 
         <div className="mt-5 grid grid-cols-2 sm:grid-cols-4 gap-3">

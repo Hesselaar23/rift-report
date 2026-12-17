@@ -16,6 +16,7 @@ import { fetchPriceIndex, PRICES_UPDATED_URL, ECB_RATES_URL, parseEcbUsdRate } f
 import { parseStandings, STANDINGS_VERSION } from './lib/standings.mjs';
 import { deckUrl, deckTextFrom, DECK_HEADERS } from './lib/eventdecks.mjs';
 import { fetchLocatorEvent, standingsFromLocator, LOCATOR_VERSION } from './lib/locator.mjs';
+import { listAnnouncementArticles, parseScheduleArticle, mergeSchedule, registryFromSchedule, liveWindows } from './lib/schedule.mjs';
 
 /** Pause between deck requests, so a 400-player event doesn't hammer Riot's API. */
 const DECK_PAUSE_MS = 150;
@@ -100,9 +101,41 @@ export async function runUpdate(deps) {
       registry = up.registry;
       result.added.push(slug);
       log(`new event: ${up.added.name} (${up.added.slug}, ${up.added.kind}) — check data/events.registry.json`);
+    } else if (up.linked) {
+      registry = up.registry;
+      result.added.push(slug);
+      log(`results article ${slug} linked to ${up.linked}`);
     }
   }
   if (result.added.length) writeJSON(regPath, registry);
+
+  // Upcoming events, from Riot's organized-play announcements: an article is read once, and one that
+  // announced events is read again every run (Riot adds events to them). Any problem keeps the cache.
+  const announcementsDir = join(dataDir, 'announcements');
+  for (const { slug, url } of listAnnouncementArticles(indexHtml)) {
+    const path = join(announcementsDir, `${slug}.json`);
+    const saved = readJSON(path, null);
+    if (saved && !saved.events.length) continue;
+    try {
+      const parsed = parseScheduleArticle(await fetchText(url), url);
+      if (!parsed) throw new Error('no article data in the page');
+      if (saved?.events.length && !parsed.events.length) throw new Error('its events table is gone (page layout changed?)');
+      if (writeJSON(path, parsed) && parsed.events.length) log(`schedule: ${parsed.title} (${parsed.events.length} events)`);
+    } catch (err) {
+      log(`schedule: ${url} failed (${err.message})${saved ? ' — keeping the cached version' : ' — will try again next run'}`);
+    }
+  }
+  const announcements = existsSync(announcementsDir)
+    ? readdirSync(announcementsDir).filter((f) => f.endsWith('.json')).map((f) => readJSON(join(announcementsDir, f)))
+      .filter((a) => a.events.length).sort((a, b) => (a.published ?? '').localeCompare(b.published ?? '') || a.url.localeCompare(b.url))
+    : [];
+  const schedule = mergeSchedule(readJSON(join(dataDir, 'schedule.json'), { entries: [] }).entries, announcements);
+  const fromSchedule = registryFromSchedule(registry, schedule);
+  if (fromSchedule.added.length) {
+    registry = fromSchedule.registry;
+    writeJSON(regPath, registry);
+    for (const e of fromSchedule.added) log(`new event from the schedule: ${e.name} (${e.slug})`);
+  }
 
   // Event pages (hand-supplied event id): the roster once, and the standings until the event is completed.
   const rosters = {};
@@ -287,7 +320,13 @@ export async function runUpdate(deps) {
   const { site, details } = buildSite({ registry, articles, rosters, standings, eventDecks, legendCodes, aliases, prefixes, cards, prices });
   // the player list is large (every entrant of every event with standings): fetched only by the pages that use it
   const { players, ...bundled } = site;
-  writeJSON(join(outDir, 'src', 'data', 'site.json'), { ...bundled, playerCount: players.length, fx: readJSON(fxPath, null) });
+  const today = now().slice(0, 10);
+  const eventSlugs = new Set(details.map((d) => d.event.slug));
+  const upcoming = schedule.filter((e) => e.end >= today)
+    .map(({ rosterEventId, locatorEventId, ...e }) => (eventSlugs.has(e.slug) ? { ...e, eventSlug: e.slug } : e));
+  writeJSON(join(outDir, 'src', 'data', 'site.json'), { ...bundled, playerCount: players.length, fx: readJSON(fxPath, null), upcoming });
+  // when an event may be going on: the Cloudflare timer (worker/index.js) starts this update every 5 minutes then
+  writeJSON(join(outDir, 'public', 'data', 'live.json'), liveWindows(schedule, registry.entries, standings, now()));
   writeJSON(join(outDir, 'public', 'data', 'players.json'), players);
   const eventsDir = join(outDir, 'public', 'data', 'events');
   mkdirSync(eventsDir, { recursive: true });

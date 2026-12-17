@@ -1,0 +1,34 @@
+{
+ "url": "https://playriftbound.com/en-us/news/organizedplay/riftbound-premier-play-early-2027-events/",
+ "title": "Riftbound Premier Play: Early 2027 Events",
+ "published": "2026-09-23",
+ "events": [
+  {
+   "name": "Riftbound Regional Philadelphia",
+   "kind": "REGIONAL",
+   "city": "Philadelphia",
+   "location": "Philadelphia, PA, USA",
+   "venue": "Pennsylvania Convention Center",
+   "start": "2027-02-12",
+   "end": "2027-02-14"
+  },
+  {
+   "name": "Riftbound Regional Madrid",
+   "kind": "REGIONAL",
+   "city": "Madrid",
+   "location": "Madrid, Spain",
+   "venue": "IFEMA Madrid",
+   "start": "2027-02-05",
+   "end": "2027-02-07"
+  },
+  {
+   "name": "Riftbound Continental Dallas",
+   "kind": "CONTINENTAL",
+   "city": "Dallas",
+   "location": "Dallas, TX, USA",
+   "venue": "Kay Bailey Convention Center",
+   "start": "2027-03-26",
+   "end": "2027-03-28"
+  }
+ ]
+}

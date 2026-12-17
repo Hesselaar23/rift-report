@@ -515,3 +515,36 @@ test('the ECB dollar rate is cached in data/fx.json and bundled with the site; a
   assert.ok(d2.logs.some((m) => m.startsWith('exchange rate failed')));
   assert.equal(readJSON(join(dirs.dataDir, 'fx.json')).usdPerEur, 1.0733);
 });
+
+test('upcoming events: announcements are read, re-read while they list events, and reach the site and the live windows', async () => {
+  const dirs = setup();
+  const announce = '/en-us/news/organizedplay/riftbound-premier-play-early-2027-events';
+  const local = '/en-us/news/organizedplay/riftbound-2027-local-play';
+  const body = '<table><tr><td>Dates</td><td>Event</td><td>City</td></tr>'
+    + '<tr><td>February 12-14, 2027</td><td>Riftbound Regional Philadelphia</td><td>Philadelphia, PA, USA</td></tr>'
+    + '<tr><td>December 1-2, 2026</td><td>Riftbound Regional Past</td><td>Past, USA</td></tr></table>';
+  const page = (b) => `<script id="__NEXT_DATA__" type="application/json">${JSON.stringify({ blades: [
+    { type: 'articleMasthead', title: 'Early 2027 Events', publishDate: '2026-09-23T16:00:00.000Z' }, { richText: { body: b } }] })}</script>`;
+  const calls = [];
+  const fetchText = async (url) => {
+    calls.push(url);
+    if (url.endsWith(`${announce}/`)) return page(body);
+    if (url.endsWith(`${local}/`)) return page('<p>Local play.</p>');
+    throw new Error('no network in tests');
+  };
+  const index = indexHtml(['/en-us/news/organizedplay/vancouvers-top-decks', '/en-us/news/organizedplay/lilles-top-decks', announce, local]);
+  writeFileSync(join(dirs.dataDir, 'schedule.json'), JSON.stringify({ entries: [
+    { slug: 'philly', name: 'Philadelphia', kind: 'REGIONAL', city: 'Philadelphia', location: 'Philadelphia', start: '2027-02-12', end: '2027-02-14', confirmed: false, locatorEventId: '99' },
+  ] }));
+  const now = () => '2026-12-17T00:00:00.000Z';
+  await runUpdate(deps(dirs, { fetchText, loadIndexHtml: async () => index, now }));
+  const site = readJSON(join(dirs.outDir, 'src', 'data', 'site.json'));
+  assert.deepEqual(site.upcoming.map((e) => [e.slug, e.name, e.start, e.confirmed]), [['philly', 'Riftbound Regional Philadelphia', '2027-02-12', true]]);
+  assert.equal(site.upcoming[0].locatorEventId, undefined, 'event ids stay out of the site');
+  assert.deepEqual(readJSON(join(dirs.outDir, 'public', 'data', 'live.json')).windows.map((w) => w.slug), ['philly']);
+  assert.ok(readJSON(join(dirs.dataDir, 'events.registry.json')).entries.some((e) => e.slug === 'philly' && e.locatorEventId === '99'));
+
+  calls.length = 0;
+  await runUpdate(deps(dirs, { fetchText, loadIndexHtml: async () => index, now }));
+  assert.deepEqual(calls.filter((u) => u.includes('organizedplay')), [`https://playriftbound.com${announce}/`], 'the article without events is read once');
+});

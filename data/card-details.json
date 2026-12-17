@@ -2403,7 +2403,7 @@
    "energy": 3,
    "might": 3,
    "text": "[Hidden]\n[Backline]\nOnce each turn, when an enemy unit dies while I'm at a battlefield, play a Gold gear token exhausted.",
-   "artist": "Six More Vodka",
+   "artist": "League Splash Team",
    "rarity": "showcase",
    "domains": [
     "chaos"
@@ -2636,7 +2636,7 @@
    "typeIcon": "59e98d14f83125c88880af1d61213e3aef941370-64x64.png",
    "set": "Vendetta",
    "text": "When you empower something else, empower me.\nDisempower me, :rb_exhaust:: Give a unit at a battlefield -2 :rb_might: this turn.",
-   "artist": "Envar Studio",
+   "artist": "Minji Kim",
    "rarity": "showcase",
    "domains": [
     "mind",
@@ -4145,7 +4145,7 @@
    "energy": 6,
    "might": 5,
    "text": "[Empower] :rb_energy_6::rb_rune_chaos::rb_rune_chaos: (:rb_energy_6::rb_rune_chaos::rb_rune_chaos:: Empower me. Use only if not Empowered.)\nWhen I become [Empowered], choose an opponent. They [Burn 3]. Then you may do this: Choose a unit in their trash and play it, ignoring its cost. (To Burn 3, they put the top 3 cards of their Main Deck into their trash.)",
-   "artist": "Six More Vodka",
+   "artist": "Envar Studio",
    "rarity": "epic",
    "domains": [
     "chaos"
@@ -14971,7 +14971,7 @@
    "energy": 4,
    "might": 4,
    "text": "When I win a combat, play a Gold gear token exhausted.\nWhen I attack or defend, you may pay :rb_rune_fury:. If you do, give me +2 :rb_might: this turn.",
-   "artist": "League Splash Team",
+   "artist": "Six More Vodka",
    "rarity": "rare",
    "domains": [
     "fury"
@@ -15535,7 +15535,7 @@
    "energy": 3,
    "might": 3,
    "text": "[Empower] :rb_energy_2::rb_rune_fury:\nWhen I move, you may deal 1 to a unit at a battlefield I moved to or from. If I'm [Empowered], deal 2 instead.\n[Empowered][>] I have +1 :rb_might:..",
-   "artist": "Wild Rift Splash Team",
+   "artist": "League Splash Team",
    "rarity": "showcase",
    "domains": [
     "fury"
@@ -17337,29 +17337,6 @@
    "domains": [
     "calm",
     "order"
-   ]
-  },
-  "a5796125bdb0af8ceb60cd0c5c273c6417e0f7da-744x1039.png": {
-   "name": "Jax",
-   "subtitle": "Unrelenting",
-   "type": "unit",
-   "code": "SFD-119a/221",
-   "tags": [
-    "Jax",
-    "Icathia"
-   ],
-   "typeLabel": "Unit",
-   "typeIcon": "cb0caf49361546ece0c25d65b7fbf57c0eee57f0-64x64.png",
-   "superType": "Champion",
-   "set": "Spiritforged",
-   "energy": 4,
-   "power": 1,
-   "might": 3,
-   "text": "[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for :rb_rune_rainbow: less, even if it's already attached.)\nWhen you attach an Equipment to me, you may pay :rb_energy_1: to draw 1.",
-   "artist": "League Splash Team",
-   "rarity": "showcase",
-   "domains": [
-    "body"
    ]
   },
   "a58871b08a51efb8ce33f399fe4d168fd25b596a-744x1039.png": {
@@ -19404,7 +19381,7 @@
    "energy": 4,
    "might": 2,
    "text": ":rb_exhaust:: [Reaction] — [Add] :rb_energy_2:. Spend this Energy only to play spells.",
-   "artist": "Envar Studio",
+   "artist": "Wild Rift Splash Team",
    "rarity": "showcase",
    "domains": [
     "order"
@@ -25358,7 +25335,7 @@
    "typeIcon": "59e98d14f83125c88880af1d61213e3aef941370-64x64.png",
    "set": "Vendetta",
    "text": "When you empower something else, empower me.\nDisempower me, :rb_exhaust:: Give a unit at a battlefield -2 :rb_might: this turn.",
-   "artist": "Envar Studio",
+   "artist": "Minji Kim",
    "rarity": "showcase",
    "domains": [
     "mind",

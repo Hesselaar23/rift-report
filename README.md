@@ -5,7 +5,8 @@ published results for: **legend meta breakdowns, full decklists, rosters, and a 
 with all of their published placements. All data comes from **official Riot Organized Play** pages
 on playriftbound.com.
 
-Live at **https://riftbound.hesselaar.dev**. It updates itself every 3 hours.
+Live at **https://riftbound.hesselaar.dev**. It updates itself every 3 hours, and every 5 minutes
+while an event is going on. The home page lists the next five events Riot has announced.
 
 ## How the data flows
 
@@ -27,12 +28,16 @@ data/prices.json                card prices (TCGplayer market price via tcgcsv.c
 data/fx.json                    the ECB's daily dollar rate, to show those prices in euros (dollars small after them)
 data/legends.json               legend card codes ("unl-193") → names ("Vex, Gloomist"), from the same gallery
 data/card-details.json         each printing's type, rarity, domains, costs, text, set and artist, from the same gallery
+data/announcements/<slug>.json  events announced in organized-play news (tables of dates, city, venue); an article
+                                is read once, and one that lists events is read again every run
+data/schedule.json              hand-written upcoming events and event ids (see "Upcoming events" below)
 data/errata/*.json              official card errata (new and printed text), one file per errata article linked from
                                 playriftbound.com Rules and Releases; each article is fetched once
         ▼
 pipeline/lib/site.mjs           events + players (+ legends filled in from champions)
         ▼
-web/src/data/site.json          bundled: event list, legend art, player count
+web/src/data/site.json          bundled: event list, legend art, player count, upcoming events
+web/public/data/live.json       when each upcoming or unfinished event may be going on (read by the 5-minute timer)
 web/public/data/players.json    fetched by the home, players and player pages: every player's results
 web/public/data/cards.json      fetched when a card is opened: its details, newest errata and market price
 web/public/data/events/*.json   fetched per event: decks, legend table, roster
@@ -49,7 +54,40 @@ The run fails outright only when the index can't be loaded or every article fail
 `wrangler deploy`, then commits any data changes back to `main`. It needs two repo secrets:
 `CLOUDFLARE_API_TOKEN` (from the "Edit Cloudflare Workers" template) and `CLOUDFLARE_ACCOUNT_ID`.
 
+### Every 5 minutes during events
+
+GitHub's schedule is unreliable (runs come hours late or not at all), so a Cloudflare timer does
+the live updates: `worker/index.js`, deployed with the site, wakes every 5 minutes, reads
+`data/live.json` and, only while an event may be going on, starts the workflow through GitHub's
+API. Outside events it does nothing. An event's window runs from its first day's midnight at UTC+14
+to its last day's midnight at UTC-12 (the dates are local to a venue anywhere in the world), and
+closes early once its standings are final. While an event is live, its page on the site fetches
+the standings again every 5 minutes and shows a "Live" badge.
+
+The timer needs one Cloudflare secret, `GITHUB_TOKEN`: a fine-grained GitHub token for this
+repository only, with **Actions: Read and write**. Store it with
+`npx wrangler secret put GITHUB_TOKEN` (or in the Cloudflare dashboard: Workers → riftbound-regionals →
+Settings → Variables and Secrets). Without it the timer only logs that an event is live.
+
 ## Things you may want to edit by hand
+
+**Upcoming events.** Riot's announcements are read automatically (the tables in organized-play
+news, such as "Riftbound 2027 Premier Play"). To add an event they haven't announced, or to give
+one an event id so its standings update live, add it to `data/schedule.json`:
+
+```json
+{ "entries": [
+  { "slug": "madrid-regional-2027", "name": "Riftbound Regional Madrid", "kind": "REGIONAL",
+    "city": "Madrid", "location": "Madrid, Spain", "start": "2027-02-05", "end": "2027-02-07",
+    "confirmed": false, "rosterEventId": "…" }
+] }
+```
+
+`confirmed: false` shows "Not confirmed by Riot yet". When Riot announces an event in the same city
+within a month of it, the announcement's details replace the hand-written ones, but the slug and
+event ids are kept. An entry with `rosterEventId` (an event on playriftbound.com/events) or
+`locatorEventId` (an event on the old organized-play site) is added to the registry, so its standings
+are fetched from then on; its results article later attaches to that entry.
 
 **New events.** When a new results article appears, the updater adds a registry entry derived
 from its title (for example "Lille's Top Decks" becomes `lille-rq`, "Lille Regional Qualifier",
@@ -129,7 +167,8 @@ npm install --prefix web && npm run dev --prefix web   # app with hot reload →
 pipeline/           updater, scraper and pure helpers (parse, official, identity, registry, site) + tests
 data/               committed caches and owner-edited registry/aliases/prefixes
 web/                React + Vite + Tailwind + shadcn/ui app (hash routes: #/ home, #/events, #/event/<slug>, #/players, #/player/<slug>)
-wrangler.jsonc      Cloudflare Worker serving web/dist as static assets on riftbound.hesselaar.dev
+worker/             the 5-minute timer that starts the update while an event is going on
+wrangler.jsonc      Cloudflare Worker serving web/dist as static assets on riftbound.hesselaar.dev, plus the timer
 ```
 
 ## Deploying by hand

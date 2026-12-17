@@ -1,4 +1,4 @@
-# Every 3 hours: discover new/changed official results articles and event standings, rebuild the site data,
+# Every 3 hours, and every 5 minutes during events (started by worker/index.js): discover new/changed official results articles and event standings, rebuild the site data,
 # deploy, commit the data. A run with nothing new changes no files.
 name: update
 

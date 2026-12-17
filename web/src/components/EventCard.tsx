@@ -1,7 +1,7 @@
 import type { EventSummary } from "@/types";
 import { SITE } from "@/lib/data";
 import { artSrc } from "@/lib/cards";
-import { baseLegend, fmtDate, KIND_LABEL } from "@/lib/format";
+import { baseLegend, fmtDate, KIND_BADGE, KIND_LABEL } from "@/lib/format";
 import { href } from "@/lib/route";
 import { Card } from "@/components/ui/card";
 import { Trophy, Users } from "lucide-react";
@@ -21,7 +21,7 @@ export function EventCard({ e }: { e: EventSummary }) {
             </div>
           )}
           <span className="absolute left-3 top-3 rounded-full bg-black/70 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider rb-gold">
-            {e.kind === "RC" ? "Championship" : e.kind === "SIDE" ? "Side event" : "Qualifier"}
+            {KIND_BADGE[e.kind]}
           </span>
         </div>
         <div className="space-y-1.5 p-4 pt-2">

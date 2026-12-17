@@ -1,0 +1,39 @@
+// The site is static files (web/dist). This Worker only adds a timer: every 5 minutes it reads
+// data/live.json (written by the update) and, while an event may be going on, starts the update
+// workflow on GitHub, so standings refresh every few minutes during events and stay on the
+// workflow's own 3-hourly schedule otherwise.
+// Needs the secret GITHUB_TOKEN: a fine-grained token with "Actions: read and write" on this repository.
+
+const REPO = 'Hesselaar23/riftbound-regionals';
+const WORKFLOW = 'update.yml';
+
+/** @param {{ windows?: { slug: string, from: string, to: string }[] }} live @param {number} now */
+export function liveNow(live, now) {
+  return (live?.windows ?? []).filter((w) => Date.parse(w.from) <= now && now <= Date.parse(w.to));
+}
+
+export default {
+  // every request is a static file; anything else gets the static 404 as before
+  fetch: (request, env) => env.ASSETS.fetch(request),
+
+  async scheduled(controller, env, ctx) {
+    const res = await env.ASSETS.fetch('https://assets.invalid/data/live.json');
+    const live = res.ok ? liveNow(await res.json(), controller.scheduledTime) : [];
+    if (!live.length) return;
+    if (!env.GITHUB_TOKEN) {
+      console.log(`live: ${live.map((w) => w.slug).join(', ')}, but the GITHUB_TOKEN secret is not set`);
+      return;
+    }
+    const gh = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/${WORKFLOW}/dispatches`, {
+      method: 'POST',
+      headers: {
+        authorization: `Bearer ${env.GITHUB_TOKEN}`,
+        accept: 'application/vnd.github+json',
+        'user-agent': 'riftbound-regionals-timer',
+        'x-github-api-version': '2022-11-28',
+      },
+      body: JSON.stringify({ ref: 'main' }),
+    });
+    console.log(`live: ${live.map((w) => w.slug).join(', ')} → update started: HTTP ${gh.status}`);
+  },
+};

@@ -363,5 +363,137 @@
  "fx": {
   "date": "2026-12-16",
   "usdPerEur": 1.0704
- }
+ },
+ "upcoming": [
+  {
+   "slug": "madrid-regional-2027",
+   "name": "Riftbound Regional Madrid",
+   "kind": "REGIONAL",
+   "city": "Madrid",
+   "location": "Madrid, Spain",
+   "venue": "IFEMA Madrid",
+   "start": "2027-02-05",
+   "end": "2027-02-07",
+   "confirmed": true,
+   "source": "https://playriftbound.com/en-us/news/organizedplay/riftbound-2027-premier-play/",
+   "set": "Legacy"
+  },
+  {
+   "slug": "philadelphia-regional-2027",
+   "name": "Riftbound Regional Philadelphia",
+   "kind": "REGIONAL",
+   "city": "Philadelphia",
+   "location": "Philadelphia, USA",
+   "venue": "Pennsylvania Convention Center",
+   "start": "2027-02-12",
+   "end": "2027-02-14",
+   "confirmed": true,
+   "source": "https://playriftbound.com/en-us/news/organizedplay/riftbound-2027-premier-play/",
+   "set": "Legacy"
+  },
+  {
+   "slug": "auckland-regional-2027",
+   "name": "Riftbound Regional Auckland",
+   "kind": "REGIONAL",
+   "city": "Auckland",
+   "location": "Auckland, New Zealand",
+   "venue": "Auckland Showgrounds",
+   "set": "Legacy",
+   "start": "2027-03-05",
+   "end": "2027-03-07",
+   "confirmed": true,
+   "source": "https://playriftbound.com/en-us/news/organizedplay/riftbound-2027-premier-play/"
+  },
+  {
+   "slug": "dallas-continental-2027",
+   "name": "Riftbound Continental Dallas",
+   "kind": "CONTINENTAL",
+   "city": "Dallas",
+   "location": "Dallas, USA",
+   "venue": "Kay Bailey Convention Center",
+   "start": "2027-03-26",
+   "end": "2027-03-28",
+   "confirmed": true,
+   "source": "https://playriftbound.com/en-us/news/organizedplay/riftbound-2027-premier-play/",
+   "set": "Legacy"
+  },
+  {
+   "slug": "louisville-regional-2027",
+   "name": "Riftbound Regional Louisville",
+   "kind": "REGIONAL",
+   "city": "Louisville",
+   "location": "Louisville, USA",
+   "venue": "Kentucky Exposition Center",
+   "set": "The Reckoning",
+   "start": "2027-05-14",
+   "end": "2027-05-16",
+   "confirmed": true,
+   "source": "https://playriftbound.com/en-us/news/organizedplay/riftbound-2027-premier-play/"
+  },
+  {
+   "slug": "dusseldorf-regional-2027",
+   "name": "Riftbound Regional Dusseldorf",
+   "kind": "REGIONAL",
+   "city": "Dusseldorf",
+   "location": "Dusseldorf, Germany",
+   "venue": "Dusseldorf Congress",
+   "set": "The Reckoning",
+   "start": "2027-05-21",
+   "end": "2027-05-23",
+   "confirmed": true,
+   "source": "https://playriftbound.com/en-us/news/organizedplay/riftbound-2027-premier-play/"
+  },
+  {
+   "slug": "melbourne-continental-2027",
+   "name": "Riftbound Continental Melbourne",
+   "kind": "CONTINENTAL",
+   "city": "Melbourne",
+   "location": "Melbourne, Australia",
+   "venue": "Melbourne Showgrounds",
+   "set": "The Reckoning",
+   "start": "2027-06-11",
+   "end": "2027-06-13",
+   "confirmed": true,
+   "source": "https://playriftbound.com/en-us/news/organizedplay/riftbound-2027-premier-play/"
+  },
+  {
+   "slug": "lyon-regional-2027",
+   "name": "Riftbound Regional Lyon",
+   "kind": "REGIONAL",
+   "city": "Lyon",
+   "location": "Lyon, France",
+   "venue": "Eurexpo Lyon",
+   "set": "The Reckoning",
+   "start": "2027-06-25",
+   "end": "2027-06-27",
+   "confirmed": true,
+   "source": "https://playriftbound.com/en-us/news/organizedplay/riftbound-2027-premier-play/"
+  },
+  {
+   "slug": "london-continental-2027",
+   "name": "Riftbound Continental London",
+   "kind": "CONTINENTAL",
+   "city": "London",
+   "location": "London, England",
+   "venue": "Excel",
+   "set": "Set 8",
+   "start": "2027-08-13",
+   "end": "2027-08-15",
+   "confirmed": true,
+   "source": "https://playriftbound.com/en-us/news/organizedplay/riftbound-2027-premier-play/"
+  },
+  {
+   "slug": "toronto-continental-2027",
+   "name": "Riftbound Continental Toronto",
+   "kind": "CONTINENTAL",
+   "city": "Toronto",
+   "location": "Toronto, Canada",
+   "venue": "EnerCare Center",
+   "set": "Set 9",
+   "start": "2027-12-10",
+   "end": "2027-12-12",
+   "confirmed": true,
+   "source": "https://playriftbound.com/en-us/news/organizedplay/riftbound-2027-premier-play/"
+  }
+ ]
 }

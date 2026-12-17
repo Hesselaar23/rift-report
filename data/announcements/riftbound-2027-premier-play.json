@@ -1,0 +1,107 @@
+{
+ "url": "https://playriftbound.com/en-us/news/organizedplay/riftbound-2027-premier-play/",
+ "title": "Riftbound 2027 Premier Play",
+ "published": "2026-10-26",
+ "events": [
+  {
+   "name": "Riftbound Continental Dallas",
+   "kind": "CONTINENTAL",
+   "city": "Dallas",
+   "location": "Dallas, USA",
+   "venue": "Kay Bailey Convention Center",
+   "start": "2027-03-26",
+   "end": "2027-03-28",
+   "set": "Legacy"
+  },
+  {
+   "name": "Riftbound Continental Melbourne",
+   "kind": "CONTINENTAL",
+   "city": "Melbourne",
+   "location": "Melbourne, Australia",
+   "venue": "Melbourne Showgrounds",
+   "start": "2027-06-11",
+   "end": "2027-06-13",
+   "set": "The Reckoning"
+  },
+  {
+   "name": "Riftbound Continental London",
+   "kind": "CONTINENTAL",
+   "city": "London",
+   "location": "London, England",
+   "venue": "Excel",
+   "start": "2027-08-13",
+   "end": "2027-08-15",
+   "set": "Set 8"
+  },
+  {
+   "name": "Riftbound Continental Toronto",
+   "kind": "CONTINENTAL",
+   "city": "Toronto",
+   "location": "Toronto, Canada",
+   "venue": "EnerCare Center",
+   "start": "2027-12-10",
+   "end": "2027-12-12",
+   "set": "Set 9"
+  },
+  {
+   "name": "Riftbound Regional Madrid",
+   "kind": "REGIONAL",
+   "city": "Madrid",
+   "location": "Madrid, Spain",
+   "venue": "IFEMA Madrid",
+   "start": "2027-02-05",
+   "end": "2027-02-07",
+   "set": "Legacy"
+  },
+  {
+   "name": "Riftbound Regional Philadelphia",
+   "kind": "REGIONAL",
+   "city": "Philadelphia",
+   "location": "Philadelphia, USA",
+   "venue": "Pennsylvania Convention Center",
+   "start": "2027-02-12",
+   "end": "2027-02-14",
+   "set": "Legacy"
+  },
+  {
+   "name": "Riftbound Regional Auckland",
+   "kind": "REGIONAL",
+   "city": "Auckland",
+   "location": "Auckland, New Zealand",
+   "venue": "Auckland Showgrounds",
+   "start": "2027-03-05",
+   "end": "2027-03-07",
+   "set": "Legacy"
+  },
+  {
+   "name": "Riftbound Regional Louisville",
+   "kind": "REGIONAL",
+   "city": "Louisville",
+   "location": "Louisville, USA",
+   "venue": "Kentucky Exposition Center",
+   "start": "2027-05-14",
+   "end": "2027-05-16",
+   "set": "The Reckoning"
+  },
+  {
+   "name": "Riftbound Regional Dusseldorf",
+   "kind": "REGIONAL",
+   "city": "Dusseldorf",
+   "location": "Dusseldorf, Germany",
+   "venue": "Dusseldorf Congress",
+   "start": "2027-05-21",
+   "end": "2027-05-23",
+   "set": "The Reckoning"
+  },
+  {
+   "name": "Riftbound Regional Lyon",
+   "kind": "REGIONAL",
+   "city": "Lyon",
+   "location": "Lyon, France",
+   "venue": "Eurexpo Lyon",
+   "start": "2027-06-25",
+   "end": "2027-06-27",
+   "set": "The Reckoning"
+  }
+ ]
+}

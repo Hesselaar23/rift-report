@@ -1,11 +1,18 @@
-// Cloudflare Workers config: serve the built static site in ./web/dist (static assets only, no Worker code).
-// Built and deployed by .github/workflows/update.yml (daily + on demand); `npx wrangler deploy` after
+// Cloudflare Workers config: serve the built static site in ./web/dist, plus a 5-minute timer
+// (worker/index.js) that starts the update workflow while an event is going on.
+// Built and deployed by .github/workflows/update.yml; `npx wrangler deploy` after
 // `npm run build --prefix web` does the same by hand.
+// The timer needs one secret: `npx wrangler secret put GITHUB_TOKEN` (see README).
 {
   "name": "riftbound-regionals",
   "compatibility_date": "2026-12-01",
+  "main": "./worker/index.js",
   "assets": {
-    "directory": "./web/dist"
+    "directory": "./web/dist",
+    "binding": "ASSETS"
+  },
+  "triggers": {
+    "crons": ["*/5 * * * *"]
   },
   "routes": [
     { "pattern": "riftbound.hesselaar.dev", "custom_domain": true }

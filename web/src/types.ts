@@ -3,8 +3,29 @@
 export type CardLine = { n: number; name: string; img?: string; land?: true };
 /** bo: in a "best of" article without a top cut placing; d2/d1: official standings, made Day 2 or not. */
 export type Tier = "t1" | "t2" | "t4" | "t8" | "t16" | "bo" | "d2" | "d1";
-/** SIDE: a side event at a Championship (e.g. the Nation Clash) */
-export type Kind = "RC" | "RQ" | "SIDE";
+/** SIDE: a side event at a Championship (e.g. the Nation Clash); REGIONAL and CONTINENTAL: the 2027 names */
+export type Kind = "RC" | "RQ" | "SIDE" | "REGIONAL" | "CONTINENTAL";
+
+/** An announced premier event that hasn't finished yet (pipeline/lib/schedule.mjs). */
+export type UpcomingEvent = {
+  slug: string;
+  name: string;
+  kind: Kind;
+  city: string;
+  location: string;
+  venue?: string;
+  /** the card set the event is played with */
+  set?: string;
+  /** first and last day, local to the venue */
+  start: string;
+  end: string;
+  /** announced by Riot; false: from another source, not confirmed yet */
+  confirmed: boolean;
+  /** the announcement */
+  source?: string;
+  /** the event's page on this site, once it has one */
+  eventSlug?: string;
+};
 
 export type LegendMeta = { legend: string; day1: number; day2: number; pctDay1: string; pctDay2: string };
 
@@ -54,6 +75,8 @@ export type SiteData = {
   legendArt: Record<string, string>;
   /** ECB reference rate, to show dollar prices in euros */
   fx: { date: string; usdPerEur: number } | null;
+  /** announced events not over yet, soonest first */
+  upcoming: UpcomingEvent[];
 };
 
 export type Deck = {

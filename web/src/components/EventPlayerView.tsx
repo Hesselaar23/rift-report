@@ -1,6 +1,6 @@
-import { useEffect, useMemo, useState } from "react";
-import type { Deck, EventDetail, EventSummary, Standing } from "@/types";
-import { loadEvent } from "@/lib/data";
+import { useMemo, useState } from "react";
+import type { Deck, EventSummary, Standing } from "@/types";
+import { useEventDetail } from "@/lib/data";
 import { EventContext } from "@/lib/eventContext";
 import { baseLegend, fmtDate, topCutRoundName } from "@/lib/format";
 import { fmtRec, gameScore, pct, playerStats } from "@/lib/playerStats";
@@ -19,17 +19,11 @@ import { TierBadge } from "./TierBadge";
 const RESULT = { W: "Win", L: "Loss", D: "Draw" } as const;
 
 /** One player at one event: finish, stats, every match with the opponent's legend and finish, and the deck. */
-export function EventPlayerView({ event: e, playerSlug }: { event: EventSummary; playerSlug: string }) {
-  const [detail, setDetail] = useState<EventDetail | null>(null);
-  const [error, setError] = useState<string | null>(null);
+export function EventPlayerView({ event: summary, playerSlug }: { event: EventSummary; playerSlug: string }) {
+  const { detail, error } = useEventDetail(summary);
+  const e = detail?.event ?? summary;
   const [oppDeck, setOppDeck] = useState<Deck | null>(null);
   const [oppOpen, setOppOpen] = useState(false);
-
-  useEffect(() => {
-    let live = true;
-    loadEvent(e.slug).then((d) => live && setDetail(d), (err: Error) => live && setError(err.message));
-    return () => { live = false; };
-  }, [e.slug]);
 
   const row = detail?.standings?.find((s) => s.playerSlug === playerSlug) ?? null;
   const deck = detail?.decks.find((d) => (row?.deckId ? d.id === row.deckId : d.playerSlug === playerSlug)) ?? null;

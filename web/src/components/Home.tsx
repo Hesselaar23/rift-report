@@ -7,6 +7,7 @@ import { href } from "@/lib/route";
 import { Card } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { EventGrid } from "./EventCard";
+import { UpcomingEvents } from "./Upcoming";
 import { TierBadge } from "./TierBadge";
 import { Search } from "lucide-react";
 
@@ -112,6 +113,13 @@ export function Home() {
         </div>
         <PlayerSearch players={players} />
       </header>
+
+      {SITE.upcoming.length > 0 && (
+        <section>
+          <SectionTitle title="Upcoming events" sub="The next premier events Riot has announced. While one is on, its standings update every 5 minutes." />
+          <UpcomingEvents />
+        </section>
+      )}
 
       <section>
         <SectionTitle title="Latest results" more={{ label: "All events", to: href({ name: "events" }) }} />
