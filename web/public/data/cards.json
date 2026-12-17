@@ -21487,6 +21487,33 @@
     "url": "https://www.tcgplayer.com/product/653060/riftbound-league-of-legends-trading-card-game-origins-zenith-blade"
    }
   },
+  "a5796125bdb0af8ceb60cd0c5c273c6417e0f7da-744x1039.png": {
+   "name": "Jax",
+   "subtitle": "Unrelenting",
+   "type": "unit",
+   "code": "SFD-119a/221",
+   "tags": [
+    "Jax",
+    "Icathia"
+   ],
+   "typeLabel": "Unit",
+   "typeIcon": "cb0caf49361546ece0c25d65b7fbf57c0eee57f0-64x64.png",
+   "superType": "Champion",
+   "set": "Spiritforged",
+   "energy": 4,
+   "power": 1,
+   "might": 3,
+   "text": "[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for :rb_rune_rainbow: less, even if it's already attached.)\nWhen you attach an Equipment to me, you may pay :rb_energy_1: to draw 1.",
+   "artist": "League Splash Team",
+   "rarity": "showcase",
+   "domains": [
+    "body"
+   ],
+   "price": {
+    "usd": 0.58,
+    "url": "https://www.tcgplayer.com/product/665011/riftbound-league-of-legends-trading-card-game-spiritforged-jax-unrelenting"
+   }
+  },
   "a58871b08a51efb8ce33f399fe4d168fd25b596a-744x1039.png": {
    "name": "Wild Claw",
    "type": "spell",
