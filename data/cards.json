@@ -22,22 +22,28 @@
   "img": "4c4ab0c838854ccd5d5399a045835876450287e8-744x1039.png"
  },
  "ahri, alluring": {
-  "img": "fabbcc2f83f397cf07299236a702db05a151053b-744x1039.png"
+  "img": "fabbcc2f83f397cf07299236a702db05a151053b-744x1039.png",
+  "versions": 2
  },
  "ahri, confident": {
-  "img": "cf3c6a5963ad27976960977b0a51ea185f551696-744x1039.png"
+  "img": "cf3c6a5963ad27976960977b0a51ea185f551696-744x1039.png",
+  "versions": 2
  },
  "ahri, inquisitive": {
-  "img": "cfa28e1abcac1db780d11e82985e13ee5978290d-744x1039.png"
+  "img": "cfa28e1abcac1db780d11e82985e13ee5978290d-744x1039.png",
+  "versions": 5
  },
  "akali, brash": {
-  "img": "20997ddaef2cd714c36e5473c156faf331b80b7b-744x1039.png"
+  "img": "20997ddaef2cd714c36e5473c156faf331b80b7b-744x1039.png",
+  "versions": 2
  },
  "akali, deadly weapon": {
-  "img": "564e5f35ae39b6604290e83f39ffb61c2b2b9175-744x1039.png"
+  "img": "564e5f35ae39b6604290e83f39ffb61c2b2b9175-744x1039.png",
+  "versions": 2
  },
  "akali, silent": {
-  "img": "f1a4d73853194a3dde02c51b083d197af89d2bda-744x1039.png"
+  "img": "f1a4d73853194a3dde02c51b083d197af89d2bda-744x1039.png",
+  "versions": 2
  },
  "akshan, mischievous": {
   "img": "f9e79f88463c1d516b9f1b053661937676e0e1f4-744x1039.png"
@@ -73,10 +79,12 @@
   "land": true
  },
  "ambessa, respected and feared": {
-  "img": "687c273217cd94067be9625a7f85b61d108a6293-744x1039.png"
+  "img": "687c273217cd94067be9625a7f85b61d108a6293-744x1039.png",
+  "versions": 3
  },
  "ambessa, the wolf": {
-  "img": "3907dc56d3a639e62f5222eaa0fd589c7a582da6-744x1039.png"
+  "img": "3907dc56d3a639e62f5222eaa0fd589c7a582da6-744x1039.png",
+  "versions": 2
  },
  "an offer you cant refuse": {
   "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png"
@@ -109,7 +117,8 @@
   "img": "5be775464c8b897501317c6d32fd60c8b962b5c2-744x1039.png"
  },
  "aphelios, exalted": {
-  "img": "df9ccbba2501059e5781a44434745a1f0e33ecae-744x1039.png"
+  "img": "df9ccbba2501059e5781a44434745a1f0e33ecae-744x1039.png",
+  "versions": 4
  },
  "applied researchers": {
   "img": "67a5f67bad4d4201b14760206a34c838d7a1e4dc-744x1039.png"
@@ -170,10 +179,12 @@
   "img": "7b2103352935061e19cf90036a6aa4cd35ad5922-744x1039.png"
  },
  "azir, ascendant": {
-  "img": "3c42c02f6ebd2e4d4a640c2c6ac081231439888e-744x1039.png"
+  "img": "3c42c02f6ebd2e4d4a640c2c6ac081231439888e-744x1039.png",
+  "versions": 2
  },
  "azir, sovereign": {
-  "img": "088970936fc800bd2c4b36636734e16c83e1c8f9-744x1039.png"
+  "img": "088970936fc800bd2c4b36636734e16c83e1c8f9-744x1039.png",
+  "versions": 2
  },
  "b.f. sword": {
   "img": "97cd20e414c7282abb18cf7691eb1a5a2435af90-744x1039.png"
@@ -215,10 +226,12 @@
   "img": "1e2a4e0a8cf533c82e9c3f4d507dd7eb63ece943-744x1039.png"
  },
  "bard, mercurial": {
-  "img": "edfefb81b8821f548a234d8e6d54fd072d7dc22c-744x1039.png"
+  "img": "edfefb81b8821f548a234d8e6d54fd072d7dc22c-744x1039.png",
+  "versions": 3
  },
  "baron nashor": {
-  "img": "59946969e8d21869c3ffe801a3ffbdd8165a873f-744x1039.png"
+  "img": "59946969e8d21869c3ffe801a3ffbdd8165a873f-744x1039.png",
+  "versions": 3
  },
  "baron pit": {
   "img": "cfdfcd7f2e64f31687f159646b54facbf50aa484-744x1039.png",
@@ -324,10 +337,12 @@
   "img": "5b819cc232389f3ef1438350d68c7801e181961c-744x1039.png"
  },
  "blue sentinel": {
-  "img": "bec7e8f108fac2d9c94db01c85cf143133d13325-744x1039.png"
+  "img": "bec7e8f108fac2d9c94db01c85cf143133d13325-744x1039.png",
+  "versions": 2
  },
  "body rune": {
-  "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png"
+  "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png",
+  "versions": 5
  },
  "bonds of strength": {
   "img": "344034c00d9fad558e98a64efab0310ad4bac37c-744x1039.png"
@@ -406,7 +421,8 @@
   "img": "08b859c0e21eba5a033f480702bcdd1045f6294b-744x1039.png"
  },
  "calm rune": {
-  "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png"
+  "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png",
+  "versions": 5
  },
  "cannon barrage": {
   "img": "07ef531829e5c6084a8d31044ebd783a9266f59e-744x1039.png"
@@ -442,7 +458,8 @@
   "img": "f5c1aeaee373c481b7ea2a638cd6f9e815ac105d-744x1039.png"
  },
  "chaos rune": {
-  "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png"
+  "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png",
+  "versions": 5
  },
  "charm": {
   "img": "62ae564505db8fcba70605eac2083ac2d4397b5a-744x1039.png"
@@ -590,13 +607,16 @@
   "img": "3c02ea9e438d407c739276b788e015ac93843651-744x1039.png"
  },
  "daring poro": {
-  "img": "41dee7ec46124c261352595cfbd8a6d38d32b947-744x1039.png"
+  "img": "41dee7ec46124c261352595cfbd8a6d38d32b947-744x1039.png",
+  "versions": 2
  },
  "darius, executioner": {
-  "img": "7b71cf13a07074a6eccbe88ae6c74133d989cb68-744x1039.png"
+  "img": "7b71cf13a07074a6eccbe88ae6c74133d989cb68-744x1039.png",
+  "versions": 4
  },
  "darius, trifarian": {
-  "img": "bf7a4900fd2296972c1305a4707c23860bb0522e-744x1039.png"
+  "img": "bf7a4900fd2296972c1305a4707c23860bb0522e-744x1039.png",
+  "versions": 2
  },
  "dauntless vanguard": {
   "img": "cb19a57b58370952cb37fff27375826d5c274129-744x1039.png"
@@ -674,10 +694,12 @@
   "img": "0cd07e77e69a53b78486b07dd7610183c953d581-744x1039.png"
  },
  "diana, lunari": {
-  "img": "3e284397713abb21d2c8d9b85202ab65d21689e9-744x1039.png"
+  "img": "3e284397713abb21d2c8d9b85202ab65d21689e9-744x1039.png",
+  "versions": 2
  },
  "diana, no longer human": {
-  "img": "37b015a64b6bc15e856c2d78e275b10e64db1de4-744x1039.png"
+  "img": "37b015a64b6bc15e856c2d78e275b10e64db1de4-744x1039.png",
+  "versions": 3
  },
  "direwing": {
   "img": "52edf5b0f045d7c65360a8eb3c21f0954750cd1a-744x1039.png"
@@ -759,13 +781,16 @@
   "img": "3153c05a8c3fb4d8f945a95fad54ea25e087ad47-744x1039.png"
  },
  "draven, audacious": {
-  "img": "8247622cbe90eadada8d0660ea31d146b1207a87-744x1039.png"
+  "img": "8247622cbe90eadada8d0660ea31d146b1207a87-744x1039.png",
+  "versions": 2
  },
  "draven, showboat": {
-  "img": "7600d6cea66e8146ea2202f72cb9035cb44608a3-744x1039.png"
+  "img": "7600d6cea66e8146ea2202f72cb9035cb44608a3-744x1039.png",
+  "versions": 2
  },
  "draven, vanquisher": {
-  "img": "8fa3f1fe63392c4744152d98ff781497a4d17b74-744x1039.png"
+  "img": "8fa3f1fe63392c4744152d98ff781497a4d17b74-744x1039.png",
+  "versions": 2
  },
  "dredge up": {
   "img": "cf561c8a0f8debde66b66d3e74ce861d0ce388ae-744x1039.png"
@@ -812,16 +837,19 @@
   "img": "b3e385162bf3566618bb58b7a866eef846beefba-744x1039.png"
  },
  "ekko, ingenious": {
-  "img": "3129469742d7aa5c6921ebae841ccee1923bb279-744x1039.png"
+  "img": "3129469742d7aa5c6921ebae841ccee1923bb279-744x1039.png",
+  "versions": 2
  },
  "ekko, recurrent": {
   "img": "65da19325b6def53d33c07bc1aa8f91fd2f1e723-744x1039.png"
  },
  "ekko, revolutionary": {
-  "img": "d13964c46506f9f36430dfe91ee02d258a304908-744x1039.png"
+  "img": "d13964c46506f9f36430dfe91ee02d258a304908-744x1039.png",
+  "versions": 3
  },
  "elder dragon": {
-  "img": "fcf578e447d4e2785c8b25f3c39928b98e7b44ca-744x1039.png"
+  "img": "fcf578e447d4e2785c8b25f3c39928b98e7b44ca-744x1039.png",
+  "versions": 2
  },
  "elnuk herd": {
   "img": "1799cd4c46fcf0243b4022de2d427b15e67a15ad-744x1039.png"
@@ -870,13 +898,15 @@
   "img": "b47621d2b8efcee4d17de40b16c61fa06e404a2a-744x1039.png"
  },
  "evelynn, consuming": {
-  "img": "26b83de26622fb5163d2fe321ff29e2bf16ac027-744x1039.png"
+  "img": "26b83de26622fb5163d2fe321ff29e2bf16ac027-744x1039.png",
+  "versions": 2
  },
  "evelynn, entrancing": {
   "img": "1cea41a2b9c3de59a1c95ceacc59950be1d01907-744x1039.png"
  },
  "evelynn, in control": {
-  "img": "8c17158e6153eddb4b56abd8a09cbbd20600b049-744x1039.png"
+  "img": "8c17158e6153eddb4b56abd8a09cbbd20600b049-744x1039.png",
+  "versions": 3
  },
  "evershade stalker": {
   "img": "d8fb687ecdb22d7497ac55a1be0db0ba33596b43-744x1039.png"
@@ -894,10 +924,12 @@
   "img": "fc3e26e0e4ff94de360f1163c41641daf81c1900-744x1039.png"
  },
  "ezreal, dashing": {
-  "img": "3e040f7b7ca16009a2558674a911b8cc93122ba3-744x1039.png"
+  "img": "3e040f7b7ca16009a2558674a911b8cc93122ba3-744x1039.png",
+  "versions": 3
  },
  "ezreal, prodigy": {
-  "img": "b48d6242ceb84c3eae7109317d51efaf1e56c9c3-744x1039.png"
+  "img": "b48d6242ceb84c3eae7109317d51efaf1e56c9c3-744x1039.png",
+  "versions": 3
  },
  "facebreaker": {
   "img": "b7cddc717b886bb955b900ffaae4db9154a19280-744x1039.png"
@@ -954,13 +986,15 @@
   "img": "cd9d798b496fdce133c5b0106d636a230b6e7ebe-744x1039.png"
  },
  "fiora, peerless": {
-  "img": "3fb80fed6fb916f47b7cebd5b31a970f1d0d562a-744x1039.png"
+  "img": "3fb80fed6fb916f47b7cebd5b31a970f1d0d562a-744x1039.png",
+  "versions": 2
  },
  "fiora, victorious": {
   "img": "24d4d1997e6a5b145412e402fc69399d590ecda0-744x1039.png"
  },
  "fiora, worthy": {
-  "img": "7339e76b7796242a15e97cfddbe04c32d5a05063-744x1039.png"
+  "img": "7339e76b7796242a15e97cfddbe04c32d5a05063-744x1039.png",
+  "versions": 2
  },
  "firebrand raider": {
   "img": "922ef5a266378fa8ebd7e75bf83435bacd1a75d8-744x1039.png"
@@ -1069,13 +1103,15 @@
   "land": true
  },
  "fury rune": {
-  "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png"
+  "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png",
+  "versions": 5
  },
  "galio, indefatigable": {
   "img": "fc3f1248dc4a02ce90ce172c3b3d5ec35e5f14c3-744x1039.png"
  },
  "gangplank, naval": {
-  "img": "f270a3ecc4850594513c45d145f2b855152e2cb7-744x1039.png"
+  "img": "f270a3ecc4850594513c45d145f2b855152e2cb7-744x1039.png",
+  "versions": 2
  },
  "garbage grabber": {
   "img": "199f21237aeee2582904463a15ec62ce29452c10-744x1039.png"
@@ -1118,7 +1154,8 @@
   "img": "6426e9c2b168f0dde5430d5bc57108a0cc2bcebb-744x1039.png"
  },
  "gold": {
-  "img": "e878c39b562a4e870e93b819c6d85cdf3fdc5238-744x1039.png"
+  "img": "e878c39b562a4e870e93b819c6d85cdf3fdc5238-744x1039.png",
+  "versions": 2
  },
  "grand strategem": {
   "img": "bda7514aefa94ac3f368690cdd2d0f955d44c089-744x1039.png"
@@ -1318,7 +1355,8 @@
   "img": "c14db2ae064ccee80d8ec373f9fe9b4f44776e3e-744x1039.png"
  },
  "illaoi, prophet of the great kraken": {
-  "img": "86fccf469e67fb89312e0c860842e2801a8b12e7-744x1039.png"
+  "img": "86fccf469e67fb89312e0c860842e2801a8b12e7-744x1039.png",
+  "versions": 2
  },
  "immortal phoenix": {
   "img": "7b623ae985bf5f362b6d8d4a17e9b8146aeae3c3-744x1039.png"
@@ -1357,10 +1395,12 @@
   "img": "9b742ef3dc17f5da03d41e3349839037183b5ea9-744x1039.png"
  },
  "irelia, fervent": {
-  "img": "fe05fa55781f8036f8bfc9c10bba94326a0c8cc9-744x1039.png"
+  "img": "fe05fa55781f8036f8bfc9c10bba94326a0c8cc9-744x1039.png",
+  "versions": 5
  },
  "irelia, graceful": {
-  "img": "03b9d73a7ef02447d7f4b67381a76616249061cc-744x1039.png"
+  "img": "03b9d73a7ef02447d7f4b67381a76616249061cc-744x1039.png",
+  "versions": 2
  },
  "iridescent avian": {
   "img": "73fde9189b222313dcf8c2abe79b38082c76961e-744x1039.png"
@@ -1378,10 +1418,12 @@
   "img": "8d85a05075f95b63832ed7aa15620041eacb49d3-744x1039.png"
  },
  "ivern, friend to all": {
-  "img": "e450956e0561ddca36558d095b71d3b60dff8b03-744x1039.png"
+  "img": "e450956e0561ddca36558d095b71d3b60dff8b03-744x1039.png",
+  "versions": 2
  },
  "ivern, nurturer": {
-  "img": "a72b08dd57422d3441df88eb61c000cdb4ac688a-744x1039.png"
+  "img": "a72b08dd57422d3441df88eb61c000cdb4ac688a-744x1039.png",
+  "versions": 2
  },
  "jae medarda": {
   "img": "92eac6bb020a068d9c1668b59ecaaeab05112b3f-744x1039.png"
@@ -1393,58 +1435,72 @@
   "img": "191f04059bbfd69dfe63d36010586597bb3549b2-744x1039.png"
  },
  "jarvan iv, martial paragon": {
-  "img": "8edacba51db193506e13e1afb6a8509256cdf55c-744x1039.png"
+  "img": "8edacba51db193506e13e1afb6a8509256cdf55c-744x1039.png",
+  "versions": 2
  },
  "jarvan iv, royal heir": {
-  "img": "967de7aa18d5833896825bfd7d78b234e088ae73-744x1039.png"
+  "img": "967de7aa18d5833896825bfd7d78b234e088ae73-744x1039.png",
+  "versions": 2
  },
  "jaull-fish": {
   "img": "56a31630910179a1fb2f2ddf3e6e5c9627bddf5e-744x1039.png"
  },
  "jax, unmatched": {
-  "img": "3d425589c74dbff818fa09db134fdd8bb7136420-744x1039.png"
+  "img": "3d425589c74dbff818fa09db134fdd8bb7136420-744x1039.png",
+  "versions": 2
  },
  "jax, unrelenting": {
   "img": "e63ab3370a6e4ce4baddfba12ab92468f6cc9541-744x1039.png"
  },
  "jayce, brilliant inventor": {
-  "img": "123e949085a63fdb6e1590ff0e519cab5758688b-744x1039.png"
+  "img": "123e949085a63fdb6e1590ff0e519cab5758688b-744x1039.png",
+  "versions": 2
  },
  "jayce, hammer in hand": {
-  "img": "2dcecc0aab2b62e48388177cc27d220fd70b8a78-744x1039.png"
+  "img": "2dcecc0aab2b62e48388177cc27d220fd70b8a78-744x1039.png",
+  "versions": 2
  },
  "jayce, man of progress": {
-  "img": "b508fa4e52ebbd5f66e1fc7df28cfb70acdfe1f5-744x1039.png"
+  "img": "b508fa4e52ebbd5f66e1fc7df28cfb70acdfe1f5-744x1039.png",
+  "versions": 2
  },
  "jeweled colossus": {
   "img": "775bea14038165fd9feb15c796ed84aa00a032e1-744x1039.png"
  },
  "jhin, meticulous killer": {
-  "img": "88fb6023ee9bd90fef3f36995ca27615dcd669f7-744x1039.png"
+  "img": "88fb6023ee9bd90fef3f36995ca27615dcd669f7-744x1039.png",
+  "versions": 2
  },
  "jhin, murderous artist": {
-  "img": "8da724a842cf61cb24c3c02dd99adc93a9222e06-744x1039.png"
+  "img": "8da724a842cf61cb24c3c02dd99adc93a9222e06-744x1039.png",
+  "versions": 2
  },
  "jinx, demolitionist": {
-  "img": "d6cac988aa7798945e550eba6841d3993868c4a4-744x1039.png"
+  "img": "d6cac988aa7798945e550eba6841d3993868c4a4-744x1039.png",
+  "versions": 3
  },
  "jinx, rebel": {
-  "img": "a7fe105f40df66525be51bd18e25506945a7b027-744x1039.png"
+  "img": "a7fe105f40df66525be51bd18e25506945a7b027-744x1039.png",
+  "versions": 2
  },
  "kadregrin the infernal": {
   "img": "733c32b1fccc7e2983cbb3586358152f90a6df04-744x1039.png"
  },
  "kaisa, evolutionary": {
-  "img": "fc4ee60eaedd5c56a9222fd07482b6a86b11baa4-744x1039.png"
+  "img": "fc4ee60eaedd5c56a9222fd07482b6a86b11baa4-744x1039.png",
+  "versions": 2
  },
  "kaisa, rebel": {
-  "img": "53a7fdbb66f0d05111f4a7f54853db30f62fa5c4-744x1039.png"
+  "img": "53a7fdbb66f0d05111f4a7f54853db30f62fa5c4-744x1039.png",
+  "versions": 2
  },
  "kaisa, survivor": {
-  "img": "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png"
+  "img": "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png",
+  "versions": 3
  },
  "karma, channeler": {
-  "img": "aca8664b334f2fa40cc7bae2811dd4e1b4f06388-744x1039.png"
+  "img": "aca8664b334f2fa40cc7bae2811dd4e1b4f06388-744x1039.png",
+  "versions": 3
  },
  "karthus, eternal": {
   "img": "df3497ce6a602da554813340f572240675c7f0e2-744x1039.png"
@@ -1456,10 +1512,12 @@
   "img": "f4ea4f2f5169a3813d9eb7f0d3d2f41bdddebfc7-744x1039.png"
  },
  "kayle, justified": {
-  "img": "8ae883f96bb3a5e20d8002ec49cace430aaf2b88-744x1039.png"
+  "img": "8ae883f96bb3a5e20d8002ec49cace430aaf2b88-744x1039.png",
+  "versions": 2
  },
  "kayn, unleashed": {
-  "img": "a1ce0e784264748f170bebb3b26a09a7f55efe0f-744x1039.png"
+  "img": "a1ce0e784264748f170bebb3b26a09a7f55efe0f-744x1039.png",
+  "versions": 2
  },
  "keeper of law": {
   "img": "42b965736c715293da57ec23472684506f49ba7f-744x1039.png"
@@ -1471,19 +1529,23 @@
   "img": "90dcafd8ca6cedd534416232ebd29c451f12107c-744x1039.png"
  },
  "kennen, keeper of balance": {
-  "img": "446ff54c091b07627f826952f45ee40e9976d040-744x1039.png"
+  "img": "446ff54c091b07627f826952f45ee40e9976d040-744x1039.png",
+  "versions": 2
  },
  "kennen, storm of shuriken": {
-  "img": "2f27c99f3df2940940dddd65105e5e42bbeeab3d-744x1039.png"
+  "img": "2f27c99f3df2940940dddd65105e5e42bbeeab3d-744x1039.png",
+  "versions": 2
  },
  "kharox": {
   "img": "2453848e7069e994498c828d72c33df6905f38e5-744x1039.png"
  },
  "khazix, evolving hunter": {
-  "img": "ac07031af5b35881d781b7a7d7b78c59a0fb2cd4-744x1039.png"
+  "img": "ac07031af5b35881d781b7a7d7b78c59a0fb2cd4-744x1039.png",
+  "versions": 3
  },
  "khazix, mutating horror": {
-  "img": "8306abc5ffce45add8c75c2e215162b2d1aed320-744x1039.png"
+  "img": "8306abc5ffce45add8c75c2e215162b2d1aed320-744x1039.png",
+  "versions": 2
  },
  "ki barrier": {
   "img": "10fa1b5646489adb8ae70ff41a63ff856d8f20d1-744x1039.png"
@@ -1514,10 +1576,12 @@
   "img": "51aab4710d000a9c1e665a37ef8c919ff11b0282-744x1039.png"
  },
  "ksante, courageous": {
-  "img": "2a5edfa252798770045f8cd7cc50a93fbbb690fa-744x1039.png"
+  "img": "2a5edfa252798770045f8cd7cc50a93fbbb690fa-744x1039.png",
+  "versions": 3
  },
  "ksante, dauntless": {
-  "img": "f56e9f9db199f915e32ea264b7dab70202f97957-744x1039.png"
+  "img": "f56e9f9db199f915e32ea264b7dab70202f97957-744x1039.png",
+  "versions": 2
  },
  "lacerate": {
   "img": "f21bbd09545d949f095756281e5506128eb4809d-744x1039.png"
@@ -1544,193 +1608,251 @@
   "img": "7b3410a1d9ee175c4853453798bcd5f09d2e217c-744x1039.png"
  },
  "leblanc, everywhere at once": {
-  "img": "a0389576206b1e750a0852c6ff46efd2646d47da-744x1039.png"
+  "img": "a0389576206b1e750a0852c6ff46efd2646d47da-744x1039.png",
+  "versions": 2
  },
  "leblanc, fragmented": {
-  "img": "ee9f8d7a65e57c1d907edd4e5df2a3ea6966bff9-744x1039.png"
+  "img": "ee9f8d7a65e57c1d907edd4e5df2a3ea6966bff9-744x1039.png",
+  "versions": 2
  },
  "lecturing yordle": {
   "img": "62e22370dac35c18de21efbfce9c86ca821e9105-744x1039.png"
  },
  "lee sin, ascetic": {
-  "img": "c6cc55639ad87cf9c8a74d6b3e5292d0b192c9b8-744x1039.png"
+  "img": "c6cc55639ad87cf9c8a74d6b3e5292d0b192c9b8-744x1039.png",
+  "versions": 2
  },
  "lee sin, centered": {
-  "img": "eca1aec1304de9c237751eb0aeed620b9ad0408e-744x1039.png"
+  "img": "eca1aec1304de9c237751eb0aeed620b9ad0408e-744x1039.png",
+  "versions": 2
  },
  "legend:agonys embrace": {
-  "img": "ca217b57d0e8d2e04e7a35105deaa6be17e854f0-744x1039.png"
+  "img": "ca217b57d0e8d2e04e7a35105deaa6be17e854f0-744x1039.png",
+  "versions": 2
  },
  "legend:bashful bloom": {
-  "img": "7e1554365120c5042947aef8bcac48a07445e9f3-744x1039.png"
+  "img": "7e1554365120c5042947aef8bcac48a07445e9f3-744x1039.png",
+  "versions": 3
  },
  "legend:battle mistress": {
-  "img": "fd060882c32a8deac04aea4241c6ab7b97236a05-744x1039.png"
+  "img": "fd060882c32a8deac04aea4241c6ab7b97236a05-744x1039.png",
+  "versions": 2
  },
  "legend:blade dancer": {
-  "img": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png"
+  "img": "656ef2d1724b818e9e737ec5dcce923de067a316-744x1039.png",
+  "versions": 2
  },
  "legend:blind monk": {
-  "img": "ffe064e002d3b9a366748eb85102a769b2545835-744x1039.png"
+  "img": "ffe064e002d3b9a366748eb85102a769b2545835-744x1039.png",
+  "versions": 3
  },
  "legend:bloodharbor ripper": {
-  "img": "8ca1bfde8d898a11a6abc73bbab8fc7092b0dcb4-744x1039.png"
+  "img": "8ca1bfde8d898a11a6abc73bbab8fc7092b0dcb4-744x1039.png",
+  "versions": 3
  },
  "legend:bounty hunter": {
-  "img": "e0635cebc3dd8ee5355dbbc090ca27ebeacebad7-744x1039.png"
+  "img": "e0635cebc3dd8ee5355dbbc090ca27ebeacebad7-744x1039.png",
+  "versions": 3
  },
  "legend:boy who shattered time": {
-  "img": "8ca3ef446631784ce1d261e30f6a163843ffcb2b-744x1039.png"
+  "img": "8ca3ef446631784ce1d261e30f6a163843ffcb2b-744x1039.png",
+  "versions": 2
  },
  "legend:butcher of the sands": {
-  "img": "7620595b36b40a0c3d05c4c5469b016d1c18c6f2-744x1039.png"
+  "img": "7620595b36b40a0c3d05c4c5469b016d1c18c6f2-744x1039.png",
+  "versions": 3
  },
  "legend:chem-baroness": {
-  "img": "4bd289c281ad64229061ff909abf88c12a574833-744x1039.png"
+  "img": "4bd289c281ad64229061ff909abf88c12a574833-744x1039.png",
+  "versions": 2
  },
  "legend:curator of the sands": {
-  "img": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png"
+  "img": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
+  "versions": 3
  },
  "legend:dark child": {
   "img": "89963e1d1cffd69c620fb5d6b037f50d5c334463-744x1039.png"
  },
  "legend:daughter of the void": {
-  "img": "3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png"
+  "img": "3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png",
+  "versions": 3
  },
  "legend:deceiver": {
-  "img": "c17d29602d61d6702372fec4db44c6fb2a29e8a2-744x1039.png"
+  "img": "c17d29602d61d6702372fec4db44c6fb2a29e8a2-744x1039.png",
+  "versions": 3
  },
  "legend:defender of tomorrow": {
-  "img": "670b7efd367a42beba11c18fb59e240a7c574a57-744x1039.png"
+  "img": "670b7efd367a42beba11c18fb59e240a7c574a57-744x1039.png",
+  "versions": 3
  },
  "legend:emperor of the sands": {
-  "img": "0472274c49f6540858758ebf9bd2f107a601541a-744x1039.png"
+  "img": "0472274c49f6540858758ebf9bd2f107a601541a-744x1039.png",
+  "versions": 2
  },
  "legend:exemplar of demacia": {
-  "img": "e85c005f938e44655f926bb406a47359ae51ecc1-744x1039.png"
+  "img": "e85c005f938e44655f926bb406a47359ae51ecc1-744x1039.png",
+  "versions": 2
  },
  "legend:eye of twilight": {
-  "img": "54388a3124b7e1f0331e5970f952778db5f24500-744x1039.png"
+  "img": "54388a3124b7e1f0331e5970f952778db5f24500-744x1039.png",
+  "versions": 3
  },
  "legend:fire below the mountain": {
-  "img": "ed58d654034d545e54c85d836f3a6552772dd75b-744x1039.png"
+  "img": "ed58d654034d545e54c85d836f3a6552772dd75b-744x1039.png",
+  "versions": 2
  },
  "legend:gloomist": {
-  "img": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png"
+  "img": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
+  "versions": 3
  },
  "legend:glorious executioner": {
-  "img": "b01b2d0454ceeffdc106c4c64a390b275ebf390b-744x1039.png"
+  "img": "b01b2d0454ceeffdc106c4c64a390b275ebf390b-744x1039.png",
+  "versions": 2
  },
  "legend:grand duelist": {
-  "img": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png"
+  "img": "37064aa79c13316b5dd28f0a2b054821a43f6650-744x1039.png",
+  "versions": 2
  },
  "legend:grandmaster at arms": {
-  "img": "c6ddf49d7249bc8ac194fd9b194bfcb8857a4466-744x1039.png"
+  "img": "c6ddf49d7249bc8ac194fd9b194bfcb8857a4466-744x1039.png",
+  "versions": 2
  },
  "legend:green father": {
-  "img": "a2ca02d26c1e95db03690729bd31113bda7e4140-744x1039.png"
+  "img": "a2ca02d26c1e95db03690729bd31113bda7e4140-744x1039.png",
+  "versions": 3
  },
  "legend:hand of noxus": {
-  "img": "5b9a904048b7fb936377844ec2d31564b7fedf81-744x1039.png"
+  "img": "5b9a904048b7fb936377844ec2d31564b7fedf81-744x1039.png",
+  "versions": 3
  },
  "legend:heart of the tempest": {
-  "img": "0eab83392b310417d2630d50a3bfee3dd02b31c4-744x1039.png"
+  "img": "0eab83392b310417d2630d50a3bfee3dd02b31c4-744x1039.png",
+  "versions": 3
  },
  "legend:herald of the arcane": {
-  "img": "913236dabf1e4f71650bbba46870fff8163e2eff-744x1039.png"
+  "img": "913236dabf1e4f71650bbba46870fff8163e2eff-744x1039.png",
+  "versions": 3
  },
  "legend:hexplosives expert": {
-  "img": "69899f4d5e05ff0a060b9f38894cd77f9e17d195-744x1039.png"
+  "img": "69899f4d5e05ff0a060b9f38894cd77f9e17d195-744x1039.png",
+  "versions": 2
  },
  "legend:iron revenant": {
-  "img": "90ec3319518771820909592eee963d34dab037bc-744x1039.png"
+  "img": "90ec3319518771820909592eee963d34dab037bc-744x1039.png",
+  "versions": 2
  },
  "legend:keeper of the hammer": {
-  "img": "ee1393b9bace7bfea4e87405b793bb5462305ed0-744x1039.png"
+  "img": "ee1393b9bace7bfea4e87405b793bb5462305ed0-744x1039.png",
+  "versions": 3
  },
  "legend:lady of clockwork": {
-  "img": "d1f940425d4d913d8f56c017254343bc898f4892-744x1039.png"
+  "img": "d1f940425d4d913d8f56c017254343bc898f4892-744x1039.png",
+  "versions": 2
  },
  "legend:lady of luminosity": {
   "img": "44885d811b70621b188d9813b2b10b5cff1b81e6-744x1039.png"
  },
  "legend:loose cannon": {
-  "img": "f57c14381b126e9f5a7b5bc4913151cb24c14fc3-744x1039.png"
+  "img": "f57c14381b126e9f5a7b5bc4913151cb24c14fc3-744x1039.png",
+  "versions": 3
  },
  "legend:master of shadows": {
-  "img": "aa316eb1b01c8d036eaba84b03909027fe69f6e2-744x1039.png"
+  "img": "aa316eb1b01c8d036eaba84b03909027fe69f6e2-744x1039.png",
+  "versions": 3
  },
  "legend:matriarch of war": {
-  "img": "49e81916d7ae72b24de845223e1798652d26e789-744x1039.png"
+  "img": "49e81916d7ae72b24de845223e1798652d26e789-744x1039.png",
+  "versions": 3
  },
  "legend:mechanized menace": {
-  "img": "f311115e4c527ce82010596ce462d4050a9201b2-744x1039.png"
+  "img": "f311115e4c527ce82010596ce462d4050a9201b2-744x1039.png",
+  "versions": 2
  },
  "legend:might of demacia": {
   "img": "e7185deb46f17770802d06aeddfe3b929afff880-744x1039.png"
  },
  "legend:nine-tailed fox": {
-  "img": "56457c7986d3f140b7123a988149cc30a83493a7-744x1039.png"
+  "img": "56457c7986d3f140b7123a988149cc30a83493a7-744x1039.png",
+  "versions": 3
  },
  "legend:piltover enforcer": {
-  "img": "b52fca3d644599008c4b1a67ffd359a9f9c4d8d7-744x1039.png"
+  "img": "b52fca3d644599008c4b1a67ffd359a9f9c4d8d7-744x1039.png",
+  "versions": 3
  },
  "legend:pride of nazumah": {
-  "img": "190a27bf844fa21105824efc19de4e71c3137df6-744x1039.png"
+  "img": "190a27bf844fa21105824efc19de4e71c3137df6-744x1039.png",
+  "versions": 2
  },
  "legend:pridestalker": {
-  "img": "b3d3085f62aee993b9f5b80d4659a88439da83be-744x1039.png"
+  "img": "b3d3085f62aee993b9f5b80d4659a88439da83be-744x1039.png",
+  "versions": 3
  },
  "legend:prodigal explorer": {
-  "img": "d0e143d9edbc14971b2a7b463b3c25b2b6a0c098-744x1039.png"
+  "img": "d0e143d9edbc14971b2a7b463b3c25b2b6a0c098-744x1039.png",
+  "versions": 2
  },
  "legend:purifier": {
-  "img": "450cfb71b8890904d48b37a24bbdc78f8d849614-744x1039.png"
+  "img": "450cfb71b8890904d48b37a24bbdc78f8d849614-744x1039.png",
+  "versions": 2
  },
  "legend:radiant dawn": {
-  "img": "822b8bc7987a47498550708b18ef166b121fd620-744x1039.png"
+  "img": "822b8bc7987a47498550708b18ef166b121fd620-744x1039.png",
+  "versions": 3
  },
  "legend:relentless storm": {
-  "img": "8ef9c1827ccbba313d4591275e831854afffa5b1-744x1039.png"
+  "img": "8ef9c1827ccbba313d4591275e831854afffa5b1-744x1039.png",
+  "versions": 3
  },
  "legend:rogue assassin": {
-  "img": "0d53b477ed43fb9bbed84858443a606b2b51a2b5-744x1039.png"
+  "img": "0d53b477ed43fb9bbed84858443a606b2b51a2b5-744x1039.png",
+  "versions": 3
  },
  "legend:scorn of the moon": {
-  "img": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png"
+  "img": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png",
+  "versions": 3
  },
  "legend:souls reflection": {
-  "img": "2e9e60b3f161b41219c40ef0426049634fb7ba1a-744x1039.png"
+  "img": "2e9e60b3f161b41219c40ef0426049634fb7ba1a-744x1039.png",
+  "versions": 3
  },
  "legend:starry-eyed songstress": {
-  "img": "399262205b15aa3b6306eb1d80a308791dcbe2ca-744x1039.png"
+  "img": "399262205b15aa3b6306eb1d80a308791dcbe2ca-744x1039.png",
+  "versions": 2
  },
  "legend:swift scout": {
-  "img": "9723181e3392bb61c2aabc804a44f7b0558cedf1-744x1039.png"
+  "img": "9723181e3392bb61c2aabc804a44f7b0558cedf1-744x1039.png",
+  "versions": 3
  },
  "legend:the boss": {
-  "img": "b132becb843b2cf418cb110ead64758f49f51554-744x1039.png"
+  "img": "b132becb843b2cf418cb110ead64758f49f51554-744x1039.png",
+  "versions": 3
  },
  "legend:the exile": {
-  "img": "342befcaab98642a2348bd2f6fdb92c68563b6d7-744x1039.png"
+  "img": "342befcaab98642a2348bd2f6fdb92c68563b6d7-744x1039.png",
+  "versions": 2
  },
  "legend:unforgiven": {
-  "img": "33e3d5596de0f560087d40414d62b8245d1dbb0d-744x1039.png"
+  "img": "33e3d5596de0f560087d40414d62b8245d1dbb0d-744x1039.png",
+  "versions": 3
  },
  "legend:virtuoso": {
-  "img": "d1e6947cf43a19488a2c31f71a4887aa0423a966-744x1039.png"
+  "img": "d1e6947cf43a19488a2c31f71a4887aa0423a966-744x1039.png",
+  "versions": 3
  },
  "legend:void burrower": {
-  "img": "2db78549c30d8f9012af797fe075c4dc2355ec5d-744x1039.png"
+  "img": "2db78549c30d8f9012af797fe075c4dc2355ec5d-744x1039.png",
+  "versions": 2
  },
  "legend:voidreaver": {
-  "img": "a5db0b3340a189de1cf9d8174b11eb583f19ea28-744x1039.png"
+  "img": "a5db0b3340a189de1cf9d8174b11eb583f19ea28-744x1039.png",
+  "versions": 3
  },
  "legend:wuju bladesman": {
   "img": "8231ced23eaf22ca3bf62ec8cb86b83a3e222da6-744x1039.png"
  },
  "legend:wuju master": {
-  "img": "ed9af55066593b4ee738b9529b847f2f738078e0-744x1039.png"
+  "img": "ed9af55066593b4ee738b9529b847f2f738078e0-744x1039.png",
+  "versions": 3
  },
  "legion marauder": {
   "img": "15ec9e813e58c9ba96f37e78f09faaaa184ecdad-744x1039.png"
@@ -1742,10 +1864,12 @@
   "img": "aedece01c7792c689050460db1670e6b9b15b61f-744x1039.png"
  },
  "leona, determined": {
-  "img": "39a1e121031cfb4bdb009b071ed5d70411966cd9-744x1039.png"
+  "img": "39a1e121031cfb4bdb009b071ed5d70411966cd9-744x1039.png",
+  "versions": 3
  },
  "leona, zealot": {
-  "img": "3bd1e924bec41b0f733fc8b93dc8918ce5a53ba4-744x1039.png"
+  "img": "3bd1e924bec41b0f733fc8b93dc8918ce5a53ba4-744x1039.png",
+  "versions": 2
  },
  "life from stone": {
   "img": "6a849c0425f0fecb8d00e1b9494e975c4dbbba75-744x1039.png"
@@ -1754,10 +1878,12 @@
   "img": "22375e0d2d1a49cb0eb7e31aebf3e73a2e0bba55-744x1039.png"
  },
  "lillia, fae fawn": {
-  "img": "65d0af5361b335a7e65c7aa03a099fc0de3431e6-744x1039.png"
+  "img": "65d0af5361b335a7e65c7aa03a099fc0de3431e6-744x1039.png",
+  "versions": 2
  },
  "lillia, protector of dreams": {
-  "img": "daa5fe15e0a1c14c8dbb8f858d8a6d444ea6096e-744x1039.png"
+  "img": "daa5fe15e0a1c14c8dbb8f858d8a6d444ea6096e-744x1039.png",
+  "versions": 2
  },
  "lilting lullaby": {
   "img": "272b71b493575e38ff8888ec187cd33e54c0eacc-744x1039.png"
@@ -1766,7 +1892,8 @@
   "img": "5453008d27b3bb4f00941cb5a0d9ca52e4eb0245-744x1039.png"
  },
  "lonely poro": {
-  "img": "f5ab933035b7a6d6bb1d35c10c13f58c7fbf3398-744x1039.png"
+  "img": "f5ab933035b7a6d6bb1d35c10c13f58c7fbf3398-744x1039.png",
+  "versions": 2
  },
  "long sword": {
   "img": "48d798bf93afd1ef139dcafc6cd8705742b93169-744x1039.png"
@@ -1787,10 +1914,12 @@
   "img": "2f15c4508900636e1560fa0e8832aff6b3160d0f-744x1039.png"
  },
  "lucian, gunslinger": {
-  "img": "2dfb106d7c85235436d25261195a638e2ab15092-744x1039.png"
+  "img": "2dfb106d7c85235436d25261195a638e2ab15092-744x1039.png",
+  "versions": 2
  },
  "lucian, merciless": {
-  "img": "bc192b6e22e7a277c53f035809c59db4548a0fd5-744x1039.png"
+  "img": "bc192b6e22e7a277c53f035809c59db4548a0fd5-744x1039.png",
+  "versions": 2
  },
  "lulu, whimsical": {
   "img": "defd09480671a1e394725f21b6c3448ebec77913-744x1039.png"
@@ -1799,7 +1928,8 @@
   "img": "7dc31cec93a355ba52b8cf2ca0b232a0edd57586-744x1039.png"
  },
  "lux, crownguard": {
-  "img": "17d0793ad495727e67bb1c94ae0e11cd4705870f-744x1039.png"
+  "img": "17d0793ad495727e67bb1c94ae0e11cd4705870f-744x1039.png",
+  "versions": 2
  },
  "lux, illuminated": {
   "img": "a0d10edf30abb6fde21f5d386e9a7db3c1b0a098-744x1039.png"
@@ -1851,10 +1981,12 @@
   "img": "5508566c8f05f09492148faa803332a731095eb7-744x1039.png"
  },
  "master yi, tempered": {
-  "img": "a21feb3555825392fdb98f868840db3827ad0389-744x1039.png"
+  "img": "a21feb3555825392fdb98f868840db3827ad0389-744x1039.png",
+  "versions": 2
  },
  "master yi, unstoppable": {
-  "img": "8a6d46d701eebaff0850a5b7400816517006d7e9-744x1039.png"
+  "img": "8a6d46d701eebaff0850a5b7400816517006d7e9-744x1039.png",
+  "versions": 2
  },
  "mechanical bandit": {
   "img": "cb2a419b61b6f1e6d138c3c3b07b393a4037237b-744x1039.png"
@@ -1869,10 +2001,12 @@
   "img": "d073247bc2437443d8a9901f089632a15d11e7a0-744x1039.png"
  },
  "mel, defiant soul": {
-  "img": "214567717b4f0156ff06c923e1603234cb52db61-744x1039.png"
+  "img": "214567717b4f0156ff06c923e1603234cb52db61-744x1039.png",
+  "versions": 3
  },
  "mel, newly awakened": {
-  "img": "7d794234d8efef9ad647046d1e2cd3736441899f-744x1039.png"
+  "img": "7d794234d8efef9ad647046d1e2cd3736441899f-744x1039.png",
+  "versions": 2
  },
  "mesmerize": {
   "img": "854ceafc3f20c7e2d38c83170cb73232116f3d58-744x1039.png"
@@ -1884,7 +2018,8 @@
   "img": "30b6e4a44bcadaa53168bd4ac043fbf2136f5eb3-744x1039.png"
  },
  "mind rune": {
-  "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png"
+  "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png",
+  "versions": 5
  },
  "mindsplitter": {
   "img": "8753058698cff6455da6cccd13a7fe901a164051-744x1039.png"
@@ -1903,10 +2038,12 @@
   "img": "fb2e82cca7aa93c857ed1fe54de7344016779520-744x1039.png"
  },
  "miss fortune, buccaneer": {
-  "img": "e6ff9ad3d6e2b96ff76cda4c7bc75415c1cdcced-744x1039.png"
+  "img": "e6ff9ad3d6e2b96ff76cda4c7bc75415c1cdcced-744x1039.png",
+  "versions": 2
  },
  "miss fortune, captain": {
-  "img": "3c7b219245cd6c6ee835974dd74771bc605289de-744x1039.png"
+  "img": "3c7b219245cd6c6ee835974dd74771bc605289de-744x1039.png",
+  "versions": 2
  },
  "mister root": {
   "img": "c9bb7a8f5a1426a4af9843f2473ee6cc37dd24bd-744x1039.png"
@@ -1940,13 +2077,16 @@
   "img": "33b5ca4e580b94f2056bd884a4a35e8c630920a2-744x1039.png"
  },
  "mordekaiser, dominating": {
-  "img": "43068166258356908b364566abcfc57123e96caa-744x1039.png"
+  "img": "43068166258356908b364566abcfc57123e96caa-744x1039.png",
+  "versions": 2
  },
  "mordekaiser, twice slain": {
-  "img": "66db9510de566ac43157ecdcc96f33b5f553a38d-744x1039.png"
+  "img": "66db9510de566ac43157ecdcc96f33b5f553a38d-744x1039.png",
+  "versions": 2
  },
  "morgana, vindictive": {
-  "img": "04f3ff3a25b08c9af33090e7a533396583f5e433-744x1039.png"
+  "img": "04f3ff3a25b08c9af33090e7a533396583f5e433-744x1039.png",
+  "versions": 2
  },
  "mosstomper": {
   "img": "0ea32d0f6f49c0b48b1ea2cc98fe0a3c540bc9db-744x1039.png"
@@ -1970,7 +2110,8 @@
   "img": "72828b0fe019b2e03069510f781dfa8f5759ac12-744x1039.png"
  },
  "mystic poro": {
-  "img": "11af57d045768e886d05e1c0933b0d57cb1e459d-744x1039.png"
+  "img": "11af57d045768e886d05e1c0933b0d57cb1e459d-744x1039.png",
+  "versions": 2
  },
  "mystic reversal": {
   "img": "298fe91f9d76086b7d77880e11016ed46389b61b-744x1039.png"
@@ -1983,10 +2124,12 @@
   "img": "c65521065700f308689608fc6c4fa8963f3264c0-744x1039.png"
  },
  "nasus, ascended": {
-  "img": "4d9e9cc17be6aebf33ee1db42b515ad87ba8ee8c-744x1039.png"
+  "img": "4d9e9cc17be6aebf33ee1db42b515ad87ba8ee8c-744x1039.png",
+  "versions": 2
  },
  "nasus, guardian of knowledge": {
-  "img": "aa96dbb8b4d72db7e47a72ce652ad542f55bf31d-744x1039.png"
+  "img": "aa96dbb8b4d72db7e47a72ce652ad542f55bf31d-744x1039.png",
+  "versions": 3
  },
  "navori fighting pit": {
   "img": "c03ed3ddf8b764963e4b0745e86a12a5ebcef2a3-1038x744.png",
@@ -2066,19 +2209,24 @@
   "img": "fd883b646d1a3cdb1a03b0c19dc62c92ca552f4f-744x1039.png"
  },
  "order rune": {
-  "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png"
+  "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png",
+  "versions": 5
  },
  "orianna, exquisite": {
-  "img": "3e608c51698b6fb0cc6a00335dbd1bca84f57c73-744x1039.png"
+  "img": "3e608c51698b6fb0cc6a00335dbd1bca84f57c73-744x1039.png",
+  "versions": 2
  },
  "orianna, mechanical marvel": {
-  "img": "00f5a081a085e9c3851daf79d9e39bd378f71fe3-744x1039.png"
+  "img": "00f5a081a085e9c3851daf79d9e39bd378f71fe3-744x1039.png",
+  "versions": 2
  },
  "ornn, blacksmith": {
-  "img": "77b48a28f48f26714f4bcf860379945a2d7186aa-744x1039.png"
+  "img": "77b48a28f48f26714f4bcf860379945a2d7186aa-744x1039.png",
+  "versions": 2
  },
  "ornn, forge god": {
-  "img": "f33c4ea9010ea5f440d4470554845c0ecae2c893-744x1039.png"
+  "img": "f33c4ea9010ea5f440d4470554845c0ecae2c893-744x1039.png",
+  "versions": 2
  },
  "ornns forge": {
   "img": "c79847d59509cb867693d80b9fb36736e023c32c-744x1039.png",
@@ -2101,7 +2249,8 @@
  },
  "packed amphitheater": {
   "img": "f4b396780dd7a5aa1be43f763265f308ee0fe665-1039x744.png",
-  "land": true
+  "land": true,
+  "versions": 2
  },
  "pakaa cub": {
   "img": "156a66d7d44165367cc5a470fb35c86f337f9429-744x1039.png"
@@ -2180,13 +2329,16 @@
   "img": "3fc86ed4d23604dbb3c7de211eb6a9c36bd9176d-744x1039.png"
  },
  "plundering poro": {
-  "img": "4ff9e6c73f67b505e50ec2f5f513292fe5b20b95-744x1039.png"
+  "img": "4ff9e6c73f67b505e50ec2f5f513292fe5b20b95-744x1039.png",
+  "versions": 2
  },
  "poppy, defender of the meek": {
-  "img": "1a75c5322b2179e772af83b1fd16fed864c5bf24-744x1039.png"
+  "img": "1a75c5322b2179e772af83b1fd16fed864c5bf24-744x1039.png",
+  "versions": 2
  },
  "poppy, paragon": {
-  "img": "ef8a8434e1a4c4262dd97213741a4b126cb1449b-744x1039.png"
+  "img": "ef8a8434e1a4c4262dd97213741a4b126cb1449b-744x1039.png",
+  "versions": 2
  },
  "poro herder": {
   "img": "166b718a8517fcceac7e7d4f6acbc4fa0bbc2c55-744x1039.png"
@@ -2204,7 +2356,8 @@
   "img": "f26462174fd01407f25f7d49a70862d2b9af35cc-744x1039.png"
  },
  "pouty poro": {
-  "img": "d541bf3bcb5aa3ad0d48d87f5753569b72ac426f-744x1039.png"
+  "img": "d541bf3bcb5aa3ad0d48d87f5753569b72ac426f-744x1039.png",
+  "versions": 2
  },
  "power nexus": {
   "img": "99f163cee9af5261902be5546ec8b8b26d159b6f-744x1039.png",
@@ -2254,10 +2407,12 @@
   "img": "03b9a8e704e0f09b686d89d4c2d79f100f212b0f-744x1039.png"
  },
  "pyke, dockside butcher": {
-  "img": "e0ce05148d7368070bcc8c0a43f66ece0834653a-744x1039.png"
+  "img": "e0ce05148d7368070bcc8c0a43f66ece0834653a-744x1039.png",
+  "versions": 2
  },
  "pyke, returned": {
-  "img": "2eaa5396b1cac9b245bde5a56b87314f8ae76a38-744x1039.png"
+  "img": "2eaa5396b1cac9b245bde5a56b87314f8ae76a38-744x1039.png",
+  "versions": 2
  },
  "qiyana, victorious": {
   "img": "90d1a07ef0c6c8282e6eee77e479254f50752eb2-744x1039.png"
@@ -2348,7 +2503,8 @@
   "img": "763604237b4b59df5df98f61528be2233b850dd5-744x1039.png"
  },
  "red brambleback": {
-  "img": "14e9d009985f6a0d8ab63416aee7570ede42c657-744x1039.png"
+  "img": "14e9d009985f6a0d8ab63416aee7570ede42c657-744x1039.png",
+  "versions": 2
  },
  "reflection": {
   "img": "80327b196c59841a67a65327974a93223a3c541a-744x1039.png"
@@ -2357,10 +2513,12 @@
   "img": "5bb4ce960c7636dac103c560a2e2f4e32f9d5390-744x1039.png"
  },
  "reksai, breacher": {
-  "img": "999e2d25ea32da971e7b99b6e75558286c17949e-744x1039.png"
+  "img": "999e2d25ea32da971e7b99b6e75558286c17949e-744x1039.png",
+  "versions": 2
  },
  "reksai, swarm queen": {
-  "img": "5470aaad3bdb7ff5d2e605b07d93cedb7254c54d-744x1039.png"
+  "img": "5470aaad3bdb7ff5d2e605b07d93cedb7254c54d-744x1039.png",
+  "versions": 2
  },
  "relentless pursuit": {
   "img": "48754730486abefdb56221d0760b9c963aae7c09-744x1039.png"
@@ -2375,25 +2533,31 @@
   "img": "0bfd45446d5ffb816438ae2668ad4e5b7f188ad3-744x1039.png"
  },
  "renata glasc, industrialist": {
-  "img": "edacb8a82d840f2fe46233de9157319a1dc6361a-744x1039.png"
+  "img": "edacb8a82d840f2fe46233de9157319a1dc6361a-744x1039.png",
+  "versions": 2
  },
  "renata glasc, mastermind": {
-  "img": "be8f7e08562c076e8947aafc3ecd202051d17c02-744x1039.png"
+  "img": "be8f7e08562c076e8947aafc3ecd202051d17c02-744x1039.png",
+  "versions": 2
  },
  "renekton, brute": {
-  "img": "0b4340e30e46f1784b31b9a110903825b7428a94-744x1039.png"
+  "img": "0b4340e30e46f1784b31b9a110903825b7428a94-744x1039.png",
+  "versions": 3
  },
  "renekton, rage fueled": {
-  "img": "2f6eb3e8328048ad52617c8639ecbe2c287efa36-744x1039.png"
+  "img": "2f6eb3e8328048ad52617c8639ecbe2c287efa36-744x1039.png",
+  "versions": 2
  },
  "rengar, pouncing": {
   "img": "e24eb3fb835c4762479da5608b018785ef22e02c-744x1039.png"
  },
  "rengar, trophy hunter": {
-  "img": "8e159fd8aa9bb349e32bda6a10b0178cc28ca8dd-744x1039.png"
+  "img": "8e159fd8aa9bb349e32bda6a10b0178cc28ca8dd-744x1039.png",
+  "versions": 3
  },
  "rengar, unseen": {
-  "img": "80c7d1c62301dd6e3ced910156f3fdeb8d34a621-744x1039.png"
+  "img": "80c7d1c62301dd6e3ced910156f3fdeb8d34a621-744x1039.png",
+  "versions": 2
  },
  "repair specialist": {
   "img": "b1ef578e372e64afbce717384fb8a3b7fd841fc8-744x1039.png"
@@ -2426,7 +2590,8 @@
   "img": "864d9f8992db7f9a9e795d9438d941ca564ddde7-744x1039.png"
  },
  "rift herald": {
-  "img": "4da94f3af92222bebe7be49197ef8d840772d73d-744x1039.png"
+  "img": "4da94f3af92222bebe7be49197ef8d840772d73d-744x1039.png",
+  "versions": 2
  },
  "right of conquest": {
   "img": "2467e43f316e8700ad43b66e3b5d490f3f9d3cea-744x1039.png"
@@ -2449,13 +2614,16 @@
   "land": true
  },
  "riven, broken blade": {
-  "img": "0c9ac0da1c144f46a1e0c5423f51f9b8f6ba295b-744x1039.png"
+  "img": "0c9ac0da1c144f46a1e0c5423f51f9b8f6ba295b-744x1039.png",
+  "versions": 2
  },
  "riven, deserter": {
-  "img": "59c080321a697164c9eeb6f0ad297ff0d0b85808-744x1039.png"
+  "img": "59c080321a697164c9eeb6f0ad297ff0d0b85808-744x1039.png",
+  "versions": 2
  },
  "riven, shattered": {
-  "img": "8c16a53ee243e468f3c337de4354668665f3b386-744x1039.png"
+  "img": "8c16a53ee243e468f3c337de4354668665f3b386-744x1039.png",
+  "versions": 2
  },
  "rocket barrage": {
   "img": "0378f9adf9df08fed264fdd217ce0e94c3f611cb-744x1039.png"
@@ -2484,10 +2652,12 @@
   "img": "05fc9613bd3a3c3c5002ff1d7d665b37fd18dcb7-744x1039.png"
  },
  "rumble, hotheaded": {
-  "img": "e211311ecb1475e87d3d94eba4a6774b4e900091-744x1039.png"
+  "img": "e211311ecb1475e87d3d94eba4a6774b4e900091-744x1039.png",
+  "versions": 2
  },
  "rumble, scrapper": {
-  "img": "6528aa0656cac59ff7299bc8bdac371238038080-744x1039.png"
+  "img": "6528aa0656cac59ff7299bc8bdac371238038080-744x1039.png",
+  "versions": 2
  },
  "rune prison": {
   "img": "21867baeaced3c22cda5f40f6b6c9a8dad4b7042-744x1039.png"
@@ -2566,22 +2736,28 @@
   "img": "0ef7f1de2bc7845f5e3dace1634c6c58a8765452-744x1039.png"
  },
  "seal of discord": {
-  "img": "dd8433e77e46ca77aaf0be35d1774218d9a2f037-744x1039.png"
+  "img": "dd8433e77e46ca77aaf0be35d1774218d9a2f037-744x1039.png",
+  "versions": 2
  },
  "seal of focus": {
-  "img": "288c300c4e4cb10ecfe6c3cbb543d0636b306852-744x1039.png"
+  "img": "288c300c4e4cb10ecfe6c3cbb543d0636b306852-744x1039.png",
+  "versions": 2
  },
  "seal of insight": {
-  "img": "9ee0dc0221f83d569e0f458374e40f7238f306c2-744x1039.png"
+  "img": "9ee0dc0221f83d569e0f458374e40f7238f306c2-744x1039.png",
+  "versions": 2
  },
  "seal of rage": {
-  "img": "fbdd14adb40b0ca46b89f476a356fa21413d812e-744x1039.png"
+  "img": "fbdd14adb40b0ca46b89f476a356fa21413d812e-744x1039.png",
+  "versions": 2
  },
  "seal of strength": {
-  "img": "415644b2798348e3d7198ec900cc40aaa4eb8bdf-744x1039.png"
+  "img": "415644b2798348e3d7198ec900cc40aaa4eb8bdf-744x1039.png",
+  "versions": 2
  },
  "seal of unity": {
-  "img": "e6fbd41d69bc0d235ea7993d2e9fa74e75e17dff-744x1039.png"
+  "img": "e6fbd41d69bc0d235ea7993d2e9fa74e75e17dff-744x1039.png",
+  "versions": 2
  },
  "seat of power": {
   "img": "6b67d210bbeba6d4bbe232563e5c0377a8d5521c-744x1039.png",
@@ -2594,10 +2770,12 @@
   "img": "ad1793554440d8d5017eadc565ca6c787a969de1-744x1039.png"
  },
  "seraphine, inspiring": {
-  "img": "60e0711c64958cc3a59a3bd3bf4c013758b1b92b-744x1039.png"
+  "img": "60e0711c64958cc3a59a3bd3bf4c013758b1b92b-744x1039.png",
+  "versions": 2
  },
  "seraphine, not alone": {
-  "img": "756f0d5d9e83ba0ebcfaf1b69055fdc29458b084-744x1039.png"
+  "img": "756f0d5d9e83ba0ebcfaf1b69055fdc29458b084-744x1039.png",
+  "versions": 3
  },
  "serene ascetic": {
   "img": "7acc2f9fcdec5d2649e4a50dc3c96aeb31b87916-744x1039.png"
@@ -2606,10 +2784,12 @@
   "img": "9498c8146745124fc45a7b55184854a9c9da21f5-744x1039.png"
  },
  "sett, brawler": {
-  "img": "00ddd4d478f2e49e18a60ed67f4d1452041b7da3-744x1039.png"
+  "img": "00ddd4d478f2e49e18a60ed67f4d1452041b7da3-744x1039.png",
+  "versions": 5
  },
  "sett, kingpin": {
-  "img": "bd43f1dcef824b66f1af994b59b961fc3705f9c3-744x1039.png"
+  "img": "bd43f1dcef824b66f1af994b59b961fc3705f9c3-744x1039.png",
+  "versions": 3
  },
  "shadow": {
   "img": "690ee4937b3926810d8ed814afd14d4d9e98b13e-744x1039.png"
@@ -2658,10 +2838,12 @@
   "img": "25f3a9fa33201278ebf475b2d02dae8c0c0cb20c-744x1039.png"
  },
  "shen, leader of the kinkou order": {
-  "img": "b227d9f9abc6f165beffba4eaf3b5819cf06eab4-744x1039.png"
+  "img": "b227d9f9abc6f165beffba4eaf3b5819cf06eab4-744x1039.png",
+  "versions": 2
  },
  "shen, scourge of shadows": {
-  "img": "bbe849918c7f4189379ae8957dd427a3f272a1a6-744x1039.png"
+  "img": "bbe849918c7f4189379ae8957dd427a3f272a1a6-744x1039.png",
+  "versions": 3
  },
  "shepherds heirloom": {
   "img": "fadd95487f164f60c9ad08a457f11170c6afa420-744x1039.png"
@@ -2719,10 +2901,12 @@
   "img": "742967b3e85f51b242fc04b8db4c4e3cd7b88672-744x1039.png"
  },
  "sivir, ambitious": {
-  "img": "bd3f242c9ca59cfc2d7dc5b146877c66bb310bb7-744x1039.png"
+  "img": "bd3f242c9ca59cfc2d7dc5b146877c66bb310bb7-744x1039.png",
+  "versions": 2
  },
  "sivir, mercenary": {
-  "img": "cb07b4adc6e301fae973ab13156028390facbad2-744x1039.png"
+  "img": "cb07b4adc6e301fae973ab13156028390facbad2-744x1039.png",
+  "versions": 2
  },
  "sky cruiser": {
   "img": "4a99fbe995f6d5d71c1c46e1c38f64a9f9d7c3e9-744x1039.png"
@@ -2770,10 +2954,12 @@
   "img": "1aaf389ca46bd9122233aadcfd23fee8f9cdfdc9-744x1039.png"
  },
  "sona, harmonious": {
-  "img": "8582f6430821fb912fcb3619c5ce9405f254cb2f-744x1039.png"
+  "img": "8582f6430821fb912fcb3619c5ce9405f254cb2f-744x1039.png",
+  "versions": 2
  },
  "soraka, wanderer": {
-  "img": "91fd5050b8caded842ce22c1e473f237cd991efd-744x1039.png"
+  "img": "91fd5050b8caded842ce22c1e473f237cd991efd-744x1039.png",
+  "versions": 3
  },
  "soul harvest": {
   "img": "baee7644d00219dfa4160d59e6f6e78e55f5e619-744x1039.png"
@@ -2815,7 +3001,8 @@
   "img": "b8d59d015d6b8e15822b360447fcb364e14d550f-744x1039.png"
  },
  "sprite": {
-  "img": "055892752559d2d3d32e76f491a7a0b540e1a669-744x1039.png"
+  "img": "055892752559d2d3d32e76f491a7a0b540e1a669-744x1039.png",
+  "versions": 2
  },
  "sprite burst": {
   "img": "4427ceffae1c3e7b012167461ce7c080bb2c1fe4-744x1039.png"
@@ -2944,7 +3131,8 @@
   "img": "bc254398dfb5db217327b56862011a2fd6020789-744x1039.png"
  },
  "swain, visionary": {
-  "img": "66d8ec4322d6734719451bb3e004b7d2ec71af87-744x1039.png"
+  "img": "66d8ec4322d6734719451bb3e004b7d2ec71af87-744x1039.png",
+  "versions": 2
  },
  "switcheroo": {
   "img": "a4338f495feff5eee46d5349b5fded5e35e76176-744x1039.png"
@@ -2975,10 +3163,12 @@
   "img": "65f69ca9a1087deb12e91fb6fdee7b6efd0c088f-744x1039.png"
  },
  "teemo, scout": {
-  "img": "ca8a2e11dd78dd09ad1c9ad3a23e5699254b947e-744x1039.png"
+  "img": "ca8a2e11dd78dd09ad1c9ad3a23e5699254b947e-744x1039.png",
+  "versions": 2
  },
  "teemo, strategist": {
-  "img": "b05f31bf744972983f61a9f5801b4ffd68fb9ebf-744x1039.png"
+  "img": "b05f31bf744972983f61a9f5801b4ffd68fb9ebf-744x1039.png",
+  "versions": 4
  },
  "temporal breach": {
   "img": "7c670dc3d997c52b90d67043989b53c67a72f4c4-744x1039.png"
@@ -3215,7 +3405,8 @@
   "land": true
  },
  "vayne, hunter": {
-  "img": "b38a22e6f4bfaa8589f32754a7466fe5214e81b5-744x1039.png"
+  "img": "b38a22e6f4bfaa8589f32754a7466fe5214e81b5-744x1039.png",
+  "versions": 3
  },
  "veiled temple": {
   "img": "7128008595d043f3d9a8facc33a3b07bdc9553de-744x1039.png",
@@ -3225,37 +3416,46 @@
   "img": "a21e2ffee47ecdd1575bf48edb8c2a84722cc6b9-744x1039.png"
  },
  "veteran poro": {
-  "img": "54b8aa5aa80e74e0c545d4c484353c5b9e78bdfc-744x1039.png"
+  "img": "54b8aa5aa80e74e0c545d4c484353c5b9e78bdfc-744x1039.png",
+  "versions": 2
  },
  "vex, apathetic": {
-  "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png"
+  "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png",
+  "versions": 2
  },
  "vex, cheerless": {
   "img": "e9025578c7b5845a1a9c9a83e045bcbe71a76e71-744x1039.png"
  },
  "vex, mocking": {
-  "img": "ed2c20de6ceb7ff23f62ccb28a49fd305c5b15b7-744x1039.png"
+  "img": "ed2c20de6ceb7ff23f62ccb28a49fd305c5b15b7-744x1039.png",
+  "versions": 2
  },
  "vi, destructive": {
-  "img": "7ab52254ac49b8853fc7ae65b03aaee3f8c5994a-744x1039.png"
+  "img": "7ab52254ac49b8853fc7ae65b03aaee3f8c5994a-744x1039.png",
+  "versions": 2
  },
  "vi, hotheaded": {
-  "img": "03a55e8d494d7efe20da792365161f5c43c20779-744x1039.png"
+  "img": "03a55e8d494d7efe20da792365161f5c43c20779-744x1039.png",
+  "versions": 2
  },
  "vi, peacekeeper": {
-  "img": "51610bbdecd77b15f58b9a968611e536ebdf445e-744x1039.png"
+  "img": "51610bbdecd77b15f58b9a968611e536ebdf445e-744x1039.png",
+  "versions": 2
  },
  "vicious snapjaws": {
   "img": "99845de971eb165c7a6bb424050cd9a29b45b548-744x1039.png"
  },
  "viktor, innovator": {
-  "img": "35be0b10f13611b4f5d828f2a79001036ab57ba1-744x1039.png"
+  "img": "35be0b10f13611b4f5d828f2a79001036ab57ba1-744x1039.png",
+  "versions": 3
  },
  "viktor, leader": {
-  "img": "ab390d6d074c3f07abba000cc166faa1796ec464-744x1039.png"
+  "img": "ab390d6d074c3f07abba000cc166faa1796ec464-744x1039.png",
+  "versions": 2
  },
  "vilemaw": {
-  "img": "cb6dde0284f9ef84cbc9c0f07d2e7aac2fe6f919-744x1039.png"
+  "img": "cb6dde0284f9ef84cbc9c0f07d2e7aac2fe6f919-744x1039.png",
+  "versions": 2
  },
  "vilemaws lair": {
   "img": "f374b90a0bec11a5f423e7d4ebd869ab1a146471-1038x744.png",
@@ -3281,10 +3481,12 @@
   "img": "5b64b63c6be58ff3c33c7fb3c2dcb168d64e287e-744x1039.png"
  },
  "volibear, furious": {
-  "img": "c9165d49b8caae9a856433cd5151e8b368eb80b5-744x1039.png"
+  "img": "c9165d49b8caae9a856433cd5151e8b368eb80b5-744x1039.png",
+  "versions": 2
  },
  "volibear, imposing": {
-  "img": "bcb15f95f4a72f8b070a3b1cd54e6482fe1a4b3e-744x1039.png"
+  "img": "bcb15f95f4a72f8b070a3b1cd54e6482fe1a4b3e-744x1039.png",
+  "versions": 2
  },
  "voracious gromp": {
   "img": "3c006b8c9aa4581ad90c258cc6cfac9098d3c296-744x1039.png"
@@ -3372,16 +3574,19 @@
   "img": "715d5bb52fc8ce0886b28f1c15fe89457e504fc9-744x1039.png"
  },
  "yasuo, remorseful": {
-  "img": "1643a6c93626884c93363557e1a483642bda6c45-744x1039.png"
+  "img": "1643a6c93626884c93363557e1a483642bda6c45-744x1039.png",
+  "versions": 2
  },
  "yasuo, windrider": {
-  "img": "f5ba378ce4dad16d17e001814e091d5f484f2681-744x1039.png"
+  "img": "f5ba378ce4dad16d17e001814e091d5f484f2681-744x1039.png",
+  "versions": 4
  },
  "yeti brawler": {
   "img": "38b59ae384ef6df8c94d5c51418101b2630b43a7-744x1039.png"
  },
  "yone, blademaster": {
-  "img": "0e8efd9af74b65170e04eed45844e6d7e2c4d70b-744x1039.png"
+  "img": "0e8efd9af74b65170e04eed45844e6d7e2c4d70b-744x1039.png",
+  "versions": 4
  },
  "yordle explorer": {
   "img": "556b20c8c605545f13a8990dca36586a287ebb29-744x1039.png"
@@ -3400,10 +3605,12 @@
   "img": "0f4e8258e3920e4a4654cfe74faf8c266f2aa5dd-744x1039.png"
  },
  "zed, from the shadows": {
-  "img": "06793f17adbd827e468db40d644eb273a3932c7e-744x1039.png"
+  "img": "06793f17adbd827e468db40d644eb273a3932c7e-744x1039.png",
+  "versions": 3
  },
  "zed, without a sound": {
-  "img": "be97ca6a33e25b85a04ec1b3a163b31f141776cf-744x1039.png"
+  "img": "be97ca6a33e25b85a04ec1b3a163b31f141776cf-744x1039.png",
+  "versions": 2
  },
  "zenith blade": {
   "img": "a572f0bc3ed1bd47c5759d36f5b951b15338e57e-744x1039.png"
@@ -3421,10 +3628,12 @@
   "img": "dc38172c56f838b407fc9f170ba973da32d7cd4d-744x1039.png"
  },
  "ziggs, explosive": {
-  "img": "f0c1f1f3b69b31a69f9637ece841b5ee1029cdd3-744x1039.png"
+  "img": "f0c1f1f3b69b31a69f9637ece841b5ee1029cdd3-744x1039.png",
+  "versions": 2
  },
  "ziggs, short-fused": {
-  "img": "9df0d347bcfc0593cb724258ee07a1208c620848-744x1039.png"
+  "img": "9df0d347bcfc0593cb724258ee07a1208c620848-744x1039.png",
+  "versions": 2
  },
  "zilean, time mage": {
   "img": "2a3165b43bd9878c0eb519bc25d370064aacac35-744x1039.png"

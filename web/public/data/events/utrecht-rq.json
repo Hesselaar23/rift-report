@@ -578,7 +578,8 @@
     {
      "n": 1,
      "name": "Vi, Peacekeeper",
-     "img": "51610bbdecd77b15f58b9a968611e536ebdf445e-744x1039.png"
+     "img": "51610bbdecd77b15f58b9a968611e536ebdf445e-744x1039.png",
+     "versions": 2
     }
    ],
    "battlefields": [
@@ -605,12 +606,14 @@
     {
      "n": 7,
      "name": "Calm Rune",
-     "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png"
+     "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png",
+     "versions": 5
     },
     {
      "n": 5,
      "name": "Order Rune",
-     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png"
+     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -637,7 +640,8 @@
     {
      "n": 1,
      "name": "Vi, Peacekeeper",
-     "img": "51610bbdecd77b15f58b9a968611e536ebdf445e-744x1039.png"
+     "img": "51610bbdecd77b15f58b9a968611e536ebdf445e-744x1039.png",
+     "versions": 2
     }
    ],
    "id": "utrecht-rq-39",
@@ -743,7 +747,8 @@
     {
      "n": 2,
      "name": "Vi, Peacekeeper",
-     "img": "51610bbdecd77b15f58b9a968611e536ebdf445e-744x1039.png"
+     "img": "51610bbdecd77b15f58b9a968611e536ebdf445e-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -780,12 +785,14 @@
     {
      "n": 5,
      "name": "Mind Rune",
-     "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png"
+     "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png",
+     "versions": 5
     },
     {
      "n": 7,
      "name": "Order Rune",
-     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png"
+     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -908,7 +915,8 @@
     {
      "n": 3,
      "name": "Rengar, Trophy Hunter",
-     "img": "8e159fd8aa9bb349e32bda6a10b0178cc28ca8dd-744x1039.png"
+     "img": "8e159fd8aa9bb349e32bda6a10b0178cc28ca8dd-744x1039.png",
+     "versions": 3
     },
     {
      "n": 1,
@@ -928,7 +936,8 @@
     {
      "n": 1,
      "name": "Vi, Peacekeeper",
-     "img": "51610bbdecd77b15f58b9a968611e536ebdf445e-744x1039.png"
+     "img": "51610bbdecd77b15f58b9a968611e536ebdf445e-744x1039.png",
+     "versions": 2
     }
    ],
    "battlefields": [
@@ -955,12 +964,14 @@
     {
      "n": 7,
      "name": "Body Rune",
-     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png"
+     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png",
+     "versions": 5
     },
     {
      "n": 5,
      "name": "Order Rune",
-     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png"
+     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -977,7 +988,8 @@
     {
      "n": 2,
      "name": "Lucian, Merciless",
-     "img": "bc192b6e22e7a277c53f035809c59db4548a0fd5-744x1039.png"
+     "img": "bc192b6e22e7a277c53f035809c59db4548a0fd5-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -987,7 +999,8 @@
     {
      "n": 1,
      "name": "Vi, Peacekeeper",
-     "img": "51610bbdecd77b15f58b9a968611e536ebdf445e-744x1039.png"
+     "img": "51610bbdecd77b15f58b9a968611e536ebdf445e-744x1039.png",
+     "versions": 2
     }
    ],
    "id": "utrecht-rq-37",
@@ -1053,7 +1066,8 @@
     {
      "n": 1,
      "name": "Kha'Zix, Mutating Horror",
-     "img": "8306abc5ffce45add8c75c2e215162b2d1aed320-744x1039.png"
+     "img": "8306abc5ffce45add8c75c2e215162b2d1aed320-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -1108,7 +1122,8 @@
     {
      "n": 2,
      "name": "Vex, Apathetic",
-     "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png"
+     "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png",
+     "versions": 2
     }
    ],
    "battlefields": [
@@ -1135,12 +1150,14 @@
     {
      "n": 7,
      "name": "Chaos Rune",
-     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png"
+     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png",
+     "versions": 5
     },
     {
      "n": 5,
      "name": "Mind Rune",
-     "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png"
+     "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -1213,7 +1230,8 @@
     {
      "n": 2,
      "name": "Daring Poro",
-     "img": "41dee7ec46124c261352595cfbd8a6d38d32b947-744x1039.png"
+     "img": "41dee7ec46124c261352595cfbd8a6d38d32b947-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -1243,7 +1261,8 @@
     {
      "n": 3,
      "name": "Pyke, Dockside Butcher",
-     "img": "e0ce05148d7368070bcc8c0a43f66ece0834653a-744x1039.png"
+     "img": "e0ce05148d7368070bcc8c0a43f66ece0834653a-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -1258,7 +1277,8 @@
     {
      "n": 2,
      "name": "Vi, Peacekeeper",
-     "img": "51610bbdecd77b15f58b9a968611e536ebdf445e-744x1039.png"
+     "img": "51610bbdecd77b15f58b9a968611e536ebdf445e-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -1290,12 +1310,14 @@
     {
      "n": 7,
      "name": "Fury Rune",
-     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png"
+     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png",
+     "versions": 5
     },
     {
      "n": 5,
      "name": "Order Rune",
-     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png"
+     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -1322,7 +1344,8 @@
     {
      "n": 1,
      "name": "Vi, Destructive",
-     "img": "7ab52254ac49b8853fc7ae65b03aaee3f8c5994a-744x1039.png"
+     "img": "7ab52254ac49b8853fc7ae65b03aaee3f8c5994a-744x1039.png",
+     "versions": 2
     }
    ],
    "id": "utrecht-rq-35",
@@ -1403,7 +1426,8 @@
     {
      "n": 2,
      "name": "Seal of Unity",
-     "img": "e6fbd41d69bc0d235ea7993d2e9fa74e75e17dff-744x1039.png"
+     "img": "e6fbd41d69bc0d235ea7993d2e9fa74e75e17dff-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -1423,7 +1447,8 @@
     {
      "n": 2,
      "name": "Vi, Peacekeeper",
-     "img": "51610bbdecd77b15f58b9a968611e536ebdf445e-744x1039.png"
+     "img": "51610bbdecd77b15f58b9a968611e536ebdf445e-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -1455,12 +1480,14 @@
     {
      "n": 4,
      "name": "Fury Rune",
-     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png"
+     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png",
+     "versions": 5
     },
     {
      "n": 8,
      "name": "Order Rune",
-     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png"
+     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -1492,7 +1519,8 @@
     {
      "n": 1,
      "name": "Vi, Peacekeeper",
-     "img": "51610bbdecd77b15f58b9a968611e536ebdf445e-744x1039.png"
+     "img": "51610bbdecd77b15f58b9a968611e536ebdf445e-744x1039.png",
+     "versions": 2
     }
    ],
    "id": "utrecht-rq-34",
@@ -1563,7 +1591,8 @@
     {
      "n": 3,
      "name": "Lonely Poro",
-     "img": "f5ab933035b7a6d6bb1d35c10c13f58c7fbf3398-744x1039.png"
+     "img": "f5ab933035b7a6d6bb1d35c10c13f58c7fbf3398-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -1583,7 +1612,8 @@
     {
      "n": 3,
      "name": "Rengar, Trophy Hunter",
-     "img": "8e159fd8aa9bb349e32bda6a10b0178cc28ca8dd-744x1039.png"
+     "img": "8e159fd8aa9bb349e32bda6a10b0178cc28ca8dd-744x1039.png",
+     "versions": 3
     },
     {
      "n": 2,
@@ -1630,12 +1660,14 @@
     {
      "n": 7,
      "name": "Body Rune",
-     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png"
+     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png",
+     "versions": 5
     },
     {
      "n": 5,
      "name": "Calm Rune",
-     "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png"
+     "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -1728,7 +1760,8 @@
     {
      "n": 3,
      "name": "Kai'Sa, Survivor",
-     "img": "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png"
+     "img": "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png",
+     "versions": 3
     },
     {
      "n": 3,
@@ -1768,7 +1801,8 @@
     {
      "n": 2,
      "name": "Vex, Apathetic",
-     "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png"
+     "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png",
+     "versions": 2
     }
    ],
    "battlefields": [
@@ -1795,12 +1829,14 @@
     {
      "n": 5,
      "name": "Chaos Rune",
-     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png"
+     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png",
+     "versions": 5
     },
     {
      "n": 7,
      "name": "Fury Rune",
-     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png"
+     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -1822,7 +1858,8 @@
     {
      "n": 1,
      "name": "Kha'Zix, Mutating Horror",
-     "img": "8306abc5ffce45add8c75c2e215162b2d1aed320-744x1039.png"
+     "img": "8306abc5ffce45add8c75c2e215162b2d1aed320-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -1908,7 +1945,8 @@
     {
      "n": 2,
      "name": "Rift Herald",
-     "img": "4da94f3af92222bebe7be49197ef8d840772d73d-744x1039.png"
+     "img": "4da94f3af92222bebe7be49197ef8d840772d73d-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -1933,7 +1971,8 @@
     {
      "n": 3,
      "name": "Vi, Peacekeeper",
-     "img": "51610bbdecd77b15f58b9a968611e536ebdf445e-744x1039.png"
+     "img": "51610bbdecd77b15f58b9a968611e536ebdf445e-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -1965,12 +2004,14 @@
     {
      "n": 4,
      "name": "Mind Rune",
-     "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png"
+     "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png",
+     "versions": 5
     },
     {
      "n": 8,
      "name": "Order Rune",
-     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png"
+     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -1987,7 +2028,8 @@
     {
      "n": 1,
      "name": "LeBlanc, Everywhere at Once",
-     "img": "a0389576206b1e750a0852c6ff46efd2646d47da-744x1039.png"
+     "img": "a0389576206b1e750a0852c6ff46efd2646d47da-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -2053,7 +2095,8 @@
     {
      "n": 3,
      "name": "Elder Dragon",
-     "img": "fcf578e447d4e2785c8b25f3c39928b98e7b44ca-744x1039.png"
+     "img": "fcf578e447d4e2785c8b25f3c39928b98e7b44ca-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -2093,7 +2136,8 @@
     {
      "n": 3,
      "name": "Rengar, Trophy Hunter",
-     "img": "8e159fd8aa9bb349e32bda6a10b0178cc28ca8dd-744x1039.png"
+     "img": "8e159fd8aa9bb349e32bda6a10b0178cc28ca8dd-744x1039.png",
+     "versions": 3
     },
     {
      "n": 3,
@@ -2135,12 +2179,14 @@
     {
      "n": 6,
      "name": "Body Rune",
-     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png"
+     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png",
+     "versions": 5
     },
     {
      "n": 6,
      "name": "Fury Rune",
-     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png"
+     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -2213,7 +2259,8 @@
     {
      "n": 3,
      "name": "Elder Dragon",
-     "img": "fcf578e447d4e2785c8b25f3c39928b98e7b44ca-744x1039.png"
+     "img": "fcf578e447d4e2785c8b25f3c39928b98e7b44ca-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -2295,12 +2342,14 @@
     {
      "n": 6,
      "name": "Body Rune",
-     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png"
+     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png",
+     "versions": 5
     },
     {
      "n": 6,
      "name": "Chaos Rune",
-     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png"
+     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -2458,7 +2507,8 @@
     {
      "n": 1,
      "name": "Vex, Apathetic",
-     "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png"
+     "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png",
+     "versions": 2
     }
    ],
    "battlefields": [
@@ -2485,12 +2535,14 @@
     {
      "n": 6,
      "name": "Calm Rune",
-     "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png"
+     "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png",
+     "versions": 5
     },
     {
      "n": 6,
      "name": "Chaos Rune",
-     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png"
+     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -2522,7 +2574,8 @@
     {
      "n": 1,
      "name": "Vex, Apathetic",
-     "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png"
+     "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -2563,7 +2616,8 @@
     {
      "n": 1,
      "name": "Darius, Trifarian",
-     "img": "bf7a4900fd2296972c1305a4707c23860bb0522e-744x1039.png"
+     "img": "bf7a4900fd2296972c1305a4707c23860bb0522e-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -2588,7 +2642,8 @@
     {
      "n": 3,
      "name": "Kai'Sa, Survivor",
-     "img": "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png"
+     "img": "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png",
+     "versions": 3
     },
     {
      "n": 3,
@@ -2613,12 +2668,14 @@
     {
      "n": 3,
      "name": "Pyke, Dockside Butcher",
-     "img": "e0ce05148d7368070bcc8c0a43f66ece0834653a-744x1039.png"
+     "img": "e0ce05148d7368070bcc8c0a43f66ece0834653a-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
      "name": "Rengar, Trophy Hunter",
-     "img": "8e159fd8aa9bb349e32bda6a10b0178cc28ca8dd-744x1039.png"
+     "img": "8e159fd8aa9bb349e32bda6a10b0178cc28ca8dd-744x1039.png",
+     "versions": 3
     },
     {
      "n": 2,
@@ -2655,12 +2712,14 @@
     {
      "n": 8,
      "name": "Body Rune",
-     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png"
+     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png",
+     "versions": 5
     },
     {
      "n": 4,
      "name": "Fury Rune",
-     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png"
+     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -2825,12 +2884,14 @@
     {
      "n": 6,
      "name": "Mind Rune",
-     "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png"
+     "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png",
+     "versions": 5
     },
     {
      "n": 6,
      "name": "Order Rune",
-     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png"
+     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -2842,12 +2903,14 @@
     {
      "n": 1,
      "name": "Fiora, Worthy",
-     "img": "7339e76b7796242a15e97cfddbe04c32d5a05063-744x1039.png"
+     "img": "7339e76b7796242a15e97cfddbe04c32d5a05063-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
      "name": "Renata Glasc, Mastermind",
-     "img": "be8f7e08562c076e8947aafc3ecd202051d17c02-744x1039.png"
+     "img": "be8f7e08562c076e8947aafc3ecd202051d17c02-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -2918,7 +2981,8 @@
     {
      "n": 3,
      "name": "Plundering Poro",
-     "img": "4ff9e6c73f67b505e50ec2f5f513292fe5b20b95-744x1039.png"
+     "img": "4ff9e6c73f67b505e50ec2f5f513292fe5b20b95-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -2990,12 +3054,14 @@
     {
      "n": 5,
      "name": "Calm Rune",
-     "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png"
+     "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png",
+     "versions": 5
     },
     {
      "n": 7,
      "name": "Mind Rune",
-     "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png"
+     "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -3103,7 +3169,8 @@
     {
      "n": 3,
      "name": "Plundering Poro",
-     "img": "4ff9e6c73f67b505e50ec2f5f513292fe5b20b95-744x1039.png"
+     "img": "4ff9e6c73f67b505e50ec2f5f513292fe5b20b95-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -3180,19 +3247,22 @@
     {
      "n": 5,
      "name": "Fury Rune",
-     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png"
+     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png",
+     "versions": 5
     },
     {
      "n": 7,
      "name": "Mind Rune",
-     "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png"
+     "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
     {
      "n": 1,
      "name": "Diana, Lunari",
-     "img": "3e284397713abb21d2c8d9b85202ab65d21689e9-744x1039.png"
+     "img": "3e284397713abb21d2c8d9b85202ab65d21689e9-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -3253,7 +3323,8 @@
     {
      "n": 3,
      "name": "Darius, Trifarian",
-     "img": "bf7a4900fd2296972c1305a4707c23860bb0522e-744x1039.png"
+     "img": "bf7a4900fd2296972c1305a4707c23860bb0522e-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -3273,12 +3344,14 @@
     {
      "n": 2,
      "name": "Jhin, Murderous Artist",
-     "img": "8da724a842cf61cb24c3c02dd99adc93a9222e06-744x1039.png"
+     "img": "8da724a842cf61cb24c3c02dd99adc93a9222e06-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
      "name": "Kai'Sa, Survivor",
-     "img": "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png"
+     "img": "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png",
+     "versions": 3
     },
     {
      "n": 3,
@@ -3328,7 +3401,8 @@
     {
      "n": 2,
      "name": "Vex, Apathetic",
-     "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png"
+     "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png",
+     "versions": 2
     }
    ],
    "battlefields": [
@@ -3355,12 +3429,14 @@
     {
      "n": 6,
      "name": "Chaos Rune",
-     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png"
+     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png",
+     "versions": 5
     },
     {
      "n": 6,
      "name": "Fury Rune",
-     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png"
+     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -3387,7 +3463,8 @@
     {
      "n": 1,
      "name": "Kai'Sa, Survivor",
-     "img": "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png"
+     "img": "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png",
+     "versions": 3
     },
     {
      "n": 2,
@@ -3458,7 +3535,8 @@
     {
      "n": 3,
      "name": "Lucian, Merciless",
-     "img": "bc192b6e22e7a277c53f035809c59db4548a0fd5-744x1039.png"
+     "img": "bc192b6e22e7a277c53f035809c59db4548a0fd5-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -3473,7 +3551,8 @@
     {
      "n": 3,
      "name": "Rengar, Trophy Hunter",
-     "img": "8e159fd8aa9bb349e32bda6a10b0178cc28ca8dd-744x1039.png"
+     "img": "8e159fd8aa9bb349e32bda6a10b0178cc28ca8dd-744x1039.png",
+     "versions": 3
     },
     {
      "n": 2,
@@ -3498,7 +3577,8 @@
     {
      "n": 2,
      "name": "Vex, Apathetic",
-     "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png"
+     "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -3530,12 +3610,14 @@
     {
      "n": 6,
      "name": "Body Rune",
-     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png"
+     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png",
+     "versions": 5
     },
     {
      "n": 6,
      "name": "Chaos Rune",
-     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png"
+     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -3557,7 +3639,8 @@
     {
      "n": 2,
      "name": "Kha'Zix, Mutating Horror",
-     "img": "8306abc5ffce45add8c75c2e215162b2d1aed320-744x1039.png"
+     "img": "8306abc5ffce45add8c75c2e215162b2d1aed320-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -3633,7 +3716,8 @@
     {
      "n": 1,
      "name": "Kha'Zix, Mutating Horror",
-     "img": "8306abc5ffce45add8c75c2e215162b2d1aed320-744x1039.png"
+     "img": "8306abc5ffce45add8c75c2e215162b2d1aed320-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -3688,7 +3772,8 @@
     {
      "n": 1,
      "name": "Vex, Apathetic",
-     "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png"
+     "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -3720,12 +3805,14 @@
     {
      "n": 6,
      "name": "Chaos Rune",
-     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png"
+     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png",
+     "versions": 5
     },
     {
      "n": 6,
      "name": "Mind Rune",
-     "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png"
+     "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -3737,7 +3824,8 @@
     {
      "n": 1,
      "name": "Kha'Zix, Mutating Horror",
-     "img": "8306abc5ffce45add8c75c2e215162b2d1aed320-744x1039.png"
+     "img": "8306abc5ffce45add8c75c2e215162b2d1aed320-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -3798,7 +3886,8 @@
     {
      "n": 3,
      "name": "Elder Dragon",
-     "img": "fcf578e447d4e2785c8b25f3c39928b98e7b44ca-744x1039.png"
+     "img": "fcf578e447d4e2785c8b25f3c39928b98e7b44ca-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -3880,12 +3969,14 @@
     {
      "n": 6,
      "name": "Body Rune",
-     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png"
+     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png",
+     "versions": 5
     },
     {
      "n": 6,
      "name": "Chaos Rune",
-     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png"
+     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -3988,7 +4079,8 @@
     {
      "n": 3,
      "name": "Sona, Harmonious",
-     "img": "8582f6430821fb912fcb3619c5ce9405f254cb2f-744x1039.png"
+     "img": "8582f6430821fb912fcb3619c5ce9405f254cb2f-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -4018,7 +4110,8 @@
     {
      "n": 3,
      "name": "Vex, Apathetic",
-     "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png"
+     "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png",
+     "versions": 2
     }
    ],
    "battlefields": [
@@ -4045,12 +4138,14 @@
     {
      "n": 6,
      "name": "Calm Rune",
-     "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png"
+     "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png",
+     "versions": 5
     },
     {
      "n": 6,
      "name": "Chaos Rune",
-     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png"
+     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -4128,7 +4223,8 @@
     {
      "n": 3,
      "name": "Elder Dragon",
-     "img": "fcf578e447d4e2785c8b25f3c39928b98e7b44ca-744x1039.png"
+     "img": "fcf578e447d4e2785c8b25f3c39928b98e7b44ca-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -4148,12 +4244,14 @@
     {
      "n": 2,
      "name": "Rengar, Trophy Hunter",
-     "img": "8e159fd8aa9bb349e32bda6a10b0178cc28ca8dd-744x1039.png"
+     "img": "8e159fd8aa9bb349e32bda6a10b0178cc28ca8dd-744x1039.png",
+     "versions": 3
     },
     {
      "n": 3,
      "name": "Rift Herald",
-     "img": "4da94f3af92222bebe7be49197ef8d840772d73d-744x1039.png"
+     "img": "4da94f3af92222bebe7be49197ef8d840772d73d-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -4168,7 +4266,8 @@
     {
      "n": 3,
      "name": "Sett, Brawler",
-     "img": "00ddd4d478f2e49e18a60ed67f4d1452041b7da3-744x1039.png"
+     "img": "00ddd4d478f2e49e18a60ed67f4d1452041b7da3-744x1039.png",
+     "versions": 5
     },
     {
      "n": 3,
@@ -4200,12 +4299,14 @@
     {
      "n": 8,
      "name": "Body Rune",
-     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png"
+     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png",
+     "versions": 5
     },
     {
      "n": 4,
      "name": "Order Rune",
-     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png"
+     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -4263,7 +4364,8 @@
     {
      "n": 2,
      "name": "Baron Nashor",
-     "img": "59946969e8d21869c3ffe801a3ffbdd8165a873f-744x1039.png"
+     "img": "59946969e8d21869c3ffe801a3ffbdd8165a873f-744x1039.png",
+     "versions": 3
     },
     {
      "n": 1,
@@ -4278,7 +4380,8 @@
     {
      "n": 1,
      "name": "Darius, Trifarian",
-     "img": "bf7a4900fd2296972c1305a4707c23860bb0522e-744x1039.png"
+     "img": "bf7a4900fd2296972c1305a4707c23860bb0522e-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -4293,7 +4396,8 @@
     {
      "n": 1,
      "name": "Ezreal, Prodigy",
-     "img": "b48d6242ceb84c3eae7109317d51efaf1e56c9c3-744x1039.png"
+     "img": "b48d6242ceb84c3eae7109317d51efaf1e56c9c3-744x1039.png",
+     "versions": 3
     },
     {
      "n": 3,
@@ -4373,7 +4477,8 @@
     {
      "n": 2,
      "name": "Vex, Apathetic",
-     "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png"
+     "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -4405,12 +4510,14 @@
     {
      "n": 6,
      "name": "Chaos Rune",
-     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png"
+     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png",
+     "versions": 5
     },
     {
      "n": 6,
      "name": "Fury Rune",
-     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png"
+     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -4493,7 +4600,8 @@
     {
      "n": 2,
      "name": "Baron Nashor",
-     "img": "59946969e8d21869c3ffe801a3ffbdd8165a873f-744x1039.png"
+     "img": "59946969e8d21869c3ffe801a3ffbdd8165a873f-744x1039.png",
+     "versions": 3
     },
     {
      "n": 3,
@@ -4523,12 +4631,14 @@
     {
      "n": 1,
      "name": "Kha'Zix, Mutating Horror",
-     "img": "8306abc5ffce45add8c75c2e215162b2d1aed320-744x1039.png"
+     "img": "8306abc5ffce45add8c75c2e215162b2d1aed320-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
      "name": "Lonely Poro",
-     "img": "f5ab933035b7a6d6bb1d35c10c13f58c7fbf3398-744x1039.png"
+     "img": "f5ab933035b7a6d6bb1d35c10c13f58c7fbf3398-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -4573,7 +4683,8 @@
     {
      "n": 1,
      "name": "Vex, Apathetic",
-     "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png"
+     "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -4605,12 +4716,14 @@
     {
      "n": 6,
      "name": "Calm Rune",
-     "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png"
+     "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png",
+     "versions": 5
     },
     {
      "n": 6,
      "name": "Chaos Rune",
-     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png"
+     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -4696,7 +4809,8 @@
     {
      "n": 2,
      "name": "Plundering Poro",
-     "img": "4ff9e6c73f67b505e50ec2f5f513292fe5b20b95-744x1039.png"
+     "img": "4ff9e6c73f67b505e50ec2f5f513292fe5b20b95-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -4711,7 +4825,8 @@
     {
      "n": 3,
      "name": "Seal of Focus",
-     "img": "288c300c4e4cb10ecfe6c3cbb543d0636b306852-744x1039.png"
+     "img": "288c300c4e4cb10ecfe6c3cbb543d0636b306852-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -4758,12 +4873,14 @@
     {
      "n": 7,
      "name": "Calm Rune",
-     "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png"
+     "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png",
+     "versions": 5
     },
     {
      "n": 5,
      "name": "Mind Rune",
-     "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png"
+     "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -4836,12 +4953,14 @@
     {
      "n": 3,
      "name": "Kha'Zix, Mutating Horror",
-     "img": "8306abc5ffce45add8c75c2e215162b2d1aed320-744x1039.png"
+     "img": "8306abc5ffce45add8c75c2e215162b2d1aed320-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
      "name": "Pyke, Returned",
-     "img": "2eaa5396b1cac9b245bde5a56b87314f8ae76a38-744x1039.png"
+     "img": "2eaa5396b1cac9b245bde5a56b87314f8ae76a38-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -4891,7 +5010,8 @@
     {
      "n": 3,
      "name": "Vex, Apathetic",
-     "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png"
+     "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png",
+     "versions": 2
     }
    ],
    "battlefields": [
@@ -4918,12 +5038,14 @@
     {
      "n": 6,
      "name": "Chaos Rune",
-     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png"
+     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png",
+     "versions": 5
     },
     {
      "n": 6,
      "name": "Mind Rune",
-     "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png"
+     "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -5031,12 +5153,14 @@
     {
      "n": 3,
      "name": "Pyke, Returned",
-     "img": "2eaa5396b1cac9b245bde5a56b87314f8ae76a38-744x1039.png"
+     "img": "2eaa5396b1cac9b245bde5a56b87314f8ae76a38-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
      "name": "Rek'Sai, Breacher",
-     "img": "999e2d25ea32da971e7b99b6e75558286c17949e-744x1039.png"
+     "img": "999e2d25ea32da971e7b99b6e75558286c17949e-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -5046,12 +5170,14 @@
     {
      "n": 2,
      "name": "Rengar, Unseen",
-     "img": "80c7d1c62301dd6e3ced910156f3fdeb8d34a621-744x1039.png"
+     "img": "80c7d1c62301dd6e3ced910156f3fdeb8d34a621-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
      "name": "Seal of Rage",
-     "img": "fbdd14adb40b0ca46b89f476a356fa21413d812e-744x1039.png"
+     "img": "fbdd14adb40b0ca46b89f476a356fa21413d812e-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -5071,7 +5197,8 @@
     {
      "n": 3,
      "name": "Vex, Apathetic",
-     "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png"
+     "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png",
+     "versions": 2
     }
    ],
    "battlefields": [
@@ -5098,12 +5225,14 @@
     {
      "n": 4,
      "name": "Chaos Rune",
-     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png"
+     "img": "daf23b0deaa5e1a5a5d310b59e9ad25d1bd70363-744x1039.png",
+     "versions": 5
     },
     {
      "n": 8,
      "name": "Fury Rune",
-     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png"
+     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -5171,7 +5300,8 @@
     {
      "n": 2,
      "name": "Azir, Sovereign",
-     "img": "088970936fc800bd2c4b36636734e16c83e1c8f9-744x1039.png"
+     "img": "088970936fc800bd2c4b36636734e16c83e1c8f9-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -5196,7 +5326,8 @@
     {
      "n": 3,
      "name": "Daring Poro",
-     "img": "41dee7ec46124c261352595cfbd8a6d38d32b947-744x1039.png"
+     "img": "41dee7ec46124c261352595cfbd8a6d38d32b947-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -5241,7 +5372,8 @@
     {
      "n": 1,
      "name": "Ivern, Nurturer",
-     "img": "a72b08dd57422d3441df88eb61c000cdb4ac688a-744x1039.png"
+     "img": "a72b08dd57422d3441df88eb61c000cdb4ac688a-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -5266,12 +5398,14 @@
     {
      "n": 1,
      "name": "Vi, Peacekeeper",
-     "img": "51610bbdecd77b15f58b9a968611e536ebdf445e-744x1039.png"
+     "img": "51610bbdecd77b15f58b9a968611e536ebdf445e-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
      "name": "Vilemaw",
-     "img": "cb6dde0284f9ef84cbc9c0f07d2e7aac2fe6f919-744x1039.png"
+     "img": "cb6dde0284f9ef84cbc9c0f07d2e7aac2fe6f919-744x1039.png",
+     "versions": 2
     }
    ],
    "battlefields": [
@@ -5298,12 +5432,14 @@
     {
      "n": 7,
      "name": "Calm Rune",
-     "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png"
+     "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png",
+     "versions": 5
     },
     {
      "n": 5,
      "name": "Order Rune",
-     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png"
+     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -5330,7 +5466,8 @@
     {
      "n": 1,
      "name": "Ivern, Friend to all",
-     "img": "e450956e0561ddca36558d095b71d3b60dff8b03-744x1039.png"
+     "img": "e450956e0561ddca36558d095b71d3b60dff8b03-744x1039.png",
+     "versions": 2
     }
    ],
    "id": "utrecht-rq-12",
@@ -5371,7 +5508,8 @@
     {
      "n": 3,
      "name": "Jhin, Meticulous Killer",
-     "img": "88fb6023ee9bd90fef3f36995ca27615dcd669f7-744x1039.png"
+     "img": "88fb6023ee9bd90fef3f36995ca27615dcd669f7-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -5391,7 +5529,8 @@
     {
      "n": 3,
      "name": "Seal of Insight",
-     "img": "9ee0dc0221f83d569e0f458374e40f7238f306c2-744x1039.png"
+     "img": "9ee0dc0221f83d569e0f458374e40f7238f306c2-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -5453,12 +5592,14 @@
     {
      "n": 5,
      "name": "Fury Rune",
-     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png"
+     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png",
+     "versions": 5
     },
     {
      "n": 7,
      "name": "Mind Rune",
-     "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png"
+     "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -5556,7 +5697,8 @@
     {
      "n": 3,
      "name": "Elder Dragon",
-     "img": "fcf578e447d4e2785c8b25f3c39928b98e7b44ca-744x1039.png"
+     "img": "fcf578e447d4e2785c8b25f3c39928b98e7b44ca-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -5618,12 +5760,14 @@
     {
      "n": 7,
      "name": "Body Rune",
-     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png"
+     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png",
+     "versions": 5
     },
     {
      "n": 5,
      "name": "Calm Rune",
-     "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png"
+     "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -5655,7 +5799,8 @@
     {
      "n": 1,
      "name": "Volibear, Imposing",
-     "img": "bcb15f95f4a72f8b070a3b1cd54e6482fe1a4b3e-744x1039.png"
+     "img": "bcb15f95f4a72f8b070a3b1cd54e6482fe1a4b3e-744x1039.png",
+     "versions": 2
     }
    ],
    "id": "utrecht-rq-10",
@@ -5726,7 +5871,8 @@
     {
      "n": 3,
      "name": "Master Yi, Unstoppable",
-     "img": "8a6d46d701eebaff0850a5b7400816517006d7e9-744x1039.png"
+     "img": "8a6d46d701eebaff0850a5b7400816517006d7e9-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -5783,12 +5929,14 @@
     {
      "n": 7,
      "name": "Body Rune",
-     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png"
+     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png",
+     "versions": 5
     },
     {
      "n": 5,
      "name": "Calm Rune",
-     "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png"
+     "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -5881,7 +6029,8 @@
     {
      "n": 3,
      "name": "Elder Dragon",
-     "img": "fcf578e447d4e2785c8b25f3c39928b98e7b44ca-744x1039.png"
+     "img": "fcf578e447d4e2785c8b25f3c39928b98e7b44ca-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -5916,7 +6065,8 @@
     {
      "n": 1,
      "name": "Rift Herald",
-     "img": "4da94f3af92222bebe7be49197ef8d840772d73d-744x1039.png"
+     "img": "4da94f3af92222bebe7be49197ef8d840772d73d-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -5958,12 +6108,14 @@
     {
      "n": 7,
      "name": "Body Rune",
-     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png"
+     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png",
+     "versions": 5
     },
     {
      "n": 5,
      "name": "Order Rune",
-     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png"
+     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -6061,7 +6213,8 @@
     {
      "n": 3,
      "name": "Kai'Sa, Survivor",
-     "img": "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png"
+     "img": "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png",
+     "versions": 3
     },
     {
      "n": 2,
@@ -6076,12 +6229,14 @@
     {
      "n": 3,
      "name": "Pouty Poro",
-     "img": "d541bf3bcb5aa3ad0d48d87f5753569b72ac426f-744x1039.png"
+     "img": "d541bf3bcb5aa3ad0d48d87f5753569b72ac426f-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
      "name": "Rek'Sai, Breacher",
-     "img": "999e2d25ea32da971e7b99b6e75558286c17949e-744x1039.png"
+     "img": "999e2d25ea32da971e7b99b6e75558286c17949e-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -6123,12 +6278,14 @@
     {
      "n": 7,
      "name": "Fury Rune",
-     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png"
+     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png",
+     "versions": 5
     },
     {
      "n": 5,
      "name": "Order Rune",
-     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png"
+     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -6206,7 +6363,8 @@
     {
      "n": 3,
      "name": "Kai'Sa, Survivor",
-     "img": "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png"
+     "img": "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png",
+     "versions": 3
     },
     {
      "n": 2,
@@ -6221,7 +6379,8 @@
     {
      "n": 2,
      "name": "Red Brambleback",
-     "img": "14e9d009985f6a0d8ab63416aee7570ede42c657-744x1039.png"
+     "img": "14e9d009985f6a0d8ab63416aee7570ede42c657-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -6231,7 +6390,8 @@
     {
      "n": 2,
      "name": "Rengar, Trophy Hunter",
-     "img": "8e159fd8aa9bb349e32bda6a10b0178cc28ca8dd-744x1039.png"
+     "img": "8e159fd8aa9bb349e32bda6a10b0178cc28ca8dd-744x1039.png",
+     "versions": 3
     },
     {
      "n": 2,
@@ -6288,12 +6448,14 @@
     {
      "n": 7,
      "name": "Body Rune",
-     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png"
+     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png",
+     "versions": 5
     },
     {
      "n": 5,
      "name": "Fury Rune",
-     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png"
+     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -6391,7 +6553,8 @@
     {
      "n": 3,
      "name": "Elder Dragon",
-     "img": "fcf578e447d4e2785c8b25f3c39928b98e7b44ca-744x1039.png"
+     "img": "fcf578e447d4e2785c8b25f3c39928b98e7b44ca-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -6421,7 +6584,8 @@
     {
      "n": 2,
      "name": "Vilemaw",
-     "img": "cb6dde0284f9ef84cbc9c0f07d2e7aac2fe6f919-744x1039.png"
+     "img": "cb6dde0284f9ef84cbc9c0f07d2e7aac2fe6f919-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -6453,12 +6617,14 @@
     {
      "n": 6,
      "name": "Body Rune",
-     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png"
+     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png",
+     "versions": 5
     },
     {
      "n": 6,
      "name": "Calm Rune",
-     "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png"
+     "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -6566,12 +6732,14 @@
     {
      "n": 2,
      "name": "Irelia, Fervent",
-     "img": "fe05fa55781f8036f8bfc9c10bba94326a0c8cc9-744x1039.png"
+     "img": "fe05fa55781f8036f8bfc9c10bba94326a0c8cc9-744x1039.png",
+     "versions": 5
     },
     {
      "n": 3,
      "name": "Lonely Poro",
-     "img": "f5ab933035b7a6d6bb1d35c10c13f58c7fbf3398-744x1039.png"
+     "img": "f5ab933035b7a6d6bb1d35c10c13f58c7fbf3398-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -6596,7 +6764,8 @@
     {
      "n": 3,
      "name": "Vi, Peacekeeper",
-     "img": "51610bbdecd77b15f58b9a968611e536ebdf445e-744x1039.png"
+     "img": "51610bbdecd77b15f58b9a968611e536ebdf445e-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -6633,12 +6802,14 @@
     {
      "n": 7,
      "name": "Calm Rune",
-     "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png"
+     "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png",
+     "versions": 5
     },
     {
      "n": 5,
      "name": "Order Rune",
-     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png"
+     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -6711,7 +6882,8 @@
     {
      "n": 3,
      "name": "Blue Sentinel",
-     "img": "bec7e8f108fac2d9c94db01c85cf143133d13325-744x1039.png"
+     "img": "bec7e8f108fac2d9c94db01c85cf143133d13325-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -6761,7 +6933,8 @@
     {
      "n": 2,
      "name": "Sona, Harmonious",
-     "img": "8582f6430821fb912fcb3619c5ce9405f254cb2f-744x1039.png"
+     "img": "8582f6430821fb912fcb3619c5ce9405f254cb2f-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -6786,7 +6959,8 @@
     {
      "n": 2,
      "name": "Vilemaw",
-     "img": "cb6dde0284f9ef84cbc9c0f07d2e7aac2fe6f919-744x1039.png"
+     "img": "cb6dde0284f9ef84cbc9c0f07d2e7aac2fe6f919-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -6818,12 +6992,14 @@
     {
      "n": 6,
      "name": "Calm Rune",
-     "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png"
+     "img": "0a0e8c3d16c2595e2f8efcc2b1466226539b506c-744x1039.png",
+     "versions": 5
     },
     {
      "n": 6,
      "name": "Mind Rune",
-     "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png"
+     "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -6906,7 +7082,8 @@
     {
      "n": 3,
      "name": "Elder Dragon",
-     "img": "fcf578e447d4e2785c8b25f3c39928b98e7b44ca-744x1039.png"
+     "img": "fcf578e447d4e2785c8b25f3c39928b98e7b44ca-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -6978,12 +7155,14 @@
     {
      "n": 7,
      "name": "Body Rune",
-     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png"
+     "img": "3b3c3c07626d6180457c849047e0228dc0d19539-744x1039.png",
+     "versions": 5
     },
     {
      "n": 5,
      "name": "Order Rune",
-     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png"
+     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -7081,12 +7260,14 @@
     {
      "n": 2,
      "name": "Kai'Sa, Survivor",
-     "img": "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png"
+     "img": "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png",
+     "versions": 3
     },
     {
      "n": 3,
      "name": "Plundering Poro",
-     "img": "4ff9e6c73f67b505e50ec2f5f513292fe5b20b95-744x1039.png"
+     "img": "4ff9e6c73f67b505e50ec2f5f513292fe5b20b95-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -7101,7 +7282,8 @@
     {
      "n": 2,
      "name": "Rumble, Hotheaded",
-     "img": "e211311ecb1475e87d3d94eba4a6774b4e900091-744x1039.png"
+     "img": "e211311ecb1475e87d3d94eba4a6774b4e900091-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -7148,12 +7330,14 @@
     {
      "n": 6,
      "name": "Fury Rune",
-     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png"
+     "img": "12bcd0cde5d9ff4640e82945001e9fef863530f1-744x1039.png",
+     "versions": 5
     },
     {
      "n": 6,
      "name": "Mind Rune",
-     "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png"
+     "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
@@ -7251,7 +7435,8 @@
     {
      "n": 3,
      "name": "Plundering Poro",
-     "img": "4ff9e6c73f67b505e50ec2f5f513292fe5b20b95-744x1039.png"
+     "img": "4ff9e6c73f67b505e50ec2f5f513292fe5b20b95-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -7323,12 +7508,14 @@
     {
      "n": 7,
      "name": "Mind Rune",
-     "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png"
+     "img": "f99aa4874baaebd2e81798c8a3aa01c5900f6d30-744x1039.png",
+     "versions": 5
     },
     {
      "n": 5,
      "name": "Order Rune",
-     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png"
+     "img": "35ec6fdd2124324bb7052cba31c8c44f2e98f3ae-744x1039.png",
+     "versions": 5
     }
    ],
    "sideboard": [
