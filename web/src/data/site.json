@@ -1,6 +1,25 @@
 {
  "events": [
   {
+   "slug": "best-ofs-for-the-north-american-championship",
+   "name": "Best-Ofs For The North American Championship",
+   "kind": "RC",
+   "date": "2026-12-17",
+   "location": "",
+   "deckCount": 29,
+   "rosterCount": null,
+   "hasDecks": true,
+   "standingsCount": null,
+   "inProgress": false,
+   "champion": {
+    "player": "ASC A Turtle",
+    "playerSlug": "a-turtle",
+    "legend": "Kennen, Heart of the Tempest"
+   },
+   "sourceUrl": "https://playriftbound.com/en-us/news/announcements/best-ofs-for-the-north-american-championship/",
+   "standingsUrl": null
+  },
+  {
    "slug": "vegas-rc",
    "name": "North American Regional Championship",
    "kind": "RC",
