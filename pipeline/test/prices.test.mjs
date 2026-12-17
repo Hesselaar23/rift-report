@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { buildPriceIndex, fetchPriceIndex, groupsUrl, productsUrl, pricesUrl, parseEcbUsdRate } from '../lib/prices.mjs';
+import { buildPriceIndex, buildCodePriceIndex, fetchPriceIndex, groupsUrl, productsUrl, pricesUrl, parseEcbUsdRate } from '../lib/prices.mjs';
 import { deckPrice } from '../lib/site.mjs';
 
 const card = (productId, name, number = '001/221') => ({
@@ -53,4 +53,17 @@ test('parseEcbUsdRate reads the USD rate and its date; nonsense gives null', () 
   assert.deepEqual(parseEcbUsdRate("<Cube time='2026-12-15'>\n<Cube currency='USD' rate='1.0733'/>"), { date: '2026-12-15', usdPerEur: 1.0733 });
   assert.equal(parseEcbUsdRate("<Cube time='2026-12-15'><Cube currency='USD' rate='107.33'/>"), null);
   assert.equal(parseEcbUsdRate(''), null);
+});
+
+test('buildCodePriceIndex: each printing by its collector code', () => {
+  const index = buildCodePriceIndex([{
+    abbr: 'SFD',
+    products: [card(1, 'Sett, Brawler (Overnumbered)', '232/221'), card(2, 'Sett, Brawler (Signature)', '232*/221'), card(3, 'Mind Rune', '')],
+    prices: [{ productId: 1, marketPrice: 3 }, { productId: 2, marketPrice: 9.5, subTypeName: 'Foil' }, { productId: 2, marketPrice: 120 }, { productId: 3, marketPrice: 1 }],
+  }, { abbr: 'OGN', products: [card(4, 'Sett, Brawler (Alternate Art)', '164a/298')], prices: [{ productId: 4, marketPrice: 3.03 }] }]);
+  assert.deepEqual(index, {
+    'OGN-164A/298': { usd: 3.03, url: 'https://www.tcgplayer.com/product/4' },
+    'SFD-232*/221': { usd: 9.5, url: 'https://www.tcgplayer.com/product/2' },
+    'SFD-232/221': { usd: 3, url: 'https://www.tcgplayer.com/product/1' },
+  });
 });

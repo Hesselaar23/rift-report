@@ -41,20 +41,54 @@ export function buildPriceIndex(groups) {
   return Object.fromEntries(Object.keys(best).sort().map((k) => [k, best[k]]));
 }
 
+/** "OGN-164a/298" → "OGN-164A/298": a printing's collector code, as Riot's gallery and TCGplayer write it */
+export const normCode = (code) => code.trim().toUpperCase();
+
 /**
- * Fetches every Riftbound set from TCGCSV.
+ * Each printing's own price, by collector code (set abbreviation + TCGplayer's Number): the standard,
+ * alternate art (164a), signature (232*), overnumbered and promo versions are separate products.
+ * @param {{ abbr?: string, products: any[], prices: any[] }[]} groups
+ * @returns {Record<string, { usd: number, url: string }>}
+ */
+export function buildCodePriceIndex(groups) {
+  const out = {};
+  for (const { abbr, products, prices } of groups) {
+    if (!abbr) continue;
+    const byId = new Map();
+    for (const p of prices) {
+      const usd = p.marketPrice ?? p.lowPrice ?? p.midPrice;
+      if (typeof usd !== 'number' || !(usd > 0)) continue;
+      const cur = byId.get(p.productId);
+      if (cur == null || usd < cur) byId.set(p.productId, usd);
+    }
+    for (const prod of products) {
+      const number = prod.extendedData?.find((e) => e.name === 'Number')?.value;
+      const usd = byId.get(prod.productId);
+      if (!number || usd == null) continue;
+      const key = normCode(number.includes('-') ? number : `${abbr}-${number}`);
+      if (!out[key] || usd < out[key].usd) out[key] = { usd, url: prod.url };
+    }
+  }
+  return Object.fromEntries(Object.keys(out).sort().map((k) => [k, out[k]]));
+}
+
+/**
+ * Every Riftbound set from TCGCSV: its abbreviation ("OGN"), products and prices.
  * @param {(url: string) => Promise<string>} fetchText
  */
-export async function fetchPriceIndex(fetchText) {
+export async function fetchPriceGroups(fetchText) {
   const groups = JSON.parse(await fetchText(groupsUrl())).results ?? [];
   const sets = [];
   for (const g of groups) {
     const products = JSON.parse(await fetchText(productsUrl(g.groupId))).results ?? [];
     const prices = JSON.parse(await fetchText(pricesUrl(g.groupId))).results ?? [];
-    sets.push({ products, prices });
+    sets.push({ abbr: g.abbreviation ?? null, products, prices });
   }
-  return buildPriceIndex(sets);
+  return sets;
 }
+
+/** @param {(url: string) => Promise<string>} fetchText */
+export const fetchPriceIndex = async (fetchText) => buildPriceIndex(await fetchPriceGroups(fetchText));
 
 /** The European Central Bank's reference rates of the last working day (public, no key needed). */
 export const ECB_RATES_URL = 'https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml';

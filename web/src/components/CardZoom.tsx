@@ -168,7 +168,10 @@ function CardDetails({ c, refs, pricesUpdated }: { c: CardInfo; refs: CardData["
       {c.price && (
         <div className="flex items-center justify-between gap-3 rounded-lg bg-muted/60 px-3 py-2">
           <div>
-            <Label>Market price{pricesUpdated ? ` · ${fmtDate(pricesUpdated.slice(0, 10))}` : ""}</Label>
+            <Label>
+              {c.price.cheapest ? "Market price, cheapest version" : "Market price of this version"}
+              {pricesUpdated ? ` · ${fmtDate(pricesUpdated.slice(0, 10))}` : ""}
+            </Label>
             <Price usd={c.price.usd} className="text-base font-bold" />
           </div>
           <a href={c.price.url} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-sm font-semibold rb-teal hover:underline">
@@ -176,6 +179,32 @@ function CardDetails({ c, refs, pricesUpdated }: { c: CardInfo; refs: CardData["
           </a>
         </div>
       )}
+    </div>
+  );
+}
+
+/** Every printing of the card as small art; the one shown is outlined, a click shows another. */
+function Versions({ versions, cards, refs, shown, land, onPick }: {
+  versions: string[]; cards: CardData["cards"]; refs: CardData["refs"]; shown: string; land?: boolean; onPick: (img: string) => void;
+}) {
+  return (
+    <div>
+      <Label>{versions.length} versions</Label>
+      <div className="mt-1.5 flex flex-wrap gap-2" role="radiogroup" aria-label="Versions">
+        {versions.map((v) => {
+          const c = cards[v];
+          const rarity = c?.rarity ? refs[c.rarity]?.label : null;
+          const label = [c?.code, rarity, c?.set].filter(Boolean).join(" · ");
+          return (
+            <button key={v} type="button" role="radio" aria-checked={v === shown} aria-label={label} title={label} onClick={() => onPick(v)}
+              className={cn("relative overflow-hidden rounded-[6%/4.5%] outline-none ring-offset-2 ring-offset-background transition focus-visible:ring-2 focus-visible:ring-ring",
+                land ? "aspect-[1039/744] w-24" : "aspect-[744/1039] w-14",
+                v === shown ? "ring-2 ring-[var(--rb-gold)]" : "opacity-70 hover:opacity-100")}>
+              <Art img={v} land={land} name={c?.code ?? ""} width={120} />
+            </button>
+          );
+        })}
+      </div>
     </div>
   );
 }
@@ -191,7 +220,10 @@ export function CardZoom({ name, img, land, open, onOpenChange }: {
     loadCards().then((d) => live && setData(d), (e: Error) => live && setError(e.message));
     return () => { live = false; };
   }, []);
-  const info = data?.cards[img];
+  // the version shown: the clicked card's printing until another version is picked
+  const [shown, setShown] = useState(img);
+  const info = data?.cards[shown] ?? data?.cards[img];
+  const versions = data?.cards[img]?.versions ?? [];
   const title = info ? (info.subtitle && info.type === "unit" ? `${info.name}, ${info.subtitle}` : info.name) : name;
 
   return (
@@ -208,9 +240,12 @@ export function CardZoom({ name, img, land, open, onOpenChange }: {
               land ? "aspect-[1039/744] w-full max-w-[640px]" : "aspect-[744/1039] w-full max-w-[400px]"
             )}
           >
-            <Art img={img} land={land} name={name} width={land ? 640 : 400} />
+            <Art key={shown} img={shown} land={land} name={name} width={land ? 640 : 400} />
           </div>
-          <div className="min-w-0">
+          <div className="min-w-0 space-y-5">
+            {data && versions.length > 1 && (
+              <Versions versions={versions} cards={data.cards} refs={data.refs} shown={shown} land={land} onPick={setShown} />
+            )}
             {info && data ? <CardDetails c={info} refs={data.refs} pricesUpdated={data.pricesUpdated} />
               : error ? <p className="text-sm text-muted-foreground">Card details could not be loaded ({error}).</p>
               : data ? <p className="text-sm text-muted-foreground">No details for this card.</p>

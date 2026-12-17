@@ -1,6 +1,7 @@
 // Shapes of the generated data (pipeline/lib/site.mjs writes them).
 /** img: file name on Riot's CDN (see lib/cards.ts); land: landscape card (battlefields). */
-export type CardLine = { n: number; name: string; img?: string; land?: true };
+/** versions: how many printings the card has (alt art, signature, reprints), when more than one */
+export type CardLine = { n: number; name: string; img?: string; land?: true; versions?: number };
 /** bo: in a "best of" article without a top cut placing; d2/d1: official standings, made Day 2 or not. */
 export type Tier = "t1" | "t2" | "t4" | "t8" | "t16" | "bo" | "d2" | "d1";
 /** SIDE: a side event at a Championship (e.g. the Nation Clash); REGIONAL and CONTINENTAL: the 2027 names */
@@ -173,7 +174,10 @@ export type CardInfo = {
   effect?: string;
   artist?: string;
   errata?: { text: string; oldText: string; source: { title: string; url: string; published: string | null } };
-  price?: { usd: number; url: string };
+  /** cheapest: no price for this printing, so the card's cheapest printing */
+  price?: { usd: number; url: string; cheapest?: true };
+  /** every printing of the card (images), standard first; only when there's more than one */
+  versions?: string[];
 };
 export type CardData = {
   /** domains and rarities: label and icon file */

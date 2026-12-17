@@ -14,7 +14,7 @@ export const IMG_BASE = 'https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_
  *   text: string, effect: string, artist: string|null, typeIcon: string|null }} CardInfo
  * @typedef {{ id: string, label: string, icon: string|null }} Ref
  */
-/** @typedef {{ img: string, land?: true }} CardArt */
+/** @typedef {{ img: string, land?: true, versions?: number }} CardArt */
 
 /** @param {string} html @returns {GalleryCard[]} */
 export function parseGallery(html) {
@@ -124,7 +124,9 @@ const printRank = (code) => {
 /** @param {GalleryCard[]} cards @returns {Record<string, CardArt>} */
 export function buildCardIndex(cards) {
   const best = new Map();
+  const printings = new Map();
   const offer = (key, c) => {
+    (printings.get(key) ?? printings.set(key, new Set()).get(key)).add(c.img);
     const cur = best.get(key);
     if (!cur || printRank(c.code) - printRank(cur.code) < 0 || (printRank(c.code) === printRank(cur.code) && cmp(c.code, cur.code) < 0)) {
       best.set(key, c);
@@ -141,7 +143,13 @@ export function buildCardIndex(cards) {
   const index = {};
   for (const key of [...best.keys()].sort(cmp)) {
     const c = best.get(key);
-    index[key] = c.orientation === 'landscape' ? { img: c.img, land: true } : { img: c.img };
+    const versions = printings.get(key).size;
+    index[key] = {
+      img: c.img,
+      ...(c.orientation === 'landscape' ? { land: true } : {}),
+      // other printings: alternate art, signature, overnumbered, reprints and promos
+      ...(versions > 1 ? { versions } : {}),
+    };
   }
   return index;
 }

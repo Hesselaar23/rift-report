@@ -12,7 +12,7 @@ import { buildSite } from './lib/site.mjs';
 import { GALLERY_URL, parseGallery, buildCardIndex, buildLegendCodes, buildCardDetails } from './lib/cards.mjs';
 import { RULES_NEWS_URL, findErrataArticles, parseErrataArticle } from './lib/errata.mjs';
 import { cardsForSite } from './lib/cardinfo.mjs';
-import { fetchPriceIndex, PRICES_UPDATED_URL, ECB_RATES_URL, parseEcbUsdRate } from './lib/prices.mjs';
+import { fetchPriceGroups, buildPriceIndex, buildCodePriceIndex, PRICES_UPDATED_URL, ECB_RATES_URL, parseEcbUsdRate } from './lib/prices.mjs';
 import { parseStandings, STANDINGS_VERSION } from './lib/standings.mjs';
 import { deckUrl, deckTextFrom, DECK_HEADERS } from './lib/eventdecks.mjs';
 import { fetchLocatorEvent, standingsFromLocator, LOCATOR_VERSION } from './lib/locator.mjs';
@@ -361,10 +361,12 @@ export async function runUpdate(deps) {
     const saved = readJSON(pricesPath, null);
     const updated = (await fetchText(PRICES_UPDATED_URL)).trim();
     if (!/^\d{4}-\d\d-\d\dT/.test(updated)) throw new Error(`unexpected last-updated "${updated.slice(0, 40)}"`);
-    if (saved?.updated !== updated) {
-      const cards = await fetchPriceIndex(fetchText);
+    // prices by printing (codes) came later: a file without them is fetched again
+    if (saved?.updated !== updated || !saved?.codes) {
+      const groups = await fetchPriceGroups(fetchText);
+      const cards = buildPriceIndex(groups);
       if (Object.keys(cards).length < MIN_GALLERY_CARDS) throw new Error(`only ${Object.keys(cards).length} priced cards`);
-      writeJSON(pricesPath, { source: 'TCGplayer market price via tcgcsv.com', updated, cards });
+      writeJSON(pricesPath, { source: 'TCGplayer market price via tcgcsv.com', updated, cards, codes: buildCodePriceIndex(groups) });
       log(`card prices: updated (${Object.keys(cards).length} cards, ${updated})`);
     }
   } catch (err) {

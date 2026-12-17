@@ -92,6 +92,20 @@ test('card details: gallery fields per printing, a shared domain table, errata a
   const rain = site.cards['rain-744x1039.png'];
   assert.equal(rain.errata.text, 'Deal 2 to a unit.\nDeal 2 to a unit.');
   assert.deepEqual(rain.errata.source, { title: 'Riftbound Spiritforged Errata', url: 'https://x/errata/', published: '2026-01-14' });
-  assert.deepEqual(rain.price, { usd: 4.24, url: 'https://tcg/rain' });
+  assert.deepEqual(rain.price, { usd: 4.24, url: 'https://tcg/rain', cheapest: true }, 'no price for this printing: the cheapest one');
   assert.equal(site.pricesUpdated, '2026-12-13');
+  const own = cardsForSite(details, [], { cards: { 'icathian rain': { usd: 4.24, url: 'u1' } }, codes: { 'OGN-248/298': { usd: 5.1, url: 'u2' } } });
+  assert.deepEqual(own.cards['rain-744x1039.png'].price, { usd: 5.1, url: 'u2' }, "the printing's own price");
+  assert.equal(own.cards['rain-744x1039.png'].versions, undefined, 'one printing: no versions list');
+});
+
+test('versions: every printing of a card, standard first, then alt art, overnumbered, signature, promos', () => {
+  const c = (code) => ({ name: 'Sett', subtitle: 'Brawler', type: 'unit', code });
+  const details = { refs: {}, cards: {
+    sig: c('SFD-232*/221'), over: c('SFD-232/221'), promo: c('VEN-SP4/006'), alt: c('OGN-164a/298'), std: c('OGN-164/298'),
+    other: { name: 'Sett', subtitle: 'Kingpin', type: 'unit', code: 'OGN-240/298' },
+  } };
+  const site = cardsForSite(details, [], null);
+  for (const k of ['sig', 'over', 'promo', 'alt', 'std']) assert.deepEqual(site.cards[k].versions, ['std', 'alt', 'over', 'sig', 'promo']);
+  assert.equal(site.cards.other.versions, undefined);
 });

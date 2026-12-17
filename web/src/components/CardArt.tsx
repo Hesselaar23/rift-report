@@ -1,17 +1,20 @@
 import { useState } from "react";
 import { cn } from "@/lib/utils";
 import { Art, CardZoom } from "./CardZoom";
+import { Layers } from "lucide-react";
 
 /**
  * One card: official art with a count badge; the name shows on hover/focus (tap on mobile).
  * Unknown cards, or art that fails to load, fall back to a tile with the card's name.
  * Clicking a card with art shows it larger.
  */
-export function CardArt({ name, img, land, n, width = 160, className }: {
+export function CardArt({ name, img, land, n, versions, width = 160, className }: {
   name: string;
   img?: string;
   land?: boolean;
   n?: number;
+  /** how many printings the card has; shown as a badge when more than one */
+  versions?: number;
   width?: number;
   className?: string;
 }) {
@@ -48,6 +51,12 @@ export function CardArt({ name, img, land, n, width = 160, className }: {
       {n != null && (
         <span className="absolute right-1.5 top-1.5 rounded-md bg-black/80 px-1.5 py-0.5 text-xs font-extrabold tabular-nums text-[var(--rb-gold2)] shadow">
           ×{n}
+        </span>
+      )}
+      {showArt && versions != null && versions > 1 && (
+        <span className="absolute bottom-1.5 left-1.5 inline-flex items-center gap-1 rounded-md bg-black/80 px-1.5 py-0.5 text-[10px] font-bold text-white/90 shadow"
+          title={`${versions} versions: alternate art, signature or reprints. Click to see them.`}>
+          <Layers className="size-3" />{versions}
         </span>
       )}
       {showArt && (

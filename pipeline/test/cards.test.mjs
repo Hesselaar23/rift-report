@@ -37,6 +37,8 @@ test('the base printing wins over alt-art and overnumbered prints', () => {
   const idx = buildCardIndex(parseGallery(gallery(ITEMS)));
   assert.equal(lookupCard(idx, 'Vex, Cheerless').img, 'vexbase-744x1039.png');
   assert.equal(lookupCard(idx, 'Draven, Glorious Executioner', { legend: true }).img, 'draven-base-744x1039.png');
+  assert.equal(lookupCard(idx, 'Vex, Cheerless').versions, 2, 'how many printings the card has');
+  assert.equal(lookupCard(idx, 'Moonfall').versions, undefined, 'one printing: no count');
 });
 
 test('legends match on their title; units on name + subtitle', () => {

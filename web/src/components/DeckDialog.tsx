@@ -25,7 +25,7 @@ function CardSection({ title, cards, min, width, className }: {
       </h4>
       <div className="grid gap-2.5" style={{ gridTemplateColumns: `repeat(auto-fill, minmax(${min}px, 1fr))` }}>
         {cards.map((c, i) => (
-          <CardArt key={`${c.name}-${i}`} name={c.name} img={c.img} land={c.land} n={c.n} width={width} />
+          <CardArt key={`${c.name}-${i}`} name={c.name} img={c.img} land={c.land} n={c.n} versions={c.versions} width={width} />
         ))}
       </div>
     </section>
