@@ -319,12 +319,14 @@
     {
      "n": 2,
      "name": "Bedeviling Stranger",
-     "img": "d112a706fe957e5cea58ea1e4366ac02e3ba292b-744x1039.png"
+     "img": "d112a706fe957e5cea58ea1e4366ac02e3ba292b-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
      "name": "Edge of Night",
-     "img": "b3e385162bf3566618bb58b7a866eef846beefba-744x1039.png"
+     "img": "b3e385162bf3566618bb58b7a866eef846beefba-744x1039.png",
+     "versions": 3
     },
     {
      "n": 1,
@@ -369,7 +371,8 @@
     {
      "n": 2,
      "name": "Reckless Innovator",
-     "img": "b7ff5684309bcd346e6b3534e0d1f38ec1a38726-744x1039.png"
+     "img": "b7ff5684309bcd346e6b3534e0d1f38ec1a38726-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -533,7 +536,8 @@
     {
      "n": 2,
      "name": "Bedeviling Stranger",
-     "img": "d112a706fe957e5cea58ea1e4366ac02e3ba292b-744x1039.png"
+     "img": "d112a706fe957e5cea58ea1e4366ac02e3ba292b-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -543,7 +547,8 @@
     {
      "n": 2,
      "name": "Blitzcrank, Impassive",
-     "img": "654dcc4aef0a0b5a0c6e928d7aae397a52c3ab17-744x1039.png"
+     "img": "654dcc4aef0a0b5a0c6e928d7aae397a52c3ab17-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -553,7 +558,8 @@
     {
      "n": 3,
      "name": "Discipline",
-     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png"
+     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -578,7 +584,8 @@
     {
      "n": 2,
      "name": "Reckless Innovator",
-     "img": "b7ff5684309bcd346e6b3534e0d1f38ec1a38726-744x1039.png"
+     "img": "b7ff5684309bcd346e6b3534e0d1f38ec1a38726-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -593,7 +600,8 @@
     {
      "n": 3,
      "name": "Stellacorn Herder",
-     "img": "1e7960a35d45dd55e934260ea23307853aa5afd4-744x1039.png"
+     "img": "1e7960a35d45dd55e934260ea23307853aa5afd4-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -669,7 +677,8 @@
     {
      "n": 1,
      "name": "Hush",
-     "img": "b9c1b9441e42639805b715466938ccd26b89892d-744x1039.png"
+     "img": "b9c1b9441e42639805b715466938ccd26b89892d-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -684,7 +693,8 @@
     {
      "n": 1,
      "name": "Reckless Innovator",
-     "img": "b7ff5684309bcd346e6b3534e0d1f38ec1a38726-744x1039.png"
+     "img": "b7ff5684309bcd346e6b3534e0d1f38ec1a38726-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -732,7 +742,8 @@
     {
      "n": 3,
      "name": "Bedeviling Stranger",
-     "img": "d112a706fe957e5cea58ea1e4366ac02e3ba292b-744x1039.png"
+     "img": "d112a706fe957e5cea58ea1e4366ac02e3ba292b-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -742,7 +753,8 @@
     {
      "n": 2,
      "name": "Blitzcrank, Impassive",
-     "img": "654dcc4aef0a0b5a0c6e928d7aae397a52c3ab17-744x1039.png"
+     "img": "654dcc4aef0a0b5a0c6e928d7aae397a52c3ab17-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -752,7 +764,8 @@
     {
      "n": 3,
      "name": "Discipline",
-     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png"
+     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -777,7 +790,8 @@
     {
      "n": 3,
      "name": "Reckless Innovator",
-     "img": "b7ff5684309bcd346e6b3534e0d1f38ec1a38726-744x1039.png"
+     "img": "b7ff5684309bcd346e6b3534e0d1f38ec1a38726-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -793,7 +807,7 @@
      "n": 1,
      "name": "Teemo, Scout",
      "img": "ca8a2e11dd78dd09ad1c9ad3a23e5699254b947e-744x1039.png",
-     "versions": 2
+     "versions": 4
     },
     {
      "n": 3,
@@ -864,7 +878,8 @@
     {
      "n": 1,
      "name": "Hush",
-     "img": "b9c1b9441e42639805b715466938ccd26b89892d-744x1039.png"
+     "img": "b9c1b9441e42639805b715466938ccd26b89892d-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -922,7 +937,8 @@
     {
      "n": 3,
      "name": "Bedeviling Stranger",
-     "img": "d112a706fe957e5cea58ea1e4366ac02e3ba292b-744x1039.png"
+     "img": "d112a706fe957e5cea58ea1e4366ac02e3ba292b-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -932,7 +948,8 @@
     {
      "n": 2,
      "name": "Blitzcrank, Impassive",
-     "img": "654dcc4aef0a0b5a0c6e928d7aae397a52c3ab17-744x1039.png"
+     "img": "654dcc4aef0a0b5a0c6e928d7aae397a52c3ab17-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -947,7 +964,8 @@
     {
      "n": 3,
      "name": "Discipline",
-     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png"
+     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -967,7 +985,8 @@
     {
      "n": 2,
      "name": "Reckless Innovator",
-     "img": "b7ff5684309bcd346e6b3534e0d1f38ec1a38726-744x1039.png"
+     "img": "b7ff5684309bcd346e6b3534e0d1f38ec1a38726-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -982,7 +1001,8 @@
     {
      "n": 3,
      "name": "Stellacorn Herder",
-     "img": "1e7960a35d45dd55e934260ea23307853aa5afd4-744x1039.png"
+     "img": "1e7960a35d45dd55e934260ea23307853aa5afd4-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -1053,7 +1073,8 @@
     {
      "n": 1,
      "name": "Hush",
-     "img": "b9c1b9441e42639805b715466938ccd26b89892d-744x1039.png"
+     "img": "b9c1b9441e42639805b715466938ccd26b89892d-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -1063,7 +1084,8 @@
     {
      "n": 1,
      "name": "Reckless Innovator",
-     "img": "b7ff5684309bcd346e6b3534e0d1f38ec1a38726-744x1039.png"
+     "img": "b7ff5684309bcd346e6b3534e0d1f38ec1a38726-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -1201,7 +1223,8 @@
      "n": 1,
      "name": "Void Gate",
      "img": "14a52a367fd41fd84745e050e62d1f281f733467-1038x744.png",
-     "land": true
+     "land": true,
+     "versions": 2
     }
    ],
    "runePool": [
@@ -1299,7 +1322,8 @@
     {
      "n": 3,
      "name": "Bedeviling Stranger",
-     "img": "d112a706fe957e5cea58ea1e4366ac02e3ba292b-744x1039.png"
+     "img": "d112a706fe957e5cea58ea1e4366ac02e3ba292b-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -1309,7 +1333,8 @@
     {
      "n": 2,
      "name": "Blitzcrank, Impassive",
-     "img": "654dcc4aef0a0b5a0c6e928d7aae397a52c3ab17-744x1039.png"
+     "img": "654dcc4aef0a0b5a0c6e928d7aae397a52c3ab17-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -1324,7 +1349,8 @@
     {
      "n": 3,
      "name": "Discipline",
-     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png"
+     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -1344,7 +1370,8 @@
     {
      "n": 2,
      "name": "Reckless Innovator",
-     "img": "b7ff5684309bcd346e6b3534e0d1f38ec1a38726-744x1039.png"
+     "img": "b7ff5684309bcd346e6b3534e0d1f38ec1a38726-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -1359,7 +1386,8 @@
     {
      "n": 3,
      "name": "Stellacorn Herder",
-     "img": "1e7960a35d45dd55e934260ea23307853aa5afd4-744x1039.png"
+     "img": "1e7960a35d45dd55e934260ea23307853aa5afd4-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -1430,7 +1458,8 @@
     {
      "n": 1,
      "name": "Hush",
-     "img": "b9c1b9441e42639805b715466938ccd26b89892d-744x1039.png"
+     "img": "b9c1b9441e42639805b715466938ccd26b89892d-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -1440,7 +1469,8 @@
     {
      "n": 1,
      "name": "Reckless Innovator",
-     "img": "b7ff5684309bcd346e6b3534e0d1f38ec1a38726-744x1039.png"
+     "img": "b7ff5684309bcd346e6b3534e0d1f38ec1a38726-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -1482,7 +1512,8 @@
     {
      "n": 2,
      "name": "Bedeviling Stranger",
-     "img": "d112a706fe957e5cea58ea1e4366ac02e3ba292b-744x1039.png"
+     "img": "d112a706fe957e5cea58ea1e4366ac02e3ba292b-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -1492,7 +1523,8 @@
     {
      "n": 2,
      "name": "Edge of Night",
-     "img": "b3e385162bf3566618bb58b7a866eef846beefba-744x1039.png"
+     "img": "b3e385162bf3566618bb58b7a866eef846beefba-744x1039.png",
+     "versions": 3
     },
     {
      "n": 2,
@@ -1527,7 +1559,8 @@
     {
      "n": 2,
      "name": "Reckless Innovator",
-     "img": "b7ff5684309bcd346e6b3534e0d1f38ec1a38726-744x1039.png"
+     "img": "b7ff5684309bcd346e6b3534e0d1f38ec1a38726-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -1686,7 +1719,8 @@
     {
      "n": 2,
      "name": "Bedeviling Stranger",
-     "img": "d112a706fe957e5cea58ea1e4366ac02e3ba292b-744x1039.png"
+     "img": "d112a706fe957e5cea58ea1e4366ac02e3ba292b-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -1752,7 +1786,8 @@
     {
      "n": 2,
      "name": "Tornado Warrior",
-     "img": "f9b2ffecc997670713bffd3168e5578b5fb7a014-744x1039.png"
+     "img": "f9b2ffecc997670713bffd3168e5578b5fb7a014-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -2218,7 +2253,8 @@
     {
      "n": 3,
      "name": "Discipline",
-     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png"
+     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -2233,7 +2269,8 @@
     {
      "n": 1,
      "name": "Hush",
-     "img": "b9c1b9441e42639805b715466938ccd26b89892d-744x1039.png"
+     "img": "b9c1b9441e42639805b715466938ccd26b89892d-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -2244,7 +2281,8 @@
     {
      "n": 3,
      "name": "Ravenbloom Student",
-     "img": "b98b1ff793b6eb263957258742cc83d50fda6537-744x1039.png"
+     "img": "b98b1ff793b6eb263957258742cc83d50fda6537-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -2340,7 +2378,8 @@
     {
      "n": 2,
      "name": "Tomb-Raider Barbara",
-     "img": "31d0c16ecaa0bd8522d13d6dd5d940be8111f118-744x1039.png"
+     "img": "31d0c16ecaa0bd8522d13d6dd5d940be8111f118-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -2402,7 +2441,8 @@
     {
      "n": 3,
      "name": "Cloth Armor",
-     "img": "fe02bf01609ff2e6cc6fa8fbd578fd596ab5cb84-744x1039.png"
+     "img": "fe02bf01609ff2e6cc6fa8fbd578fd596ab5cb84-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -2412,7 +2452,8 @@
     {
      "n": 3,
      "name": "Discipline",
-     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png"
+     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -2422,7 +2463,8 @@
     {
      "n": 3,
      "name": "Patched Porobot",
-     "img": "7667d7e0c902782c38221e9326d1bb98181ec17f-744x1039.png"
+     "img": "7667d7e0c902782c38221e9326d1bb98181ec17f-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -2513,7 +2555,8 @@
     {
      "n": 1,
      "name": "Hush",
-     "img": "b9c1b9441e42639805b715466938ccd26b89892d-744x1039.png"
+     "img": "b9c1b9441e42639805b715466938ccd26b89892d-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -2569,7 +2612,8 @@
     {
      "n": 1,
      "name": "Blitzcrank, Impassive",
-     "img": "654dcc4aef0a0b5a0c6e928d7aae397a52c3ab17-744x1039.png"
+     "img": "654dcc4aef0a0b5a0c6e928d7aae397a52c3ab17-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -2584,7 +2628,8 @@
     {
      "n": 3,
      "name": "Discipline",
-     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png"
+     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -2605,7 +2650,8 @@
     {
      "n": 2,
      "name": "Long Sword",
-     "img": "48d798bf93afd1ef139dcafc6cd8705742b93169-744x1039.png"
+     "img": "48d798bf93afd1ef139dcafc6cd8705742b93169-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -2630,12 +2676,14 @@
     {
      "n": 3,
      "name": "Stellacorn Herder",
-     "img": "1e7960a35d45dd55e934260ea23307853aa5afd4-744x1039.png"
+     "img": "1e7960a35d45dd55e934260ea23307853aa5afd4-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
      "name": "Tomb-Raider Barbara",
-     "img": "31d0c16ecaa0bd8522d13d6dd5d940be8111f118-744x1039.png"
+     "img": "31d0c16ecaa0bd8522d13d6dd5d940be8111f118-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -2660,7 +2708,8 @@
      "n": 1,
      "name": "Void Gate",
      "img": "14a52a367fd41fd84745e050e62d1f281f733467-1038x744.png",
-     "land": true
+     "land": true,
+     "versions": 2
     }
    ],
    "runePool": [
@@ -2801,7 +2850,8 @@
     {
      "n": 1,
      "name": "Pakaa Cub",
-     "img": "156a66d7d44165367cc5a470fb35c86f337f9429-744x1039.png"
+     "img": "156a66d7d44165367cc5a470fb35c86f337f9429-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -2940,12 +2990,14 @@
     {
      "n": 1,
      "name": "Bedeviling Stranger",
-     "img": "d112a706fe957e5cea58ea1e4366ac02e3ba292b-744x1039.png"
+     "img": "d112a706fe957e5cea58ea1e4366ac02e3ba292b-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
      "name": "Edge of Night",
-     "img": "b3e385162bf3566618bb58b7a866eef846beefba-744x1039.png"
+     "img": "b3e385162bf3566618bb58b7a866eef846beefba-744x1039.png",
+     "versions": 3
     },
     {
      "n": 1,
@@ -2985,13 +3037,14 @@
     {
      "n": 3,
      "name": "Reckless Innovator",
-     "img": "b7ff5684309bcd346e6b3534e0d1f38ec1a38726-744x1039.png"
+     "img": "b7ff5684309bcd346e6b3534e0d1f38ec1a38726-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
      "name": "Rengar, Trophy Hunter",
      "img": "8e159fd8aa9bb349e32bda6a10b0178cc28ca8dd-744x1039.png",
-     "versions": 3
+     "versions": 5
     },
     {
      "n": 1,
@@ -3047,7 +3100,7 @@
      "name": "Packed Amphitheater",
      "img": "f4b396780dd7a5aa1be43f763265f308ee0fe665-1039x744.png",
      "land": true,
-     "versions": 2
+     "versions": 4
     },
     {
      "n": 1,
@@ -3176,7 +3229,8 @@
     {
      "n": 3,
      "name": "Discipline",
-     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png"
+     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -3197,7 +3251,8 @@
     {
      "n": 3,
      "name": "Ravenbloom Student",
-     "img": "b98b1ff793b6eb263957258742cc83d50fda6537-744x1039.png"
+     "img": "b98b1ff793b6eb263957258742cc83d50fda6537-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -3289,7 +3344,8 @@
     {
      "n": 1,
      "name": "Stalwart Poro",
-     "img": "c4a5d7178e783c3975749271b6df333a82a2328a-744x1039.png"
+     "img": "c4a5d7178e783c3975749271b6df333a82a2328a-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -3345,7 +3401,8 @@
     {
      "n": 1,
      "name": "Cloth Armor",
-     "img": "fe02bf01609ff2e6cc6fa8fbd578fd596ab5cb84-744x1039.png"
+     "img": "fe02bf01609ff2e6cc6fa8fbd578fd596ab5cb84-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -3355,7 +3412,8 @@
     {
      "n": 1,
      "name": "Guardian Angel",
-     "img": "d09a797345659a1853d6d12910cf3c634990ea0c-744x1039.png"
+     "img": "d09a797345659a1853d6d12910cf3c634990ea0c-744x1039.png",
+     "versions": 3
     },
     {
      "n": 1,
@@ -3376,7 +3434,8 @@
     {
      "n": 3,
      "name": "Patched Porobot",
-     "img": "7667d7e0c902782c38221e9326d1bb98181ec17f-744x1039.png"
+     "img": "7667d7e0c902782c38221e9326d1bb98181ec17f-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -3478,7 +3537,8 @@
     {
      "n": 1,
      "name": "Hush",
-     "img": "b9c1b9441e42639805b715466938ccd26b89892d-744x1039.png"
+     "img": "b9c1b9441e42639805b715466938ccd26b89892d-744x1039.png",
+     "versions": 2
     }
    ],
    "id": "stuttgart-rc-5",
@@ -3550,7 +3610,8 @@
     {
      "n": 1,
      "name": "Long Sword",
-     "img": "48d798bf93afd1ef139dcafc6cd8705742b93169-744x1039.png"
+     "img": "48d798bf93afd1ef139dcafc6cd8705742b93169-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -3576,12 +3637,14 @@
     {
      "n": 3,
      "name": "Vanguard Captain",
-     "img": "f0c9ddb2af7a0d4991938cf1e3058eb0f5d2e357-744x1039.png"
+     "img": "f0c9ddb2af7a0d4991938cf1e3058eb0f5d2e357-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
      "name": "Xin Zhao, Vigilant",
-     "img": "ec694ac53a49fd4419434cb144daaaf0f38da574-744x1039.png"
+     "img": "ec694ac53a49fd4419434cb144daaaf0f38da574-744x1039.png",
+     "versions": 4
     }
    ],
    "battlefields": [
@@ -3595,7 +3658,8 @@
      "n": 1,
      "name": "Trifarian War Camp",
      "img": "3788cf718e716e35a7fa20ec1dc56991644e6484-1038x744.png",
-     "land": true
+     "land": true,
+     "versions": 2
     },
     {
      "n": 1,
@@ -3622,7 +3686,8 @@
     {
      "n": 2,
      "name": "Ashe, Focused",
-     "img": "ebc033772f2005b7f39ba87ba9ea35f43df0da7a-744x1039.png"
+     "img": "ebc033772f2005b7f39ba87ba9ea35f43df0da7a-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -3700,12 +3765,14 @@
     {
      "n": 2,
      "name": "Bedeviling Stranger",
-     "img": "d112a706fe957e5cea58ea1e4366ac02e3ba292b-744x1039.png"
+     "img": "d112a706fe957e5cea58ea1e4366ac02e3ba292b-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
      "name": "Blitzcrank, Impassive",
-     "img": "654dcc4aef0a0b5a0c6e928d7aae397a52c3ab17-744x1039.png"
+     "img": "654dcc4aef0a0b5a0c6e928d7aae397a52c3ab17-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -3720,12 +3787,14 @@
     {
      "n": 1,
      "name": "Discipline",
-     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png"
+     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
      "name": "Edge of Night",
-     "img": "b3e385162bf3566618bb58b7a866eef846beefba-744x1039.png"
+     "img": "b3e385162bf3566618bb58b7a866eef846beefba-744x1039.png",
+     "versions": 3
     },
     {
      "n": 1,
@@ -3785,7 +3854,8 @@
     {
      "n": 3,
      "name": "Tornado Warrior",
-     "img": "f9b2ffecc997670713bffd3168e5578b5fb7a014-744x1039.png"
+     "img": "f9b2ffecc997670713bffd3168e5578b5fb7a014-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -3810,7 +3880,8 @@
      "n": 1,
      "name": "Startipped Peak",
      "img": "05adde1d8ab40e2a2f832a89ac5c9174ee78796f-1038x744.png",
-     "land": true
+     "land": true,
+     "versions": 2
     }
    ],
    "runePool": [
@@ -3846,7 +3917,8 @@
     {
      "n": 1,
      "name": "Hush",
-     "img": "b9c1b9441e42639805b715466938ccd26b89892d-744x1039.png"
+     "img": "b9c1b9441e42639805b715466938ccd26b89892d-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -3871,7 +3943,8 @@
     {
      "n": 2,
      "name": "Tomb-Raider Barbara",
-     "img": "31d0c16ecaa0bd8522d13d6dd5d940be8111f118-744x1039.png"
+     "img": "31d0c16ecaa0bd8522d13d6dd5d940be8111f118-744x1039.png",
+     "versions": 2
     }
    ],
    "id": "stuttgart-rc-3",
@@ -3937,7 +4010,8 @@
     {
      "n": 3,
      "name": "Ravenbloom Student",
-     "img": "b98b1ff793b6eb263957258742cc83d50fda6537-744x1039.png"
+     "img": "b98b1ff793b6eb263957258742cc83d50fda6537-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -3998,7 +4072,7 @@
      "name": "Packed Amphitheater",
      "img": "f4b396780dd7a5aa1be43f763265f308ee0fe665-1039x744.png",
      "land": true,
-     "versions": 2
+     "versions": 4
     },
     {
      "n": 1,
@@ -4149,7 +4223,8 @@
     {
      "n": 2,
      "name": "Portable Portal",
-     "img": "dba5c879aae5c614198eb8408e0104a1b0618102-744x1039.png"
+     "img": "dba5c879aae5c614198eb8408e0104a1b0618102-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -4227,7 +4302,7 @@
      "n": 2,
      "name": "Rengar, Trophy Hunter",
      "img": "8e159fd8aa9bb349e32bda6a10b0178cc28ca8dd-744x1039.png",
-     "versions": 3
+     "versions": 5
     },
     {
      "n": 2,
@@ -4285,7 +4360,8 @@
     {
      "n": 3,
      "name": "Bedeviling Stranger",
-     "img": "d112a706fe957e5cea58ea1e4366ac02e3ba292b-744x1039.png"
+     "img": "d112a706fe957e5cea58ea1e4366ac02e3ba292b-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -4295,7 +4371,8 @@
     {
      "n": 3,
      "name": "Edge of Night",
-     "img": "b3e385162bf3566618bb58b7a866eef846beefba-744x1039.png"
+     "img": "b3e385162bf3566618bb58b7a866eef846beefba-744x1039.png",
+     "versions": 3
     },
     {
      "n": 2,
@@ -4326,7 +4403,8 @@
     {
      "n": 2,
      "name": "Hold 'Em",
-     "img": "0d9af22d38d32b0ec2a6584d25abe201730f9e11-744x1039.png"
+     "img": "0d9af22d38d32b0ec2a6584d25abe201730f9e11-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -4356,7 +4434,8 @@
     {
      "n": 3,
      "name": "Tornado Warrior",
-     "img": "f9b2ffecc997670713bffd3168e5578b5fb7a014-744x1039.png"
+     "img": "f9b2ffecc997670713bffd3168e5578b5fb7a014-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -4376,7 +4455,8 @@
      "n": 1,
      "name": "Startipped Peak",
      "img": "05adde1d8ab40e2a2f832a89ac5c9174ee78796f-1038x744.png",
-     "land": true
+     "land": true,
+     "versions": 2
     },
     {
      "n": 1,

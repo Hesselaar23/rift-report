@@ -1,4 +1,5 @@
 {
+ "format": 2,
  "source": "TCGplayer market price via tcgcsv.com",
  "updated": "2026-12-16T20:06:25+0000",
  "cards": {
@@ -11609,19 +11610,524 @@
    "url": "https://www.tcgplayer.com/product/709916/riftbound-league-of-legends-trading-card-game-vendetta-shadow-clone-tentacle"
   }
  },
- "runeVersions": {
-  "body rune": [
+ "setDates": {
+  "GRFT": "2026-12-04",
+  "JDG": "2025-12-01",
+  "LGC": "2027-01-29",
+  "OGN": "2025-10-31",
+  "OGS": "2025-10-31",
+  "OPP": "2025-10-31",
+  "PR": "2025-10-31",
+  "RAD": "2026-10-23",
+  "RFTB": "2026-12-01",
+  "SFD": "2026-02-13",
+  "UNL": "2026-05-08",
+  "VEN": "2026-07-31"
+ },
+ "extraVersions": {
+  "ahri, alluring": [
    {
-    "id": 652910,
-    "number": "126a/298",
-    "abbr": "OGN",
-    "set": "Origins",
+    "id": 659765,
+    "number": "066/298",
+    "abbr": "PR",
+    "set": "Riftbound Promotional Cards",
     "published": "2025-10-31",
-    "rarity": "Showcase",
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/652910_in_1000x1000.jpg",
-    "usd": 1.46,
-    "url": "https://www.tcgplayer.com/product/652910/riftbound-league-of-legends-trading-card-game-origins-body-rune-a"
+    "rarity": "Promo",
+    "variant": "Launch Exclusive",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/659765_in_1000x1000.jpg",
+    "usd": 74.43,
+    "url": "https://www.tcgplayer.com/product/659765/riftbound-league-of-legends-trading-card-game-riftbound-promotional-cards-ahri-alluring-launch-exclusive"
+   }
+  ],
+  "ahri, nine-tailed fox": [
+   {
+    "id": 662891,
+    "number": "255/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662891_in_1000x1000.jpg",
+    "usd": 100.07,
+    "url": "https://www.tcgplayer.com/product/662891/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-ahri-nine-tailed-fox"
    },
+   {
+    "id": 669254,
+    "number": "255/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Best Of",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/669254_in_1000x1000.jpg",
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/669254/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-ahri-nine-tailed-fox-metal-best-of"
+   },
+   {
+    "id": 689170,
+    "number": "255/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/689170_in_1000x1000.jpg",
+    "usd": 10000,
+    "url": "https://www.tcgplayer.com/product/689170/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-ahri-nine-tailed-fox-metal-prize-wall"
+   },
+   {
+    "id": 732651,
+    "number": "001*/005",
+    "abbr": "RFTB",
+    "set": "Riftbound Bundles",
+    "published": "2026-12-01",
+    "rarity": "Showcase",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/732651_in_1000x1000.jpg",
+    "usd": 65.39,
+    "url": "https://www.tcgplayer.com/product/732651/riftbound-league-of-legends-trading-card-game-riftbound-bundles-ahri-nine-tailed-fox"
+   }
+  ],
+  "akali, brash": [
+   {
+    "id": 735446,
+    "number": "015/167",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Champion",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/735446_in_1000x1000.jpg",
+    "usd": 54.83,
+    "url": "https://www.tcgplayer.com/product/735446/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-akali-brash-champion"
+   },
+   {
+    "id": 735907,
+    "number": "015/167",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Top 8",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/735907_in_1000x1000.jpg",
+    "usd": 2.89,
+    "url": "https://www.tcgplayer.com/product/735907/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-akali-brash-top-8"
+   }
+  ],
+  "akali, rogue assassin": [
+   {
+    "id": 722790,
+    "number": "139/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Rare",
+    "variant": "Metal · Best Of",
+    "image": null,
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/722790/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-akali-rogue-assassin-metal-best-of"
+   },
+   {
+    "id": 722791,
+    "number": "139/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Rare",
+    "variant": "Metal · Prize Wall",
+    "image": null,
+    "usd": 7000,
+    "url": "https://www.tcgplayer.com/product/722791/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-akali-rogue-assassin-metal-prize-wall"
+   },
+   {
+    "id": 737234,
+    "number": "139a/166",
+    "abbr": "PR",
+    "set": "Riftbound Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/737234_in_1000x1000.jpg",
+    "usd": 23.2,
+    "url": "https://www.tcgplayer.com/product/737234/riftbound-league-of-legends-trading-card-game-riftbound-promotional-cards-akali-rogue-assassin"
+   },
+   {
+    "id": 732654,
+    "number": "004*/005",
+    "abbr": "RFTB",
+    "set": "Riftbound Bundles",
+    "published": "2026-12-01",
+    "rarity": "Showcase",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/732654_in_1000x1000.jpg",
+    "usd": 43,
+    "url": "https://www.tcgplayer.com/product/732654/riftbound-league-of-legends-trading-card-game-riftbound-bundles-akali-rogue-assassin"
+   }
+  ],
+  "ambessa, matriarch of war": [
+   {
+    "id": 722792,
+    "number": "153/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Rare",
+    "variant": "Metal · Best Of",
+    "image": null,
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/722792/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-ambessa-matriarch-of-war-metal-best-of"
+   },
+   {
+    "id": 722793,
+    "number": "153/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Rare",
+    "variant": "Metal · Prize Wall",
+    "image": null,
+    "usd": 2000,
+    "url": "https://www.tcgplayer.com/product/722793/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-ambessa-matriarch-of-war-metal-prize-wall"
+   }
+  ],
+  "ambessa, the wolf": [
+   {
+    "id": 716010,
+    "number": "T1A 001/005",
+    "abbr": "RFTB",
+    "set": "Riftbound Bundles",
+    "published": "2026-12-01",
+    "rarity": "Showcase",
+    "variant": "T1 Worlds Champion Player Bundle",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/716010_in_1000x1000.jpg",
+    "usd": 62.33,
+    "url": "https://www.tcgplayer.com/product/716010/riftbound-league-of-legends-trading-card-game-riftbound-bundles-ambessa-the-wolf-t1-worlds-champion-player-bundle"
+   },
+   {
+    "id": 716012,
+    "number": "T1S 001/005",
+    "abbr": "RFTB",
+    "set": "Riftbound Bundles",
+    "published": "2026-12-01",
+    "rarity": "Showcase",
+    "variant": "T1 Worlds Champion Signature Edition Bundle",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/716012_in_1000x1000.jpg",
+    "usd": 362,
+    "url": "https://www.tcgplayer.com/product/716012/riftbound-league-of-legends-trading-card-game-riftbound-bundles-ambessa-the-wolf-t1-worlds-champion-signature-edition-bundle"
+   },
+   {
+    "id": 716013,
+    "number": "T1S 001/005",
+    "abbr": "RFTB",
+    "set": "Riftbound Bundles",
+    "published": "2026-12-01",
+    "rarity": "Showcase",
+    "variant": "T1 Worlds Champion Signature Edition Bundle · Serial Numbered",
+    "image": null,
+    "usd": 5000,
+    "url": "https://www.tcgplayer.com/product/716013/riftbound-league-of-legends-trading-card-game-riftbound-bundles-ambessa-the-wolf-t1-worlds-champion-signature-edition-bundle-serial-numbered"
+   }
+  ],
+  "annie, dark child": [
+   {
+    "id": 669265,
+    "number": "017/024",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Best Of",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/669265_in_1000x1000.jpg",
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/669265/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-annie-dark-child-metal-best-of"
+   },
+   {
+    "id": 680247,
+    "number": "017/024",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680247_in_1000x1000.jpg",
+    "usd": 23.56,
+    "url": "https://www.tcgplayer.com/product/680247/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-annie-dark-child"
+   },
+   {
+    "id": 689178,
+    "number": "017/024",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/689178_in_1000x1000.jpg",
+    "usd": 2706.16,
+    "url": "https://www.tcgplayer.com/product/689178/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-annie-dark-child-metal-prize-wall"
+   }
+  ],
+  "annie, fiery": [
+   {
+    "id": 680296,
+    "number": "001/024",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680296_in_1000x1000.jpg",
+    "usd": 16.5,
+    "url": "https://www.tcgplayer.com/product/680296/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-annie-fiery"
+   }
+  ],
+  "annie, stubborn": [
+   {
+    "id": 680416,
+    "number": "010/024",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680416_in_1000x1000.jpg",
+    "usd": 8.59,
+    "url": "https://www.tcgplayer.com/product/680416/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-annie-stubborn"
+   }
+  ],
+  "aphelios, exalted": [
+   {
+    "id": 724664,
+    "number": "179*/167",
+    "abbr": "RAD",
+    "set": "Radiance",
+    "published": "2026-10-23",
+    "rarity": "Showcase",
+    "variant": "Heartsteel Signature",
+    "image": null,
+    "usd": 320.8,
+    "url": "https://www.tcgplayer.com/product/724664/riftbound-league-of-legends-trading-card-game-radiance-aphelios-exalted-heartsteel-signature"
+   }
+  ],
+  "arena kingpin": [
+   {
+    "id": 694605,
+    "number": "001/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/694605_in_1000x1000.jpg",
+    "usd": 0.25,
+    "url": "https://www.tcgplayer.com/product/694605/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-arena-kingpin"
+   }
+  ],
+  "ashe, focused": [
+   {
+    "id": 692931,
+    "number": "169/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/692931_in_1000x1000.jpg",
+    "usd": 0.85,
+    "url": "https://www.tcgplayer.com/product/692931/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-ashe-focused"
+   }
+  ],
+  "aspirants climb": [
+   {
+    "id": 672088,
+    "number": "276a/298",
+    "abbr": "RFTB",
+    "set": "Riftbound Bundles",
+    "published": "2026-12-01",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/672088_in_1000x1000.jpg",
+    "usd": 33.75,
+    "url": "https://www.tcgplayer.com/product/672088/riftbound-league-of-legends-trading-card-game-riftbound-bundles-aspirants-climb"
+   },
+   {
+    "id": 722660,
+    "number": "276a/298",
+    "abbr": "RFTB",
+    "set": "Riftbound Bundles",
+    "published": "2026-12-01",
+    "rarity": "Promo",
+    "variant": "Oversized",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/722660_in_1000x1000.jpg",
+    "usd": 30,
+    "url": "https://www.tcgplayer.com/product/722660/riftbound-league-of-legends-trading-card-game-riftbound-bundles-aspirants-climb-oversized"
+   }
+  ],
+  "azir, emperor of the sands": [
+   {
+    "id": 684753,
+    "number": "197/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Best Of",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/684753_in_1000x1000.jpg",
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/684753/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-azir-emperor-of-the-sands-metal-best-of"
+   },
+   {
+    "id": 689183,
+    "number": "197/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/689183_in_1000x1000.jpg",
+    "usd": 1399.76,
+    "url": "https://www.tcgplayer.com/product/689183/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-azir-emperor-of-the-sands-metal-prize-wall"
+   }
+  ],
+  "bandle tree": [
+   {
+    "id": 672073,
+    "number": "278a/298",
+    "abbr": "RFTB",
+    "set": "Riftbound Bundles",
+    "published": "2026-12-01",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/672073_in_1000x1000.jpg",
+    "usd": 95.17,
+    "url": "https://www.tcgplayer.com/product/672073/riftbound-league-of-legends-trading-card-game-riftbound-bundles-bandle-tree"
+   },
+   {
+    "id": 722659,
+    "number": "278a/298",
+    "abbr": "RFTB",
+    "set": "Riftbound Bundles",
+    "published": "2026-12-01",
+    "rarity": "Promo",
+    "variant": "Oversized",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/722659_in_1000x1000.jpg",
+    "usd": 40,
+    "url": "https://www.tcgplayer.com/product/722659/riftbound-league-of-legends-trading-card-game-riftbound-bundles-bandle-tree-oversized"
+   }
+  ],
+  "banner of conquest": [
+   {
+    "id": 726159,
+    "number": "002/167",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/726159_in_1000x1000.jpg",
+    "usd": 0.89,
+    "url": "https://www.tcgplayer.com/product/726159/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-banner-of-conquest"
+   }
+  ],
+  "battlefield armorer": [
+   {
+    "id": 726194,
+    "number": "130/167",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": null,
+    "usd": 0.59,
+    "url": "https://www.tcgplayer.com/product/726194/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-battlefield-armorer"
+   }
+  ],
+  "bedeviling stranger": [
+   {
+    "id": 726190,
+    "number": "107/167",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": null,
+    "usd": 2.48,
+    "url": "https://www.tcgplayer.com/product/726190/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-bedeviling-stranger"
+   }
+  ],
+  "blade twirler": [
+   {
+    "id": 709727,
+    "number": "002/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Common",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/709727_in_1000x1000.jpg",
+    "usd": 0.23,
+    "url": "https://www.tcgplayer.com/product/709727/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-blade-twirler"
+   }
+  ],
+  "blast corps cadet": [
+   {
+    "id": 680282,
+    "number": "013/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680282_in_1000x1000.jpg",
+    "usd": 0.26,
+    "url": "https://www.tcgplayer.com/product/680282/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-blast-corps-cadet"
+   }
+  ],
+  "blazing scorcher": [
+   {
+    "id": 662914,
+    "number": "001/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662914_in_1000x1000.jpg",
+    "usd": 0.29,
+    "url": "https://www.tcgplayer.com/product/662914/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-blazing-scorcher"
+   }
+  ],
+  "blitzcrank, impassive": [
+   {
+    "id": 668450,
+    "number": "067/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/668450_in_1000x1000.jpg",
+    "usd": 6.41,
+    "url": "https://www.tcgplayer.com/product/668450/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-blitzcrank-impassive"
+   }
+  ],
+  "blue sentinel": [
+   {
+    "id": 702632,
+    "number": "087/219",
+    "abbr": "JDG",
+    "set": "Riftbound Judge Promotional Cards",
+    "published": "2025-12-01",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/702632_in_1000x1000.jpg",
+    "usd": 323.56,
+    "url": "https://www.tcgplayer.com/product/702632/riftbound-league-of-legends-trading-card-game-riftbound-judge-promotional-cards-blue-sentinel"
+   }
+  ],
+  "body rune": [
    {
     "id": 662903,
     "number": "126b/298",
@@ -11629,6 +12135,7 @@
     "set": "Origins",
     "published": "2025-10-31",
     "rarity": "Promo",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/662903_in_1000x1000.jpg",
     "usd": 2.62,
     "url": "https://www.tcgplayer.com/product/662903/riftbound-league-of-legends-trading-card-game-origins-body-rune-b"
@@ -11640,6 +12147,7 @@
     "set": "Spiritforged",
     "published": "2026-02-13",
     "rarity": "Showcase",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/678231_in_1000x1000.jpg",
     "usd": 2.32,
     "url": "https://www.tcgplayer.com/product/678231/riftbound-league-of-legends-trading-card-game-spiritforged-body-rune-r04a"
@@ -11651,6 +12159,7 @@
     "set": "Spiritforged",
     "published": "2026-02-13",
     "rarity": "Promo",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/680347_in_1000x1000.jpg",
     "usd": 5.03,
     "url": "https://www.tcgplayer.com/product/680347/riftbound-league-of-legends-trading-card-game-spiritforged-body-rune-r04b"
@@ -11662,6 +12171,7 @@
     "set": "Unleashed",
     "published": "2026-05-08",
     "rarity": "Showcase",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/692935_in_1000x1000.jpg",
     "usd": 4.97,
     "url": "https://www.tcgplayer.com/product/692935/riftbound-league-of-legends-trading-card-game-unleashed-body-rune-r04a"
@@ -11673,6 +12183,7 @@
     "set": "Unleashed",
     "published": "2026-05-08",
     "rarity": "Promo",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/694646_in_1000x1000.jpg",
     "usd": 3.91,
     "url": "https://www.tcgplayer.com/product/694646/riftbound-league-of-legends-trading-card-game-unleashed-body-rune-r04b"
@@ -11684,6 +12195,7 @@
     "set": "Unleashed",
     "published": "2026-05-08",
     "rarity": "Promo",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/697495_in_1000x1000.jpg",
     "usd": 7.9,
     "url": "https://www.tcgplayer.com/product/697495/riftbound-league-of-legends-trading-card-game-unleashed-body-rune-r04c"
@@ -11695,6 +12207,7 @@
     "set": "Vendetta",
     "published": "2026-07-31",
     "rarity": "Showcase",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/709309_in_1000x1000.jpg",
     "usd": 4.56,
     "url": "https://www.tcgplayer.com/product/709309/riftbound-league-of-legends-trading-card-game-vendetta-body-rune-r04a"
@@ -11706,20 +12219,10 @@
     "set": "Vendetta",
     "published": "2026-07-31",
     "rarity": "Common",
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/709745_in_1000x1000.jpg",
+    "variant": null,
+    "image": null,
     "usd": 1.67,
     "url": "https://www.tcgplayer.com/product/709745/riftbound-league-of-legends-trading-card-game-vendetta-body-rune-r04b"
-   },
-   {
-    "id": 722854,
-    "number": "R04a",
-    "abbr": "RAD",
-    "set": "Radiance",
-    "published": "2026-10-23",
-    "rarity": "Showcase",
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/722854_in_1000x1000.jpg",
-    "usd": 2.1,
-    "url": "https://www.tcgplayer.com/product/722854/riftbound-league-of-legends-trading-card-game-radiance-body-rune-r04a"
    },
    {
     "id": 732643,
@@ -11728,6 +12231,7 @@
     "set": "Radiance",
     "published": "2026-10-23",
     "rarity": "Showcase",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/732643_in_1000x1000.jpg",
     "usd": 3.17,
     "url": "https://www.tcgplayer.com/product/732643/riftbound-league-of-legends-trading-card-game-radiance-body-rune-r04b"
@@ -11739,23 +12243,41 @@
     "set": "Gift of the Rift Bundle",
     "published": "2026-12-04",
     "rarity": "Showcase",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/737987_in_1000x1000.jpg",
     "usd": 0.79,
     "url": "https://www.tcgplayer.com/product/737987/riftbound-league-of-legends-trading-card-game-gift-of-the-rift-bundle-body-rune-r04c"
    }
   ],
-  "calm rune": [
+  "boneshiver": [
    {
-    "id": 652818,
-    "number": "042a/298",
-    "abbr": "OGN",
-    "set": "Origins",
+    "id": 682465,
+    "number": "118a/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
     "published": "2025-10-31",
-    "rarity": "Showcase",
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/652818_in_1000x1000.jpg",
-    "usd": 3.17,
-    "url": "https://www.tcgplayer.com/product/652818/riftbound-league-of-legends-trading-card-game-origins-calm-rune-a"
-   },
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/682465_in_1000x1000.jpg",
+    "usd": 37.52,
+    "url": "https://www.tcgplayer.com/product/682465/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-boneshiver"
+   }
+  ],
+  "caitlyn, patrolling": [
+   {
+    "id": 678050,
+    "number": "068a/298",
+    "abbr": "PR",
+    "set": "Riftbound Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/678050_in_1000x1000.jpg",
+    "usd": 105.18,
+    "url": "https://www.tcgplayer.com/product/678050/riftbound-league-of-legends-trading-card-game-riftbound-promotional-cards-caitlyn-patrolling"
+   }
+  ],
+  "calm rune": [
    {
     "id": 662902,
     "number": "042b/298",
@@ -11763,6 +12285,7 @@
     "set": "Origins",
     "published": "2025-10-31",
     "rarity": "Promo",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/662902_in_1000x1000.jpg",
     "usd": 3.7,
     "url": "https://www.tcgplayer.com/product/662902/riftbound-league-of-legends-trading-card-game-origins-calm-rune-b"
@@ -11774,6 +12297,7 @@
     "set": "Spiritforged",
     "published": "2026-02-13",
     "rarity": "Showcase",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/678227_in_1000x1000.jpg",
     "usd": 4.41,
     "url": "https://www.tcgplayer.com/product/678227/riftbound-league-of-legends-trading-card-game-spiritforged-calm-rune-r02a"
@@ -11785,6 +12309,7 @@
     "set": "Spiritforged",
     "published": "2026-02-13",
     "rarity": "Promo",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/680304_in_1000x1000.jpg",
     "usd": 12.21,
     "url": "https://www.tcgplayer.com/product/680304/riftbound-league-of-legends-trading-card-game-spiritforged-calm-rune-r02b"
@@ -11796,6 +12321,7 @@
     "set": "Unleashed",
     "published": "2026-05-08",
     "rarity": "Showcase",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/692933_in_1000x1000.jpg",
     "usd": 9.61,
     "url": "https://www.tcgplayer.com/product/692933/riftbound-league-of-legends-trading-card-game-unleashed-calm-rune-r02a"
@@ -11807,6 +12333,7 @@
     "set": "Unleashed",
     "published": "2026-05-08",
     "rarity": "Promo",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/694647_in_1000x1000.jpg",
     "usd": 7.45,
     "url": "https://www.tcgplayer.com/product/694647/riftbound-league-of-legends-trading-card-game-unleashed-calm-rune-r02b"
@@ -11818,6 +12345,7 @@
     "set": "Unleashed",
     "published": "2026-05-08",
     "rarity": "Promo",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/697497_in_1000x1000.jpg",
     "usd": 5.02,
     "url": "https://www.tcgplayer.com/product/697497/riftbound-league-of-legends-trading-card-game-unleashed-calm-rune-r02c"
@@ -11829,6 +12357,7 @@
     "set": "Vendetta",
     "published": "2026-07-31",
     "rarity": "Showcase",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/709310_in_1000x1000.jpg",
     "usd": 4.95,
     "url": "https://www.tcgplayer.com/product/709310/riftbound-league-of-legends-trading-card-game-vendetta-calm-rune-r02a"
@@ -11840,20 +12369,10 @@
     "set": "Vendetta",
     "published": "2026-07-31",
     "rarity": "Promo",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/709746_in_1000x1000.jpg",
     "usd": 7.5,
     "url": "https://www.tcgplayer.com/product/709746/riftbound-league-of-legends-trading-card-game-vendetta-calm-rune-r02b"
-   },
-   {
-    "id": 722282,
-    "number": "R02a",
-    "abbr": "RAD",
-    "set": "Radiance",
-    "published": "2026-10-23",
-    "rarity": "Showcase",
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/722282_in_1000x1000.jpg",
-    "usd": 2.61,
-    "url": "https://www.tcgplayer.com/product/722282/riftbound-league-of-legends-trading-card-game-radiance-calm-rune-r02a"
    },
    {
     "id": 732647,
@@ -11862,6 +12381,7 @@
     "set": "Radiance",
     "published": "2026-10-23",
     "rarity": "Showcase",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/732647_in_1000x1000.jpg",
     "usd": 5.56,
     "url": "https://www.tcgplayer.com/product/732647/riftbound-league-of-legends-trading-card-game-radiance-calm-rune-r02b"
@@ -11873,23 +12393,27 @@
     "set": "Gift of the Rift Bundle",
     "published": "2026-12-04",
     "rarity": "Showcase",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/737988_in_1000x1000.jpg",
     "usd": 0.79,
     "url": "https://www.tcgplayer.com/product/737988/riftbound-league-of-legends-trading-card-game-gift-of-the-rift-bundle-calm-rune-r02c"
    }
   ],
-  "chaos rune": [
+  "challenge": [
    {
-    "id": 652955,
-    "number": "166a/298",
-    "abbr": "OGN",
-    "set": "Origins",
+    "id": 662910,
+    "number": "128/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
     "published": "2025-10-31",
-    "rarity": "Showcase",
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/652955_in_1000x1000.jpg",
-    "usd": 3.33,
-    "url": "https://www.tcgplayer.com/product/652955/riftbound-league-of-legends-trading-card-game-origins-chaos-rune-a"
-   },
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662910_in_1000x1000.jpg",
+    "usd": 0.56,
+    "url": "https://www.tcgplayer.com/product/662910/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-challenge"
+   }
+  ],
+  "chaos rune": [
    {
     "id": 662904,
     "number": "166b/298",
@@ -11897,6 +12421,7 @@
     "set": "Origins",
     "published": "2025-10-31",
     "rarity": "Promo",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/662904_in_1000x1000.jpg",
     "usd": 4.93,
     "url": "https://www.tcgplayer.com/product/662904/riftbound-league-of-legends-trading-card-game-origins-chaos-rune-b"
@@ -11908,6 +12433,7 @@
     "set": "Spiritforged",
     "published": "2026-02-13",
     "rarity": "Showcase",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/678232_in_1000x1000.jpg",
     "usd": 3.43,
     "url": "https://www.tcgplayer.com/product/678232/riftbound-league-of-legends-trading-card-game-spiritforged-chaos-rune-r05a"
@@ -11919,6 +12445,7 @@
     "set": "Spiritforged",
     "published": "2026-02-13",
     "rarity": "Promo",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/680392_in_1000x1000.jpg",
     "usd": 12.5,
     "url": "https://www.tcgplayer.com/product/680392/riftbound-league-of-legends-trading-card-game-spiritforged-chaos-rune-r05b"
@@ -11930,6 +12457,7 @@
     "set": "Unleashed",
     "published": "2026-05-08",
     "rarity": "Showcase",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/692936_in_1000x1000.jpg",
     "usd": 9.02,
     "url": "https://www.tcgplayer.com/product/692936/riftbound-league-of-legends-trading-card-game-unleashed-chaos-rune-r05a"
@@ -11941,6 +12469,7 @@
     "set": "Unleashed",
     "published": "2026-05-08",
     "rarity": "Promo",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/694648_in_1000x1000.jpg",
     "usd": 9.44,
     "url": "https://www.tcgplayer.com/product/694648/riftbound-league-of-legends-trading-card-game-unleashed-chaos-rune-r05b"
@@ -11952,6 +12481,7 @@
     "set": "Unleashed",
     "published": "2026-05-08",
     "rarity": "Promo",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/697493_in_1000x1000.jpg",
     "usd": 6.4,
     "url": "https://www.tcgplayer.com/product/697493/riftbound-league-of-legends-trading-card-game-unleashed-chaos-rune-r05c"
@@ -11963,6 +12493,7 @@
     "set": "Vendetta",
     "published": "2026-07-31",
     "rarity": "Showcase",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/709311_in_1000x1000.jpg",
     "usd": 8.78,
     "url": "https://www.tcgplayer.com/product/709311/riftbound-league-of-legends-trading-card-game-vendetta-chaos-rune-r05a"
@@ -11974,20 +12505,10 @@
     "set": "Vendetta",
     "published": "2026-07-31",
     "rarity": "Common",
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/709747_in_1000x1000.jpg",
+    "variant": null,
+    "image": null,
     "usd": 15.48,
     "url": "https://www.tcgplayer.com/product/709747/riftbound-league-of-legends-trading-card-game-vendetta-chaos-rune-r05b"
-   },
-   {
-    "id": 722859,
-    "number": "R05a",
-    "abbr": "RAD",
-    "set": "Radiance",
-    "published": "2026-10-23",
-    "rarity": "Showcase",
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/722859_in_1000x1000.jpg",
-    "usd": 3.71,
-    "url": "https://www.tcgplayer.com/product/722859/riftbound-league-of-legends-trading-card-game-radiance-chaos-rune-r05a"
    },
    {
     "id": 732644,
@@ -11996,6 +12517,7 @@
     "set": "Radiance",
     "published": "2026-10-23",
     "rarity": "Showcase",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/732644_in_1000x1000.jpg",
     "usd": 4.57,
     "url": "https://www.tcgplayer.com/product/732644/riftbound-league-of-legends-trading-card-game-radiance-chaos-rune-r05b"
@@ -12007,23 +12529,545 @@
     "set": "Gift of the Rift Bundle",
     "published": "2026-12-04",
     "rarity": "Showcase",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/737991_in_1000x1000.jpg",
     "usd": 0.78,
     "url": "https://www.tcgplayer.com/product/737991/riftbound-league-of-legends-trading-card-game-gift-of-the-rift-bundle-chaos-rune-r05c"
    }
   ],
-  "fury rune": [
+  "clanging sentry": [
    {
-    "id": 652778,
-    "number": "007a/298",
-    "abbr": "OGN",
-    "set": "Origins",
+    "id": 726179,
+    "number": "055/167",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
     "published": "2025-10-31",
-    "rarity": "Showcase",
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/652778_in_1000x1000.jpg",
-    "usd": 1.37,
-    "url": "https://www.tcgplayer.com/product/652778/riftbound-league-of-legends-trading-card-game-origins-fury-rune-a"
+    "rarity": "Promo",
+    "variant": null,
+    "image": null,
+    "usd": 0.73,
+    "url": "https://www.tcgplayer.com/product/726179/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-clanging-sentry"
+   }
+  ],
+  "cloth armor": [
+   {
+    "id": 680343,
+    "number": "064/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680343_in_1000x1000.jpg",
+    "usd": 0.41,
+    "url": "https://www.tcgplayer.com/product/680343/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-cloth-armor"
+   }
+  ],
+  "cloud drake": [
+   {
+    "id": 709733,
+    "number": "048/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Common",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/709733_in_1000x1000.jpg",
+    "usd": 0.29,
+    "url": "https://www.tcgplayer.com/product/709733/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-cloud-drake"
+   }
+  ],
+  "consult the past": [
+   {
+    "id": 662911,
+    "number": "083/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662911_in_1000x1000.jpg",
+    "usd": 0.77,
+    "url": "https://www.tcgplayer.com/product/662911/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-consult-the-past"
+   }
+  ],
+  "daring poro": [
+   {
+    "id": 662917,
+    "number": "210/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662917_in_1000x1000.jpg",
+    "usd": 0.67,
+    "url": "https://www.tcgplayer.com/product/662917/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-daring-poro"
+   }
+  ],
+  "darius, hand of noxus": [
+   {
+    "id": 662895,
+    "number": "253/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": null,
+    "usd": 19.32,
+    "url": "https://www.tcgplayer.com/product/662895/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-darius-hand-of-noxus"
    },
+   {
+    "id": 669253,
+    "number": "253/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Best Of",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/669253_in_1000x1000.jpg",
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/669253/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-darius-hand-of-noxus-metal-best-of"
+   },
+   {
+    "id": 689169,
+    "number": "253/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": null,
+    "usd": 1199.99,
+    "url": "https://www.tcgplayer.com/product/689169/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-darius-hand-of-noxus-metal-prize-wall"
+   }
+  ],
+  "decisive strike": [
+   {
+    "id": 680270,
+    "number": "024/024",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680270_in_1000x1000.jpg",
+    "usd": 1.33,
+    "url": "https://www.tcgplayer.com/product/680270/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-decisive-strike"
+   }
+  ],
+  "diana, scorn of the moon": [
+   {
+    "id": 696689,
+    "number": "197/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": null,
+    "usd": 1899.99,
+    "url": "https://www.tcgplayer.com/product/696689/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-diana-scorn-of-the-moon-metal-prize-wall"
+   }
+  ],
+  "discipline": [
+   {
+    "id": 662921,
+    "number": "058/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662921_in_1000x1000.jpg",
+    "usd": 4.44,
+    "url": "https://www.tcgplayer.com/product/662921/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-discipline"
+   }
+  ],
+  "dorans blade": [
+   {
+    "id": 680380,
+    "number": "095/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680380_in_1000x1000.jpg",
+    "usd": 0.4,
+    "url": "https://www.tcgplayer.com/product/680380/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-dorans-blade"
+   }
+  ],
+  "dorans ring": [
+   {
+    "id": 680423,
+    "number": "124/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680423_in_1000x1000.jpg",
+    "usd": 0.28,
+    "url": "https://www.tcgplayer.com/product/680423/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-dorans-ring"
+   }
+  ],
+  "dorans shield": [
+   {
+    "id": 680326,
+    "number": "033/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680326_in_1000x1000.jpg",
+    "usd": 0.41,
+    "url": "https://www.tcgplayer.com/product/680326/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-dorans-shield"
+   }
+  ],
+  "downstage dramatics": [
+   {
+    "id": 694608,
+    "number": "061/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/694608_in_1000x1000.jpg",
+    "usd": 0.35,
+    "url": "https://www.tcgplayer.com/product/694608/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-downstage-dramatics"
+   }
+  ],
+  "dragonsoul sage": [
+   {
+    "id": 694617,
+    "number": "093/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/694617_in_1000x1000.jpg",
+    "usd": 0.38,
+    "url": "https://www.tcgplayer.com/product/694617/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-dragonsoul-sage"
+   }
+  ],
+  "draven, glorious executioner": [
+   {
+    "id": 684755,
+    "number": "185/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Best Of",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/684755_in_1000x1000.jpg",
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/684755/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-draven-glorious-executioner-metal-best-of"
+   },
+   {
+    "id": 689184,
+    "number": "185/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/689184_in_1000x1000.jpg",
+    "usd": 2200,
+    "url": "https://www.tcgplayer.com/product/689184/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-draven-glorious-executioner-metal-prize-wall"
+   }
+  ],
+  "dune surfer": [
+   {
+    "id": 709728,
+    "number": "004/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Common",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/709728_in_1000x1000.jpg",
+    "usd": 0.15,
+    "url": "https://www.tcgplayer.com/product/709728/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-dune-surfer"
+   }
+  ],
+  "edge of night": [
+   {
+    "id": 684999,
+    "number": "139/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Champion",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/684999_in_1000x1000.jpg",
+    "usd": 91.66,
+    "url": "https://www.tcgplayer.com/product/684999/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-edge-of-night-champion"
+   },
+   {
+    "id": 685001,
+    "number": "139/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Top 8",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/685001_in_1000x1000.jpg",
+    "usd": 10.34,
+    "url": "https://www.tcgplayer.com/product/685001/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-edge-of-night-top-8"
+   }
+  ],
+  "ekko, boy who shattered time": [
+   {
+    "id": 724638,
+    "number": "168*/167",
+    "abbr": "RAD",
+    "set": "Radiance",
+    "published": "2026-10-23",
+    "rarity": "Showcase",
+    "variant": "Signature",
+    "image": null,
+    "usd": 432.43,
+    "url": "https://www.tcgplayer.com/product/724638/riftbound-league-of-legends-trading-card-game-radiance-ekko-boy-who-shattered-time-signature"
+   }
+  ],
+  "evelynn, agonys embrace": [
+   {
+    "id": 724642,
+    "number": "175*/167",
+    "abbr": "RAD",
+    "set": "Radiance",
+    "published": "2026-10-23",
+    "rarity": "Showcase",
+    "variant": "Signature",
+    "image": null,
+    "usd": 894.17,
+    "url": "https://www.tcgplayer.com/product/724642/riftbound-league-of-legends-trading-card-game-radiance-evelynn-agonys-embrace-signature"
+   },
+   {
+    "id": 732653,
+    "number": "002*/005",
+    "abbr": "RFTB",
+    "set": "Riftbound Bundles",
+    "published": "2026-12-01",
+    "rarity": "Showcase",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/732653_in_1000x1000.jpg",
+    "usd": 58.13,
+    "url": "https://www.tcgplayer.com/product/732653/riftbound-league-of-legends-trading-card-game-riftbound-bundles-evelynn-agonys-embrace"
+   }
+  ],
+  "explosimian": [
+   {
+    "id": 726187,
+    "number": "094/167",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": null,
+    "usd": 0.79,
+    "url": "https://www.tcgplayer.com/product/726187/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-explosimian"
+   }
+  ],
+  "eye of the herald": [
+   {
+    "id": 680443,
+    "number": "153/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680443_in_1000x1000.jpg",
+    "usd": 0.56,
+    "url": "https://www.tcgplayer.com/product/680443/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-eye-of-the-herald"
+   }
+  ],
+  "ezreal, dashing": [
+   {
+    "id": 724658,
+    "number": "180*/167",
+    "abbr": "RAD",
+    "set": "Radiance",
+    "published": "2026-10-23",
+    "rarity": "Showcase",
+    "variant": "Heartsteel Signature",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/724658_in_1000x1000.jpg",
+    "usd": 462.49,
+    "url": "https://www.tcgplayer.com/product/724658/riftbound-league-of-legends-trading-card-game-radiance-ezreal-dashing-heartsteel-signature"
+   }
+  ],
+  "ezreal, prodigal explorer": [
+   {
+    "id": 684756,
+    "number": "199/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Best Of",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/684756_in_1000x1000.jpg",
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/684756/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-ezreal-prodigal-explorer-metal-best-of"
+   },
+   {
+    "id": 689185,
+    "number": "199/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/689185_in_1000x1000.jpg",
+    "usd": 2499.2,
+    "url": "https://www.tcgplayer.com/product/689185/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-ezreal-prodigal-explorer-metal-prize-wall"
+   }
+  ],
+  "fae dragon": [
+   {
+    "id": 680367,
+    "number": "101/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680367_in_1000x1000.jpg",
+    "usd": 0.24,
+    "url": "https://www.tcgplayer.com/product/680367/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-fae-dragon"
+   }
+  ],
+  "field musicians": [
+   {
+    "id": 709730,
+    "number": "026/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Common",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/709730_in_1000x1000.jpg",
+    "usd": 0.19,
+    "url": "https://www.tcgplayer.com/product/709730/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-field-musicians"
+   }
+  ],
+  "final spark": [
+   {
+    "id": 680263,
+    "number": "022/024",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680263_in_1000x1000.jpg",
+    "usd": 3.95,
+    "url": "https://www.tcgplayer.com/product/680263/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-final-spark"
+   }
+  ],
+  "fiora, grand duelist": [
+   {
+    "id": 684973,
+    "number": "205/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Best Of",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/684973_in_1000x1000.jpg",
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/684973/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-fiora-grand-duelist-metal-best-of"
+   },
+   {
+    "id": 689186,
+    "number": "205/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/689186_in_1000x1000.jpg",
+    "usd": 817.32,
+    "url": "https://www.tcgplayer.com/product/689186/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-fiora-grand-duelist-metal-prize-wall"
+   }
+  ],
+  "firebrand raider": [
+   {
+    "id": 726162,
+    "number": "019/167",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": null,
+    "usd": 0.69,
+    "url": "https://www.tcgplayer.com/product/726162/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-firebrand-raider"
+   }
+  ],
+  "flash": [
+   {
+    "id": 692371,
+    "number": "011/024",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/692371_in_1000x1000.jpg",
+    "usd": 0.98,
+    "url": "https://www.tcgplayer.com/product/692371/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-flash"
+   }
+  ],
+  "fortified position": [
+   {
+    "id": 664567,
+    "number": "279/298",
+    "abbr": "OGS",
+    "set": "Origins: Proving Grounds",
+    "published": "2025-10-31",
+    "rarity": "Uncommon",
+    "variant": "Oversized",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/664567_in_1000x1000.jpg",
+    "usd": 0.9,
+    "url": "https://www.tcgplayer.com/product/664567/riftbound-league-of-legends-trading-card-game-origins-proving-grounds-fortified-position-oversized"
+   }
+  ],
+  "fretful feline": [
+   {
+    "id": 709736,
+    "number": "071/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Common",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/709736_in_1000x1000.jpg",
+    "usd": 0.17,
+    "url": "https://www.tcgplayer.com/product/709736/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-fretful-feline"
+   }
+  ],
+  "frostcoat cub": [
+   {
+    "id": 680334,
+    "number": "067/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680334_in_1000x1000.jpg",
+    "usd": 0.22,
+    "url": "https://www.tcgplayer.com/product/680334/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-frostcoat-cub"
+   }
+  ],
+  "fury rune": [
    {
     "id": 662900,
     "number": "007b/298",
@@ -12031,6 +13075,7 @@
     "set": "Origins",
     "published": "2025-10-31",
     "rarity": "Promo",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/662900_in_1000x1000.jpg",
     "usd": 2.9,
     "url": "https://www.tcgplayer.com/product/662900/riftbound-league-of-legends-trading-card-game-origins-fury-rune-b"
@@ -12042,6 +13087,7 @@
     "set": "Spiritforged",
     "published": "2026-02-13",
     "rarity": "Showcase",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/678224_in_1000x1000.jpg",
     "usd": 2.01,
     "url": "https://www.tcgplayer.com/product/678224/riftbound-league-of-legends-trading-card-game-spiritforged-fury-rune-r01a"
@@ -12053,6 +13099,7 @@
     "set": "Spiritforged",
     "published": "2026-02-13",
     "rarity": "Promo",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/680274_in_1000x1000.jpg",
     "usd": 9.64,
     "url": "https://www.tcgplayer.com/product/680274/riftbound-league-of-legends-trading-card-game-spiritforged-fury-rune-r01b"
@@ -12064,6 +13111,7 @@
     "set": "Unleashed",
     "published": "2026-05-08",
     "rarity": "Showcase",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/692932_in_1000x1000.jpg",
     "usd": 3.64,
     "url": "https://www.tcgplayer.com/product/692932/riftbound-league-of-legends-trading-card-game-unleashed-fury-rune-r01a"
@@ -12075,6 +13123,7 @@
     "set": "Unleashed",
     "published": "2026-05-08",
     "rarity": "Promo",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/694649_in_1000x1000.jpg",
     "usd": 6.52,
     "url": "https://www.tcgplayer.com/product/694649/riftbound-league-of-legends-trading-card-game-unleashed-fury-rune-r01b"
@@ -12086,6 +13135,7 @@
     "set": "Unleashed",
     "published": "2026-05-08",
     "rarity": "Promo",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/697499_in_1000x1000.jpg",
     "usd": 4.78,
     "url": "https://www.tcgplayer.com/product/697499/riftbound-league-of-legends-trading-card-game-unleashed-fury-rune-r01c"
@@ -12097,6 +13147,7 @@
     "set": "Vendetta",
     "published": "2026-07-31",
     "rarity": "Showcase",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/709312_in_1000x1000.jpg",
     "usd": 6.54,
     "url": "https://www.tcgplayer.com/product/709312/riftbound-league-of-legends-trading-card-game-vendetta-fury-rune-r01a"
@@ -12108,20 +13159,10 @@
     "set": "Vendetta",
     "published": "2026-07-31",
     "rarity": "Common",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/709748_in_1000x1000.jpg",
     "usd": 7.59,
     "url": "https://www.tcgplayer.com/product/709748/riftbound-league-of-legends-trading-card-game-vendetta-fury-rune-r01b"
-   },
-   {
-    "id": 722877,
-    "number": "R01a",
-    "abbr": "RAD",
-    "set": "Radiance",
-    "published": "2026-10-23",
-    "rarity": "Showcase",
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/722877_in_1000x1000.jpg",
-    "usd": 2.23,
-    "url": "https://www.tcgplayer.com/product/722877/riftbound-league-of-legends-trading-card-game-radiance-fury-rune-r01a"
    },
    {
     "id": 732648,
@@ -12130,6 +13171,7 @@
     "set": "Radiance",
     "published": "2026-10-23",
     "rarity": "Showcase",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/732648_in_1000x1000.jpg",
     "usd": 5.26,
     "url": "https://www.tcgplayer.com/product/732648/riftbound-league-of-legends-trading-card-game-radiance-fury-rune-r01b"
@@ -12141,23 +13183,1267 @@
     "set": "Gift of the Rift Bundle",
     "published": "2026-12-04",
     "rarity": "Showcase",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/737989_in_1000x1000.jpg",
     "usd": 0.75,
     "url": "https://www.tcgplayer.com/product/737989/riftbound-league-of-legends-trading-card-game-gift-of-the-rift-bundle-fury-rune-r01c"
    }
   ],
-  "mind rune": [
+  "galio, indefatigable": [
    {
-    "id": 652870,
-    "number": "089a/298",
-    "abbr": "OGN",
-    "set": "Origins",
-    "published": "2025-10-31",
+    "id": 716020,
+    "number": "T1A 003/005",
+    "abbr": "RFTB",
+    "set": "Riftbound Bundles",
+    "published": "2026-12-01",
     "rarity": "Showcase",
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/652870_in_1000x1000.jpg",
-    "usd": 3.47,
-    "url": "https://www.tcgplayer.com/product/652870/riftbound-league-of-legends-trading-card-game-origins-mind-rune-a"
+    "variant": "T1 Worlds Champion Player Bundle",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/716020_in_1000x1000.jpg",
+    "usd": 44.5,
+    "url": "https://www.tcgplayer.com/product/716020/riftbound-league-of-legends-trading-card-game-riftbound-bundles-galio-indefatigable-t1-worlds-champion-player-bundle"
    },
+   {
+    "id": 716021,
+    "number": "T1S 003/005",
+    "abbr": "RFTB",
+    "set": "Riftbound Bundles",
+    "published": "2026-12-01",
+    "rarity": "Showcase",
+    "variant": "T1 Worlds Champion Signature Edition Bundle",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/716021_in_1000x1000.jpg",
+    "usd": 1498,
+    "url": "https://www.tcgplayer.com/product/716021/riftbound-league-of-legends-trading-card-game-riftbound-bundles-galio-indefatigable-t1-worlds-champion-signature-edition-bundle"
+   },
+   {
+    "id": 716022,
+    "number": "T1S 003/005",
+    "abbr": "RFTB",
+    "set": "Riftbound Bundles",
+    "published": "2026-12-01",
+    "rarity": "Showcase",
+    "variant": "T1 Worlds Champion Signature Edition Bundle · Serial Numbered",
+    "image": null,
+    "usd": 14000,
+    "url": "https://www.tcgplayer.com/product/716022/riftbound-league-of-legends-trading-card-game-riftbound-bundles-galio-indefatigable-t1-worlds-champion-signature-edition-bundle-serial-numbered"
+   }
+  ],
+  "gangplank, naval": [
+   {
+    "id": 721871,
+    "number": "086/166",
+    "abbr": "JDG",
+    "set": "Riftbound Judge Promotional Cards",
+    "published": "2025-12-01",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/721871_in_1000x1000.jpg",
+    "usd": 232.31,
+    "url": "https://www.tcgplayer.com/product/721871/riftbound-league-of-legends-trading-card-game-riftbound-judge-promotional-cards-gangplank-naval"
+   }
+  ],
+  "garen, commander": [
+   {
+    "id": 680441,
+    "number": "013/024",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680441_in_1000x1000.jpg",
+    "usd": 3.02,
+    "url": "https://www.tcgplayer.com/product/680441/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-garen-commander"
+   }
+  ],
+  "garen, might of demacia": [
+   {
+    "id": 669268,
+    "number": "023/024",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Best Of",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/669268_in_1000x1000.jpg",
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/669268/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-garen-might-of-demacia-metal-best-of"
+   },
+   {
+    "id": 680266,
+    "number": "023/024",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680266_in_1000x1000.jpg",
+    "usd": 4.49,
+    "url": "https://www.tcgplayer.com/product/680266/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-garen-might-of-demacia"
+   },
+   {
+    "id": 689181,
+    "number": "023/024",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": null,
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/689181/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-garen-might-of-demacia-metal-prize-wall"
+   }
+  ],
+  "garen, rugged": [
+   {
+    "id": 680360,
+    "number": "007/024",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680360_in_1000x1000.jpg",
+    "usd": 6.87,
+    "url": "https://www.tcgplayer.com/product/680360/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-garen-rugged"
+   }
+  ],
+  "gem jammer": [
+   {
+    "id": 680286,
+    "number": "007/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": null,
+    "usd": 0.34,
+    "url": "https://www.tcgplayer.com/product/680286/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-gem-jammer"
+   }
+  ],
+  "grumpy rockbear": [
+   {
+    "id": 709734,
+    "number": "050/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Common",
+    "variant": null,
+    "image": null,
+    "usd": 0.22,
+    "url": "https://www.tcgplayer.com/product/709734/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-grumpy-rockbear"
+   }
+  ],
+  "guardian angel": [
+   {
+    "id": 685261,
+    "number": "051/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Top 8",
+    "image": null,
+    "usd": 5.76,
+    "url": "https://www.tcgplayer.com/product/685261/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-guardian-angel-top-8"
+   },
+   {
+    "id": 685263,
+    "number": "051/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Champion",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/685263_in_1000x1000.jpg",
+    "usd": 81.51,
+    "url": "https://www.tcgplayer.com/product/685263/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-guardian-angel-champion"
+   }
+  ],
+  "gust monk": [
+   {
+    "id": 709741,
+    "number": "101/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Uncommon",
+    "variant": null,
+    "image": null,
+    "usd": 0.32,
+    "url": "https://www.tcgplayer.com/product/709741/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-gust-monk"
+   }
+  ],
+  "gustwalker": [
+   {
+    "id": 694610,
+    "number": "075/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": null,
+    "usd": 0.23,
+    "url": "https://www.tcgplayer.com/product/694610/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-gustwalker"
+   }
+  ],
+  "harpoon squad": [
+   {
+    "id": 680411,
+    "number": "137/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": null,
+    "usd": 0.26,
+    "url": "https://www.tcgplayer.com/product/680411/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-harpoon-squad"
+   }
+  ],
+  "heimerdinger, academy instructor": [
+   {
+    "id": 724468,
+    "number": "132/167",
+    "abbr": "PR",
+    "set": "Riftbound Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/724468_in_1000x1000.jpg",
+    "usd": 0.32,
+    "url": "https://www.tcgplayer.com/product/724468/riftbound-league-of-legends-trading-card-game-riftbound-promotional-cards-heimerdinger-academy-instructor"
+   }
+  ],
+  "heimerdinger, inventor": [
+   {
+    "id": 678051,
+    "number": "111a/298",
+    "abbr": "PR",
+    "set": "Riftbound Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/678051_in_1000x1000.jpg",
+    "usd": 53.25,
+    "url": "https://www.tcgplayer.com/product/678051/riftbound-league-of-legends-trading-card-game-riftbound-promotional-cards-heimerdinger-inventor"
+   },
+   {
+    "id": 668439,
+    "number": "111/298",
+    "abbr": "JDG",
+    "set": "Riftbound Judge Promotional Cards",
+    "published": "2025-12-01",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/668439_in_1000x1000.jpg",
+    "usd": 380.55,
+    "url": "https://www.tcgplayer.com/product/668439/riftbound-league-of-legends-trading-card-game-riftbound-judge-promotional-cards-heimerdinger-inventor"
+   }
+  ],
+  "high note": [
+   {
+    "id": 726167,
+    "number": "048/167",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": null,
+    "usd": 0.65,
+    "url": "https://www.tcgplayer.com/product/726167/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-high-note"
+   }
+  ],
+  "highlander": [
+   {
+    "id": 680260,
+    "number": "020/024",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": null,
+    "usd": 1.34,
+    "url": "https://www.tcgplayer.com/product/680260/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-highlander"
+   }
+  ],
+  "hold em": [
+   {
+    "id": 726181,
+    "number": "070/167",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": null,
+    "usd": 0.6,
+    "url": "https://www.tcgplayer.com/product/726181/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-hold-em"
+   }
+  ],
+  "horns of the dragon": [
+   {
+    "id": 709742,
+    "number": "118/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Common",
+    "variant": null,
+    "image": null,
+    "usd": 0.15,
+    "url": "https://www.tcgplayer.com/product/709742/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-horns-of-the-dragon"
+   }
+  ],
+  "hungry wolf": [
+   {
+    "id": 709744,
+    "number": "125/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Uncommon",
+    "variant": null,
+    "image": null,
+    "usd": 0.2,
+    "url": "https://www.tcgplayer.com/product/709744/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-hungry-wolf"
+   }
+  ],
+  "hunting dog": [
+   {
+    "id": 726191,
+    "number": "119/167",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": null,
+    "usd": 0.74,
+    "url": "https://www.tcgplayer.com/product/726191/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-hunting-dog"
+   }
+  ],
+  "hush": [
+   {
+    "id": 726166,
+    "number": "041/167",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/726166_in_1000x1000.jpg",
+    "usd": 2.02,
+    "url": "https://www.tcgplayer.com/product/726166/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-hush"
+   }
+  ],
+  "icevale archer": [
+   {
+    "id": 694609,
+    "number": "065/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": null,
+    "usd": 0.29,
+    "url": "https://www.tcgplayer.com/product/694609/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-icevale-archer"
+   }
+  ],
+  "illaoi, prophet of the great kraken": [
+   {
+    "id": 713483,
+    "number": "109/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Top 8",
+    "image": null,
+    "usd": 1.22,
+    "url": "https://www.tcgplayer.com/product/713483/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-illaoi-prophet-of-the-great-kraken-top-8"
+   },
+   {
+    "id": 713484,
+    "number": "109/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Champion",
+    "image": null,
+    "usd": 49.36,
+    "url": "https://www.tcgplayer.com/product/713484/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-illaoi-prophet-of-the-great-kraken-champion"
+   }
+  ],
+  "irelia, blade dancer": [
+   {
+    "id": 684986,
+    "number": "195/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Best Of",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/684986_in_1000x1000.jpg",
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/684986/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-irelia-blade-dancer-metal-best-of"
+   },
+   {
+    "id": 689187,
+    "number": "195/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/689187_in_1000x1000.jpg",
+    "usd": 3500,
+    "url": "https://www.tcgplayer.com/product/689187/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-irelia-blade-dancer-metal-prize-wall"
+   }
+  ],
+  "iridescent avian": [
+   {
+    "id": 726163,
+    "number": "027/167",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": null,
+    "usd": 0.45,
+    "url": "https://www.tcgplayer.com/product/726163/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-iridescent-avian"
+   }
+  ],
+  "ivern, green father": [
+   {
+    "id": 696690,
+    "number": "195/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": null,
+    "usd": 1800,
+    "url": "https://www.tcgplayer.com/product/696690/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-ivern-green-father-metal-prize-wall"
+   },
+   {
+    "id": 710875,
+    "number": "002/003",
+    "abbr": "RFTB",
+    "set": "Riftbound Bundles",
+    "published": "2026-12-01",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/710875_in_1000x1000.jpg",
+    "usd": 35.49,
+    "url": "https://www.tcgplayer.com/product/710875/riftbound-league-of-legends-trading-card-game-riftbound-bundles-ivern-green-father"
+   }
+  ],
+  "jarvan iv, exemplar of demacia": [
+   {
+    "id": 724641,
+    "number": "179*/167",
+    "abbr": "RAD",
+    "set": "Radiance",
+    "published": "2026-10-23",
+    "rarity": "Showcase",
+    "variant": "Signature",
+    "image": null,
+    "usd": 287.79,
+    "url": "https://www.tcgplayer.com/product/724641/riftbound-league-of-legends-trading-card-game-radiance-jarvan-iv-exemplar-of-demacia-signature"
+   }
+  ],
+  "jax, grandmaster at arms": [
+   {
+    "id": 684988,
+    "number": "193/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Best Of",
+    "image": null,
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/684988/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-jax-grandmaster-at-arms-metal-best-of"
+   },
+   {
+    "id": 689188,
+    "number": "193/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": null,
+    "usd": 1462.49,
+    "url": "https://www.tcgplayer.com/product/689188/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-jax-grandmaster-at-arms-metal-prize-wall"
+   }
+  ],
+  "jayce, brilliant inventor": [
+   {
+    "id": 723239,
+    "number": "068/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/723239_in_1000x1000.jpg",
+    "usd": 32.98,
+    "url": "https://www.tcgplayer.com/product/723239/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-jayce-brilliant-inventor"
+   }
+  ],
+  "jayce, defender of tomorrow": [
+   {
+    "id": 722794,
+    "number": "149/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Rare",
+    "variant": "Metal · Best Of",
+    "image": null,
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/722794/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-jayce-defender-of-tomorrow-metal-best-of"
+   },
+   {
+    "id": 722795,
+    "number": "149/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Rare",
+    "variant": "Metal · Prize Wall",
+    "image": null,
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/722795/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-jayce-defender-of-tomorrow-metal-prize-wall"
+   }
+  ],
+  "jayce, man of progress": [
+   {
+    "id": 704486,
+    "number": "084/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/704486_in_1000x1000.jpg",
+    "usd": 14.02,
+    "url": "https://www.tcgplayer.com/product/704486/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-jayce-man-of-progress"
+   }
+  ],
+  "jhin, virtuoso": [
+   {
+    "id": 696691,
+    "number": "181/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": null,
+    "usd": 2000,
+    "url": "https://www.tcgplayer.com/product/696691/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-jhin-virtuoso-metal-prize-wall"
+   }
+  ],
+  "jinx, loose cannon": [
+   {
+    "id": 662894,
+    "number": "251/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": null,
+    "usd": 59.96,
+    "url": "https://www.tcgplayer.com/product/662894/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-jinx-loose-cannon"
+   },
+   {
+    "id": 669252,
+    "number": "251/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Best Of",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/669252_in_1000x1000.jpg",
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/669252/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-jinx-loose-cannon-metal-best-of"
+   },
+   {
+    "id": 689168,
+    "number": "251/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": null,
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/689168/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-jinx-loose-cannon-metal-prize-wall"
+   }
+  ],
+  "jinx, rebel": [
+   {
+    "id": 662882,
+    "number": "202/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662882_in_1000x1000.jpg",
+    "usd": 35.42,
+    "url": "https://www.tcgplayer.com/product/662882/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-jinx-rebel"
+   },
+   {
+    "id": 678052,
+    "number": "202/298",
+    "abbr": "PR",
+    "set": "Riftbound Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/678052_in_1000x1000.jpg",
+    "usd": 179.07,
+    "url": "https://www.tcgplayer.com/product/678052/riftbound-league-of-legends-trading-card-game-riftbound-promotional-cards-jinx-rebel"
+   }
+  ],
+  "kaisa, daughter of the void": [
+   {
+    "id": 662896,
+    "number": "247/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662896_in_1000x1000.jpg",
+    "usd": 41.07,
+    "url": "https://www.tcgplayer.com/product/662896/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-kaisa-daughter-of-the-void"
+   },
+   {
+    "id": 669250,
+    "number": "247/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Best Of",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/669250_in_1000x1000.jpg",
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/669250/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-kaisa-daughter-of-the-void-metal-best-of"
+   },
+   {
+    "id": 689166,
+    "number": "247/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/689166_in_1000x1000.jpg",
+    "usd": 2739.2,
+    "url": "https://www.tcgplayer.com/product/689166/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-kaisa-daughter-of-the-void-metal-prize-wall"
+   },
+   {
+    "id": 732652,
+    "number": "003*/005",
+    "abbr": "RFTB",
+    "set": "Riftbound Bundles",
+    "published": "2026-12-01",
+    "rarity": "Showcase",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/732652_in_1000x1000.jpg",
+    "usd": 59.26,
+    "url": "https://www.tcgplayer.com/product/732652/riftbound-league-of-legends-trading-card-game-riftbound-bundles-kaisa-daughter-of-the-void"
+   }
+  ],
+  "kayle, justified": [
+   {
+    "id": 713479,
+    "number": "134/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Top 8",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/713479_in_1000x1000.jpg",
+    "usd": 1.11,
+    "url": "https://www.tcgplayer.com/product/713479/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-kayle-justified-top-8"
+   },
+   {
+    "id": 713480,
+    "number": "134/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Champion",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/713480_in_1000x1000.jpg",
+    "usd": 39.02,
+    "url": "https://www.tcgplayer.com/product/713480/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-kayle-justified-champion"
+   }
+  ],
+  "kayn, unleashed": [
+   {
+    "id": 724659,
+    "number": "182*/167",
+    "abbr": "RAD",
+    "set": "Radiance",
+    "published": "2026-10-23",
+    "rarity": "Showcase",
+    "variant": "Heartsteel Signature",
+    "image": null,
+    "usd": 476.75,
+    "url": "https://www.tcgplayer.com/product/724659/riftbound-league-of-legends-trading-card-game-radiance-kayn-unleashed-heartsteel-signature"
+   }
+  ],
+  "kennen, heart of the tempest": [
+   {
+    "id": 722809,
+    "number": "155/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Rare",
+    "variant": "Metal · Best Of",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/722809_in_1000x1000.jpg",
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/722809/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-kennen-heart-of-the-tempest-metal-best-of"
+   },
+   {
+    "id": 722810,
+    "number": "155/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Rare",
+    "variant": "Metal · Prize Wall",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/722810_in_1000x1000.jpg",
+    "usd": 1999.98,
+    "url": "https://www.tcgplayer.com/product/722810/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-kennen-heart-of-the-tempest-metal-prize-wall"
+   }
+  ],
+  "khazix, voidreaver": [
+   {
+    "id": 696692,
+    "number": "201/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/696692_in_1000x1000.jpg",
+    "usd": 2400,
+    "url": "https://www.tcgplayer.com/product/696692/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-khazix-voidreaver-metal-prize-wall"
+   }
+  ],
+  "ksante, courageous": [
+   {
+    "id": 724657,
+    "number": "178*/167",
+    "abbr": "RAD",
+    "set": "Radiance",
+    "published": "2026-10-23",
+    "rarity": "Showcase",
+    "variant": "Heartsteel Signature",
+    "image": null,
+    "usd": 202.63,
+    "url": "https://www.tcgplayer.com/product/724657/riftbound-league-of-legends-trading-card-game-radiance-ksante-courageous-heartsteel-signature"
+   }
+  ],
+  "ksante, pride of nazumah": [
+   {
+    "id": 724650,
+    "number": "172*/167",
+    "abbr": "RAD",
+    "set": "Radiance",
+    "published": "2026-10-23",
+    "rarity": "Showcase",
+    "variant": "Signature",
+    "image": null,
+    "usd": 276.44,
+    "url": "https://www.tcgplayer.com/product/724650/riftbound-league-of-legends-trading-card-game-radiance-ksante-pride-of-nazumah-signature"
+   }
+  ],
+  "laurent duelist": [
+   {
+    "id": 680437,
+    "number": "156/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680437_in_1000x1000.jpg",
+    "usd": 0.28,
+    "url": "https://www.tcgplayer.com/product/680437/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-laurent-duelist"
+   }
+  ],
+  "leblanc, deceiver": [
+   {
+    "id": 696693,
+    "number": "199/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/696693_in_1000x1000.jpg",
+    "usd": 2400,
+    "url": "https://www.tcgplayer.com/product/696693/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-leblanc-deceiver-metal-prize-wall"
+   }
+  ],
+  "lee sin, ascetic": [
+   {
+    "id": 662884,
+    "number": "078/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662884_in_1000x1000.jpg",
+    "usd": 10.2,
+    "url": "https://www.tcgplayer.com/product/662884/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-lee-sin-ascetic"
+   }
+  ],
+  "lee sin, blind monk": [
+   {
+    "id": 662892,
+    "number": "257/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": null,
+    "usd": 11.24,
+    "url": "https://www.tcgplayer.com/product/662892/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-lee-sin-blind-monk"
+   },
+   {
+    "id": 669256,
+    "number": "257/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Best Of",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/669256_in_1000x1000.jpg",
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/669256/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-lee-sin-blind-monk-metal-best-of"
+   },
+   {
+    "id": 689171,
+    "number": "257/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": null,
+    "usd": 1024.98,
+    "url": "https://www.tcgplayer.com/product/689171/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-lee-sin-blind-monk-metal-prize-wall"
+   }
+  ],
+  "lee sin, centered": [
+   {
+    "id": 693156,
+    "number": "151b/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Rare",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/693156_in_1000x1000.jpg",
+    "usd": 34.38,
+    "url": "https://www.tcgplayer.com/product/693156/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-lee-sin-centered"
+   }
+  ],
+  "leona, radiant dawn": [
+   {
+    "id": 662889,
+    "number": "261/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662889_in_1000x1000.jpg",
+    "usd": 17.51,
+    "url": "https://www.tcgplayer.com/product/662889/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-leona-radiant-dawn"
+   },
+   {
+    "id": 669258,
+    "number": "261/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Best Of",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/669258_in_1000x1000.jpg",
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/669258/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-leona-radiant-dawn-metal-best-of"
+   },
+   {
+    "id": 689173,
+    "number": "261/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/689173_in_1000x1000.jpg",
+    "usd": 1499.99,
+    "url": "https://www.tcgplayer.com/product/689173/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-leona-radiant-dawn-metal-prize-wall"
+   }
+  ],
+  "life from stone": [
+   {
+    "id": 726164,
+    "number": "029/167",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/726164_in_1000x1000.jpg",
+    "usd": 0.91,
+    "url": "https://www.tcgplayer.com/product/726164/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-life-from-stone"
+   }
+  ],
+  "lillia, bashful bloom": [
+   {
+    "id": 696694,
+    "number": "189/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/696694_in_1000x1000.jpg",
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/696694/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-lillia-bashful-bloom-metal-prize-wall"
+   },
+   {
+    "id": 710874,
+    "number": "001/003",
+    "abbr": "RFTB",
+    "set": "Riftbound Bundles",
+    "published": "2026-12-01",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/710874_in_1000x1000.jpg",
+    "usd": 94.4,
+    "url": "https://www.tcgplayer.com/product/710874/riftbound-league-of-legends-trading-card-game-riftbound-bundles-lillia-bashful-bloom"
+   }
+  ],
+  "lillia, protector of dreams": [
+   {
+    "id": 705530,
+    "number": "058/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/705530_in_1000x1000.jpg",
+    "usd": 1.41,
+    "url": "https://www.tcgplayer.com/product/705530/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-lillia-protector-of-dreams"
+   },
+   {
+    "id": 705531,
+    "number": "058/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Champion",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/705531_in_1000x1000.jpg",
+    "usd": 90.36,
+    "url": "https://www.tcgplayer.com/product/705531/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-lillia-protector-of-dreams-champion"
+   }
+  ],
+  "long sword": [
+   {
+    "id": 685264,
+    "number": "022/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Top 8",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/685264_in_1000x1000.jpg",
+    "usd": 1.14,
+    "url": "https://www.tcgplayer.com/product/685264/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-long-sword-top-8"
+   }
+  ],
+  "loyal poro": [
+   {
+    "id": 694620,
+    "number": "156/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/694620_in_1000x1000.jpg",
+    "usd": 0.58,
+    "url": "https://www.tcgplayer.com/product/694620/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-loyal-poro"
+   }
+  ],
+  "lucian, purifier": [
+   {
+    "id": 684990,
+    "number": "183/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Best Of",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/684990_in_1000x1000.jpg",
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/684990/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-lucian-purifier-metal-best-of"
+   },
+   {
+    "id": 689189,
+    "number": "183/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/689189_in_1000x1000.jpg",
+    "usd": 1348.75,
+    "url": "https://www.tcgplayer.com/product/689189/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-lucian-purifier-metal-prize-wall"
+   }
+  ],
+  "lulu, whimsical": [
+   {
+    "id": 726827,
+    "number": "110a/167",
+    "abbr": "PR",
+    "set": "Riftbound Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/726827_in_1000x1000.jpg",
+    "usd": 124.5,
+    "url": "https://www.tcgplayer.com/product/726827/riftbound-league-of-legends-trading-card-game-riftbound-promotional-cards-lulu-whimsical"
+   }
+  ],
+  "lunar boon": [
+   {
+    "id": 694611,
+    "number": "125/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/694611_in_1000x1000.jpg",
+    "usd": 0.31,
+    "url": "https://www.tcgplayer.com/product/694611/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-lunar-boon"
+   }
+  ],
+  "lux, crownguard": [
+   {
+    "id": 680439,
+    "number": "014/024",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680439_in_1000x1000.jpg",
+    "usd": 21.04,
+    "url": "https://www.tcgplayer.com/product/680439/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-lux-crownguard"
+   }
+  ],
+  "lux, illuminated": [
+   {
+    "id": 680339,
+    "number": "006/024",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680339_in_1000x1000.jpg",
+    "usd": 5.86,
+    "url": "https://www.tcgplayer.com/product/680339/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-lux-illuminated"
+   }
+  ],
+  "lux, lady of luminosity": [
+   {
+    "id": 669267,
+    "number": "021/024",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Rare",
+    "variant": "Metal · Best Of",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/669267_in_1000x1000.jpg",
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/669267/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-lux-lady-of-luminosity-metal-best-of"
+   },
+   {
+    "id": 680262,
+    "number": "021/024",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680262_in_1000x1000.jpg",
+    "usd": 19.92,
+    "url": "https://www.tcgplayer.com/product/680262/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-lux-lady-of-luminosity"
+   },
+   {
+    "id": 689180,
+    "number": "021/024",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Rare",
+    "variant": "Metal · Prize Wall",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/689180_in_1000x1000.jpg",
+    "usd": 2200,
+    "url": "https://www.tcgplayer.com/product/689180/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-lux-lady-of-luminosity-metal-prize-wall"
+   }
+  ],
+  "master yi, honed": [
+   {
+    "id": 680376,
+    "number": "009/024",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680376_in_1000x1000.jpg",
+    "usd": 5.62,
+    "url": "https://www.tcgplayer.com/product/680376/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-master-yi-honed"
+   }
+  ],
+  "master yi, meditative": [
+   {
+    "id": 680323,
+    "number": "004/024",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680323_in_1000x1000.jpg",
+    "usd": 2.85,
+    "url": "https://www.tcgplayer.com/product/680323/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-master-yi-meditative"
+   }
+  ],
+  "master yi, wuju bladesman": [
+   {
+    "id": 669266,
+    "number": "019/024",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Best Of",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/669266_in_1000x1000.jpg",
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/669266/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-master-yi-wuju-bladesman-metal-best-of"
+   },
+   {
+    "id": 680257,
+    "number": "019/024",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680257_in_1000x1000.jpg",
+    "usd": 37.66,
+    "url": "https://www.tcgplayer.com/product/680257/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-master-yi-wuju-bladesman"
+   },
+   {
+    "id": 689179,
+    "number": "019/024",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/689179_in_1000x1000.jpg",
+    "usd": 2222.91,
+    "url": "https://www.tcgplayer.com/product/689179/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-master-yi-wuju-bladesman-metal-prize-wall"
+   }
+  ],
+  "master yi, wuju master": [
+   {
+    "id": 696695,
+    "number": "191/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": null,
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/696695/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-master-yi-wuju-master-metal-prize-wall"
+   }
+  ],
+  "mel, newly awakened": [
+   {
+    "id": 709987,
+    "number": "069b/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Epic",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/709987_in_1000x1000.jpg",
+    "usd": 64.27,
+    "url": "https://www.tcgplayer.com/product/709987/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-mel-newly-awakened"
+   }
+  ],
+  "mel, souls reflection": [
+   {
+    "id": 722813,
+    "number": "151/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Rare",
+    "variant": "Metal · Best Of",
+    "image": null,
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/722813/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-mel-souls-reflection-metal-best-of"
+   },
+   {
+    "id": 722814,
+    "number": "151/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Rare",
+    "variant": "Metal · Prize Wall",
+    "image": null,
+    "usd": 2499,
+    "url": "https://www.tcgplayer.com/product/722814/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-mel-souls-reflection-metal-prize-wall"
+   }
+  ],
+  "mind rune": [
    {
     "id": 662899,
     "number": "089b/298",
@@ -12165,6 +14451,7 @@
     "set": "Origins",
     "published": "2025-10-31",
     "rarity": "Promo",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/662899_in_1000x1000.jpg",
     "usd": 3.81,
     "url": "https://www.tcgplayer.com/product/662899/riftbound-league-of-legends-trading-card-game-origins-mind-rune-b"
@@ -12176,6 +14463,7 @@
     "set": "Spiritforged",
     "published": "2026-02-13",
     "rarity": "Showcase",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/678229_in_1000x1000.jpg",
     "usd": 4.54,
     "url": "https://www.tcgplayer.com/product/678229/riftbound-league-of-legends-trading-card-game-spiritforged-mind-rune-r03a"
@@ -12187,6 +14475,7 @@
     "set": "Spiritforged",
     "published": "2026-02-13",
     "rarity": "Promo",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/680331_in_1000x1000.jpg",
     "usd": 11.14,
     "url": "https://www.tcgplayer.com/product/680331/riftbound-league-of-legends-trading-card-game-spiritforged-mind-rune-r03b"
@@ -12198,6 +14487,7 @@
     "set": "Unleashed",
     "published": "2026-05-08",
     "rarity": "Showcase",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/692934_in_1000x1000.jpg",
     "usd": 3.63,
     "url": "https://www.tcgplayer.com/product/692934/riftbound-league-of-legends-trading-card-game-unleashed-mind-rune-r03a"
@@ -12209,7 +14499,8 @@
     "set": "Unleashed",
     "published": "2026-05-08",
     "rarity": "Promo",
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/694650_in_1000x1000.jpg",
+    "variant": null,
+    "image": null,
     "usd": 5.85,
     "url": "https://www.tcgplayer.com/product/694650/riftbound-league-of-legends-trading-card-game-unleashed-mind-rune-r03b"
    },
@@ -12220,7 +14511,8 @@
     "set": "Unleashed",
     "published": "2026-05-08",
     "rarity": "Promo",
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/697496_in_1000x1000.jpg",
+    "variant": null,
+    "image": null,
     "usd": 6.92,
     "url": "https://www.tcgplayer.com/product/697496/riftbound-league-of-legends-trading-card-game-unleashed-mind-rune-r03c"
    },
@@ -12231,7 +14523,8 @@
     "set": "Vendetta",
     "published": "2026-07-31",
     "rarity": "Showcase",
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/709313_in_1000x1000.jpg",
+    "variant": null,
+    "image": null,
     "usd": 3.96,
     "url": "https://www.tcgplayer.com/product/709313/riftbound-league-of-legends-trading-card-game-vendetta-mind-rune-r03a"
    },
@@ -12242,20 +14535,10 @@
     "set": "Vendetta",
     "published": "2026-07-31",
     "rarity": "Common",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/709749_in_1000x1000.jpg",
     "usd": 8.73,
     "url": "https://www.tcgplayer.com/product/709749/riftbound-league-of-legends-trading-card-game-vendetta-mind-rune-r03b"
-   },
-   {
-    "id": 722316,
-    "number": "R03a",
-    "abbr": "RAD",
-    "set": "Radiance",
-    "published": "2026-10-23",
-    "rarity": "Showcase",
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/722316_in_1000x1000.jpg",
-    "usd": 2.59,
-    "url": "https://www.tcgplayer.com/product/722316/riftbound-league-of-legends-trading-card-game-radiance-mind-rune-r03a"
    },
    {
     "id": 732646,
@@ -12264,6 +14547,7 @@
     "set": "Radiance",
     "published": "2026-10-23",
     "rarity": "Showcase",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/732646_in_1000x1000.jpg",
     "usd": 5.37,
     "url": "https://www.tcgplayer.com/product/732646/riftbound-league-of-legends-trading-card-game-radiance-mind-rune-r03b"
@@ -12275,23 +14559,239 @@
     "set": "Gift of the Rift Bundle",
     "published": "2026-12-04",
     "rarity": "Showcase",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/737990_in_1000x1000.jpg",
     "usd": 0.75,
     "url": "https://www.tcgplayer.com/product/737990/riftbound-league-of-legends-trading-card-game-gift-of-the-rift-bundle-mind-rune-r03c"
    }
   ],
-  "order rune": [
+  "miss fortune, bounty hunter": [
    {
-    "id": 653008,
-    "number": "214a/298",
-    "abbr": "OGN",
-    "set": "Origins",
+    "id": 662887,
+    "number": "267/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
     "published": "2025-10-31",
-    "rarity": "Showcase",
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/653008_in_1000x1000.jpg",
-    "usd": 2.95,
-    "url": "https://www.tcgplayer.com/product/653008/riftbound-league-of-legends-trading-card-game-origins-order-rune-a"
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662887_in_1000x1000.jpg",
+    "usd": 21.88,
+    "url": "https://www.tcgplayer.com/product/662887/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-miss-fortune-bounty-hunter"
    },
+   {
+    "id": 669261,
+    "number": "267/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Best Of",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/669261_in_1000x1000.jpg",
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/669261/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-miss-fortune-bounty-hunter-metal-best-of"
+   },
+   {
+    "id": 689176,
+    "number": "267/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/689176_in_1000x1000.jpg",
+    "usd": 1999,
+    "url": "https://www.tcgplayer.com/product/689176/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-miss-fortune-bounty-hunter-metal-prize-wall"
+   }
+  ],
+  "miss fortune, buccaneer": [
+   {
+    "id": 668440,
+    "number": "193/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/668440_in_1000x1000.jpg",
+    "usd": 252.94,
+    "url": "https://www.tcgplayer.com/product/668440/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-miss-fortune-buccaneer"
+   },
+   {
+    "id": 716024,
+    "number": "T1A 004/005",
+    "abbr": "RFTB",
+    "set": "Riftbound Bundles",
+    "published": "2026-12-01",
+    "rarity": "Showcase",
+    "variant": "T1 Worlds Champion Player Bundle",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/716024_in_1000x1000.jpg",
+    "usd": 110.32,
+    "url": "https://www.tcgplayer.com/product/716024/riftbound-league-of-legends-trading-card-game-riftbound-bundles-miss-fortune-buccaneer-t1-worlds-champion-player-bundle"
+   },
+   {
+    "id": 716026,
+    "number": "T1S 004/005",
+    "abbr": "RFTB",
+    "set": "Riftbound Bundles",
+    "published": "2026-12-01",
+    "rarity": "Showcase",
+    "variant": "T1 Worlds Champion Signature Edition Bundle",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/716026_in_1000x1000.jpg",
+    "usd": 1201.66,
+    "url": "https://www.tcgplayer.com/product/716026/riftbound-league-of-legends-trading-card-game-riftbound-bundles-miss-fortune-buccaneer-t1-worlds-champion-signature-edition-bundle"
+   },
+   {
+    "id": 716028,
+    "number": "T1S 004/005",
+    "abbr": "RFTB",
+    "set": "Riftbound Bundles",
+    "published": "2026-12-01",
+    "rarity": "Showcase",
+    "variant": "T1 Worlds Champion Signature Edition Bundle · Serial Numbered",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/716028_in_1000x1000.jpg",
+    "usd": 8468.1,
+    "url": "https://www.tcgplayer.com/product/716028/riftbound-league-of-legends-trading-card-game-riftbound-bundles-miss-fortune-buccaneer-t1-worlds-champion-signature-edition-bundle-serial-numbered"
+   }
+  ],
+  "mister root": [
+   {
+    "id": 694612,
+    "number": "127/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/694612_in_1000x1000.jpg",
+    "usd": 0.43,
+    "url": "https://www.tcgplayer.com/product/694612/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-mister-root"
+   }
+  ],
+  "mordekaiser, iron revenant": [
+   {
+    "id": 724651,
+    "number": "170*/167",
+    "abbr": "RAD",
+    "set": "Radiance",
+    "published": "2026-10-23",
+    "rarity": "Showcase",
+    "variant": "Signature",
+    "image": null,
+    "usd": 611.23,
+    "url": "https://www.tcgplayer.com/product/724651/riftbound-league-of-legends-trading-card-game-radiance-mordekaiser-iron-revenant-signature"
+   }
+  ],
+  "morgana, vindictive": [
+   {
+    "id": 713482,
+    "number": "017/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/713482_in_1000x1000.jpg",
+    "usd": 0.53,
+    "url": "https://www.tcgplayer.com/product/713482/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-morgana-vindictive"
+   }
+  ],
+  "mosstomper": [
+   {
+    "id": 694616,
+    "number": "047/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/694616_in_1000x1000.jpg",
+    "usd": 0.25,
+    "url": "https://www.tcgplayer.com/product/694616/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-mosstomper"
+   }
+  ],
+  "mutated mouser": [
+   {
+    "id": 694615,
+    "number": "036/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/694615_in_1000x1000.jpg",
+    "usd": 0.55,
+    "url": "https://www.tcgplayer.com/product/694615/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-mutated-mouser"
+   }
+  ],
+  "mystic poro": [
+   {
+    "id": 662920,
+    "number": "171/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Common",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662920_in_1000x1000.jpg",
+    "usd": 0.44,
+    "url": "https://www.tcgplayer.com/product/662920/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-mystic-poro"
+   }
+  ],
+  "nasus, curator of the sands": [
+   {
+    "id": 722815,
+    "number": "145/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Rare",
+    "variant": "Metal · Best Of",
+    "image": null,
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/722815/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-nasus-curator-of-the-sands-metal-best-of"
+   },
+   {
+    "id": 722816,
+    "number": "145/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Rare",
+    "variant": "Metal · Prize Wall",
+    "image": null,
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/722816/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-nasus-curator-of-the-sands-metal-prize-wall"
+   }
+  ],
+  "navori scout": [
+   {
+    "id": 680311,
+    "number": "037/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680311_in_1000x1000.jpg",
+    "usd": 0.21,
+    "url": "https://www.tcgplayer.com/product/680311/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-navori-scout"
+   }
+  ],
+  "ol poro": [
+   {
+    "id": 709731,
+    "number": "029/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Common",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/709731_in_1000x1000.jpg",
+    "usd": 0.43,
+    "url": "https://www.tcgplayer.com/product/709731/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-ol-poro"
+   }
+  ],
+  "order rune": [
    {
     "id": 662901,
     "number": "214b/298",
@@ -12299,7 +14799,8 @@
     "set": "Origins",
     "published": "2025-10-31",
     "rarity": "Promo",
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662901_in_1000x1000.jpg",
+    "variant": null,
+    "image": null,
     "usd": 2.38,
     "url": "https://www.tcgplayer.com/product/662901/riftbound-league-of-legends-trading-card-game-origins-order-rune-b"
    },
@@ -12310,6 +14811,7 @@
     "set": "Spiritforged",
     "published": "2026-02-13",
     "rarity": "Showcase",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/678233_in_1000x1000.jpg",
     "usd": 3.4,
     "url": "https://www.tcgplayer.com/product/678233/riftbound-league-of-legends-trading-card-game-spiritforged-order-rune-r06a"
@@ -12321,6 +14823,7 @@
     "set": "Spiritforged",
     "published": "2026-02-13",
     "rarity": "Promo",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/680432_in_1000x1000.jpg",
     "usd": 5.6,
     "url": "https://www.tcgplayer.com/product/680432/riftbound-league-of-legends-trading-card-game-spiritforged-order-rune-r06b"
@@ -12332,6 +14835,7 @@
     "set": "Unleashed",
     "published": "2026-05-08",
     "rarity": "Showcase",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/692937_in_1000x1000.jpg",
     "usd": 2.89,
     "url": "https://www.tcgplayer.com/product/692937/riftbound-league-of-legends-trading-card-game-unleashed-order-rune-r06a"
@@ -12343,7 +14847,8 @@
     "set": "Unleashed",
     "published": "2026-05-08",
     "rarity": "Promo",
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/694651_in_1000x1000.jpg",
+    "variant": null,
+    "image": null,
     "usd": 3.49,
     "url": "https://www.tcgplayer.com/product/694651/riftbound-league-of-legends-trading-card-game-unleashed-order-rune-r06b"
    },
@@ -12354,7 +14859,8 @@
     "set": "Unleashed",
     "published": "2026-05-08",
     "rarity": "Promo",
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/697492_in_1000x1000.jpg",
+    "variant": null,
+    "image": null,
     "usd": 9.55,
     "url": "https://www.tcgplayer.com/product/697492/riftbound-league-of-legends-trading-card-game-unleashed-order-rune-r06c"
    },
@@ -12365,7 +14871,8 @@
     "set": "Vendetta",
     "published": "2026-07-31",
     "rarity": "Showcase",
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/709314_in_1000x1000.jpg",
+    "variant": null,
+    "image": null,
     "usd": 5.24,
     "url": "https://www.tcgplayer.com/product/709314/riftbound-league-of-legends-trading-card-game-vendetta-order-rune-r06a"
    },
@@ -12376,20 +14883,10 @@
     "set": "Vendetta",
     "published": "2026-07-31",
     "rarity": "Common",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/709750_in_1000x1000.jpg",
     "usd": 5.01,
     "url": "https://www.tcgplayer.com/product/709750/riftbound-league-of-legends-trading-card-game-vendetta-order-rune-r06b"
-   },
-   {
-    "id": 722898,
-    "number": "R06a",
-    "abbr": "RAD",
-    "set": "Radiance",
-    "published": "2026-10-23",
-    "rarity": "Showcase",
-    "image": "https://tcgplayer-cdn.tcgplayer.com/product/722898_in_1000x1000.jpg",
-    "usd": 2.28,
-    "url": "https://www.tcgplayer.com/product/722898/riftbound-league-of-legends-trading-card-game-radiance-order-rune-r06a"
    },
    {
     "id": 732645,
@@ -12398,6 +14895,7 @@
     "set": "Radiance",
     "published": "2026-10-23",
     "rarity": "Showcase",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/732645_in_1000x1000.jpg",
     "usd": 4.25,
     "url": "https://www.tcgplayer.com/product/732645/riftbound-league-of-legends-trading-card-game-radiance-order-rune-r06b"
@@ -12409,9 +14907,1668 @@
     "set": "Gift of the Rift Bundle",
     "published": "2026-12-04",
     "rarity": "Showcase",
+    "variant": null,
     "image": "https://tcgplayer-cdn.tcgplayer.com/product/737992_in_1000x1000.jpg",
     "usd": 0.8,
     "url": "https://www.tcgplayer.com/product/737992/riftbound-league-of-legends-trading-card-game-gift-of-the-rift-bundle-order-rune-r06c"
+   }
+  ],
+  "orianna, lady of clockwork": [
+   {
+    "id": 724653,
+    "number": "171*/167",
+    "abbr": "RAD",
+    "set": "Radiance",
+    "published": "2026-10-23",
+    "rarity": "Showcase",
+    "variant": "Signature",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/724653_in_1000x1000.jpg",
+    "usd": 476.41,
+    "url": "https://www.tcgplayer.com/product/724653/riftbound-league-of-legends-trading-card-game-radiance-orianna-lady-of-clockwork-signature"
+   }
+  ],
+  "ornn, fire below the mountain": [
+   {
+    "id": 684992,
+    "number": "189/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Best Of",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/684992_in_1000x1000.jpg",
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/684992/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-ornn-fire-below-the-mountain-metal-best-of"
+   },
+   {
+    "id": 689190,
+    "number": "189/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/689190_in_1000x1000.jpg",
+    "usd": 1650,
+    "url": "https://www.tcgplayer.com/product/689190/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-ornn-fire-below-the-mountain-metal-prize-wall"
+   }
+  ],
+  "packed amphitheater": [
+   {
+    "id": 738931,
+    "number": "164a/167",
+    "abbr": "PR",
+    "set": "Riftbound Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/738931_in_1000x1000.jpg",
+    "usd": 27.08,
+    "url": "https://www.tcgplayer.com/product/738931/riftbound-league-of-legends-trading-card-game-riftbound-promotional-cards-packed-amphitheater"
+   },
+   {
+    "id": 732655,
+    "number": "005*/005",
+    "abbr": "RFTB",
+    "set": "Riftbound Bundles",
+    "published": "2026-12-01",
+    "rarity": "Showcase",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/732655_in_1000x1000.jpg",
+    "usd": 25.02,
+    "url": "https://www.tcgplayer.com/product/732655/riftbound-league-of-legends-trading-card-game-riftbound-bundles-packed-amphitheater"
+   }
+  ],
+  "pakaa cub": [
+   {
+    "id": 662913,
+    "number": "135/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662913_in_1000x1000.jpg",
+    "usd": 0.33,
+    "url": "https://www.tcgplayer.com/product/662913/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-pakaa-cub"
+   }
+  ],
+  "party crasher": [
+   {
+    "id": 726192,
+    "number": "122/167",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": null,
+    "usd": 0.66,
+    "url": "https://www.tcgplayer.com/product/726192/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-party-crasher"
+   }
+  ],
+  "patched porobot": [
+   {
+    "id": 709735,
+    "number": "058/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Uncommon",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/709735_in_1000x1000.jpg",
+    "usd": 1.09,
+    "url": "https://www.tcgplayer.com/product/709735/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-patched-porobot"
+   }
+  ],
+  "poppy, defender of the meek": [
+   {
+    "id": 696702,
+    "number": "178/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/696702_in_1000x1000.jpg",
+    "usd": 14.09,
+    "url": "https://www.tcgplayer.com/product/696702/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-poppy-defender-of-the-meek"
+   },
+   {
+    "id": 709101,
+    "number": "178a/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Alternate Art",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/709101_in_1000x1000.jpg",
+    "usd": 500,
+    "url": "https://www.tcgplayer.com/product/709101/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-poppy-defender-of-the-meek-alternate-art"
+   }
+  ],
+  "poppy, keeper of the hammer": [
+   {
+    "id": 696696,
+    "number": "203/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/696696_in_1000x1000.jpg",
+    "usd": 1499.95,
+    "url": "https://www.tcgplayer.com/product/696696/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-poppy-keeper-of-the-hammer-metal-prize-wall"
+   }
+  ],
+  "portable portal": [
+   {
+    "id": 726186,
+    "number": "087/167",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": null,
+    "usd": 0.82,
+    "url": "https://www.tcgplayer.com/product/726186/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-portable-portal"
+   }
+  ],
+  "pouty poro": [
+   {
+    "id": 662908,
+    "number": "013/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662908_in_1000x1000.jpg",
+    "usd": 0.84,
+    "url": "https://www.tcgplayer.com/product/662908/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-pouty-poro"
+   }
+  ],
+  "production surge": [
+   {
+    "id": 680336,
+    "number": "076/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680336_in_1000x1000.jpg",
+    "usd": 0.23,
+    "url": "https://www.tcgplayer.com/product/680336/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-production-surge"
+   }
+  ],
+  "profiteer": [
+   {
+    "id": 709738,
+    "number": "082/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Uncommon",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/709738_in_1000x1000.jpg",
+    "usd": 0.25,
+    "url": "https://www.tcgplayer.com/product/709738/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-profiteer"
+   }
+  ],
+  "pyke, bloodharbor ripper": [
+   {
+    "id": 696697,
+    "number": "185/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/696697_in_1000x1000.jpg",
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/696697/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-pyke-bloodharbor-ripper-metal-prize-wall"
+   }
+  ],
+  "ravenbloom student": [
+   {
+    "id": 662923,
+    "number": "103/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662923_in_1000x1000.jpg",
+    "usd": 1.52,
+    "url": "https://www.tcgplayer.com/product/662923/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-ravenbloom-student"
+   }
+  ],
+  "reckless innovator": [
+   {
+    "id": 726189,
+    "number": "105/167",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": null,
+    "usd": 4.69,
+    "url": "https://www.tcgplayer.com/product/726189/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-reckless-innovator"
+   }
+  ],
+  "reksai, void burrower": [
+   {
+    "id": 684993,
+    "number": "187/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Best Of",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/684993_in_1000x1000.jpg",
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/684993/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-reksai-void-burrower-metal-best-of"
+   },
+   {
+    "id": 689191,
+    "number": "187/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/689191_in_1000x1000.jpg",
+    "usd": 1049.75,
+    "url": "https://www.tcgplayer.com/product/689191/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-reksai-void-burrower-metal-prize-wall"
+   }
+  ],
+  "renata glasc, chem-baroness": [
+   {
+    "id": 682995,
+    "number": "201/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Best Of",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/682995_in_1000x1000.jpg",
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/682995/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-renata-glasc-chem-baroness-metal-best-of"
+   },
+   {
+    "id": 689182,
+    "number": "201/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/689182_in_1000x1000.jpg",
+    "usd": 1275,
+    "url": "https://www.tcgplayer.com/product/689182/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-renata-glasc-chem-baroness-metal-prize-wall"
+   }
+  ],
+  "renekton, butcher of the sands": [
+   {
+    "id": 722817,
+    "number": "141/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Rare",
+    "variant": "Metal · Best Of",
+    "image": null,
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/722817/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-renekton-butcher-of-the-sands-metal-best-of"
+   },
+   {
+    "id": 722820,
+    "number": "141/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Rare",
+    "variant": "Metal · Prize Wall",
+    "image": null,
+    "usd": 1799.99,
+    "url": "https://www.tcgplayer.com/product/722820/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-renekton-butcher-of-the-sands-metal-prize-wall"
+   }
+  ],
+  "rengar, pridestalker": [
+   {
+    "id": 696698,
+    "number": "183/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/696698_in_1000x1000.jpg",
+    "usd": 1275,
+    "url": "https://www.tcgplayer.com/product/696698/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-rengar-pridestalker-metal-prize-wall"
+   }
+  ],
+  "rengar, trophy hunter": [
+   {
+    "id": 696823,
+    "number": "120/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/696823_in_1000x1000.jpg",
+    "usd": 49.95,
+    "url": "https://www.tcgplayer.com/product/696823/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-rengar-trophy-hunter"
+   },
+   {
+    "id": 696824,
+    "number": "120/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Champion",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/696824_in_1000x1000.jpg",
+    "usd": 109.11,
+    "url": "https://www.tcgplayer.com/product/696824/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-rengar-trophy-hunter-champion"
+   }
+  ],
+  "repair specialist": [
+   {
+    "id": 709737,
+    "number": "076/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Common",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/709737_in_1000x1000.jpg",
+    "usd": 0.3,
+    "url": "https://www.tcgplayer.com/product/709737/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-repair-specialist"
+   }
+  ],
+  "riptide rex": [
+   {
+    "id": 662916,
+    "number": "092/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662916_in_1000x1000.jpg",
+    "usd": 0.33,
+    "url": "https://www.tcgplayer.com/product/662916/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-riptide-rex"
+   }
+  ],
+  "riven, shattered": [
+   {
+    "id": 708201,
+    "number": "041/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/708201_in_1000x1000.jpg",
+    "usd": 0.98,
+    "url": "https://www.tcgplayer.com/product/708201/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-riven-shattered"
+   },
+   {
+    "id": 710699,
+    "number": "041a/166",
+    "abbr": "PR",
+    "set": "Riftbound Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/710699_in_1000x1000.jpg",
+    "usd": 83.15,
+    "url": "https://www.tcgplayer.com/product/710699/riftbound-league-of-legends-trading-card-game-riftbound-promotional-cards-riven-shattered"
+   }
+  ],
+  "riven, the exile": [
+   {
+    "id": 724654,
+    "number": "173*/167",
+    "abbr": "RAD",
+    "set": "Radiance",
+    "published": "2026-10-23",
+    "rarity": "Showcase",
+    "variant": "Signature",
+    "image": null,
+    "usd": 997.51,
+    "url": "https://www.tcgplayer.com/product/724654/riftbound-league-of-legends-trading-card-game-radiance-riven-the-exile-signature"
+   }
+  ],
+  "rousing display": [
+   {
+    "id": 726193,
+    "number": "127/167",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": null,
+    "usd": 0.39,
+    "url": "https://www.tcgplayer.com/product/726193/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-rousing-display"
+   }
+  ],
+  "rumble, mechanized menace": [
+   {
+    "id": 684996,
+    "number": "181/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Best Of",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/684996_in_1000x1000.jpg",
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/684996/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-rumble-mechanized-menace-metal-best-of"
+   },
+   {
+    "id": 689192,
+    "number": "181/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/689192_in_1000x1000.jpg",
+    "usd": 1387.5,
+    "url": "https://www.tcgplayer.com/product/689192/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-rumble-mechanized-menace-metal-prize-wall"
+   }
+  ],
+  "satchel charge": [
+   {
+    "id": 726188,
+    "number": "096/167",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": null,
+    "usd": 0.73,
+    "url": "https://www.tcgplayer.com/product/726188/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-satchel-charge"
+   }
+  ],
+  "scorchclaw": [
+   {
+    "id": 694607,
+    "number": "016/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/694607_in_1000x1000.jpg",
+    "usd": 0.2,
+    "url": "https://www.tcgplayer.com/product/694607/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-scorchclaw"
+   }
+  ],
+  "sea monkey": [
+   {
+    "id": 680354,
+    "number": "098/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680354_in_1000x1000.jpg",
+    "usd": 0.28,
+    "url": "https://www.tcgplayer.com/product/680354/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-sea-monkey"
+   }
+  ],
+  "seraphine, not alone": [
+   {
+    "id": 716034,
+    "number": "T1A 005/005",
+    "abbr": "RFTB",
+    "set": "Riftbound Bundles",
+    "published": "2026-12-01",
+    "rarity": "Showcase",
+    "variant": "T1 Worlds Champion Player Bundle",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/716034_in_1000x1000.jpg",
+    "usd": 95.71,
+    "url": "https://www.tcgplayer.com/product/716034/riftbound-league-of-legends-trading-card-game-riftbound-bundles-seraphine-not-alone-t1-worlds-champion-player-bundle"
+   },
+   {
+    "id": 716035,
+    "number": "T1S 005/005",
+    "abbr": "RFTB",
+    "set": "Riftbound Bundles",
+    "published": "2026-12-01",
+    "rarity": "Showcase",
+    "variant": "T1 Worlds Champion Signature Edition Bundle",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/716035_in_1000x1000.jpg",
+    "usd": 897.36,
+    "url": "https://www.tcgplayer.com/product/716035/riftbound-league-of-legends-trading-card-game-riftbound-bundles-seraphine-not-alone-t1-worlds-champion-signature-edition-bundle"
+   },
+   {
+    "id": 716036,
+    "number": "T1S 005/005",
+    "abbr": "RFTB",
+    "set": "Riftbound Bundles",
+    "published": "2026-12-01",
+    "rarity": "Showcase",
+    "variant": "T1 Worlds Champion Signature Edition Bundle · Serial Numbered",
+    "image": null,
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/716036/riftbound-league-of-legends-trading-card-game-riftbound-bundles-seraphine-not-alone-t1-worlds-champion-signature-edition-bundle-serial-numbered"
+   }
+  ],
+  "seraphine, starry-eyed songstress": [
+   {
+    "id": 724655,
+    "number": "174*/167",
+    "abbr": "RAD",
+    "set": "Radiance",
+    "published": "2026-10-23",
+    "rarity": "Showcase",
+    "variant": "Signature",
+    "image": null,
+    "usd": 763.66,
+    "url": "https://www.tcgplayer.com/product/724655/riftbound-league-of-legends-trading-card-game-radiance-seraphine-starry-eyed-songstress-signature"
+   }
+  ],
+  "serrated dirk": [
+   {
+    "id": 680301,
+    "number": "009/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680301_in_1000x1000.jpg",
+    "usd": 0.22,
+    "url": "https://www.tcgplayer.com/product/680301/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-serrated-dirk"
+   }
+  ],
+  "sett, kingpin": [
+   {
+    "id": 724663,
+    "number": "183*/167",
+    "abbr": "RAD",
+    "set": "Radiance",
+    "published": "2026-10-23",
+    "rarity": "Showcase",
+    "variant": "Heartsteel Signature",
+    "image": null,
+    "usd": 418.77,
+    "url": "https://www.tcgplayer.com/product/724663/riftbound-league-of-legends-trading-card-game-radiance-sett-kingpin-heartsteel-signature"
+   }
+  ],
+  "sett, the boss": [
+   {
+    "id": 662885,
+    "number": "269/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662885_in_1000x1000.jpg",
+    "usd": 13.14,
+    "url": "https://www.tcgplayer.com/product/662885/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-sett-the-boss"
+   },
+   {
+    "id": 669263,
+    "number": "269/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Best Of",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/669263_in_1000x1000.jpg",
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/669263/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-sett-the-boss-metal-best-of"
+   },
+   {
+    "id": 689177,
+    "number": "269/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/689177_in_1000x1000.jpg",
+    "usd": 1586.93,
+    "url": "https://www.tcgplayer.com/product/689177/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-sett-the-boss-metal-prize-wall"
+   }
+  ],
+  "shadow assassin": [
+   {
+    "id": 709729,
+    "number": "013/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Uncommon",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/709729_in_1000x1000.jpg",
+    "usd": 0.36,
+    "url": "https://www.tcgplayer.com/product/709729/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-shadow-assassin"
+   }
+  ],
+  "shen, eye of twilight": [
+   {
+    "id": 722823,
+    "number": "147/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Rare",
+    "variant": "Metal · Best Of",
+    "image": null,
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/722823/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-shen-eye-of-twilight-metal-best-of"
+   },
+   {
+    "id": 722829,
+    "number": "147/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Rare",
+    "variant": "Metal · Prize Wall",
+    "image": null,
+    "usd": 2300,
+    "url": "https://www.tcgplayer.com/product/722829/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-shen-eye-of-twilight-metal-prize-wall"
+   }
+  ],
+  "shimmering swimmer": [
+   {
+    "id": 726161,
+    "number": "014/167",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": null,
+    "usd": 0.73,
+    "url": "https://www.tcgplayer.com/product/726161/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-shimmering-swimmer"
+   }
+  ],
+  "sinister poro": [
+   {
+    "id": 694613,
+    "number": "137/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/694613_in_1000x1000.jpg",
+    "usd": 0.4,
+    "url": "https://www.tcgplayer.com/product/694613/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-sinister-poro"
+   }
+  ],
+  "sivir, battle mistress": [
+   {
+    "id": 684997,
+    "number": "203/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Best Of",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/684997_in_1000x1000.jpg",
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/684997/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-sivir-battle-mistress-metal-best-of"
+   },
+   {
+    "id": 689193,
+    "number": "203/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/689193_in_1000x1000.jpg",
+    "usd": 1499.98,
+    "url": "https://www.tcgplayer.com/product/689193/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-sivir-battle-mistress-metal-prize-wall"
+   }
+  ],
+  "sneaky zeebles": [
+   {
+    "id": 726183,
+    "number": "076/167",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": null,
+    "usd": 0.72,
+    "url": "https://www.tcgplayer.com/product/726183/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-sneaky-zeebles"
+   }
+  ],
+  "soul sword": [
+   {
+    "id": 694614,
+    "number": "039/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/694614_in_1000x1000.jpg",
+    "usd": 0.33,
+    "url": "https://www.tcgplayer.com/product/694614/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-soul-sword"
+   }
+  ],
+  "soulspinner": [
+   {
+    "id": 709743,
+    "number": "123/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Common",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/709743_in_1000x1000.jpg",
+    "usd": 0.16,
+    "url": "https://www.tcgplayer.com/product/709743/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-soulspinner"
+   }
+  ],
+  "spiderling": [
+   {
+    "id": 709739,
+    "number": "097/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Common",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/709739_in_1000x1000.jpg",
+    "usd": 1.81,
+    "url": "https://www.tcgplayer.com/product/709739/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-spiderling"
+   }
+  ],
+  "spirit of the forge": [
+   {
+    "id": 726180,
+    "number": "066/167",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": null,
+    "usd": 0.79,
+    "url": "https://www.tcgplayer.com/product/726180/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-spirit-of-the-forge"
+   }
+  ],
+  "stacked deck": [
+   {
+    "id": 662906,
+    "number": "183/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662906_in_1000x1000.jpg",
+    "usd": 1.17,
+    "url": "https://www.tcgplayer.com/product/662906/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-stacked-deck"
+   }
+  ],
+  "stalwart goatherd": [
+   {
+    "id": 726184,
+    "number": "083/167",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": null,
+    "usd": 0.61,
+    "url": "https://www.tcgplayer.com/product/726184/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-stalwart-goatherd"
+   }
+  ],
+  "stalwart poro": [
+   {
+    "id": 662907,
+    "number": "052/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662907_in_1000x1000.jpg",
+    "usd": 1.07,
+    "url": "https://www.tcgplayer.com/product/662907/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-stalwart-poro"
+   }
+  ],
+  "stare down": [
+   {
+    "id": 694619,
+    "number": "107/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/694619_in_1000x1000.jpg",
+    "usd": 0.23,
+    "url": "https://www.tcgplayer.com/product/694619/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-stare-down"
+   }
+  ],
+  "startipped peak": [
+   {
+    "id": 664569,
+    "number": "288/298",
+    "abbr": "OGS",
+    "set": "Origins: Proving Grounds",
+    "published": "2025-10-31",
+    "rarity": "Uncommon",
+    "variant": "Oversized",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/664569_in_1000x1000.jpg",
+    "usd": 2.49,
+    "url": "https://www.tcgplayer.com/product/664569/riftbound-league-of-legends-trading-card-game-origins-proving-grounds-startipped-peak-oversized"
+   }
+  ],
+  "stealthy pursuer": [
+   {
+    "id": 662918,
+    "number": "177/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662918_in_1000x1000.jpg",
+    "usd": 0.32,
+    "url": "https://www.tcgplayer.com/product/662918/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-stealthy-pursuer"
+   }
+  ],
+  "stellacorn herder": [
+   {
+    "id": 680319,
+    "number": "048/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680319_in_1000x1000.jpg",
+    "usd": 0.86,
+    "url": "https://www.tcgplayer.com/product/680319/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-stellacorn-herder"
+   }
+  ],
+  "stormclaw ursine": [
+   {
+    "id": 662915,
+    "number": "137/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662915_in_1000x1000.jpg",
+    "usd": 0.2,
+    "url": "https://www.tcgplayer.com/product/662915/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-stormclaw-ursine"
+   }
+  ],
+  "svellsongur": [
+   {
+    "id": 692372,
+    "number": "059/221",
+    "abbr": "JDG",
+    "set": "Riftbound Judge Promotional Cards",
+    "published": "2025-12-01",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/692372_in_1000x1000.jpg",
+    "usd": 195.21,
+    "url": "https://www.tcgplayer.com/product/692372/riftbound-league-of-legends-trading-card-game-riftbound-judge-promotional-cards-svellsongur"
+   }
+  ],
+  "swain, visionary": [
+   {
+    "id": 713481,
+    "number": "065/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/713481_in_1000x1000.jpg",
+    "usd": 0.31,
+    "url": "https://www.tcgplayer.com/product/713481/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-swain-visionary"
+   }
+  ],
+  "teemo, scout": [
+   {
+    "id": 659766,
+    "number": "197/298",
+    "abbr": "PR",
+    "set": "Riftbound Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/659766_in_1000x1000.jpg",
+    "usd": 3.23,
+    "url": "https://www.tcgplayer.com/product/659766/riftbound-league-of-legends-trading-card-game-riftbound-promotional-cards-teemo-scout"
+   },
+   {
+    "id": 662898,
+    "number": "197b/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "GG EZ",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662898_in_1000x1000.jpg",
+    "usd": 1260.9,
+    "url": "https://www.tcgplayer.com/product/662898/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-teemo-scout-gg-ez"
+   }
+  ],
+  "teemo, swift scout": [
+   {
+    "id": 662886,
+    "number": "263/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662886_in_1000x1000.jpg",
+    "usd": 42.17,
+    "url": "https://www.tcgplayer.com/product/662886/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-teemo-swift-scout"
+   },
+   {
+    "id": 669259,
+    "number": "263/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Best Of",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/669259_in_1000x1000.jpg",
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/669259/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-teemo-swift-scout-metal-best-of"
+   },
+   {
+    "id": 689174,
+    "number": "263/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/689174_in_1000x1000.jpg",
+    "usd": 4400,
+    "url": "https://www.tcgplayer.com/product/689174/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-teemo-swift-scout-metal-prize-wall"
+   },
+   {
+    "id": 670598,
+    "number": "263a/298",
+    "abbr": "RFTB",
+    "set": "Riftbound Bundles",
+    "published": "2026-12-01",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/670598_in_1000x1000.jpg",
+    "usd": 630.94,
+    "url": "https://www.tcgplayer.com/product/670598/riftbound-league-of-legends-trading-card-game-riftbound-bundles-teemo-swift-scout"
+   }
+  ],
+  "the grand plaza": [
+   {
+    "id": 672083,
+    "number": "293a/298",
+    "abbr": "RFTB",
+    "set": "Riftbound Bundles",
+    "published": "2026-12-01",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/672083_in_1000x1000.jpg",
+    "usd": 33.15,
+    "url": "https://www.tcgplayer.com/product/672083/riftbound-league-of-legends-trading-card-game-riftbound-bundles-the-grand-plaza"
+   },
+   {
+    "id": 722662,
+    "number": "293a/298",
+    "abbr": "RFTB",
+    "set": "Riftbound Bundles",
+    "published": "2026-12-01",
+    "rarity": "Promo",
+    "variant": "Oversized",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/722662_in_1000x1000.jpg",
+    "usd": 20,
+    "url": "https://www.tcgplayer.com/product/722662/riftbound-league-of-legends-trading-card-game-riftbound-bundles-the-grand-plaza-oversized"
+   }
+  ],
+  "tibbers": [
+   {
+    "id": 680254,
+    "number": "018/024",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680254_in_1000x1000.jpg",
+    "usd": 5.02,
+    "url": "https://www.tcgplayer.com/product/680254/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-tibbers"
+   }
+  ],
+  "tomb-raider barbara": [
+   {
+    "id": 709732,
+    "number": "037/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Uncommon",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/709732_in_1000x1000.jpg",
+    "usd": 0.48,
+    "url": "https://www.tcgplayer.com/product/709732/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-tomb-raider-barbara"
+   }
+  ],
+  "tornado warrior": [
+   {
+    "id": 709740,
+    "number": "099/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Common",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/709740_in_1000x1000.jpg",
+    "usd": 0.59,
+    "url": "https://www.tcgplayer.com/product/709740/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-tornado-warrior"
+   }
+  ],
+  "treasure hunter": [
+   {
+    "id": 680406,
+    "number": "130/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680406_in_1000x1000.jpg",
+    "usd": 1.04,
+    "url": "https://www.tcgplayer.com/product/680406/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-treasure-hunter"
+   }
+  ],
+  "trifarian war camp": [
+   {
+    "id": 664570,
+    "number": "294/298",
+    "abbr": "OGS",
+    "set": "Origins: Proving Grounds",
+    "published": "2025-10-31",
+    "rarity": "Uncommon",
+    "variant": "Oversized",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/664570_in_1000x1000.jpg",
+    "usd": 2.54,
+    "url": "https://www.tcgplayer.com/product/664570/riftbound-league-of-legends-trading-card-game-origins-proving-grounds-trifarian-war-camp-oversized"
+   }
+  ],
+  "trinket peddler": [
+   {
+    "id": 726169,
+    "number": "054/167",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": null,
+    "usd": 0.68,
+    "url": "https://www.tcgplayer.com/product/726169/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-trinket-peddler"
+   }
+  ],
+  "tryndamere, barbarian": [
+   {
+    "id": 668441,
+    "number": "034/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/668441_in_1000x1000.jpg",
+    "usd": 1.09,
+    "url": "https://www.tcgplayer.com/product/668441/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-tryndamere-barbarian"
+   }
+  ],
+  "ultrasoft poro": [
+   {
+    "id": 694621,
+    "number": "160/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/694621_in_1000x1000.jpg",
+    "usd": 0.56,
+    "url": "https://www.tcgplayer.com/product/694621/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-ultrasoft-poro"
+   },
+   {
+    "id": 710873,
+    "number": "003/003",
+    "abbr": "RFTB",
+    "set": "Riftbound Bundles",
+    "published": "2026-12-01",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/710873_in_1000x1000.jpg",
+    "usd": 63.2,
+    "url": "https://www.tcgplayer.com/product/710873/riftbound-league-of-legends-trading-card-game-riftbound-bundles-ultrasoft-poro"
+   }
+  ],
+  "undying loyalty": [
+   {
+    "id": 694622,
+    "number": "168/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/694622_in_1000x1000.jpg",
+    "usd": 0.25,
+    "url": "https://www.tcgplayer.com/product/694622/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-undying-loyalty"
+   }
+  ],
+  "unsung hero": [
+   {
+    "id": 680434,
+    "number": "167/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/680434_in_1000x1000.jpg",
+    "usd": 0.42,
+    "url": "https://www.tcgplayer.com/product/680434/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-unsung-hero"
+   }
+  ],
+  "upstage comedy": [
+   {
+    "id": 694606,
+    "number": "009/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/694606_in_1000x1000.jpg",
+    "usd": 0.3,
+    "url": "https://www.tcgplayer.com/product/694606/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-upstage-comedy"
+   }
+  ],
+  "vanguard captain": [
+   {
+    "id": 662912,
+    "number": "218/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662912_in_1000x1000.jpg",
+    "usd": 0.56,
+    "url": "https://www.tcgplayer.com/product/662912/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-vanguard-captain"
+   }
+  ],
+  "vengeance": [
+   {
+    "id": 662909,
+    "number": "229/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662909_in_1000x1000.jpg",
+    "usd": 0.35,
+    "url": "https://www.tcgplayer.com/product/662909/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-vengeance"
+   }
+  ],
+  "vex, gloomist": [
+   {
+    "id": 696700,
+    "number": "193/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": null,
+    "usd": 1600,
+    "url": "https://www.tcgplayer.com/product/696700/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-vex-gloomist-metal-prize-wall"
+   }
+  ],
+  "vi, destructive": [
+   {
+    "id": 678053,
+    "number": "036a/298",
+    "abbr": "PR",
+    "set": "Riftbound Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/678053_in_1000x1000.jpg",
+    "usd": 81.09,
+    "url": "https://www.tcgplayer.com/product/678053/riftbound-league-of-legends-trading-card-game-riftbound-promotional-cards-vi-destructive"
+   }
+  ],
+  "vi, piltover enforcer": [
+   {
+    "id": 696701,
+    "number": "187/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/696701_in_1000x1000.jpg",
+    "usd": 2800,
+    "url": "https://www.tcgplayer.com/product/696701/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-vi-piltover-enforcer-metal-prize-wall"
+   }
+  ],
+  "viktor, herald of the arcane": [
+   {
+    "id": 662888,
+    "number": "265/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662888_in_1000x1000.jpg",
+    "usd": 16.58,
+    "url": "https://www.tcgplayer.com/product/662888/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-viktor-herald-of-the-arcane"
+   },
+   {
+    "id": 669260,
+    "number": "265/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Best Of",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/669260_in_1000x1000.jpg",
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/669260/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-viktor-herald-of-the-arcane-metal-best-of"
+   },
+   {
+    "id": 689175,
+    "number": "265/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/689175_in_1000x1000.jpg",
+    "usd": 1750,
+    "url": "https://www.tcgplayer.com/product/689175/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-viktor-herald-of-the-arcane-metal-prize-wall"
+   }
+  ],
+  "viktor, leader": [
+   {
+    "id": 662881,
+    "number": "246/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662881_in_1000x1000.jpg",
+    "usd": 18.57,
+    "url": "https://www.tcgplayer.com/product/662881/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-viktor-leader"
+   },
+   {
+    "id": 678054,
+    "number": "246b/298",
+    "abbr": "PR",
+    "set": "Riftbound Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/678054_in_1000x1000.jpg",
+    "usd": 103.74,
+    "url": "https://www.tcgplayer.com/product/678054/riftbound-league-of-legends-trading-card-game-riftbound-promotional-cards-viktor-leader"
+   }
+  ],
+  "void gate": [
+   {
+    "id": 664571,
+    "number": "296/298",
+    "abbr": "OGS",
+    "set": "Origins: Proving Grounds",
+    "published": "2025-10-31",
+    "rarity": "Uncommon",
+    "variant": "Oversized",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/664571_in_1000x1000.jpg",
+    "usd": 1.44,
+    "url": "https://www.tcgplayer.com/product/664571/riftbound-league-of-legends-trading-card-game-origins-proving-grounds-void-gate-oversized"
+   }
+  ],
+  "void seeker": [
+   {
+    "id": 662922,
+    "number": "024/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662922_in_1000x1000.jpg",
+    "usd": 0.7,
+    "url": "https://www.tcgplayer.com/product/662922/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-void-seeker"
+   }
+  ],
+  "volibear, relentless storm": [
+   {
+    "id": 662897,
+    "number": "249/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662897_in_1000x1000.jpg",
+    "usd": 6.22,
+    "url": "https://www.tcgplayer.com/product/662897/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-volibear-relentless-storm"
+   },
+   {
+    "id": 669251,
+    "number": "249/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Best Of",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/669251_in_1000x1000.jpg",
+    "usd": 950,
+    "url": "https://www.tcgplayer.com/product/669251/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-volibear-relentless-storm-metal-best-of"
+   },
+   {
+    "id": 689167,
+    "number": "249/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/689167_in_1000x1000.jpg",
+    "usd": 1283.31,
+    "url": "https://www.tcgplayer.com/product/689167/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-volibear-relentless-storm-metal-prize-wall"
+   }
+  ],
+  "voracious gromp": [
+   {
+    "id": 694618,
+    "number": "100/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/694618_in_1000x1000.jpg",
+    "usd": 0.24,
+    "url": "https://www.tcgplayer.com/product/694618/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-voracious-gromp"
+   }
+  ],
+  "war scout": [
+   {
+    "id": 726160,
+    "number": "008/167",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": null,
+    "usd": 0.62,
+    "url": "https://www.tcgplayer.com/product/726160/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-war-scout"
+   }
+  ],
+  "warwick, hunter": [
+   {
+    "id": 678049,
+    "number": "159a/298",
+    "abbr": "PR",
+    "set": "Riftbound Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/678049_in_1000x1000.jpg",
+    "usd": 58.08,
+    "url": "https://www.tcgplayer.com/product/678049/riftbound-league-of-legends-trading-card-game-riftbound-promotional-cards-warwick-hunter"
+   }
+  ],
+  "watchful curator": [
+   {
+    "id": 726165,
+    "number": "037/167",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": null,
+    "usd": 0.51,
+    "url": "https://www.tcgplayer.com/product/726165/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-watchful-curator"
+   }
+  ],
+  "wielder of water": [
+   {
+    "id": 662919,
+    "number": "055/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662919_in_1000x1000.jpg",
+    "usd": 0.27,
+    "url": "https://www.tcgplayer.com/product/662919/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-wielder-of-water"
+   }
+  ],
+  "world atlas": [
+   {
+    "id": 685265,
+    "number": "086/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/685265_in_1000x1000.jpg",
+    "usd": 0.34,
+    "url": "https://www.tcgplayer.com/product/685265/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-world-atlas"
+   }
+  ],
+  "xin zhao, vigilant": [
+   {
+    "id": 716015,
+    "number": "T1A 002/005",
+    "abbr": "RFTB",
+    "set": "Riftbound Bundles",
+    "published": "2026-12-01",
+    "rarity": "Showcase",
+    "variant": "T1 Worlds Champion Player Bundle",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/716015_in_1000x1000.jpg",
+    "usd": 59.99,
+    "url": "https://www.tcgplayer.com/product/716015/riftbound-league-of-legends-trading-card-game-riftbound-bundles-xin-zhao-vigilant-t1-worlds-champion-player-bundle"
+   },
+   {
+    "id": 716016,
+    "number": "T1S 002/005",
+    "abbr": "RFTB",
+    "set": "Riftbound Bundles",
+    "published": "2026-12-01",
+    "rarity": "Showcase",
+    "variant": "T1 Worlds Champion Signature Edition Bundle",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/716016_in_1000x1000.jpg",
+    "usd": 422.66,
+    "url": "https://www.tcgplayer.com/product/716016/riftbound-league-of-legends-trading-card-game-riftbound-bundles-xin-zhao-vigilant-t1-worlds-champion-signature-edition-bundle"
+   },
+   {
+    "id": 716018,
+    "number": "T1S 002/005",
+    "abbr": "RFTB",
+    "set": "Riftbound Bundles",
+    "published": "2026-12-01",
+    "rarity": "Showcase",
+    "variant": "T1 Worlds Champion Signature Edition Bundle · Serial Numbered",
+    "image": null,
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/716018/riftbound-league-of-legends-trading-card-game-riftbound-bundles-xin-zhao-vigilant-t1-worlds-champion-signature-edition-bundle-serial-numbered"
+   }
+  ],
+  "yasuo, unforgiven": [
+   {
+    "id": 662890,
+    "number": "259/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/662890_in_1000x1000.jpg",
+    "usd": 16.98,
+    "url": "https://www.tcgplayer.com/product/662890/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-yasuo-unforgiven"
+   },
+   {
+    "id": 669257,
+    "number": "259/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Best Of",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/669257_in_1000x1000.jpg",
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/669257/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-yasuo-unforgiven-metal-best-of"
+   },
+   {
+    "id": 689172,
+    "number": "259/298",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": "Metal · Prize Wall",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/689172_in_1000x1000.jpg",
+    "usd": 2732.33,
+    "url": "https://www.tcgplayer.com/product/689172/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-yasuo-unforgiven-metal-prize-wall"
+   }
+  ],
+  "yone, blademaster": [
+   {
+    "id": 678194,
+    "number": "116/221",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/678194_in_1000x1000.jpg",
+    "usd": 1.15,
+    "url": "https://www.tcgplayer.com/product/678194/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-yone-blademaster"
+   },
+   {
+    "id": 724662,
+    "number": "181*/167",
+    "abbr": "RAD",
+    "set": "Radiance",
+    "published": "2026-10-23",
+    "rarity": "Showcase",
+    "variant": "Heartsteel Signature",
+    "image": null,
+    "usd": 353.41,
+    "url": "https://www.tcgplayer.com/product/724662/riftbound-league-of-legends-trading-card-game-radiance-yone-blademaster-heartsteel-signature"
+   }
+  ],
+  "yuumi, magical cat": [
+   {
+    "id": 696822,
+    "number": "056/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/696822_in_1000x1000.jpg",
+    "usd": 0.61,
+    "url": "https://www.tcgplayer.com/product/696822/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-yuumi-magical-cat"
+   }
+  ],
+  "zed, master of shadows": [
+   {
+    "id": 722830,
+    "number": "143/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Rare",
+    "variant": "Metal · Prize Wall",
+    "image": null,
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/722830/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-zed-master-of-shadows-metal-prize-wall"
+   },
+   {
+    "id": 722831,
+    "number": "143/166",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Rare",
+    "variant": "Metal · Best Of",
+    "image": null,
+    "usd": null,
+    "url": "https://www.tcgplayer.com/product/722831/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-zed-master-of-shadows-metal-best-of"
+   }
+  ],
+  "ziggs, hexplosives expert": [
+   {
+    "id": 724656,
+    "number": "169*/167",
+    "abbr": "RAD",
+    "set": "Radiance",
+    "published": "2026-10-23",
+    "rarity": "Showcase",
+    "variant": "Signature",
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/724656_in_1000x1000.jpg",
+    "usd": 605.34,
+    "url": "https://www.tcgplayer.com/product/724656/riftbound-league-of-legends-trading-card-game-radiance-ziggs-hexplosives-expert-signature"
+   }
+  ],
+  "zilean, time mage": [
+   {
+    "id": 705529,
+    "number": "086/219",
+    "abbr": "OPP",
+    "set": "Riftbound Organized Play Promotional Cards",
+    "published": "2025-10-31",
+    "rarity": "Promo",
+    "variant": null,
+    "image": "https://tcgplayer-cdn.tcgplayer.com/product/705529_in_1000x1000.jpg",
+    "usd": 0.57,
+    "url": "https://www.tcgplayer.com/product/705529/riftbound-league-of-legends-trading-card-game-riftbound-organized-play-promotional-cards-zilean-time-mage"
    }
   ]
  }

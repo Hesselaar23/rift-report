@@ -509,7 +509,8 @@
     {
      "n": 2,
      "name": "Blitzcrank, Impassive",
-     "img": "654dcc4aef0a0b5a0c6e928d7aae397a52c3ab17-744x1039.png"
+     "img": "654dcc4aef0a0b5a0c6e928d7aae397a52c3ab17-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -530,7 +531,8 @@
     {
      "n": 3,
      "name": "Discipline",
-     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png"
+     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -546,7 +548,8 @@
     {
      "n": 2,
      "name": "Long Sword",
-     "img": "48d798bf93afd1ef139dcafc6cd8705742b93169-744x1039.png"
+     "img": "48d798bf93afd1ef139dcafc6cd8705742b93169-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -576,7 +579,8 @@
     {
      "n": 3,
      "name": "Stellacorn Herder",
-     "img": "1e7960a35d45dd55e934260ea23307853aa5afd4-744x1039.png"
+     "img": "1e7960a35d45dd55e934260ea23307853aa5afd4-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -606,7 +610,8 @@
      "n": 1,
      "name": "Void Gate",
      "img": "14a52a367fd41fd84745e050e62d1f281f733467-1038x744.png",
-     "land": true
+     "land": true,
+     "versions": 2
     }
    ],
    "runePool": [
@@ -699,7 +704,8 @@
     {
      "n": 1,
      "name": "Flash",
-     "img": "4d9cc1c13b75933e509e642213f13359350cd3f9-744x1039.png"
+     "img": "4d9cc1c13b75933e509e642213f13359350cd3f9-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -755,7 +761,8 @@
     {
      "n": 3,
      "name": "Stacked Deck",
-     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png"
+     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -780,7 +787,8 @@
     {
      "n": 3,
      "name": "Treasure Hunter",
-     "img": "c4e1bf257379b4612a1c58f0480480d9b698196c-744x1039.png"
+     "img": "c4e1bf257379b4612a1c58f0480480d9b698196c-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -912,7 +920,8 @@
     {
      "n": 3,
      "name": "Discipline",
-     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png"
+     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -959,7 +968,7 @@
      "n": 3,
      "name": "Rengar, Trophy Hunter",
      "img": "8e159fd8aa9bb349e32bda6a10b0178cc28ca8dd-744x1039.png",
-     "versions": 3
+     "versions": 5
     },
     {
      "n": 2,
@@ -1087,7 +1096,8 @@
     {
      "n": 1,
      "name": "Edge of Night",
-     "img": "b3e385162bf3566618bb58b7a866eef846beefba-744x1039.png"
+     "img": "b3e385162bf3566618bb58b7a866eef846beefba-744x1039.png",
+     "versions": 3
     },
     {
      "n": 2,
@@ -1148,7 +1158,8 @@
     {
      "n": 3,
      "name": "Stacked Deck",
-     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png"
+     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -1327,7 +1338,8 @@
     {
      "n": 3,
      "name": "Stacked Deck",
-     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png"
+     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -1505,7 +1517,8 @@
     {
      "n": 3,
      "name": "Stacked Deck",
-     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png"
+     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -1642,7 +1655,8 @@
     {
      "n": 3,
      "name": "Discipline",
-     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png"
+     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -1689,7 +1703,7 @@
      "n": 3,
      "name": "Rengar, Trophy Hunter",
      "img": "8e159fd8aa9bb349e32bda6a10b0178cc28ca8dd-744x1039.png",
-     "versions": 3
+     "versions": 5
     },
     {
      "n": 2,
@@ -1775,7 +1789,8 @@
     {
      "n": 2,
      "name": "Tomb-Raider Barbara",
-     "img": "31d0c16ecaa0bd8522d13d6dd5d940be8111f118-744x1039.png"
+     "img": "31d0c16ecaa0bd8522d13d6dd5d940be8111f118-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -1817,7 +1832,8 @@
     {
      "n": 2,
      "name": "Challenge",
-     "img": "f5c1aeaee373c481b7ea2a638cd6f9e815ac105d-744x1039.png"
+     "img": "f5c1aeaee373c481b7ea2a638cd6f9e815ac105d-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -1865,7 +1881,7 @@
      "n": 3,
      "name": "Rengar, Trophy Hunter",
      "img": "8e159fd8aa9bb349e32bda6a10b0178cc28ca8dd-744x1039.png",
-     "versions": 3
+     "versions": 5
     },
     {
      "n": 2,
@@ -1954,7 +1970,7 @@
      "n": 3,
      "name": "Kayle, Justified",
      "img": "8ae883f96bb3a5e20d8002ec49cace430aaf2b88-744x1039.png",
-     "versions": 2
+     "versions": 4
     },
     {
      "n": 2,
@@ -2025,12 +2041,14 @@
     {
      "n": 3,
      "name": "Discipline",
-     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png"
+     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
      "name": "Doran's Shield",
-     "img": "49a24d4c6d770ed233c4a69bf8d87385bfc997d8-744x1039.png"
+     "img": "49a24d4c6d770ed233c4a69bf8d87385bfc997d8-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -2040,7 +2058,8 @@
     {
      "n": 3,
      "name": "Eye of the Herald",
-     "img": "fc3e26e0e4ff94de360f1163c41641daf81c1900-744x1039.png"
+     "img": "fc3e26e0e4ff94de360f1163c41641daf81c1900-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -2060,7 +2079,8 @@
     {
      "n": 3,
      "name": "Soul Sword",
-     "img": "519361230cb8554cdf0f5dd795e115ffbb5bb932-744x1039.png"
+     "img": "519361230cb8554cdf0f5dd795e115ffbb5bb932-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -2086,7 +2106,8 @@
      "n": 1,
      "name": "Trifarian War Camp",
      "img": "3788cf718e716e35a7fa20ec1dc56991644e6484-1038x744.png",
-     "land": true
+     "land": true,
+     "versions": 2
     }
    ],
    "runePool": [
@@ -2107,7 +2128,8 @@
     {
      "n": 1,
      "name": "Ashe, Focused",
-     "img": "ebc033772f2005b7f39ba87ba9ea35f43df0da7a-744x1039.png"
+     "img": "ebc033772f2005b7f39ba87ba9ea35f43df0da7a-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -2133,7 +2155,8 @@
     {
      "n": 1,
      "name": "Tomb-Raider Barbara",
-     "img": "31d0c16ecaa0bd8522d13d6dd5d940be8111f118-744x1039.png"
+     "img": "31d0c16ecaa0bd8522d13d6dd5d940be8111f118-744x1039.png",
+     "versions": 2
     }
    ],
    "id": "singapore-rq-29",
@@ -2216,7 +2239,8 @@
     {
      "n": 1,
      "name": "Pakaa Cub",
-     "img": "156a66d7d44165367cc5a470fb35c86f337f9429-744x1039.png"
+     "img": "156a66d7d44165367cc5a470fb35c86f337f9429-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -2361,7 +2385,8 @@
     {
      "n": 2,
      "name": "Dragonsoul Sage",
-     "img": "2065a3b0fef9779fed8a3d42202606a31acf59ff-744x1039.png"
+     "img": "2065a3b0fef9779fed8a3d42202606a31acf59ff-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -2377,7 +2402,7 @@
      "n": 3,
      "name": "Illaoi, Prophet of the Great Kraken",
      "img": "86fccf469e67fb89312e0c860842e2801a8b12e7-744x1039.png",
-     "versions": 2
+     "versions": 4
     },
     {
      "n": 3,
@@ -2387,7 +2412,8 @@
     {
      "n": 3,
      "name": "Mister Root",
-     "img": "c9bb7a8f5a1426a4af9843f2473ee6cc37dd24bd-744x1039.png"
+     "img": "c9bb7a8f5a1426a4af9843f2473ee6cc37dd24bd-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -2408,7 +2434,7 @@
      "n": 3,
      "name": "Rengar, Trophy Hunter",
      "img": "8e159fd8aa9bb349e32bda6a10b0178cc28ca8dd-744x1039.png",
-     "versions": 3
+     "versions": 5
     },
     {
      "n": 1,
@@ -2418,7 +2444,8 @@
     {
      "n": 3,
      "name": "Stacked Deck",
-     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png"
+     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -2591,7 +2618,8 @@
     {
      "n": 3,
      "name": "Stacked Deck",
-     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png"
+     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -2652,7 +2680,8 @@
      "n": 1,
      "name": "Void Gate",
      "img": "14a52a367fd41fd84745e050e62d1f281f733467-1038x744.png",
-     "land": true
+     "land": true,
+     "versions": 2
     }
    ],
    "runePool": [
@@ -2751,7 +2780,8 @@
     {
      "n": 1,
      "name": "Ashe, Focused",
-     "img": "ebc033772f2005b7f39ba87ba9ea35f43df0da7a-744x1039.png"
+     "img": "ebc033772f2005b7f39ba87ba9ea35f43df0da7a-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -2813,7 +2843,8 @@
     {
      "n": 1,
      "name": "Long Sword",
-     "img": "48d798bf93afd1ef139dcafc6cd8705742b93169-744x1039.png"
+     "img": "48d798bf93afd1ef139dcafc6cd8705742b93169-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -2875,7 +2906,8 @@
     {
      "n": 2,
      "name": "Ashe, Focused",
-     "img": "ebc033772f2005b7f39ba87ba9ea35f43df0da7a-744x1039.png"
+     "img": "ebc033772f2005b7f39ba87ba9ea35f43df0da7a-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -3142,7 +3174,8 @@
     {
      "n": 1,
      "name": "Flash",
-     "img": "4d9cc1c13b75933e509e642213f13359350cd3f9-744x1039.png"
+     "img": "4d9cc1c13b75933e509e642213f13359350cd3f9-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -3167,12 +3200,14 @@
     {
      "n": 2,
      "name": "Patched Porobot",
-     "img": "7667d7e0c902782c38221e9326d1bb98181ec17f-744x1039.png"
+     "img": "7667d7e0c902782c38221e9326d1bb98181ec17f-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
      "name": "Ravenbloom Student",
-     "img": "b98b1ff793b6eb263957258742cc83d50fda6537-744x1039.png"
+     "img": "b98b1ff793b6eb263957258742cc83d50fda6537-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -3187,7 +3222,8 @@
     {
      "n": 3,
      "name": "Stacked Deck",
-     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png"
+     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -3261,7 +3297,7 @@
      "n": 1,
      "name": "Mel, Newly Awakened",
      "img": "7d794234d8efef9ad647046d1e2cd3736441899f-744x1039.png",
-     "versions": 2
+     "versions": 3
     },
     {
      "n": 2,
@@ -3337,7 +3373,8 @@
     {
      "n": 3,
      "name": "Ravenbloom Student",
-     "img": "b98b1ff793b6eb263957258742cc83d50fda6537-744x1039.png"
+     "img": "b98b1ff793b6eb263957258742cc83d50fda6537-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -3362,7 +3399,8 @@
     {
      "n": 3,
      "name": "Stacked Deck",
-     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png"
+     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -3460,7 +3498,7 @@
      "n": 1,
      "name": "Mel, Newly Awakened",
      "img": "7d794234d8efef9ad647046d1e2cd3736441899f-744x1039.png",
-     "versions": 2
+     "versions": 3
     },
     {
      "n": 2,
@@ -3516,7 +3554,8 @@
     {
      "n": 2,
      "name": "Edge of Night",
-     "img": "b3e385162bf3566618bb58b7a866eef846beefba-744x1039.png"
+     "img": "b3e385162bf3566618bb58b7a866eef846beefba-744x1039.png",
+     "versions": 3
     },
     {
      "n": 3,
@@ -3586,7 +3625,8 @@
     {
      "n": 3,
      "name": "Stacked Deck",
-     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png"
+     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -3729,7 +3769,8 @@
     {
      "n": 3,
      "name": "Discipline",
-     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png"
+     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -3745,7 +3786,8 @@
     {
      "n": 3,
      "name": "Mutated Mouser",
-     "img": "20276519677a4d1ebe230aaad7692588e1e8d046-744x1039.png"
+     "img": "20276519677a4d1ebe230aaad7692588e1e8d046-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -3786,7 +3828,8 @@
     {
      "n": 3,
      "name": "Tornado Warrior",
-     "img": "f9b2ffecc997670713bffd3168e5578b5fb7a014-744x1039.png"
+     "img": "f9b2ffecc997670713bffd3168e5578b5fb7a014-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -3799,19 +3842,22 @@
      "n": 1,
      "name": "Bandle Tree",
      "img": "538f93a34006c4afaddb890cbc75b4db222f1783-1038x744.png",
-     "land": true
+     "land": true,
+     "versions": 3
     },
     {
      "n": 1,
      "name": "Fortified Position",
      "img": "45363bbd907f4f3717868cb04b3cfed814b3bb32-1038x744.png",
-     "land": true
+     "land": true,
+     "versions": 2
     },
     {
      "n": 1,
      "name": "Startipped Peak",
      "img": "05adde1d8ab40e2a2f832a89ac5c9174ee78796f-1038x744.png",
-     "land": true
+     "land": true,
+     "versions": 2
     }
    ],
    "runePool": [
@@ -3858,7 +3904,8 @@
     {
      "n": 3,
      "name": "Tomb-Raider Barbara",
-     "img": "31d0c16ecaa0bd8522d13d6dd5d940be8111f118-744x1039.png"
+     "img": "31d0c16ecaa0bd8522d13d6dd5d940be8111f118-744x1039.png",
+     "versions": 2
     }
    ],
    "id": "singapore-rq-20",
@@ -3914,7 +3961,8 @@
     {
      "n": 1,
      "name": "Downstage Dramatics",
-     "img": "d76418eabcddbea148f3331913223b79a39aabda-744x1039.png"
+     "img": "d76418eabcddbea148f3331913223b79a39aabda-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -4103,12 +4151,14 @@
     {
      "n": 3,
      "name": "Discipline",
-     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png"
+     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
      "name": "Edge of Night",
-     "img": "b3e385162bf3566618bb58b7a866eef846beefba-744x1039.png"
+     "img": "b3e385162bf3566618bb58b7a866eef846beefba-744x1039.png",
+     "versions": 3
     },
     {
      "n": 2,
@@ -4118,12 +4168,14 @@
     {
      "n": 2,
      "name": "Flash",
-     "img": "4d9cc1c13b75933e509e642213f13359350cd3f9-744x1039.png"
+     "img": "4d9cc1c13b75933e509e642213f13359350cd3f9-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
      "name": "Guardian Angel",
-     "img": "d09a797345659a1853d6d12910cf3c634990ea0c-744x1039.png"
+     "img": "d09a797345659a1853d6d12910cf3c634990ea0c-744x1039.png",
+     "versions": 3
     },
     {
      "n": 1,
@@ -4155,12 +4207,14 @@
     {
      "n": 2,
      "name": "Stacked Deck",
-     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png"
+     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
      "name": "Stellacorn Herder",
-     "img": "1e7960a35d45dd55e934260ea23307853aa5afd4-744x1039.png"
+     "img": "1e7960a35d45dd55e934260ea23307853aa5afd4-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -4300,7 +4354,8 @@
     {
      "n": 1,
      "name": "Cloth Armor",
-     "img": "fe02bf01609ff2e6cc6fa8fbd578fd596ab5cb84-744x1039.png"
+     "img": "fe02bf01609ff2e6cc6fa8fbd578fd596ab5cb84-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -4310,7 +4365,8 @@
     {
      "n": 2,
      "name": "Guardian Angel",
-     "img": "d09a797345659a1853d6d12910cf3c634990ea0c-744x1039.png"
+     "img": "d09a797345659a1853d6d12910cf3c634990ea0c-744x1039.png",
+     "versions": 3
     },
     {
      "n": 1,
@@ -4320,7 +4376,8 @@
     {
      "n": 3,
      "name": "Patched Porobot",
-     "img": "7667d7e0c902782c38221e9326d1bb98181ec17f-744x1039.png"
+     "img": "7667d7e0c902782c38221e9326d1bb98181ec17f-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -4453,7 +4510,8 @@
     {
      "n": 3,
      "name": "Doran's Blade",
-     "img": "53fc0c307c83871c9755a496764ef7d6aa11f510-744x1039.png"
+     "img": "53fc0c307c83871c9755a496764ef7d6aa11f510-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -4489,7 +4547,8 @@
     {
      "n": 3,
      "name": "Long Sword",
-     "img": "48d798bf93afd1ef139dcafc6cd8705742b93169-744x1039.png"
+     "img": "48d798bf93afd1ef139dcafc6cd8705742b93169-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -4653,7 +4712,8 @@
     {
      "n": 3,
      "name": "Discipline",
-     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png"
+     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -4679,7 +4739,8 @@
     {
      "n": 3,
      "name": "Ravenbloom Student",
-     "img": "b98b1ff793b6eb263957258742cc83d50fda6537-744x1039.png"
+     "img": "b98b1ff793b6eb263957258742cc83d50fda6537-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -4847,7 +4908,8 @@
     {
      "n": 3,
      "name": "Discipline",
-     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png"
+     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -4997,7 +5059,8 @@
     {
      "n": 3,
      "name": "Consult the Past",
-     "img": "198d950d3933972273ec714e9264cbd563ea6920-744x1039.png"
+     "img": "198d950d3933972273ec714e9264cbd563ea6920-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -5012,7 +5075,8 @@
     {
      "n": 2,
      "name": "Downstage Dramatics",
-     "img": "d76418eabcddbea148f3331913223b79a39aabda-744x1039.png"
+     "img": "d76418eabcddbea148f3331913223b79a39aabda-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -5205,7 +5269,8 @@
     {
      "n": 3,
      "name": "Discipline",
-     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png"
+     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -5225,7 +5290,8 @@
     {
      "n": 3,
      "name": "Ravenbloom Student",
-     "img": "b98b1ff793b6eb263957258742cc83d50fda6537-744x1039.png"
+     "img": "b98b1ff793b6eb263957258742cc83d50fda6537-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -5265,7 +5331,8 @@
     {
      "n": 1,
      "name": "Tomb-Raider Barbara",
-     "img": "31d0c16ecaa0bd8522d13d6dd5d940be8111f118-744x1039.png"
+     "img": "31d0c16ecaa0bd8522d13d6dd5d940be8111f118-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -5341,7 +5408,8 @@
     {
      "n": 1,
      "name": "Tomb-Raider Barbara",
-     "img": "31d0c16ecaa0bd8522d13d6dd5d940be8111f118-744x1039.png"
+     "img": "31d0c16ecaa0bd8522d13d6dd5d940be8111f118-744x1039.png",
+     "versions": 2
     }
    ],
    "id": "singapore-rq-12",
@@ -5414,7 +5482,8 @@
     {
      "n": 3,
      "name": "Lunar Boon",
-     "img": "7dc31cec93a355ba52b8cf2ca0b232a0edd57586-744x1039.png"
+     "img": "7dc31cec93a355ba52b8cf2ca0b232a0edd57586-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -5444,7 +5513,8 @@
     {
      "n": 3,
      "name": "Stacked Deck",
-     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png"
+     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -5676,7 +5746,7 @@
      "n": 3,
      "name": "Rengar, Trophy Hunter",
      "img": "8e159fd8aa9bb349e32bda6a10b0178cc28ca8dd-744x1039.png",
-     "versions": 3
+     "versions": 5
     },
     {
      "n": 1,
@@ -5779,7 +5849,8 @@
     {
      "n": 3,
      "name": "Stacked Deck",
-     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png"
+     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -5804,7 +5875,8 @@
     {
      "n": 3,
      "name": "Treasure Hunter",
-     "img": "c4e1bf257379b4612a1c58f0480480d9b698196c-744x1039.png"
+     "img": "c4e1bf257379b4612a1c58f0480480d9b698196c-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -5944,12 +6016,14 @@
     {
      "n": 1,
      "name": "Flash",
-     "img": "4d9cc1c13b75933e509e642213f13359350cd3f9-744x1039.png"
+     "img": "4d9cc1c13b75933e509e642213f13359350cd3f9-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
      "name": "Gust Monk",
-     "img": "93a194c0c1f055c0b3bc3c0717cbe488749fed92-744x1039.png"
+     "img": "93a194c0c1f055c0b3bc3c0717cbe488749fed92-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -5980,7 +6054,8 @@
     {
      "n": 3,
      "name": "Stacked Deck",
-     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png"
+     "img": "fdcb22cb620a4c1c37920d6b744edb615647cbd4-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -6011,7 +6086,7 @@
      "n": 1,
      "name": "Vi, Destructive",
      "img": "7ab52254ac49b8853fc7ae65b03aaee3f8c5994a-744x1039.png",
-     "versions": 2
+     "versions": 3
     }
    ],
    "battlefields": [
@@ -6125,7 +6200,8 @@
     {
      "n": 1,
      "name": "Cloth Armor",
-     "img": "fe02bf01609ff2e6cc6fa8fbd578fd596ab5cb84-744x1039.png"
+     "img": "fe02bf01609ff2e6cc6fa8fbd578fd596ab5cb84-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -6161,7 +6237,8 @@
     {
      "n": 3,
      "name": "Patched Porobot",
-     "img": "7667d7e0c902782c38221e9326d1bb98181ec17f-744x1039.png"
+     "img": "7667d7e0c902782c38221e9326d1bb98181ec17f-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -6310,7 +6387,8 @@
     {
      "n": 1,
      "name": "Ashe, Focused",
-     "img": "ebc033772f2005b7f39ba87ba9ea35f43df0da7a-744x1039.png"
+     "img": "ebc033772f2005b7f39ba87ba9ea35f43df0da7a-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -6373,7 +6451,8 @@
     {
      "n": 1,
      "name": "Long Sword",
-     "img": "48d798bf93afd1ef139dcafc6cd8705742b93169-744x1039.png"
+     "img": "48d798bf93afd1ef139dcafc6cd8705742b93169-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -6411,7 +6490,8 @@
     {
      "n": 3,
      "name": "Unsung Hero",
-     "img": "2a227ef7494af6409000c13c4f3d1094cec3a3a8-744x1039.png"
+     "img": "2a227ef7494af6409000c13c4f3d1094cec3a3a8-744x1039.png",
+     "versions": 2
     }
    ],
    "battlefields": [
@@ -6452,7 +6532,8 @@
     {
      "n": 1,
      "name": "Ashe, Focused",
-     "img": "ebc033772f2005b7f39ba87ba9ea35f43df0da7a-744x1039.png"
+     "img": "ebc033772f2005b7f39ba87ba9ea35f43df0da7a-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -6482,7 +6563,8 @@
     {
      "n": 1,
      "name": "Vengeance",
-     "img": "a21e2ffee47ecdd1575bf48edb8c2a84722cc6b9-744x1039.png"
+     "img": "a21e2ffee47ecdd1575bf48edb8c2a84722cc6b9-744x1039.png",
+     "versions": 2
     }
    ],
    "id": "singapore-rq-6",
@@ -6538,7 +6620,8 @@
     {
      "n": 3,
      "name": "Discipline",
-     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png"
+     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -6575,7 +6658,8 @@
     {
      "n": 3,
      "name": "Mutated Mouser",
-     "img": "20276519677a4d1ebe230aaad7692588e1e8d046-744x1039.png"
+     "img": "20276519677a4d1ebe230aaad7692588e1e8d046-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
@@ -6595,7 +6679,8 @@
     {
      "n": 3,
      "name": "Stalwart Poro",
-     "img": "c4a5d7178e783c3975749271b6df333a82a2328a-744x1039.png"
+     "img": "c4a5d7178e783c3975749271b6df333a82a2328a-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -6658,7 +6743,8 @@
     {
      "n": 2,
      "name": "Ashe, Focused",
-     "img": "ebc033772f2005b7f39ba87ba9ea35f43df0da7a-744x1039.png"
+     "img": "ebc033772f2005b7f39ba87ba9ea35f43df0da7a-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -6683,7 +6769,8 @@
     {
      "n": 1,
      "name": "Vengeance",
-     "img": "a21e2ffee47ecdd1575bf48edb8c2a84722cc6b9-744x1039.png"
+     "img": "a21e2ffee47ecdd1575bf48edb8c2a84722cc6b9-744x1039.png",
+     "versions": 2
     }
    ],
    "id": "singapore-rq-5",
@@ -6724,7 +6811,8 @@
     {
      "n": 2,
      "name": "Challenge",
-     "img": "f5c1aeaee373c481b7ea2a638cd6f9e815ac105d-744x1039.png"
+     "img": "f5c1aeaee373c481b7ea2a638cd6f9e815ac105d-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -6739,12 +6827,14 @@
     {
      "n": 3,
      "name": "Discipline",
-     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png"
+     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
      "name": "Doran's Blade",
-     "img": "53fc0c307c83871c9755a496764ef7d6aa11f510-744x1039.png"
+     "img": "53fc0c307c83871c9755a496764ef7d6aa11f510-744x1039.png",
+     "versions": 2
     },
     {
      "n": 3,
@@ -6754,7 +6844,8 @@
     {
      "n": 3,
      "name": "Guardian Angel",
-     "img": "d09a797345659a1853d6d12910cf3c634990ea0c-744x1039.png"
+     "img": "d09a797345659a1853d6d12910cf3c634990ea0c-744x1039.png",
+     "versions": 3
     },
     {
      "n": 3,
@@ -6782,7 +6873,7 @@
      "n": 2,
      "name": "Rengar, Trophy Hunter",
      "img": "8e159fd8aa9bb349e32bda6a10b0178cc28ca8dd-744x1039.png",
-     "versions": 3
+     "versions": 5
     },
     {
      "n": 2,
@@ -6797,7 +6888,8 @@
     {
      "n": 2,
      "name": "Stellacorn Herder",
-     "img": "1e7960a35d45dd55e934260ea23307853aa5afd4-744x1039.png"
+     "img": "1e7960a35d45dd55e934260ea23307853aa5afd4-744x1039.png",
+     "versions": 2
     }
    ],
    "battlefields": [
@@ -6921,7 +7013,7 @@
      "n": 3,
      "name": "Kayle, Justified",
      "img": "8ae883f96bb3a5e20d8002ec49cace430aaf2b88-744x1039.png",
-     "versions": 2
+     "versions": 4
     },
     {
      "n": 3,
@@ -7158,7 +7250,7 @@
      "n": 3,
      "name": "Rengar, Trophy Hunter",
      "img": "8e159fd8aa9bb349e32bda6a10b0178cc28ca8dd-744x1039.png",
-     "versions": 3
+     "versions": 5
     },
     {
      "n": 2,
@@ -7290,12 +7382,14 @@
     {
      "n": 1,
      "name": "Cloth Armor",
-     "img": "fe02bf01609ff2e6cc6fa8fbd578fd596ab5cb84-744x1039.png"
+     "img": "fe02bf01609ff2e6cc6fa8fbd578fd596ab5cb84-744x1039.png",
+     "versions": 2
     },
     {
      "n": 1,
      "name": "Consult the Past",
-     "img": "198d950d3933972273ec714e9264cbd563ea6920-744x1039.png"
+     "img": "198d950d3933972273ec714e9264cbd563ea6920-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -7315,7 +7409,8 @@
     {
      "n": 3,
      "name": "Gem Jammer",
-     "img": "9f487e8a76e6e6b9f2e32de0c9c147be42f49e59-744x1039.png"
+     "img": "9f487e8a76e6e6b9f2e32de0c9c147be42f49e59-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -7326,12 +7421,14 @@
     {
      "n": 2,
      "name": "Long Sword",
-     "img": "48d798bf93afd1ef139dcafc6cd8705742b93169-744x1039.png"
+     "img": "48d798bf93afd1ef139dcafc6cd8705742b93169-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
      "name": "Patched Porobot",
-     "img": "7667d7e0c902782c38221e9326d1bb98181ec17f-744x1039.png"
+     "img": "7667d7e0c902782c38221e9326d1bb98181ec17f-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -7505,7 +7602,8 @@
     {
      "n": 3,
      "name": "Discipline",
-     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png"
+     "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -7547,7 +7645,8 @@
     {
      "n": 3,
      "name": "Loyal Poro",
-     "img": "860e1afc7364a002c6305ece7b6941e2e328d0a4-744x1039.png"
+     "img": "860e1afc7364a002c6305ece7b6941e2e328d0a4-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -7557,7 +7656,8 @@
     {
      "n": 3,
      "name": "Unsung Hero",
-     "img": "2a227ef7494af6409000c13c4f3d1094cec3a3a8-744x1039.png"
+     "img": "2a227ef7494af6409000c13c4f3d1094cec3a3a8-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
@@ -7571,7 +7671,8 @@
      "n": 1,
      "name": "Fortified Position",
      "img": "45363bbd907f4f3717868cb04b3cfed814b3bb32-1038x744.png",
-     "land": true
+     "land": true,
+     "versions": 2
     },
     {
      "n": 1,
@@ -7583,7 +7684,8 @@
      "n": 1,
      "name": "Trifarian War Camp",
      "img": "3788cf718e716e35a7fa20ec1dc56991644e6484-1038x744.png",
-     "land": true
+     "land": true,
+     "versions": 2
     }
    ],
    "runePool": [
@@ -7604,7 +7706,8 @@
     {
      "n": 2,
      "name": "Ashe, Focused",
-     "img": "ebc033772f2005b7f39ba87ba9ea35f43df0da7a-744x1039.png"
+     "img": "ebc033772f2005b7f39ba87ba9ea35f43df0da7a-744x1039.png",
+     "versions": 2
     },
     {
      "n": 2,
