@@ -178,6 +178,10 @@ export type CardInfo = {
   price?: { usd: number; url: string; cheapest?: true };
   /** a version Riot's gallery lacks: its picture (TCGplayer's) */
   image?: string;
+  /** where the picture comes from when it's neither Riot's nor TCGplayer's */
+  imageSource?: "RiftHunt";
+  /** the picture is that of a twin printing sold another way ("Metal · Best Of") */
+  imageOf?: string;
   /** a version nobody has a picture of yet */
   noImage?: boolean;
   /** what TCGplayer calls the version: "Metal · Best Of", "Launch Exclusive", "Oversized" */

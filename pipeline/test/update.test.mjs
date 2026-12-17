@@ -416,6 +416,7 @@ test('old event site standings: fetched until completed, then kept; the legend n
   current.matches[13] = [];
   const calls = [];
   const fetchJSON = async (url) => {
+    if (!url.startsWith(LOCATOR_API)) throw new Error('not in this test'); // RiftHunt's pictures
     calls.push(url);
     const path = url.replace(LOCATOR_API, '');
     if (path === '/events/99/') return current.event;

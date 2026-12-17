@@ -182,6 +182,13 @@ function CardDetails({ c, refs, pricesUpdated }: { c: CardInfo; refs: CardData["
           <Label>Set</Label>
           <div className="font-medium">{c.set ?? "—"}</div>
           {c.variant && <div className="text-xs font-semibold rb-gold">{c.variant}</div>}
+          {c.imageSource === "RiftHunt" && (
+            <div className="mt-0.5 text-xs text-muted-foreground">
+              Picture:{" "}
+              <a href="https://rifthunt.com" target="_blank" rel="noreferrer" className="underline underline-offset-2 hover:text-foreground">RiftHunt</a>
+            </div>
+          )}
+          {c.imageOf && <div className="mt-0.5 text-xs text-muted-foreground">Picture of the {c.imageOf} version</div>}
         </div>
         <div><Label>Collector number</Label><div className="font-medium tabular-nums">{c.code}</div></div>
         <div><Label>Artist</Label><div className="font-medium">{c.artist ?? "—"}</div></div>

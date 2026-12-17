@@ -2,6 +2,7 @@
 // the newest official errata and the card's market price. Loaded only when someone opens a card.
 import { errataByName, errataFor } from './errata.mjs';
 import { normCode, BASIC_RUNE } from './prices.mjs';
+import { pictureFor } from './rifthunt.mjs';
 
 /**
  * Versions in display order: the standard printing, alternate art (164a), overnumbered (232/221),
@@ -23,11 +24,12 @@ const norm = (s) => s.normalize('NFKC').toLowerCase().replace(/['’‘`]/g, '')
 /**
  * @param {{ refs: object, cards: Record<string, any> }} details from buildCardDetails
  * @param {import('./errata.mjs').ErrataArticle[]} articles
+ * @param {ReturnType<import('./rifthunt.mjs').riftHuntPictures> | null} [pictures] RiftHunt's, for versions without one
  * @param {{ updated?: string, cards?: Record<string, { usd: number, url: string }>,
  *   codes?: Record<string, { usd: number, url: string }>,
  *   extraVersions?: Record<string, import('./prices.mjs').ExtraVersion[]>, setDates?: Record<string, string> } | null} prices
  */
-export function cardsForSite(details, articles, prices) {
+export function cardsForSite(details, articles, prices, pictures = null) {
   const byName = errataByName(articles);
   const priced = prices?.cards ?? {};
   /** price keys: "name, subtitle" for units, "champion, title" for legends, else the name */
@@ -62,7 +64,7 @@ export function cardsForSite(details, articles, prices) {
       ...(versions.length > 1 ? { versions: versions.map((v) => v.img) } : {}),
     };
   }
-  addVersions(cards, details, prices);
+  addVersions(cards, details, prices, pictures);
   return { refs: details.refs, pricesUpdated: prices?.updated ?? null, cards };
 }
 
@@ -86,7 +88,7 @@ function namesOf(c) {
  * (gallery and TCGplayer together) oldest set first, without their plain reprints.
  * Changes `cards` in place: TCGplayer versions are added as "tcg-<product id>".
  */
-function addVersions(cards, details, prices) {
+function addVersions(cards, details, prices, pictures) {
   const extra = prices?.extraVersions ?? {};
   const refByLabel = new Map(Object.entries(details.refs).map(([id, r]) => [r.label.toLowerCase(), id]));
   const rarityRef = (label) => {
@@ -118,6 +120,22 @@ function addVersions(cards, details, prices) {
       (extrasOf.get(k) ?? extrasOf.set(k, new Map()).get(k)).set(v.id, v);
     }
   }
+  // TCGplayer's picture; else RiftHunt's (credited); else a twin's: the same printing sold another way
+  // (a metal card from the prize wall and from Best Of, a serial-numbered bundle card), said so;
+  // else none yet, which the site says too. The artist is RiftHunt's when it knows it.
+  const metal = (v) => /\bMetal\b/i.test(v.variant ?? '');
+  const pictureOf = (v, list) => {
+    const rh = pictureFor(pictures, v);
+    const imageOf = (t) => t.image ?? pictureFor(pictures, t)?.image;
+    const twin = list.find((t) => t !== v && t.abbr === v.abbr && t.number === v.number && metal(t) === metal(v) && imageOf(t));
+    let pic;
+    if (v.image) pic = { image: v.image };
+    else if (rh) pic = { image: rh.image, imageSource: 'RiftHunt' };
+    else if (twin) {
+      pic = { image: imageOf(twin), ...(twin.image ? {} : { imageSource: 'RiftHunt' }), ...(twin.variant ? { imageOf: twin.variant } : {}) };
+    } else pic = { noImage: true };
+    return { ...pic, ...(rh?.artist ? { artist: rh.artist } : {}) };
+  };
   for (const [k, gallery] of groups) {
     const base = cards[gallery[0]];
     const rune = BASIC_RUNE.test(base.name);
@@ -127,8 +145,7 @@ function addVersions(cards, details, prices) {
     const added = tcg.map((v) => {
       const key = `tcg-${v.id}`;
       cards[key] = {
-        // no picture anywhere yet (TCGplayer lacks it, Riot doesn't publish promos): the site says so
-        ...shared, code: v.number, set: v.set, ...(v.image ? { image: v.image } : { noImage: true }),
+        ...shared, code: v.number, set: v.set, ...pictureOf(v, tcg),
         ...(v.variant ? { variant: v.variant } : {}),
         ...(rarityRef(v.rarity) ? { rarity: rarityRef(v.rarity) } : {}),
         ...(v.usd != null ? { price: { usd: v.usd, url: v.url } } : {}),

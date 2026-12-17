@@ -47,7 +47,11 @@ web/public/data/players.json    fetched by the home, players and player pages: e
 web/public/data/cards.json      fetched when a card is opened: its details, newest errata, every version (alt art,
                                 signature, reprints) and each version's market price. The basic runes list the Origins
                                 rune and every alternate art. Versions Riot's gallery lacks show TCGplayer's picture,
-                                or "No picture of this version yet" when TCGplayer has none either
+                                else RiftHunt's (credited), else that of a twin sold another way (prize wall / Best Of
+                                metal, serial-numbered), else "No picture of this version yet"
+data/rifthunt-pictures.json     pictures and artists from RiftHunt (rifthunt.com, a free fan card database: free for any
+                                use, link back appreciated), fetched with new prices, for versions TCGplayer has no
+                                picture of
 web/public/data/events/*.json   fetched per event: decks, legend table, roster
 ```
 

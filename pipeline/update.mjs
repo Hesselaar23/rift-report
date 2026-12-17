@@ -12,6 +12,7 @@ import { buildSite } from './lib/site.mjs';
 import { GALLERY_URL, parseGallery, buildCardIndex, buildLegendCodes, buildCardDetails } from './lib/cards.mjs';
 import { RULES_NEWS_URL, findErrataArticles, parseErrataArticle } from './lib/errata.mjs';
 import { cardsForSite } from './lib/cardinfo.mjs';
+import { riftHuntPictures, RIFTHUNT_BULK, RIFTHUNT_HEADERS } from './lib/rifthunt.mjs';
 import { fetchPriceGroups, buildPriceIndex, buildCodePriceIndex, buildExtraVersions, normCode, PRICES_UPDATED_URL, ECB_RATES_URL, parseEcbUsdRate } from './lib/prices.mjs';
 import { parseStandings, STANDINGS_VERSION } from './lib/standings.mjs';
 import { deckUrl, deckTextFrom, DECK_HEADERS } from './lib/eventdecks.mjs';
@@ -369,11 +370,12 @@ export async function runUpdate(deps) {
   // Card prices (TCGplayer, via TCGCSV's daily copy): fetched only when TCGCSV has published new ones;
   // any problem keeps the cached prices.
   const pricesPath = join(dataDir, 'prices.json');
+  const riftHuntPath = join(dataDir, 'rifthunt-pictures.json');
+  let pricesFetched = false;
   try {
     const saved = readJSON(pricesPath, null);
     const updated = (await fetchText(PRICES_UPDATED_URL)).trim();
     if (!/^\d{4}-\d\d-\d\dT/.test(updated)) throw new Error(`unexpected last-updated "${updated.slice(0, 40)}"`);
-    // prices by printing (codes) came later: a file without them is fetched again
     // PRICES_FORMAT: raise it when the file gains or changes a field, so it's fetched again
     if (saved?.updated !== updated || saved?.format !== PRICES_FORMAT) {
       const groups = await fetchPriceGroups(fetchText);
@@ -386,10 +388,23 @@ export async function runUpdate(deps) {
         // only what Riot's gallery lacks: printings it has are already in data/card-details.json
         extraVersions: buildExtraVersions(groups, new Set(Object.values(readJSON(detailsPath, { cards: {} }).cards).map((c) => normCode(c.code)))),
       });
+      pricesFetched = true;
       log(`card prices: updated (${Object.keys(cards).length} cards, ${updated})`);
     }
   } catch (err) {
     log(`card prices failed (${err.message}) — keeping the cached prices`);
+  }
+  // RiftHunt's pictures, for the versions nobody else has a picture of: fetched with new prices (about
+  // daily) or when missing; any problem keeps the cached ones
+  if (deps.fetchJSON && (pricesFetched || !existsSync(riftHuntPath))) {
+    try {
+      const fresh = riftHuntPictures(await deps.fetchJSON(RIFTHUNT_BULK, RIFTHUNT_HEADERS));
+      if (Object.keys(fresh.byTcg).length < 100) throw new Error(`only ${Object.keys(fresh.byTcg).length} pictures`);
+      writeJSON(riftHuntPath, { source: 'RiftHunt (rifthunt.com)', ...fresh });
+      log(`RiftHunt pictures: updated (${Object.keys(fresh.byTcg).length} printings)`);
+    } catch (err) {
+      log(`RiftHunt pictures failed (${err.message}) — keeping the cached ones`);
+    }
   }
   // The dollar's rate in euros (ECB, daily), to show prices in euros; any problem keeps the cached rate.
   const fxPath = join(dataDir, 'fx.json');
@@ -417,7 +432,7 @@ export async function runUpdate(deps) {
   const errataFiles = existsSync(errataDir)
     ? readdirSync(errataDir).filter((f) => f.endsWith('.json')).sort().map((f) => readJSON(join(errataDir, f)))
     : [];
-  const siteCards = cardDetails ? cardsForSite(cardDetails, errataFiles, prices) : null;
+  const siteCards = cardDetails ? cardsForSite(cardDetails, errataFiles, prices, readJSON(riftHuntPath, null)) : null;
   // decklists show how many versions a card has: the same count as the large card view
   const cardIndex = cards && siteCards ? withVersionCounts(cards, siteCards.cards) : cards;
   const { site, details } = buildSite({ registry, articles, rosters, standings, eventDecks, legendCodes, aliases, prefixes, cards: cardIndex, prices });
