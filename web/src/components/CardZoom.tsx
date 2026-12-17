@@ -200,7 +200,7 @@ function Versions({ versions, cards, refs, shown, land, onPick }: {
               className={cn("relative overflow-hidden rounded-[6%/4.5%] outline-none ring-offset-2 ring-offset-background transition focus-visible:ring-2 focus-visible:ring-ring",
                 land ? "aspect-[1039/744] w-24" : "aspect-[744/1039] w-14",
                 v === shown ? "ring-2 ring-[var(--rb-gold)]" : "opacity-70 hover:opacity-100")}>
-              <Art img={v} land={land} name={c?.code ?? ""} width={120} />
+              <Art img={c?.image ?? v} land={land} name={c?.code ?? ""} width={120} />
             </button>
           );
         })}
@@ -240,7 +240,7 @@ export function CardZoom({ name, img, land, open, onOpenChange }: {
               land ? "aspect-[1039/744] w-full max-w-[640px]" : "aspect-[744/1039] w-full max-w-[400px]"
             )}
           >
-            <Art key={shown} img={shown} land={land} name={name} width={land ? 640 : 400} />
+            <Art key={shown} img={data?.cards[shown]?.image ?? shown} land={land} name={name} width={land ? 640 : 400} />
           </div>
           <div className="min-w-0 space-y-5">
             {data && versions.length > 1 && (

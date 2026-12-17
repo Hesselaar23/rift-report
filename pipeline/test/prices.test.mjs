@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { buildPriceIndex, buildCodePriceIndex, fetchPriceIndex, groupsUrl, productsUrl, pricesUrl, parseEcbUsdRate } from '../lib/prices.mjs';
+import { buildPriceIndex, buildCodePriceIndex, buildRuneVersions, fetchPriceIndex, groupsUrl, productsUrl, pricesUrl, parseEcbUsdRate } from '../lib/prices.mjs';
 import { deckPrice } from '../lib/site.mjs';
 
 const card = (productId, name, number = '001/221') => ({
@@ -66,4 +66,19 @@ test('buildCodePriceIndex: each printing by its collector code', () => {
     'SFD-232*/221': { usd: 9.5, url: 'https://www.tcgplayer.com/product/2' },
     'SFD-232/221': { usd: 3, url: 'https://www.tcgplayer.com/product/1' },
   });
+});
+
+test('buildRuneVersions: every alternate art of the basic runes, oldest set first; plain reprints are left out', () => {
+  const rune = (id, name, number, rarity) => ({ ...card(id, name, number), imageUrl: `https://tcgplayer-cdn.tcgplayer.com/product/${id}_200w.jpg`, extendedData: [{ name: 'Number', value: number }, { name: 'Rarity', value: rarity }] });
+  const v = buildRuneVersions([
+    { abbr: 'GRFT', name: 'Gift of the Rift Bundle', published: '2026-12-04', products: [rune(9, 'Fury Rune (R01c)', 'R01c', 'Showcase')], prices: [{ productId: 9, marketPrice: 0.75 }] },
+    { abbr: 'OGN', name: 'Origins', published: '2025-10-31', products: [
+      rune(1, 'Fury Rune', '007/298', 'Common'), rune(2, 'Fury Rune (B)', '007b/298', 'Promo'), rune(3, 'Fury Phoenix', '010a/298', 'Showcase'),
+    ], prices: [{ productId: 2, marketPrice: 2.9 }] },
+    { abbr: 'RAD', name: 'Radiance', published: '2026-10-23', products: [rune(4, 'Fury Rune', 'R01', 'Common')], prices: [] },
+  ]);
+  assert.deepEqual(Object.keys(v), ['fury rune']);
+  assert.deepEqual(v['fury rune'].map((x) => [x.abbr, x.number, x.rarity, x.usd]), [['OGN', '007b/298', 'Promo', 2.9], ['GRFT', 'R01c', 'Showcase', 0.75]]);
+  assert.equal(v['fury rune'][0].image, 'https://tcgplayer-cdn.tcgplayer.com/product/2_in_1000x1000.jpg');
+  assert.equal(v['fury rune'][0].set, 'Origins');
 });

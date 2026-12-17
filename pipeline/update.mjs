@@ -12,7 +12,7 @@ import { buildSite } from './lib/site.mjs';
 import { GALLERY_URL, parseGallery, buildCardIndex, buildLegendCodes, buildCardDetails } from './lib/cards.mjs';
 import { RULES_NEWS_URL, findErrataArticles, parseErrataArticle } from './lib/errata.mjs';
 import { cardsForSite } from './lib/cardinfo.mjs';
-import { fetchPriceGroups, buildPriceIndex, buildCodePriceIndex, PRICES_UPDATED_URL, ECB_RATES_URL, parseEcbUsdRate } from './lib/prices.mjs';
+import { fetchPriceGroups, buildPriceIndex, buildCodePriceIndex, buildRuneVersions, PRICES_UPDATED_URL, ECB_RATES_URL, parseEcbUsdRate } from './lib/prices.mjs';
 import { parseStandings, STANDINGS_VERSION } from './lib/standings.mjs';
 import { deckUrl, deckTextFrom, DECK_HEADERS } from './lib/eventdecks.mjs';
 import { fetchLocatorEvent, standingsFromLocator, LOCATOR_VERSION } from './lib/locator.mjs';
@@ -32,6 +32,15 @@ const MIN_GALLERY_CARDS = 500;
 /** The real gallery has ~145 legends and ~76 battlefields; far fewer means a field was renamed. */
 const MIN_GALLERY_LEGENDS = 30;
 const MIN_GALLERY_LANDSCAPE = 30;
+
+/** The art index with each card's version count taken from the site's card file. */
+function withVersionCounts(index, siteCards) {
+  return Object.fromEntries(Object.entries(index).map(([k, a]) => {
+    const { versions: _old, ...art } = a;
+    const n = siteCards[a.img]?.versions?.length ?? 0;
+    return [k, n > 1 ? { ...art, versions: n } : art];
+  }));
+}
 
 const readJSON = (p, fallback) => (existsSync(p) ? JSON.parse(readFileSync(p, 'utf8')) : fallback);
 const toText = (x) => JSON.stringify(x, null, 1) + '\n';
@@ -362,11 +371,13 @@ export async function runUpdate(deps) {
     const updated = (await fetchText(PRICES_UPDATED_URL)).trim();
     if (!/^\d{4}-\d\d-\d\dT/.test(updated)) throw new Error(`unexpected last-updated "${updated.slice(0, 40)}"`);
     // prices by printing (codes) came later: a file without them is fetched again
-    if (saved?.updated !== updated || !saved?.codes) {
+    if (saved?.updated !== updated || !saved?.codes || !saved?.runeVersions) {
       const groups = await fetchPriceGroups(fetchText);
       const cards = buildPriceIndex(groups);
       if (Object.keys(cards).length < MIN_GALLERY_CARDS) throw new Error(`only ${Object.keys(cards).length} priced cards`);
-      writeJSON(pricesPath, { source: 'TCGplayer market price via tcgcsv.com', updated, cards, codes: buildCodePriceIndex(groups) });
+      writeJSON(pricesPath, {
+        source: 'TCGplayer market price via tcgcsv.com', updated, cards, codes: buildCodePriceIndex(groups), runeVersions: buildRuneVersions(groups),
+      });
       log(`card prices: updated (${Object.keys(cards).length} cards, ${updated})`);
     }
   } catch (err) {
@@ -393,7 +404,15 @@ export async function runUpdate(deps) {
       articles[a.articleSlug] = a;
     }
   }
-  const { site, details } = buildSite({ registry, articles, rosters, standings, eventDecks, legendCodes, aliases, prefixes, cards, prices });
+  // card details for the large card view: gallery + errata + prices, with every card's versions
+  const cardDetails = readJSON(detailsPath, null);
+  const errataFiles = existsSync(errataDir)
+    ? readdirSync(errataDir).filter((f) => f.endsWith('.json')).sort().map((f) => readJSON(join(errataDir, f)))
+    : [];
+  const siteCards = cardDetails ? cardsForSite(cardDetails, errataFiles, prices) : null;
+  // decklists show how many versions a card has: the same count as the large card view
+  const cardIndex = cards && siteCards ? withVersionCounts(cards, siteCards.cards) : cards;
+  const { site, details } = buildSite({ registry, articles, rosters, standings, eventDecks, legendCodes, aliases, prefixes, cards: cardIndex, prices });
   // the player list is large (every entrant of every event with standings): fetched only by the pages that use it
   const { players, ...bundled } = site;
   const today = now().slice(0, 10);
@@ -410,14 +429,7 @@ export async function runUpdate(deps) {
   for (const f of readdirSync(eventsDir)) if (!keep.has(f)) rmSync(join(eventsDir, f));
   for (const d of details) writeJSON(join(eventsDir, `${d.event.slug}.json`), d);
 
-  // card details for the large card view: gallery + errata + prices
-  const cardDetails = readJSON(detailsPath, null);
-  if (cardDetails) {
-    const errata = existsSync(errataDir)
-      ? readdirSync(errataDir).filter((f) => f.endsWith('.json')).sort().map((f) => readJSON(join(errataDir, f)))
-      : [];
-    writeJSON(join(outDir, 'public', 'data', 'cards.json'), cardsForSite(cardDetails, errata, prices));
-  }
+  if (siteCards) writeJSON(join(outDir, 'public', 'data', 'cards.json'), siteCards);
 
   const keys = Object.values(articles)
     .filter((a) => a.status === 'ok')

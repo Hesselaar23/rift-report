@@ -72,6 +72,43 @@ export function buildCodePriceIndex(groups) {
   return Object.fromEntries(Object.keys(out).sort().map((k) => [k, out[k]]));
 }
 
+/** The six basic runes, whose many alternate arts (Nexus Night and other promos) aren't all in Riot's gallery. */
+export const BASIC_RUNE = /^(Fury|Calm|Mind|Body|Chaos|Order) Rune$/;
+
+/**
+ * Every alternate-art version of the basic runes on TCGplayer: a product named like "Fury Rune (R01c)"
+ * or "Fury Rune (A)" whose collector number ends in a letter (R01b, 007a/298). Plain reprints aren't
+ * versions. Image: TCGplayer's largest product picture.
+ * @param {{ abbr?: string|null, name?: string|null, published?: string|null, products: any[], prices: any[] }[]} groups
+ * @returns {Record<string, { id: number, number: string, abbr: string, set: string, published: string|null,
+ *   rarity: string|null, image: string|null, usd: number|null, url: string }[]>} rune name (normalized) → versions
+ */
+export function buildRuneVersions(groups) {
+  const out = {};
+  for (const { abbr, name, published, products, prices } of groups) {
+    const usdOf = new Map();
+    for (const p of prices) {
+      const usd = p.marketPrice ?? p.lowPrice ?? p.midPrice;
+      if (typeof usd === 'number' && usd > 0 && !(usdOf.get(p.productId) <= usd)) usdOf.set(p.productId, usd);
+    }
+    for (const prod of products) {
+      const base = baseName(prod.name);
+      if (!BASIC_RUNE.test(base)) continue;
+      const ext = Object.fromEntries((prod.extendedData ?? []).map((e) => [e.name, e.value]));
+      const number = ext.Number;
+      if (!number || !/[a-z]$/i.test(number.split('/')[0])) continue;
+      (out[norm(base)] ??= []).push({
+        id: prod.productId, number, abbr: abbr ?? '', set: name ?? abbr ?? '', published: published ?? null,
+        rarity: ext.Rarity ?? null,
+        image: prod.imageUrl ? prod.imageUrl.replace(/_\d+w\.(jpg|png)$/, '_in_1000x1000.$1') : null,
+        usd: usdOf.get(prod.productId) ?? null, url: prod.url,
+      });
+    }
+  }
+  for (const list of Object.values(out)) list.sort((a, b) => (a.published ?? '').localeCompare(b.published ?? '') || a.number.localeCompare(b.number));
+  return Object.fromEntries(Object.keys(out).sort().map((k) => [k, out[k]]));
+}
+
 /**
  * Every Riftbound set from TCGCSV: its abbreviation ("OGN"), products and prices.
  * @param {(url: string) => Promise<string>} fetchText
@@ -82,7 +119,7 @@ export async function fetchPriceGroups(fetchText) {
   for (const g of groups) {
     const products = JSON.parse(await fetchText(productsUrl(g.groupId))).results ?? [];
     const prices = JSON.parse(await fetchText(pricesUrl(g.groupId))).results ?? [];
-    sets.push({ abbr: g.abbreviation ?? null, products, prices });
+    sets.push({ abbr: g.abbreviation ?? null, name: g.name ?? null, published: g.publishedOn?.slice(0, 10) ?? null, products, prices });
   }
   return sets;
 }

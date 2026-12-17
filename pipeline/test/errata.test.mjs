@@ -109,3 +109,24 @@ test('versions: every printing of a card, standard first, then alt art, overnumb
   for (const k of ['sig', 'over', 'promo', 'alt', 'std']) assert.deepEqual(site.cards[k].versions, ['std', 'alt', 'over', 'sig', 'promo']);
   assert.equal(site.cards.other.versions, undefined);
 });
+
+test('rune versions: the Origins rune, then every alternate art from the gallery and TCGplayer; reprints are not versions', () => {
+  const r = (code, rarity) => ({ name: 'Fury Rune', type: 'rune', code, rarity, text: 'Add 1 Fury.', domains: ['fury'] });
+  const details = { refs: { common: { label: 'Common', icon: 'c.png' }, showcase: { label: 'Showcase', icon: 's.png' } }, cards: {
+    ogn: r('OGN-007/298', 'common'), ogna: r('OGN-007a/298', 'showcase'), rad: r('RAD-R01', 'common'), rada: r('RAD-R01a', 'showcase'),
+  } };
+  const v = (id, abbr, number, published, rarity, usd) => ({ id, number, abbr, set: abbr, published, rarity, image: `https://img/${id}.jpg`, usd, url: `https://tcg/${id}` });
+  const prices = { runeVersions: { 'fury rune': [
+    v(1, 'OGN', '007a/298', '2025-10-31', 'Showcase', 1.37), v(2, 'OGN', '007b/298', '2025-10-31', 'Promo', 2.9),
+    v(3, 'RAD', 'R01a', '2026-10-23', 'Showcase', 2.23), v(4, 'GRFT', 'R01c', '2026-12-04', 'Showcase', 0.75),
+  ] } };
+  const site = cardsForSite(details, [], prices);
+  const want = ['ogn', 'ogna', 'tcg-2', 'rada', 'tcg-4'];
+  for (const k of ['ogn', 'ogna', 'rad', 'rada', 'tcg-2', 'tcg-4']) assert.deepEqual(site.cards[k].versions, want, k);
+  assert.deepEqual(site.cards['tcg-2'], {
+    name: 'Fury Rune', type: 'rune', text: 'Add 1 Fury.', domains: ['fury'], code: '007b/298', set: 'OGN', image: 'https://img/2.jpg',
+    rarity: 'tcg-promo', price: { usd: 2.9, url: 'https://tcg/2' }, versions: want,
+  });
+  assert.deepEqual(site.refs['tcg-promo'], { label: 'Promo', icon: null });
+  assert.equal(site.cards['tcg-4'].rarity, 'showcase', 'a known rarity uses its icon');
+});

@@ -176,7 +176,9 @@ export type CardInfo = {
   errata?: { text: string; oldText: string; source: { title: string; url: string; published: string | null } };
   /** cheapest: no price for this printing, so the card's cheapest printing */
   price?: { usd: number; url: string; cheapest?: true };
-  /** every printing of the card (images), standard first; only when there's more than one */
+  /** a version Riot's gallery lacks: its picture (TCGplayer's) */
+  image?: string;
+  /** every printing of the card (keys of `cards`), standard first; only when there's more than one */
   versions?: string[];
 };
 export type CardData = {

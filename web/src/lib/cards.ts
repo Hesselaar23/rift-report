@@ -3,8 +3,9 @@ export const IMG_BASE = "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_
 
 export const artUrl = (img: string, w: number) => `${IMG_BASE}${img}?accountingTag=RB&w=${w}&fm=webp`;
 
-/** src + srcSet for a card shown about `w` CSS pixels wide (2x for sharp screens). */
-export const artSrc = (img: string, w: number) => ({
+/** src + srcSet for a card shown about `w` CSS pixels wide (2x for sharp screens). A full URL (a
+ *  version Riot's gallery lacks, pictured by TCGplayer) is used as it is. */
+export const artSrc = (img: string, w: number) => (/^https?:\/\//.test(img) ? { src: img } : {
   src: artUrl(img, w),
   srcSet: `${artUrl(img, w)} 1x, ${artUrl(img, w * 2)} 2x`,
 });
