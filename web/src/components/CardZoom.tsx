@@ -6,7 +6,7 @@ import { loadCards } from "@/lib/data";
 import { fmtDate } from "@/lib/format";
 import { cn } from "@/lib/utils";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
-import { ExternalLink } from "lucide-react";
+import { ExternalLink, ImageOff } from "lucide-react";
 import { Price } from "./Price";
 
 /** The art filling its frame; a battlefield stored as an upright file is turned to fill a landscape frame. */
@@ -28,6 +28,24 @@ export function Art({ img, land, name, width, onError, hover }: {
       }
     />
   );
+}
+
+/** A version's picture: Riot's art, TCGplayer's picture, or a "no picture yet" tile when there is
+ *  none (or its link breaks). */
+function VersionArt({ k, c, land, name, width, small }: {
+  k: string; c: CardInfo | undefined; land?: boolean; name: string; width: number; small?: boolean;
+}) {
+  const [broken, setBroken] = useState(false);
+  if (c?.noImage || broken) {
+    return (
+      <div className="flex size-full flex-col items-center justify-center gap-1 bg-muted p-2 text-center text-muted-foreground">
+        <ImageOff className={small ? "size-4" : "size-8"} aria-hidden />
+        {!small && <span className="text-sm">No picture of this version yet</span>}
+        <span className={cn("font-medium", small ? "text-[0.6rem] leading-tight" : "text-xs")}>{c?.code}</span>
+      </div>
+    );
+  }
+  return <Art img={c?.image ?? k} land={land} name={name} width={width} onError={() => setBroken(true)} />;
 }
 
 const icon = (file: string) => `${IMG_BASE}${file}?accountingTag=RB&w=48&fm=webp`;
@@ -160,7 +178,11 @@ function CardDetails({ c, refs, pricesUpdated }: { c: CardInfo; refs: CardData["
       )}
 
       <div className="grid grid-cols-3 gap-3 border-t pt-4">
-        <div><Label>Set</Label><div className="font-medium">{c.set ?? "—"}</div></div>
+        <div>
+          <Label>Set</Label>
+          <div className="font-medium">{c.set ?? "—"}</div>
+          {c.variant && <div className="text-xs font-semibold rb-gold">{c.variant}</div>}
+        </div>
         <div><Label>Collector number</Label><div className="font-medium tabular-nums">{c.code}</div></div>
         <div><Label>Artist</Label><div className="font-medium">{c.artist ?? "—"}</div></div>
       </div>
@@ -194,13 +216,13 @@ function Versions({ versions, cards, refs, shown, land, onPick }: {
         {versions.map((v) => {
           const c = cards[v];
           const rarity = c?.rarity ? refs[c.rarity]?.label : null;
-          const label = [c?.code, rarity, c?.set].filter(Boolean).join(" · ");
+          const label = [c?.code, c?.variant, rarity, c?.set].filter(Boolean).join(" · ");
           return (
             <button key={v} type="button" role="radio" aria-checked={v === shown} aria-label={label} title={label} onClick={() => onPick(v)}
               className={cn("relative overflow-hidden rounded-[6%/4.5%] outline-none ring-offset-2 ring-offset-background transition focus-visible:ring-2 focus-visible:ring-ring",
                 land ? "aspect-[1039/744] w-24" : "aspect-[744/1039] w-14",
                 v === shown ? "ring-2 ring-[var(--rb-gold)]" : "opacity-70 hover:opacity-100")}>
-              <Art img={c?.image ?? v} land={land} name={c?.code ?? ""} width={120} />
+              <VersionArt k={v} c={c} land={land} name={c?.code ?? ""} width={120} small />
             </button>
           );
         })}
@@ -240,7 +262,7 @@ export function CardZoom({ name, img, land, open, onOpenChange }: {
               land ? "aspect-[1039/744] w-full max-w-[640px]" : "aspect-[744/1039] w-full max-w-[400px]"
             )}
           >
-            <Art key={shown} img={data?.cards[shown]?.image ?? shown} land={land} name={name} width={land ? 640 : 400} />
+            <VersionArt key={shown} k={shown} c={data?.cards[shown]} land={land} name={name} width={land ? 640 : 400} />
           </div>
           <div className="min-w-0 space-y-5">
             {data && versions.length > 1 && (

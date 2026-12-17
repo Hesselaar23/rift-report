@@ -178,6 +178,10 @@ export type CardInfo = {
   price?: { usd: number; url: string; cheapest?: true };
   /** a version Riot's gallery lacks: its picture (TCGplayer's) */
   image?: string;
+  /** a version nobody has a picture of yet */
+  noImage?: boolean;
+  /** what TCGplayer calls the version: "Metal · Best Of", "Launch Exclusive", "Oversized" */
+  variant?: string;
   /** every printing of the card (keys of `cards`), standard first; only when there's more than one */
   versions?: string[];
 };

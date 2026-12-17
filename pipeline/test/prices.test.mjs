@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { buildPriceIndex, buildCodePriceIndex, buildRuneVersions, fetchPriceIndex, groupsUrl, productsUrl, pricesUrl, parseEcbUsdRate } from '../lib/prices.mjs';
+import { buildPriceIndex, buildCodePriceIndex, buildExtraVersions, splitProductName, fetchPriceIndex, groupsUrl, productsUrl, pricesUrl, parseEcbUsdRate } from '../lib/prices.mjs';
 import { deckPrice } from '../lib/site.mjs';
 
 const card = (productId, name, number = '001/221') => ({
@@ -68,17 +68,23 @@ test('buildCodePriceIndex: each printing by its collector code', () => {
   });
 });
 
-test('buildRuneVersions: every alternate art of the basic runes, oldest set first; plain reprints are left out', () => {
-  const rune = (id, name, number, rarity) => ({ ...card(id, name, number), imageUrl: `https://tcgplayer-cdn.tcgplayer.com/product/${id}_200w.jpg`, extendedData: [{ name: 'Number', value: number }, { name: 'Rarity', value: rarity }] });
-  const v = buildRuneVersions([
-    { abbr: 'GRFT', name: 'Gift of the Rift Bundle', published: '2026-12-04', products: [rune(9, 'Fury Rune (R01c)', 'R01c', 'Showcase')], prices: [{ productId: 9, marketPrice: 0.75 }] },
+test('buildExtraVersions: the printings Riot lacks, oldest set first; basic runes only with their alternate arts; no tokens', () => {
+  const prod = (id, name, number, rarity) => ({ ...card(id, name, number), imageUrl: `https://tcgplayer-cdn.tcgplayer.com/product/${id}_200w.jpg`, extendedData: [{ name: 'Number', value: number }, { name: 'Rarity', value: rarity }] });
+  const v = buildExtraVersions([
+    { abbr: 'GRFT', name: 'Gift of the Rift Bundle', published: '2026-12-04', products: [prod(9, 'Fury Rune (R01c)', 'R01c', 'Showcase')], prices: [{ productId: 9, marketPrice: 0.75 }] },
     { abbr: 'OGN', name: 'Origins', published: '2025-10-31', products: [
-      rune(1, 'Fury Rune', '007/298', 'Common'), rune(2, 'Fury Rune (B)', '007b/298', 'Promo'), rune(3, 'Fury Phoenix', '010a/298', 'Showcase'),
+      prod(1, 'Fury Rune', '007/298', 'Common'), prod(2, 'Fury Rune (B)', '007b/298', 'Promo'), prod(3, 'Sett, Brawler', '164/298', 'Epic'),
     ], prices: [{ productId: 2, marketPrice: 2.9 }] },
-    { abbr: 'RAD', name: 'Radiance', published: '2026-10-23', products: [rune(4, 'Fury Rune', 'R01', 'Common')], prices: [] },
-  ]);
-  assert.deepEqual(Object.keys(v), ['fury rune']);
-  assert.deepEqual(v['fury rune'].map((x) => [x.abbr, x.number, x.rarity, x.usd]), [['OGN', '007b/298', 'Promo', 2.9], ['GRFT', 'R01c', 'Showcase', 0.75]]);
+    { abbr: 'OPP', name: 'Organized Play Promos', published: '2025-10-31', products: [
+      prod(4, "Kai'Sa, Daughter of the Void (Metal) (Best Of)", '001', 'Promo'), prod(5, 'Bomb // Gold', 'T01', 'Token'),
+      { ...prod(7, 'Gem Jammer', '007/221', 'Promo'), imageCount: 0 },
+    ], prices: [{ productId: 4, marketPrice: 900 }] },
+    { abbr: 'RAD', name: 'Radiance', published: '2026-10-23', products: [prod(6, 'Fury Rune', 'R01', 'Common')], prices: [] },
+  ], new Set(['OGN-164/298']));
+  assert.deepEqual(Object.keys(v), ['fury rune', 'gem jammer', 'kaisa, daughter of the void']);
+  assert.equal(v['gem jammer'][0].image, null, 'no picture on TCGplayer: kept, without one');
+  assert.deepEqual(v['fury rune'].map((x) => [x.abbr, x.number, x.rarity, x.usd, x.variant]), [['OGN', '007b/298', 'Promo', 2.9, null], ['GRFT', 'R01c', 'Showcase', 0.75, null]]);
   assert.equal(v['fury rune'][0].image, 'https://tcgplayer-cdn.tcgplayer.com/product/2_in_1000x1000.jpg');
-  assert.equal(v['fury rune'][0].set, 'Origins');
+  assert.deepEqual(v['kaisa, daughter of the void'].map((x) => [x.set, x.variant, x.usd]), [['Organized Play Promos', 'Metal · Best Of', 900]]);
+  assert.deepEqual(splitProductName('Sett, Brawler (Alternate Art)'), { base: 'Sett, Brawler', tags: ['Alternate Art'] });
 });

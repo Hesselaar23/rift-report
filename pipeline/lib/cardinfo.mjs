@@ -25,8 +25,7 @@ const norm = (s) => s.normalize('NFKC').toLowerCase().replace(/['’‘`]/g, '')
  * @param {import('./errata.mjs').ErrataArticle[]} articles
  * @param {{ updated?: string, cards?: Record<string, { usd: number, url: string }>,
  *   codes?: Record<string, { usd: number, url: string }>,
- *   runeVersions?: Record<string, { id: number, number: string, abbr: string, set: string, published: string|null,
- *     rarity: string|null, image: string|null, usd: number|null, url: string }[]> } | null} prices
+ *   extraVersions?: Record<string, import('./prices.mjs').ExtraVersion[]>, setDates?: Record<string, string> } | null} prices
  */
 export function cardsForSite(details, articles, prices) {
   const byName = errataByName(articles);
@@ -63,20 +62,32 @@ export function cardsForSite(details, articles, prices) {
       ...(versions.length > 1 ? { versions: versions.map((v) => v.img) } : {}),
     };
   }
-  runeVersions(cards, details, prices);
+  addVersions(cards, details, prices);
   return { refs: details.refs, pricesUpdated: prices?.updated ?? null, cards };
 }
 
 /** A printing with a letter after its number: alternate art or promo (OGN-007a/298, RAD-R01b). */
 const isAltArt = (code) => /^[A-Z]+-[A-Z]?\d+[a-z]/.test(code);
 
+/** The names TCGplayer may give a card: "name, subtitle", "champion, title" for legends, the bare name. */
+function namesOf(c) {
+  return [
+    ...(c.subtitle ? [`${c.name}, ${c.subtitle}`] : []),
+    ...(c.type === 'legend' ? (c.tags ?? []).map((t) => `${t}, ${c.name}`) : []),
+    c.name,
+  ].map(norm);
+}
+
 /**
- * The basic runes' versions: the Origins rune, then every alternate art, oldest set first, from Riot's
- * gallery and, for the many promos it lacks (Nexus Night, Gift of the Rift...), from TCGplayer (its
- * picture and price; the rest of the details are the rune's). Plain reprints in later sets aren't
- * versions. Changes `cards` in place: TCGplayer versions are added as "tcg-<product id>".
+ * Adds the printings Riot's gallery lacks to each card's versions, from TCGplayer (its picture,
+ * price and version name; the rest of the details are the card's): promos, Nexus Night and prize
+ * wall cards, metal cards, signatures, oversized battlefields. They come after the gallery's
+ * printings, oldest set first. The basic runes list the Origins rune, then every alternate art
+ * (gallery and TCGplayer together) oldest set first, without their plain reprints.
+ * Changes `cards` in place: TCGplayer versions are added as "tcg-<product id>".
  */
-function runeVersions(cards, details, prices) {
+function addVersions(cards, details, prices) {
+  const extra = prices?.extraVersions ?? {};
   const refByLabel = new Map(Object.entries(details.refs).map(([id, r]) => [r.label.toLowerCase(), id]));
   const rarityRef = (label) => {
     if (!label) return undefined;
@@ -88,33 +99,55 @@ function runeVersions(cards, details, prices) {
     }
     return id;
   };
-  const byName = new Map();
+  // each gallery card's printings (sorted already), and which name leads to which card; a bare name
+  // shared by several cards (units "Jinx, Rebel" and "Jinx, Demolitionist") leads nowhere
+  const groups = new Map();
+  const nameTo = new Map();
   for (const [img, c] of Object.entries(cards)) {
-    if (c.type === 'rune' || BASIC_RUNE.test(c.name)) (byName.get(c.name) ?? byName.set(c.name, []).get(c.name)).push(img);
+    const k = versionKey(c);
+    if (!groups.has(k)) groups.set(k, c.versions ?? [img]);
+    for (const n of namesOf(c)) nameTo.set(n, nameTo.has(n) && nameTo.get(n) !== k ? null : k);
   }
-  for (const [name, imgs] of byName) {
-    if (!BASIC_RUNE.test(name)) continue;
-    const base = imgs.find((i) => /^OGN-\d+\/\d+$/.test(cards[i].code)) ?? imgs.find((i) => !isAltArt(cards[i].code));
-    if (!base) continue;
-    const setDate = {};
-    const tcg = prices?.runeVersions?.[norm(name)] ?? [];
-    for (const v of tcg) if (v.published) setDate[v.abbr] = v.published;
-    const alts = imgs.filter((i) => isAltArt(cards[i].code)).map((i) => ({ key: i, abbr: cards[i].code.split('-')[0], code: cards[i].code }));
-    const have = new Set(alts.map((a) => normCode(a.code)));
-    const { code: _c, rarity: _r, artist: _a, set: _s, price: _p, versions: _v, ...shared } = cards[base];
-    for (const v of tcg) {
-      const code = `${v.abbr}-${v.number}`;
-      if (have.has(normCode(code)) || !v.image) continue;
+  const known = new Set(Object.values(cards).map((c) => normCode(c.code)));
+  const extrasOf = new Map();
+  for (const [name, list] of Object.entries(extra)) {
+    const k = nameTo.get(name);
+    if (!k) continue;
+    for (const v of list) {
+      if (known.has(normCode(`${v.abbr}-${v.number}`))) continue;
+      (extrasOf.get(k) ?? extrasOf.set(k, new Map()).get(k)).set(v.id, v);
+    }
+  }
+  for (const [k, gallery] of groups) {
+    const base = cards[gallery[0]];
+    const rune = BASIC_RUNE.test(base.name);
+    const tcg = [...(extrasOf.get(k)?.values() ?? [])];
+    if (!tcg.length && !rune) continue;
+    const { code: _c, rarity: _r, artist: _a, set: _s, price: _p, versions: _v, ...shared } = base;
+    const added = tcg.map((v) => {
       const key = `tcg-${v.id}`;
       cards[key] = {
-        ...shared, code: v.number, set: v.set, image: v.image,
+        // no picture anywhere yet (TCGplayer lacks it, Riot doesn't publish promos): the site says so
+        ...shared, code: v.number, set: v.set, ...(v.image ? { image: v.image } : { noImage: true }),
+        ...(v.variant ? { variant: v.variant } : {}),
         ...(rarityRef(v.rarity) ? { rarity: rarityRef(v.rarity) } : {}),
         ...(v.usd != null ? { price: { usd: v.usd, url: v.url } } : {}),
       };
-      alts.push({ key, abbr: v.abbr, code });
+      return { key, date: v.published ?? '', code: `${v.abbr}-${v.number}` };
+    });
+    let versions;
+    if (rune) {
+      const std = gallery.find((i) => /^OGN-\d+\/\d+$/.test(cards[i].code)) ?? gallery.find((i) => !isAltArt(cards[i].code)) ?? gallery[0];
+      const setDate = { ...prices?.setDates, ...Object.fromEntries(tcg.filter((v) => v.published).map((v) => [v.abbr, v.published])) };
+      const alts = [
+        ...gallery.filter((i) => i !== std && isAltArt(cards[i].code)).map((i) => ({ key: i, date: setDate[cards[i].code.split('-')[0]] ?? '', code: cards[i].code })),
+        ...added,
+      ].sort((a, b) => a.date.localeCompare(b.date) || a.code.localeCompare(b.code));
+      versions = [std, ...alts.map((a) => a.key)];
+    } else {
+      versions = [...gallery, ...added.map((a) => a.key)];
     }
-    alts.sort((a, b) => (setDate[a.abbr] ?? '').localeCompare(setDate[b.abbr] ?? '') || a.code.localeCompare(b.code));
-    const versions = [base, ...alts.map((a) => a.key)];
-    for (const k of [...imgs, ...alts.map((a) => a.key)]) cards[k].versions = versions;
+    if (versions.length < 2) continue;
+    for (const key of new Set([...gallery, ...versions])) cards[key].versions = versions;
   }
 }

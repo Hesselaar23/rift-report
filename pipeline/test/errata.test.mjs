@@ -115,8 +115,8 @@ test('rune versions: the Origins rune, then every alternate art from the gallery
   const details = { refs: { common: { label: 'Common', icon: 'c.png' }, showcase: { label: 'Showcase', icon: 's.png' } }, cards: {
     ogn: r('OGN-007/298', 'common'), ogna: r('OGN-007a/298', 'showcase'), rad: r('RAD-R01', 'common'), rada: r('RAD-R01a', 'showcase'),
   } };
-  const v = (id, abbr, number, published, rarity, usd) => ({ id, number, abbr, set: abbr, published, rarity, image: `https://img/${id}.jpg`, usd, url: `https://tcg/${id}` });
-  const prices = { runeVersions: { 'fury rune': [
+  const v = (id, abbr, number, published, rarity, usd, variant = null) => ({ id, number, abbr, set: abbr, published, rarity, variant, image: `https://img/${id}.jpg`, usd, url: `https://tcg/${id}` });
+  const prices = { setDates: { OGN: '2025-10-31', RAD: '2026-10-23', GRFT: '2026-12-04' }, extraVersions: { 'fury rune': [
     v(1, 'OGN', '007a/298', '2025-10-31', 'Showcase', 1.37), v(2, 'OGN', '007b/298', '2025-10-31', 'Promo', 2.9),
     v(3, 'RAD', 'R01a', '2026-10-23', 'Showcase', 2.23), v(4, 'GRFT', 'R01c', '2026-12-04', 'Showcase', 0.75),
   ] } };
@@ -129,4 +129,29 @@ test('rune versions: the Origins rune, then every alternate art from the gallery
   });
   assert.deepEqual(site.refs['tcg-promo'], { label: 'Promo', icon: null });
   assert.equal(site.cards['tcg-4'].rarity, 'showcase', 'a known rarity uses its icon');
+});
+
+test('other cards: the gallery printings, then the promos it lacks; a name shared by several cards matches none', () => {
+  const sett = (code) => ({ name: 'Sett', subtitle: 'Brawler', type: 'unit', code, text: 'Hit.' });
+  const details = { refs: {}, cards: { std: sett('OGN-164/298'), alt: sett('OGN-164a/298'), boss: { name: 'Sett', subtitle: 'The Boss', type: 'unit', code: 'OGN-269/298' } } };
+  const v = (id, abbr, number, published, variant) => ({ id, number, abbr, set: abbr, published, rarity: 'Promo', variant, image: `https://img/${id}.jpg`, usd: 5, url: 'u' });
+  const site = cardsForSite(details, [], { extraVersions: {
+    'sett, brawler': [v(2, 'PR', '164/298', '2025-10-31', 'Launch Exclusive'), v(1, 'OPP', '164a/298', '2025-10-31', null), v(3, 'OGN', '164a/298', '2025-10-31', null)],
+    sett: [v(4, 'OPP', '269/298', '2025-10-31', null)],
+  } });
+  assert.equal(site.cards['tcg-2'].image, 'https://img/2.jpg');
+  assert.deepEqual(site.cards.std.versions, ['std', 'alt', 'tcg-2', 'tcg-1'], 'OGN-164a is the gallery printing already');
+  assert.equal(site.cards['tcg-2'].variant, 'Launch Exclusive');
+  assert.equal(site.cards['tcg-2'].text, 'Hit.', "the card's own details");
+  assert.equal(site.cards.boss.versions, undefined, 'the bare name "Sett" is ambiguous');
+});
+
+test('a version without any picture is still listed, marked so', () => {
+  const details = { refs: {}, cards: { std: { name: 'Gem Jammer', type: 'unit', code: 'SFD-007/221' } } };
+  const site = cardsForSite(details, [], { extraVersions: { 'gem jammer': [
+    { id: 5, number: '007/221', abbr: 'OPP', set: 'OPP', published: '2025-10-31', rarity: 'Promo', variant: null, image: null, usd: 3, url: 'u' },
+  ] } });
+  assert.deepEqual(site.cards.std.versions, ['std', 'tcg-5']);
+  assert.equal(site.cards['tcg-5'].noImage, true);
+  assert.equal(site.cards['tcg-5'].image, undefined);
 });

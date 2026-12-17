@@ -72,18 +72,37 @@ export function buildCodePriceIndex(groups) {
   return Object.fromEntries(Object.keys(out).sort().map((k) => [k, out[k]]));
 }
 
-/** The six basic runes, whose many alternate arts (Nexus Night and other promos) aren't all in Riot's gallery. */
+/**
+ * @typedef {{ id: number, number: string, abbr: string, set: string, published: string|null, rarity: string|null,
+ *   variant: string|null, image: string|null, usd: number|null, url: string }} ExtraVersion
+ */
+
+/** The six basic runes: their plain reprints in later sets aren't versions, only their alternate arts. */
 export const BASIC_RUNE = /^(Fury|Calm|Mind|Body|Chaos|Order) Rune$/;
 
+/** "Kai'Sa, Daughter of the Void (Metal) (Best Of)" → the card's name and the version's tags */
+export function splitProductName(name) {
+  const tags = [];
+  let base = name.trim();
+  for (let m; (m = base.match(/\s*\(([^()]*)\)$/)); ) {
+    tags.unshift(m[1].trim());
+    base = base.slice(0, m.index).trim();
+  }
+  return { base, tags };
+}
+
 /**
- * Every alternate-art version of the basic runes on TCGplayer: a product named like "Fury Rune (R01c)"
- * or "Fury Rune (A)" whose collector number ends in a letter (R01b, 007a/298). Plain reprints aren't
- * versions. Image: TCGplayer's largest product picture.
+ * TCGplayer's printings that Riot's gallery lacks (promos, Nexus Night and prize-wall cards, metal
+ * cards, signatures, oversized battlefields, the basic runes' alternate arts): every card product
+ * (it has a collector number) whose code isn't one of `skipCodes`, with or without a picture. A basic rune counts only with a
+ * letter after its number (R01b): its plain reprints aren't versions. Image: TCGplayer's largest.
  * @param {{ abbr?: string|null, name?: string|null, published?: string|null, products: any[], prices: any[] }[]} groups
+ * @param {Set<string>} [skipCodes] normalized codes of printings already known (Riot's gallery)
  * @returns {Record<string, { id: number, number: string, abbr: string, set: string, published: string|null,
- *   rarity: string|null, image: string|null, usd: number|null, url: string }[]>} rune name (normalized) → versions
+ *   rarity: string|null, variant: string|null, image: string|null, usd: number|null, url: string }[]>}
+ *   card name (normalized) → its versions, oldest set first
  */
-export function buildRuneVersions(groups) {
+export function buildExtraVersions(groups, skipCodes = new Set()) {
   const out = {};
   for (const { abbr, name, published, products, prices } of groups) {
     const usdOf = new Map();
@@ -92,20 +111,25 @@ export function buildRuneVersions(groups) {
       if (typeof usd === 'number' && usd > 0 && !(usdOf.get(p.productId) <= usd)) usdOf.set(p.productId, usd);
     }
     for (const prod of products) {
-      const base = baseName(prod.name);
-      if (!BASIC_RUNE.test(base)) continue;
       const ext = Object.fromEntries((prod.extendedData ?? []).map((e) => [e.name, e.value]));
       const number = ext.Number;
-      if (!number || !/[a-z]$/i.test(number.split('/')[0])) continue;
+      if (!number) continue;
+      if (skipCodes.has(normCode(number.includes('-') ? number : `${abbr}-${number}`))) continue;
+      const { base, tags } = splitProductName(prod.name);
+      if (base.includes('//')) continue; // tokens
+      if (BASIC_RUNE.test(base) && !/[a-z]$/i.test(number.split('/')[0])) continue;
       (out[norm(base)] ??= []).push({
         id: prod.productId, number, abbr: abbr ?? '', set: name ?? abbr ?? '', published: published ?? null,
         rarity: ext.Rarity ?? null,
-        image: prod.imageUrl ? prod.imageUrl.replace(/_\d+w\.(jpg|png)$/, '_in_1000x1000.$1') : null,
+        // the rune's own letter ("R01c", "A") says nothing the number doesn't
+        variant: tags.filter((t) => !/^[A-Z]?\d*[a-z]?$/i.test(t) || /^\d+$/.test(t)).join(' · ') || null,
+        // TCGplayer has no picture of some promos yet (imageCount 0: its links answer 403)
+        image: prod.imageUrl && prod.imageCount !== 0 ? prod.imageUrl.replace(/_\d+w\.(jpg|png)$/, '_in_1000x1000.$1') : null,
         usd: usdOf.get(prod.productId) ?? null, url: prod.url,
       });
     }
   }
-  for (const list of Object.values(out)) list.sort((a, b) => (a.published ?? '').localeCompare(b.published ?? '') || a.number.localeCompare(b.number));
+  for (const list of Object.values(out)) list.sort((a, b) => (a.published ?? '').localeCompare(b.published ?? '') || a.number.localeCompare(b.number) || a.id - b.id);
   return Object.fromEntries(Object.keys(out).sort().map((k) => [k, out[k]]));
 }
 

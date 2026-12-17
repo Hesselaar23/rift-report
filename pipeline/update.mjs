@@ -12,7 +12,7 @@ import { buildSite } from './lib/site.mjs';
 import { GALLERY_URL, parseGallery, buildCardIndex, buildLegendCodes, buildCardDetails } from './lib/cards.mjs';
 import { RULES_NEWS_URL, findErrataArticles, parseErrataArticle } from './lib/errata.mjs';
 import { cardsForSite } from './lib/cardinfo.mjs';
-import { fetchPriceGroups, buildPriceIndex, buildCodePriceIndex, buildRuneVersions, PRICES_UPDATED_URL, ECB_RATES_URL, parseEcbUsdRate } from './lib/prices.mjs';
+import { fetchPriceGroups, buildPriceIndex, buildCodePriceIndex, buildExtraVersions, normCode, PRICES_UPDATED_URL, ECB_RATES_URL, parseEcbUsdRate } from './lib/prices.mjs';
 import { parseStandings, STANDINGS_VERSION } from './lib/standings.mjs';
 import { deckUrl, deckTextFrom, DECK_HEADERS } from './lib/eventdecks.mjs';
 import { fetchLocatorEvent, standingsFromLocator, LOCATOR_VERSION } from './lib/locator.mjs';
@@ -41,6 +41,9 @@ function withVersionCounts(index, siteCards) {
     return [k, n > 1 ? { ...art, versions: n } : art];
   }));
 }
+
+/** The shape of data/prices.json; see the prices step. */
+const PRICES_FORMAT = 2;
 
 const readJSON = (p, fallback) => (existsSync(p) ? JSON.parse(readFileSync(p, 'utf8')) : fallback);
 const toText = (x) => JSON.stringify(x, null, 1) + '\n';
@@ -371,12 +374,17 @@ export async function runUpdate(deps) {
     const updated = (await fetchText(PRICES_UPDATED_URL)).trim();
     if (!/^\d{4}-\d\d-\d\dT/.test(updated)) throw new Error(`unexpected last-updated "${updated.slice(0, 40)}"`);
     // prices by printing (codes) came later: a file without them is fetched again
-    if (saved?.updated !== updated || !saved?.codes || !saved?.runeVersions) {
+    // PRICES_FORMAT: raise it when the file gains or changes a field, so it's fetched again
+    if (saved?.updated !== updated || saved?.format !== PRICES_FORMAT) {
       const groups = await fetchPriceGroups(fetchText);
       const cards = buildPriceIndex(groups);
       if (Object.keys(cards).length < MIN_GALLERY_CARDS) throw new Error(`only ${Object.keys(cards).length} priced cards`);
       writeJSON(pricesPath, {
-        source: 'TCGplayer market price via tcgcsv.com', updated, cards, codes: buildCodePriceIndex(groups), runeVersions: buildRuneVersions(groups),
+        format: PRICES_FORMAT, source: 'TCGplayer market price via tcgcsv.com', updated, cards, codes: buildCodePriceIndex(groups),
+        // each set's release date, to put versions in order
+        setDates: Object.fromEntries(groups.filter((g) => g.abbr && g.published).map((g) => [g.abbr, g.published]).sort()),
+        // only what Riot's gallery lacks: printings it has are already in data/card-details.json
+        extraVersions: buildExtraVersions(groups, new Set(Object.values(readJSON(detailsPath, { cards: {} }).cards).map((c) => normCode(c.code)))),
       });
       log(`card prices: updated (${Object.keys(cards).length} cards, ${updated})`);
     }

@@ -26,7 +26,8 @@ data/cards.json                 card art index from Riot's official card gallery
 data/decklists/<event>.json     each player's decklist text from the event page (see "Event pages" below)
 data/prices.json                card prices (TCGplayer market price via tcgcsv.com, refreshed when it publishes): by
                                 card name (its cheapest printing, for deck prices) and by collector code (each version),
-                                plus the basic runes' alternate arts (Nexus Night, Gift of the Rift and other promos)
+                                plus every printing Riot's gallery lacks (promos, Nexus Night and prize-wall cards,
+                                metal cards, signatures, the basic runes' alternate arts) and each set's release date
 data/fx.json                    the ECB's daily dollar rate, to show those prices in euros (dollars small after them)
 data/legends.json               legend card codes ("unl-193") → names ("Vex, Gloomist"), from the same gallery
 data/card-details.json         each printing's type, rarity, domains, costs, text, set and artist, from the same gallery
@@ -45,7 +46,8 @@ web/public/data/live.json       when each upcoming or unfinished event may be go
 web/public/data/players.json    fetched by the home, players and player pages: every player's results
 web/public/data/cards.json      fetched when a card is opened: its details, newest errata, every version (alt art,
                                 signature, reprints) and each version's market price. The basic runes list the Origins
-                                rune and every alternate art; the ones Riot's gallery lacks show TCGplayer's picture
+                                rune and every alternate art. Versions Riot's gallery lacks show TCGplayer's picture,
+                                or "No picture of this version yet" when TCGplayer has none either
 web/public/data/events/*.json   fetched per event: decks, legend table, roster
 ```
 
