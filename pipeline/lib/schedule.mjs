@@ -143,6 +143,9 @@ export function parseScheduleArticle(html, url) {
   return { url, title, published, events };
 }
 
+/** "https://playriftbound.com/en-US/events/1176…" or the bare id → the id */
+export const eventIdOf = (v) => String(v).match(/events\/(\d{6,})/)?.[1] ?? String(v).trim();
+
 const sameCity = (a, b) => slugify(a) === slugify(b);
 const near = (a, b, days) => Math.abs(Date.parse(a) - Date.parse(b)) <= days * DAY;
 
@@ -157,7 +160,7 @@ export const scheduleSlug = (e) => `${slugify(e.city)}-${e.kind === 'CONTINENTAL
  * @returns {ScheduleEntry[]}
  */
 export function mergeSchedule(hand, articles) {
-  const out = hand.map((e) => ({ ...e }));
+  const out = hand.map((e) => (e.rosterEventId ? { ...e, rosterEventId: eventIdOf(e.rosterEventId) } : { ...e }));
   for (const a of articles) {
     for (const ev of a.events) {
       const i = out.findIndex((e) => sameCity(e.city, ev.city) && near(e.start, ev.start, 31));

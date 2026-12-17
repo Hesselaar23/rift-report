@@ -17,6 +17,10 @@ import { parseStandings, STANDINGS_VERSION } from './lib/standings.mjs';
 import { deckUrl, deckTextFrom, DECK_HEADERS } from './lib/eventdecks.mjs';
 import { fetchLocatorEvent, standingsFromLocator, LOCATOR_VERSION } from './lib/locator.mjs';
 import { listAnnouncementArticles, parseScheduleArticle, mergeSchedule, registryFromSchedule, liveWindows } from './lib/schedule.mjs';
+import {
+  needingDiscovery, withDiscovered, venueQuery, geocodeUrl, GEOCODE_HEADERS, coordsFrom, searchUrl, SEARCH_HEADERS, searchResults,
+  eventIdsIn, cityArticles, eventPageUrl, eventFromPage, isScheduledEvent, bestMatch,
+} from './lib/discover.mjs';
 
 /** Pause between deck requests, so a 400-player event doesn't hammer Riot's API. */
 const DECK_PAUSE_MS = 150;
@@ -129,7 +133,77 @@ export async function runUpdate(deps) {
     ? readdirSync(announcementsDir).filter((f) => f.endsWith('.json')).map((f) => readJSON(join(announcementsDir, f)))
       .filter((a) => a.events.length).sort((a, b) => (a.published ?? '').localeCompare(b.published ?? '') || a.url.localeCompare(b.url))
     : [];
-  const schedule = mergeSchedule(readJSON(join(dataDir, 'schedule.json'), { entries: [] }).entries, announcements);
+  const discoveredPath = join(dataDir, 'discovered-events.json');
+  const discovered = readJSON(discoveredPath, { found: {}, rejected: [] });
+  let schedule = withDiscovered(mergeSchedule(readJSON(join(dataDir, 'schedule.json'), { entries: [] }).entries, announcements), discovered);
+
+  // Event pages of scheduled events, found automatically from two weeks before each event until it
+  // ends (pipeline/lib/discover.mjs): Riot's event search around the venue, and event page links in
+  // the news. A found id goes to data/discovered-events.json, and from there into the registry.
+  const todo = needingDiscovery(schedule, now());
+  if (todo.length) {
+    const venuesPath = join(dataDir, 'venues.json');
+    const venues = readJSON(venuesPath, {});
+    const rejected = new Set(discovered.rejected);
+    const pages = new Map();
+    const pageEvent = async (id) => {
+      if (!pages.has(id)) {
+        let f = null;
+        try { f = eventFromPage(await fetchText(eventPageUrl(id)), id); } catch (err) { log(`event page ${id} failed (${err.message})`); }
+        pages.set(id, f);
+      }
+      return pages.get(id);
+    };
+    const newsIds = eventIdsIn(indexHtml);
+    for (const e of todo) {
+      const matches = [];
+      const q = venueQuery(e);
+      if (deps.fetchJSON) {
+        try {
+          if (venues[e.slug]?.query !== q) {
+            const c = coordsFrom(await deps.fetchJSON(geocodeUrl(q), GEOCODE_HEADERS));
+            venues[e.slug] = c ? { query: q, ...c } : { query: q, missing: true };
+            if (!c) log(`event search: no map location for "${q}"`);
+          }
+          const v = venues[e.slug];
+          if (!v.missing) {
+            for (const f of searchResults(await deps.fetchJSON(searchUrl(v, e), SEARCH_HEADERS))) {
+              if (isScheduledEvent(f, e, v)) matches.push({ ...f, via: 'event search' });
+            }
+          }
+        } catch (err) {
+          log(`event search: ${e.slug} failed (${err.message})`);
+        }
+      }
+      const ids = new Set(newsIds);
+      for (const url of cityArticles(indexHtml, e.city)) {
+        try {
+          for (const id of eventIdsIn(await fetchText(url))) ids.add(id);
+        } catch (err) {
+          log(`event search: ${url} failed (${err.message})`);
+        }
+      }
+      for (const id of ids) {
+        if (rejected.has(id) || matches.some((m) => m.id === id)) continue;
+        const f = await pageEvent(id);
+        if (f && isScheduledEvent(f, e, venues[e.slug]?.missing ? null : venues[e.slug] ?? null)) matches.push({ ...f, via: 'news link' });
+      }
+      const best = bestMatch(matches);
+      if (best) {
+        discovered.found[e.slug] = { rosterEventId: best.id, name: best.name, via: best.via, foundAt: now() };
+        log(`event page found: ${e.name} → ${eventPageUrl(best.id)} (${best.via})`);
+      }
+    }
+    // linked pages that aren't a premier event, or one long over, are never fetched again
+    const cutoff = new Date(Date.parse(now()) - 3 * 86_400_000).toISOString();
+    const used = new Set(Object.values(discovered.found).map((d) => d.rosterEventId));
+    for (const [id, f] of pages) {
+      if (f && !used.has(id) && (!['REGIONAL', 'CONTINENTAL', 'WORLD_CHAMPIONSHIP'].includes(f.type ?? '') || (f.startsAt ?? '') < cutoff)) rejected.add(id);
+    }
+    writeJSON(discoveredPath, { found: discovered.found, rejected: [...rejected].sort() });
+    writeJSON(venuesPath, venues);
+    schedule = withDiscovered(schedule, discovered);
+  }
   const fromSchedule = registryFromSchedule(registry, schedule);
   if (fromSchedule.added.length) {
     registry = fromSchedule.registry;

@@ -7,6 +7,7 @@ import { runUpdate } from '../update.mjs';
 import { tournament, eventPage, html as completedPage } from './fixtures/event-page.mjs';
 import { data as locatorData } from './fixtures/locator-event.mjs';
 import { LOCATOR_API } from '../lib/locator.mjs';
+import { eventPage as riotEventPage } from './fixtures/riot-event-page.mjs';
 
 const indexHtml = (paths) =>
   `<script id="__NEXT_DATA__" type="application/json">${JSON.stringify({ items: paths.map((url) => ({ url })), limit: 200, totalItems: 2 })}</script>`;
@@ -547,4 +548,41 @@ test('upcoming events: announcements are read, re-read while they list events, a
   calls.length = 0;
   await runUpdate(deps(dirs, { fetchText, loadIndexHtml: async () => index, now }));
   assert.deepEqual(calls.filter((u) => u.includes('organizedplay')), [`https://playriftbound.com${announce}/`], 'the article without events is read once');
+});
+
+test('event page discovery: a news link to the event page is found, checked and joins the registry', async () => {
+  const dirs = setup();
+  writeFileSync(join(dirs.dataDir, 'schedule.json'), JSON.stringify({ entries: [
+    { slug: 'madrid-regional-2027', name: 'Riftbound Regional Madrid', kind: 'REGIONAL', city: 'Madrid', location: 'Madrid, Spain', venue: 'IFEMA Madrid', start: '2027-02-05', end: '2027-02-07', confirmed: true },
+  ] }));
+  const article = '/en-us/news/announcements/eyes-on-madrid-what-to-know';
+  const index = indexHtml(['/en-us/news/organizedplay/vancouvers-top-decks', '/en-us/news/organizedplay/lilles-top-decks', article]);
+  const side = riotEventPage({ id: '117800000000000002', name: 'Side event', type: 'SIDE_EVENT', startsAt: '2027-02-05T08:00:00Z', city: 'Madrid', lat: 40.46, lng: -3.61 });
+  const main = riotEventPage({ id: '117800000000000001', name: 'Riftbound Regional Madrid', startsAt: '2027-02-05T08:00:00Z', city: 'Madrid', lat: 40.46, lng: -3.61 });
+  const text = {
+    [`https://playriftbound.com${article}/`]: '<a href="/en-US/events/117800000000000001">standings</a> <a href="/en-US/events/117800000000000002">side</a>',
+    'https://playriftbound.com/en-US/events/117800000000000001': main,
+    'https://playriftbound.com/en-US/events/117800000000000002': side,
+  };
+  const calls = [];
+  const fetchText = async (url) => { calls.push(url); if (text[url]) return text[url]; throw new Error('no network in tests'); };
+  const fetchJSON = async (url) => {
+    calls.push(url);
+    if (url.startsWith('https://nominatim.openstreetmap.org/')) return [{ lat: '40.4664', lon: '-3.6172' }];
+    if (url.startsWith('https://playriftbound.com/api/gql')) return { data: { competeTournamentSearch: { edges: [] } } };
+    throw new Error('no network in tests');
+  };
+  const d = deps(dirs, { fetchText, fetchJSON, loadIndexHtml: async () => index, now: () => '2027-02-05T10:00:00.000Z', sleep: async () => {} });
+  await runUpdate(d);
+  const found = readJSON(join(dirs.dataDir, 'discovered-events.json'));
+  assert.equal(found.found['madrid-regional-2027'].rosterEventId, '117800000000000001');
+  assert.equal(found.found['madrid-regional-2027'].via, 'news link');
+  assert.deepEqual(found.rejected, ['117800000000000002'], 'the side event is never checked again');
+  assert.deepEqual(readJSON(join(dirs.dataDir, 'venues.json'))['madrid-regional-2027'], { query: 'IFEMA Madrid, Madrid, Spain', lat: 40.4664, lng: -3.6172 });
+  assert.ok(readJSON(join(dirs.dataDir, 'events.registry.json')).entries.some((e) => e.slug === 'madrid-regional-2027' && e.rosterEventId === '117800000000000001'));
+  assert.ok(d.logs.some((m) => m.startsWith('event page found: Riftbound Regional Madrid')));
+
+  calls.length = 0;
+  await runUpdate(deps(dirs, { fetchText, fetchJSON, loadIndexHtml: async () => index, now: () => '2027-02-05T10:05:00.000Z', sleep: async () => {} }));
+  assert.ok(!calls.some((u) => u.includes('nominatim') || u.includes('/api/gql') || u.includes(article)), 'found: no more searching');
 });

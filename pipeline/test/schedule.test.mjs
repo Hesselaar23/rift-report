@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  listAnnouncementArticles, parseDateRange, parseScheduleArticle, mergeSchedule, liveWindow, liveWindows, registryFromSchedule,
+  listAnnouncementArticles, parseDateRange, eventIdOf, parseScheduleArticle, mergeSchedule, liveWindow, liveWindows, registryFromSchedule,
 } from '../lib/schedule.mjs';
 import { upsertFromArticle } from '../lib/registry.mjs';
 
@@ -114,4 +114,11 @@ test('scheduled events with an event id join the registry once; their results ar
   assert.equal(up.added, null);
   assert.equal(up.linked, 'philadelphia-regional-2027');
   assert.equal(up.registry.entries[0].articleSlug, 'philadelphias-top-decks');
+});
+
+test('a hand-written event id may be the event page link', () => {
+  assert.equal(eventIdOf('https://playriftbound.com/en-US/events/117670866933751199?tab=standings'), '117670866933751199');
+  assert.equal(eventIdOf(' 117670866933751199 '), '117670866933751199');
+  const hand = [{ slug: 'a', name: 'A', kind: 'REGIONAL', city: 'A', location: 'A', start: '2027-01-01', end: '2027-01-02', confirmed: false, rosterEventId: 'https://playriftbound.com/en-US/events/42424242' }];
+  assert.equal(mergeSchedule(hand, [])[0].rosterEventId, '42424242');
 });

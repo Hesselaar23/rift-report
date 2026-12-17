@@ -31,6 +31,8 @@ data/card-details.json         each printing's type, rarity, domains, costs, tex
 data/announcements/<slug>.json  events announced in organized-play news (tables of dates, city, venue); an article
                                 is read once, and one that lists events is read again every run
 data/schedule.json              hand-written upcoming events and event ids (see "Upcoming events" below)
+data/discovered-events.json     event pages found automatically for scheduled events, and links checked and rejected
+data/venues.json                each scheduled event's venue location (OpenStreetMap, looked up once), for the event search
 data/errata/*.json              official card errata (new and printed text), one file per errata article linked from
                                 playriftbound.com Rules and Releases; each article is fetched once
         ▼
@@ -82,6 +84,15 @@ one an event id so its standings update live, add it to `data/schedule.json`:
     "confirmed": false, "rosterEventId": "…" }
 ] }
 ```
+
+**Finding event pages.** From two weeks before an event until it ends, every update looks for its
+page on playriftbound.com: Riot's event search around the venue (in case Riot lists the event), and
+event page links in Riot's news index and in news articles naming the city ("eyes-on-madrid-…").
+A page counts only when it says it's a Regional, Continental or World Championship, starting within
+the event's dates, in its city or within 60 km of the venue. The id goes to
+`data/discovered-events.json` and the live standings start. Riot marked the Las Vegas
+Championship unlisted and linked it nowhere public before the event, so this can find nothing; then
+put the event page link in `data/schedule.json` as `rosterEventId` (the full link or just the number).
 
 `confirmed: false` shows "Not confirmed by Riot yet". When Riot announces an event in the same city
 within a month of it, the announcement's details replace the hand-written ones, but the slug and
