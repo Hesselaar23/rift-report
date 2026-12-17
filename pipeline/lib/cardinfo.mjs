@@ -124,7 +124,7 @@ function addVersions(cards, details, prices, pictures) {
   // (a metal card from the prize wall and from Best Of, a serial-numbered bundle card), said so;
   // else none yet, which the site says too. The artist is RiftHunt's when it knows it.
   const metal = (v) => /\bMetal\b/i.test(v.variant ?? '');
-  const pictureOf = (v, list) => {
+  const pictureOf = (v, list, sameArt) => {
     const rh = pictureFor(pictures, v);
     const imageOf = (t) => t.image ?? pictureFor(pictures, t)?.image;
     const twin = list.find((t) => t !== v && t.abbr === v.abbr && t.number === v.number && metal(t) === metal(v) && imageOf(t));
@@ -133,11 +133,16 @@ function addVersions(cards, details, prices, pictures) {
     else if (rh) pic = { image: rh.image, imageSource: 'RiftHunt' };
     else if (twin) {
       pic = { image: imageOf(twin), ...(twin.image ? {} : { imageSource: 'RiftHunt' }), ...(twin.variant ? { imageOf: twin.variant } : {}) };
+    } else if (metal(v) && sameArt(v)) {
+      // a metal card has the standard card's art: Riot's picture of that, said so
+      pic = { image: sameArt(v), imageOf: 'standard', ...(cards[sameArt(v)].artist ? { artist: cards[sameArt(v)].artist } : {}) };
     } else pic = { noImage: true };
-    return { ...pic, ...(rh?.artist ? { artist: rh.artist } : {}) };
+    return { ...(rh?.artist ? { artist: rh.artist } : {}), ...pic };
   };
   for (const [k, gallery] of groups) {
     const base = cards[gallery[0]];
+    // the gallery printing with the same collector number (UNL-195/219 for a metal 195/219)
+    const sameArt = (v) => gallery.find((i) => cards[i].code.replace(/^[A-Z]+-/, '') === v.number);
     const rune = BASIC_RUNE.test(base.name);
     const tcg = [...(extrasOf.get(k)?.values() ?? [])];
     if (!tcg.length && !rune) continue;
@@ -145,7 +150,7 @@ function addVersions(cards, details, prices, pictures) {
     const added = tcg.map((v) => {
       const key = `tcg-${v.id}`;
       cards[key] = {
-        ...shared, code: v.number, set: v.set, ...pictureOf(v, tcg),
+        ...shared, code: v.number, set: v.set, ...pictureOf(v, tcg, sameArt),
         ...(v.variant ? { variant: v.variant } : {}),
         ...(rarityRef(v.rarity) ? { rarity: rarityRef(v.rarity) } : {}),
         ...(v.usd != null ? { price: { usd: v.usd, url: v.url } } : {}),

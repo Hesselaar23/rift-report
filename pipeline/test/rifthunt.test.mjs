@@ -54,3 +54,16 @@ test('cardsForSite: with no picture anywhere, a twin\'s: same set and number, sa
   assert.equal(site.cards['tcg-3'].imageOf, 'Metal · Best Of');
   assert.equal(site.cards['tcg-3'].noImage, undefined);
 });
+
+test('cardsForSite: a metal card with no picture anywhere shows the standard card\'s (same art), said so', () => {
+  const details = { refs: {}, cards: { riot195: { name: 'Green Father', type: 'legend', tags: ['Ivern'], code: 'UNL-195/219', artist: 'Envar Studio' } } };
+  const prices = { extraVersions: { 'ivern, green father': [
+    { id: 696690, number: '195/219', abbr: 'OPP', set: 'OPP', published: '2025-10-31', rarity: 'Promo', variant: 'Metal · Prize Wall', image: null, usd: 1800, url: 'u' },
+    { id: 7, number: '999/219', abbr: 'OPP', set: 'OPP', published: '2025-10-31', rarity: 'Promo', variant: 'Metal · Prize Wall', image: null, usd: 1, url: 'u' },
+  ] } };
+  const site = cardsForSite(details, [], prices, null);
+  assert.equal(site.cards['tcg-696690'].image, 'riot195');
+  assert.equal(site.cards['tcg-696690'].imageOf, 'standard');
+  assert.equal(site.cards['tcg-696690'].artist, 'Envar Studio', "the standard card's artist");
+  assert.equal(site.cards['tcg-7'].noImage, true, 'no standard printing with that number');
+});

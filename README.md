@@ -48,7 +48,8 @@ web/public/data/cards.json      fetched when a card is opened: its details, newe
                                 signature, reprints) and each version's market price. The basic runes list the Origins
                                 rune and every alternate art. Versions Riot's gallery lacks show TCGplayer's picture,
                                 else RiftHunt's (credited), else that of a twin sold another way (prize wall / Best Of
-                                metal, serial-numbered), else "No picture of this version yet"
+                                metal, serial-numbered), else for a metal card Riot's picture of the standard card (the
+                                same art), else "No picture of this version yet"
 data/rifthunt-pictures.json     pictures and artists from RiftHunt (rifthunt.com, a free fan card database: free for any
                                 use, link back appreciated), fetched with new prices, for versions TCGplayer has no
                                 picture of
