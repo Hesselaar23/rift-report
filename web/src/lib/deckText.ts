@@ -18,6 +18,22 @@ export function deckText(deck: Pick<Deck, "legend" | "champion" | "main" | "batt
     .join("\n\n") + "\n";
 }
 
+/** Every card of the deck once with its total count (legend, champion, main deck, battlefields, runes
+ *  and sideboard), as "3 Cleave". */
+export function buyList(deck: Pick<Deck, "legend" | "champion" | "main" | "battlefields" | "runePool" | "sideboard">): string[] {
+  const counts = new Map<string, number>();
+  const add = (n: number, name: string) => counts.set(name, (counts.get(name) ?? 0) + n);
+  if (deck.legend) add(1, deck.legend);
+  if (deck.champion) add(1, deck.champion);
+  for (const c of [...deck.main, ...deck.battlefields, ...deck.runePool, ...deck.sideboard]) if (c.n > 0) add(c.n, c.name);
+  return [...counts].map(([name, n]) => `${n} ${name}`);
+}
+
+/** TCGplayer's Mass Entry with the deck filled in, ready to add to the cart (the cheapest copies). */
+export function massEntryUrl(deck: Parameters<typeof buyList>[0]): string {
+  return `https://www.tcgplayer.com/massentry?productline=${encodeURIComponent("Riftbound League of Legends Trading Card Game")}&c=${encodeURIComponent(buyList(deck).join("||"))}`;
+}
+
 export const eur = (x: number) =>
   x.toLocaleString("en-IE", { style: "currency", currency: "EUR", maximumFractionDigits: x >= 100 ? 0 : 2 });
 

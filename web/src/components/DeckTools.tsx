@@ -1,7 +1,8 @@
 import { useEffect, useState } from "react";
-import { Check, Copy } from "lucide-react";
+import { Check, Copy, ShoppingCart } from "lucide-react";
 import type { Deck } from "@/types";
-import { deckText } from "@/lib/deckText";
+import { deckText, massEntryUrl } from "@/lib/deckText";
+import { affiliateUrl } from "@/lib/cards";
 import { SITE } from "@/lib/data";
 import { fmtDate } from "@/lib/format";
 import { Price } from "./Price";
@@ -31,6 +32,17 @@ export function DeckTools({ deck }: { deck: Deck }) {
       <Button size="sm" variant="outline" onClick={copy}>
         {copied === "ok" ? <Check className="size-3.5" /> : <Copy className="size-3.5" />}
         {copied === "ok" ? "Copied" : copied === "failed" ? "Couldn't copy" : "Copy decklist"}
+      </Button>
+      <Button size="sm" variant="outline" asChild>
+        <a
+          href={affiliateUrl(massEntryUrl(deck))}
+          target="_blank"
+          rel="sponsored noopener noreferrer"
+          title="Opens TCGplayer's Mass Entry with the whole deck (sideboard included), ready to add to your cart. Affiliate link: a purchase supports this site, at no extra cost to you."
+        >
+          <ShoppingCart className="size-3.5" />
+          Buy deck on TCGplayer
+        </a>
       </Button>
       {p && p.usd > 0 && (
         <div className="text-sm">
