@@ -314,106 +314,135 @@
     {
      "n": 1,
      "name": "An Offer You Can't Refuse",
-     "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png"
+     "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png",
+     "e": 2
     },
     {
      "n": 2,
      "name": "Bedeviling Stranger",
      "img": "d112a706fe957e5cea58ea1e4366ac02e3ba292b-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 2
     },
     {
      "n": 2,
      "name": "Edge of Night",
      "img": "b3e385162bf3566618bb58b7a866eef846beefba-744x1039.png",
-     "versions": 3
+     "versions": 3,
+     "e": 3
     },
     {
      "n": 1,
      "name": "Fizz, Trickster",
-     "img": "6d1c6615fb6ef5fb520a35b2ce76f8feee9167dc-744x1039.png"
+     "img": "6d1c6615fb6ef5fb520a35b2ce76f8feee9167dc-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Gust",
-     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png"
+     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png",
+     "e": 1
     },
     {
      "n": 1,
      "name": "Hard Bargain",
-     "img": "2b09887a6e0d2f109aefea62ca6744488794c233-744x1039.png"
+     "img": "2b09887a6e0d2f109aefea62ca6744488794c233-744x1039.png",
+     "e": 2
     },
     {
      "n": 1,
      "name": "Hidden Blade",
-     "img": "0437ab8a0b67f43ef5483a103bbae9e57fd05822-744x1039.png"
+     "img": "0437ab8a0b67f43ef5483a103bbae9e57fd05822-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Last Rites",
-     "img": "6cfab85030bff454262794e4fa12f11b5dc45a74-744x1039.png"
+     "img": "6cfab85030bff454262794e4fa12f11b5dc45a74-744x1039.png",
+     "e": 3
     },
     {
      "n": 3,
      "name": "Lightning Rush",
-     "img": "22375e0d2d1a49cb0eb7e31aebf3e73a2e0bba55-744x1039.png"
+     "img": "22375e0d2d1a49cb0eb7e31aebf3e73a2e0bba55-744x1039.png",
+     "e": 1
     },
     {
      "n": 3,
      "name": "Nocturne, Horrifying",
-     "img": "19a751364bc6eb5297596e8733d0d30a1111ac78-744x1039.png"
+     "img": "19a751364bc6eb5297596e8733d0d30a1111ac78-744x1039.png",
+     "e": 4,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Rebuke",
-     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png"
+     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png",
+     "e": 2,
+     "p": 2
     },
     {
      "n": 2,
      "name": "Reckless Innovator",
      "img": "b7ff5684309bcd346e6b3534e0d1f38ec1a38726-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 3
     },
     {
      "n": 3,
      "name": "Rhasa the Sunderer",
-     "img": "e34fe8a9ee533dee99f96b4e6677d1edbd6a262d-744x1039.png"
+     "img": "e34fe8a9ee533dee99f96b4e6677d1edbd6a262d-744x1039.png",
+     "e": 10,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Ride the Wind",
-     "img": "864d9f8992db7f9a9e795d9438d941ca564ddde7-744x1039.png"
+     "img": "864d9f8992db7f9a9e795d9438d941ca564ddde7-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Seal of Discord",
      "img": "dd8433e77e46ca77aaf0be35d1774218d9a2f037-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 0,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Star-Crossed",
-     "img": "0bfa45e6e86dfc256de0163f96273b761e9592fb-744x1039.png"
+     "img": "0bfa45e6e86dfc256de0163f96273b761e9592fb-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Switcheroo",
-     "img": "a4338f495feff5eee46d5349b5fded5e35e76176-744x1039.png"
+     "img": "a4338f495feff5eee46d5349b5fded5e35e76176-744x1039.png",
+     "e": 2,
+     "p": 2
     },
     {
      "n": 1,
      "name": "Tideturner",
-     "img": "bad355dba8b32d1fba33dc3924cad6a34b61b5af-744x1039.png"
+     "img": "bad355dba8b32d1fba33dc3924cad6a34b61b5af-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Traveling Merchant",
-     "img": "b7dbebe2bf5691391c8e4146e478b8bd2ac40aef-744x1039.png"
+     "img": "b7dbebe2bf5691391c8e4146e478b8bd2ac40aef-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Trifarian Captain",
-     "img": "914ced10400826a878ed5cf7294207a4e7b542b1-744x1039.png"
+     "img": "914ced10400826a878ed5cf7294207a4e7b542b1-744x1039.png",
+     "e": 2
     }
    ],
    "battlefields": [
@@ -454,42 +483,55 @@
     {
      "n": 1,
      "name": "Abandon",
-     "img": "89929cfa4417c99576477793529c6808af145919-744x1039.png"
+     "img": "89929cfa4417c99576477793529c6808af145919-744x1039.png",
+     "e": 2
     },
     {
      "n": 1,
      "name": "An Offer You Can't Refuse",
-     "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png"
+     "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png",
+     "e": 2
     },
     {
      "n": 2,
      "name": "Decree of Unity",
-     "img": "220161ac48f1307e4d74c372d549fea18829a86b-744x1039.png"
+     "img": "220161ac48f1307e4d74c372d549fea18829a86b-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Fizz, Trickster",
-     "img": "6d1c6615fb6ef5fb520a35b2ce76f8feee9167dc-744x1039.png"
+     "img": "6d1c6615fb6ef5fb520a35b2ce76f8feee9167dc-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Lacerate",
-     "img": "f21bbd09545d949f095756281e5506128eb4809d-744x1039.png"
+     "img": "f21bbd09545d949f095756281e5506128eb4809d-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Ravenbloom Prefect",
-     "img": "57ecb26880ea084ea16b785c9a563ff298ee6a42-744x1039.png"
+     "img": "57ecb26880ea084ea16b785c9a563ff298ee6a42-744x1039.png",
+     "e": 3
     },
     {
      "n": 1,
      "name": "Ride the Wind",
-     "img": "864d9f8992db7f9a9e795d9438d941ca564ddde7-744x1039.png"
+     "img": "864d9f8992db7f9a9e795d9438d941ca564ddde7-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 1,
      "name": "The Good Stuff",
-     "img": "e7dcc9ad059b471373f0093453a0ca7537d6aa0f-744x1039.png"
+     "img": "e7dcc9ad059b471373f0093453a0ca7537d6aa0f-744x1039.png",
+     "e": 3,
+     "p": 1
     }
    ],
    "id": "stuttgart-rc-15",
@@ -520,108 +562,136 @@
     {
      "n": 3,
      "name": "Astral Heron",
-     "img": "b1ce87efc9a1a7e2438c53e034a7f92caaa67ed6-744x1039.png"
+     "img": "b1ce87efc9a1a7e2438c53e034a7f92caaa67ed6-744x1039.png",
+     "e": 7
     },
     {
      "n": 1,
      "name": "Baron Nashor",
      "img": "59946969e8d21869c3ffe801a3ffbdd8165a873f-744x1039.png",
-     "versions": 3
+     "versions": 3,
+     "e": 10,
+     "p": 3
     },
     {
      "n": 1,
      "name": "Battle Preparations",
-     "img": "9422caf2fcd4cfb346cf0dce48245ef13a77180f-744x1039.png"
+     "img": "9422caf2fcd4cfb346cf0dce48245ef13a77180f-744x1039.png",
+     "e": 2
     },
     {
      "n": 2,
      "name": "Bedeviling Stranger",
      "img": "d112a706fe957e5cea58ea1e4366ac02e3ba292b-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 2
     },
     {
      "n": 3,
      "name": "Blade of the Exile",
-     "img": "04aaded01b23641e496e39f51882ccfe89715492-744x1040.png"
+     "img": "04aaded01b23641e496e39f51882ccfe89715492-744x1040.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Blitzcrank, Impassive",
      "img": "654dcc4aef0a0b5a0c6e928d7aae397a52c3ab17-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 5,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Defy",
-     "img": "4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png"
+     "img": "4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Discipline",
      "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 2
     },
     {
      "n": 1,
      "name": "En Garde",
-     "img": "03c0ec7eaa5957a62869dad2a0ce40913fc874a9-744x1039.png"
+     "img": "03c0ec7eaa5957a62869dad2a0ce40913fc874a9-744x1039.png",
+     "e": 1
     },
     {
      "n": 2,
      "name": "Gust",
-     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png"
+     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png",
+     "e": 1
     },
     {
      "n": 1,
      "name": "Not So Fast",
-     "img": "e576fefdce72ad862a7e374bf8c0fd509f359da9-744x1039.png"
+     "img": "e576fefdce72ad862a7e374bf8c0fd509f359da9-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Rebuke",
-     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png"
+     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png",
+     "e": 2,
+     "p": 2
     },
     {
      "n": 2,
      "name": "Reckless Innovator",
      "img": "b7ff5684309bcd346e6b3534e0d1f38ec1a38726-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 3
     },
     {
      "n": 2,
      "name": "Scuttle Crab",
-     "img": "8c9a251b2deb21716fba0ac83c6aac96563fa19d-744x1039.png"
+     "img": "8c9a251b2deb21716fba0ac83c6aac96563fa19d-744x1039.png",
+     "e": 2
     },
     {
      "n": 1,
      "name": "Star-Crossed",
-     "img": "0bfa45e6e86dfc256de0163f96273b761e9592fb-744x1039.png"
+     "img": "0bfa45e6e86dfc256de0163f96273b761e9592fb-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Stellacorn Herder",
      "img": "1e7960a35d45dd55e934260ea23307853aa5afd4-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 4
     },
     {
      "n": 2,
      "name": "Switcheroo",
-     "img": "a4338f495feff5eee46d5349b5fded5e35e76176-744x1039.png"
+     "img": "a4338f495feff5eee46d5349b5fded5e35e76176-744x1039.png",
+     "e": 2,
+     "p": 2
     },
     {
      "n": 2,
      "name": "Tideturner",
-     "img": "bad355dba8b32d1fba33dc3924cad6a34b61b5af-744x1039.png"
+     "img": "bad355dba8b32d1fba33dc3924cad6a34b61b5af-744x1039.png",
+     "e": 2
     },
     {
      "n": 2,
      "name": "Traveling Merchant",
-     "img": "b7dbebe2bf5691391c8e4146e478b8bd2ac40aef-744x1039.png"
+     "img": "b7dbebe2bf5691391c8e4146e478b8bd2ac40aef-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Zhonya's Hourglass",
-     "img": "dc38172c56f838b407fc9f170ba973da32d7cd4d-744x1039.png"
+     "img": "dc38172c56f838b407fc9f170ba973da32d7cd4d-744x1039.png",
+     "e": 2
     }
    ],
    "battlefields": [
@@ -662,45 +732,55 @@
     {
      "n": 1,
      "name": "Abandon",
-     "img": "89929cfa4417c99576477793529c6808af145919-744x1039.png"
+     "img": "89929cfa4417c99576477793529c6808af145919-744x1039.png",
+     "e": 2
     },
     {
      "n": 2,
      "name": "An Offer You Can't Refuse",
-     "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png"
+     "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png",
+     "e": 2
     },
     {
      "n": 2,
      "name": "Decree of Focus",
-     "img": "3f9a1b209cfd6097bac6fa9aec57531e300ef511-744x1039.png"
+     "img": "3f9a1b209cfd6097bac6fa9aec57531e300ef511-744x1039.png",
+     "e": 1
     },
     {
      "n": 1,
      "name": "Hush",
      "img": "b9c1b9441e42639805b715466938ccd26b89892d-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 1,
+     "p": 2
     },
     {
      "n": 1,
      "name": "Ravenbloom Prefect",
-     "img": "57ecb26880ea084ea16b785c9a563ff298ee6a42-744x1039.png"
+     "img": "57ecb26880ea084ea16b785c9a563ff298ee6a42-744x1039.png",
+     "e": 3
     },
     {
      "n": 1,
      "name": "Rebuke",
-     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png"
+     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png",
+     "e": 2,
+     "p": 2
     },
     {
      "n": 1,
      "name": "Reckless Innovator",
      "img": "b7ff5684309bcd346e6b3534e0d1f38ec1a38726-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 3
     },
     {
      "n": 1,
      "name": "Vex, Apathetic",
      "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 4
     }
    ],
    "id": "stuttgart-rc-14",
@@ -731,98 +811,124 @@
     {
      "n": 3,
      "name": "Astral Heron",
-     "img": "b1ce87efc9a1a7e2438c53e034a7f92caaa67ed6-744x1039.png"
+     "img": "b1ce87efc9a1a7e2438c53e034a7f92caaa67ed6-744x1039.png",
+     "e": 7
     },
     {
      "n": 1,
      "name": "Baron Nashor",
      "img": "59946969e8d21869c3ffe801a3ffbdd8165a873f-744x1039.png",
-     "versions": 3
+     "versions": 3,
+     "e": 10,
+     "p": 3
     },
     {
      "n": 3,
      "name": "Bedeviling Stranger",
      "img": "d112a706fe957e5cea58ea1e4366ac02e3ba292b-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 2
     },
     {
      "n": 3,
      "name": "Blade of the Exile",
-     "img": "04aaded01b23641e496e39f51882ccfe89715492-744x1040.png"
+     "img": "04aaded01b23641e496e39f51882ccfe89715492-744x1040.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Blitzcrank, Impassive",
      "img": "654dcc4aef0a0b5a0c6e928d7aae397a52c3ab17-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 5,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Defy",
-     "img": "4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png"
+     "img": "4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Discipline",
      "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 2
     },
     {
      "n": 1,
      "name": "En Garde",
-     "img": "03c0ec7eaa5957a62869dad2a0ce40913fc874a9-744x1039.png"
+     "img": "03c0ec7eaa5957a62869dad2a0ce40913fc874a9-744x1039.png",
+     "e": 1
     },
     {
      "n": 2,
      "name": "Gust",
-     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png"
+     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png",
+     "e": 1
     },
     {
      "n": 1,
      "name": "Not So Fast",
-     "img": "e576fefdce72ad862a7e374bf8c0fd509f359da9-744x1039.png"
+     "img": "e576fefdce72ad862a7e374bf8c0fd509f359da9-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Rebuke",
-     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png"
+     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png",
+     "e": 2,
+     "p": 2
     },
     {
      "n": 3,
      "name": "Reckless Innovator",
      "img": "b7ff5684309bcd346e6b3534e0d1f38ec1a38726-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 3
     },
     {
      "n": 2,
      "name": "Scuttle Crab",
-     "img": "8c9a251b2deb21716fba0ac83c6aac96563fa19d-744x1039.png"
+     "img": "8c9a251b2deb21716fba0ac83c6aac96563fa19d-744x1039.png",
+     "e": 2
     },
     {
      "n": 2,
      "name": "Switcheroo",
-     "img": "a4338f495feff5eee46d5349b5fded5e35e76176-744x1039.png"
+     "img": "a4338f495feff5eee46d5349b5fded5e35e76176-744x1039.png",
+     "e": 2,
+     "p": 2
     },
     {
      "n": 1,
      "name": "Teemo, Scout",
      "img": "ca8a2e11dd78dd09ad1c9ad3a23e5699254b947e-744x1039.png",
-     "versions": 4
+     "versions": 4,
+     "e": 2
     },
     {
      "n": 3,
      "name": "The Good Stuff",
-     "img": "e7dcc9ad059b471373f0093453a0ca7537d6aa0f-744x1039.png"
+     "img": "e7dcc9ad059b471373f0093453a0ca7537d6aa0f-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Tideturner",
-     "img": "bad355dba8b32d1fba33dc3924cad6a34b61b5af-744x1039.png"
+     "img": "bad355dba8b32d1fba33dc3924cad6a34b61b5af-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Zhonya's Hourglass",
-     "img": "dc38172c56f838b407fc9f170ba973da32d7cd4d-744x1039.png"
+     "img": "dc38172c56f838b407fc9f170ba973da32d7cd4d-744x1039.png",
+     "e": 2
     }
    ],
    "battlefields": [
@@ -863,34 +969,43 @@
     {
      "n": 2,
      "name": "An Offer You Can't Refuse",
-     "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png"
+     "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png",
+     "e": 2
     },
     {
      "n": 2,
      "name": "Decree of Focus",
-     "img": "3f9a1b209cfd6097bac6fa9aec57531e300ef511-744x1039.png"
+     "img": "3f9a1b209cfd6097bac6fa9aec57531e300ef511-744x1039.png",
+     "e": 1
     },
     {
      "n": 1,
      "name": "Defy",
-     "img": "4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png"
+     "img": "4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Hush",
      "img": "b9c1b9441e42639805b715466938ccd26b89892d-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 1,
+     "p": 2
     },
     {
      "n": 2,
      "name": "Star-Crossed",
-     "img": "0bfa45e6e86dfc256de0163f96273b761e9592fb-744x1039.png"
+     "img": "0bfa45e6e86dfc256de0163f96273b761e9592fb-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Vex, Apathetic",
      "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 4
     }
    ],
    "id": "stuttgart-rc-21",
@@ -921,108 +1036,137 @@
     {
      "n": 3,
      "name": "Astral Heron",
-     "img": "b1ce87efc9a1a7e2438c53e034a7f92caaa67ed6-744x1039.png"
+     "img": "b1ce87efc9a1a7e2438c53e034a7f92caaa67ed6-744x1039.png",
+     "e": 7
     },
     {
      "n": 1,
      "name": "Baron Nashor",
      "img": "59946969e8d21869c3ffe801a3ffbdd8165a873f-744x1039.png",
-     "versions": 3
+     "versions": 3,
+     "e": 10,
+     "p": 3
     },
     {
      "n": 2,
      "name": "Battle Preparations",
-     "img": "9422caf2fcd4cfb346cf0dce48245ef13a77180f-744x1039.png"
+     "img": "9422caf2fcd4cfb346cf0dce48245ef13a77180f-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Bedeviling Stranger",
      "img": "d112a706fe957e5cea58ea1e4366ac02e3ba292b-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 2
     },
     {
      "n": 3,
      "name": "Blade of the Exile",
-     "img": "04aaded01b23641e496e39f51882ccfe89715492-744x1040.png"
+     "img": "04aaded01b23641e496e39f51882ccfe89715492-744x1040.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Blitzcrank, Impassive",
      "img": "654dcc4aef0a0b5a0c6e928d7aae397a52c3ab17-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 5,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Charm",
-     "img": "62ae564505db8fcba70605eac2083ac2d4397b5a-744x1039.png"
+     "img": "62ae564505db8fcba70605eac2083ac2d4397b5a-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Defy",
-     "img": "4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png"
+     "img": "4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Discipline",
      "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 2
     },
     {
      "n": 2,
      "name": "Gust",
-     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png"
+     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png",
+     "e": 1
     },
     {
      "n": 1,
      "name": "Not So Fast",
-     "img": "e576fefdce72ad862a7e374bf8c0fd509f359da9-744x1039.png"
+     "img": "e576fefdce72ad862a7e374bf8c0fd509f359da9-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Rebuke",
-     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png"
+     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png",
+     "e": 2,
+     "p": 2
     },
     {
      "n": 2,
      "name": "Reckless Innovator",
      "img": "b7ff5684309bcd346e6b3534e0d1f38ec1a38726-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 3
     },
     {
      "n": 1,
      "name": "Scuttle Crab",
-     "img": "8c9a251b2deb21716fba0ac83c6aac96563fa19d-744x1039.png"
+     "img": "8c9a251b2deb21716fba0ac83c6aac96563fa19d-744x1039.png",
+     "e": 2
     },
     {
      "n": 1,
      "name": "Star-Crossed",
-     "img": "0bfa45e6e86dfc256de0163f96273b761e9592fb-744x1039.png"
+     "img": "0bfa45e6e86dfc256de0163f96273b761e9592fb-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Stellacorn Herder",
      "img": "1e7960a35d45dd55e934260ea23307853aa5afd4-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 4
     },
     {
      "n": 2,
      "name": "Switcheroo",
-     "img": "a4338f495feff5eee46d5349b5fded5e35e76176-744x1039.png"
+     "img": "a4338f495feff5eee46d5349b5fded5e35e76176-744x1039.png",
+     "e": 2,
+     "p": 2
     },
     {
      "n": 3,
      "name": "Tideturner",
-     "img": "bad355dba8b32d1fba33dc3924cad6a34b61b5af-744x1039.png"
+     "img": "bad355dba8b32d1fba33dc3924cad6a34b61b5af-744x1039.png",
+     "e": 2
     },
     {
      "n": 1,
      "name": "Traveling Merchant",
-     "img": "b7dbebe2bf5691391c8e4146e478b8bd2ac40aef-744x1039.png"
+     "img": "b7dbebe2bf5691391c8e4146e478b8bd2ac40aef-744x1039.png",
+     "e": 2
     },
     {
      "n": 2,
      "name": "Zhonya's Hourglass",
-     "img": "dc38172c56f838b407fc9f170ba973da32d7cd4d-744x1039.png"
+     "img": "dc38172c56f838b407fc9f170ba973da32d7cd4d-744x1039.png",
+     "e": 2
     }
    ],
    "battlefields": [
@@ -1063,40 +1207,49 @@
     {
      "n": 2,
      "name": "An Offer You Can't Refuse",
-     "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png"
+     "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png",
+     "e": 2
     },
     {
      "n": 2,
      "name": "Decree of Focus",
-     "img": "3f9a1b209cfd6097bac6fa9aec57531e300ef511-744x1039.png"
+     "img": "3f9a1b209cfd6097bac6fa9aec57531e300ef511-744x1039.png",
+     "e": 1
     },
     {
      "n": 1,
      "name": "Hush",
      "img": "b9c1b9441e42639805b715466938ccd26b89892d-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 1,
+     "p": 2
     },
     {
      "n": 1,
      "name": "Rebuke",
-     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png"
+     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png",
+     "e": 2,
+     "p": 2
     },
     {
      "n": 1,
      "name": "Reckless Innovator",
      "img": "b7ff5684309bcd346e6b3534e0d1f38ec1a38726-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 3
     },
     {
      "n": 2,
      "name": "Vex, Apathetic",
      "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 4
     },
     {
      "n": 1,
      "name": "Zhonya's Hourglass",
-     "img": "dc38172c56f838b407fc9f170ba973da32d7cd4d-744x1039.png"
+     "img": "dc38172c56f838b407fc9f170ba973da32d7cd4d-744x1039.png",
+     "e": 2
     }
    ],
    "id": "stuttgart-rc-20",
@@ -1127,83 +1280,108 @@
     {
      "n": 1,
      "name": "Bellows Breath",
-     "img": "f0ae1c4bb788f6fadc251c9d9b36f3f92eef4c56-744x1039.png"
+     "img": "f0ae1c4bb788f6fadc251c9d9b36f3f92eef4c56-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Bilgewater Tracker",
-     "img": "b660759a6bcb9c7ca41ea969cf11463259e284c9-744x1039.png"
+     "img": "b660759a6bcb9c7ca41ea969cf11463259e284c9-744x1039.png",
+     "e": 3
     },
     {
      "n": 1,
      "name": "Brittle Steel",
-     "img": "2264ab788558ec69b1b6ed3e03ce69a3f63bdbb7-744x1039.png"
+     "img": "2264ab788558ec69b1b6ed3e03ce69a3f63bdbb7-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Brynhir Thundersong",
-     "img": "44e805aa0f2928acf1156eef692403df319b333a-744x1039.png"
+     "img": "44e805aa0f2928acf1156eef692403df319b333a-744x1039.png",
+     "e": 6
     },
     {
      "n": 3,
      "name": "Falling Star",
-     "img": "9cf2d2e59e1bf839cdf5c2a77e95f5d1e871788f-744x1039.png"
+     "img": "9cf2d2e59e1bf839cdf5c2a77e95f5d1e871788f-744x1039.png",
+     "e": 2,
+     "p": 2
     },
     {
      "n": 3,
      "name": "Hextech Ray",
-     "img": "1e7d12693822c38377ddc8f15db23e2f9b6d560a-744x1039.png"
+     "img": "1e7d12693822c38377ddc8f15db23e2f9b6d560a-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Lecturing Yordle",
-     "img": "62e22370dac35c18de21efbfce9c86ca821e9105-744x1039.png"
+     "img": "62e22370dac35c18de21efbfce9c86ca821e9105-744x1039.png",
+     "e": 3
     },
     {
      "n": 3,
      "name": "Noxus Hopeful",
-     "img": "c3bb6f4cb58feeb50e396d12ec9865c5434025af-744x1039.png"
+     "img": "c3bb6f4cb58feeb50e396d12ec9865c5434025af-744x1039.png",
+     "e": 4
     },
     {
      "n": 3,
      "name": "Plundering Poro",
      "img": "4ff9e6c73f67b505e50ec2f5f513292fe5b20b95-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 2
     },
     {
      "n": 2,
      "name": "Singularity",
-     "img": "792edce1a64d4a92740aa3fa240e21e161513944-744x1039.png"
+     "img": "792edce1a64d4a92740aa3fa240e21e161513944-744x1039.png",
+     "e": 6,
+     "p": 2
     },
     {
      "n": 2,
      "name": "Smoke Screen",
-     "img": "06c34457afd09b828ee0b2862ed51eb31004d888-744x1039.png"
+     "img": "06c34457afd09b828ee0b2862ed51eb31004d888-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Stupefy",
-     "img": "837a5976192bbf8bdb4086429802167548ecc119-744x1039.png"
+     "img": "837a5976192bbf8bdb4086429802167548ecc119-744x1039.png",
+     "e": 1
     },
     {
      "n": 3,
      "name": "Temporal Breach",
-     "img": "7c670dc3d997c52b90d67043989b53c67a72f4c4-744x1039.png"
+     "img": "7c670dc3d997c52b90d67043989b53c67a72f4c4-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 2,
      "name": "The Empyrean",
-     "img": "b7cd2e475834863bf4e66994118a835ba4377d16-744x1039.png"
+     "img": "b7cd2e475834863bf4e66994118a835ba4377d16-744x1039.png",
+     "e": 8
     },
     {
      "n": 3,
      "name": "Thousand-Tailed Watcher",
-     "img": "b20e5644c33924a58e0497dd9f7db19723147003-744x1039.png"
+     "img": "b20e5644c33924a58e0497dd9f7db19723147003-744x1039.png",
+     "e": 7,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Time Warp",
-     "img": "b97bbcf3cf6cb6e5f4baaa1bfbb85dc860eb950b-744x1039.png"
+     "img": "b97bbcf3cf6cb6e5f4baaa1bfbb85dc860eb950b-744x1039.png",
+     "e": 10,
+     "p": 4
     }
    ],
    "battlefields": [
@@ -1245,37 +1423,49 @@
     {
      "n": 1,
      "name": "Bellows Breath",
-     "img": "f0ae1c4bb788f6fadc251c9d9b36f3f92eef4c56-744x1039.png"
+     "img": "f0ae1c4bb788f6fadc251c9d9b36f3f92eef4c56-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Brittle Steel",
-     "img": "2264ab788558ec69b1b6ed3e03ce69a3f63bdbb7-744x1039.png"
+     "img": "2264ab788558ec69b1b6ed3e03ce69a3f63bdbb7-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Decree of Insight",
-     "img": "da019355562b207814be6aec55bccf415bd416df-744x1039.png"
+     "img": "da019355562b207814be6aec55bccf415bd416df-744x1039.png",
+     "e": 1
     },
     {
      "n": 3,
      "name": "Decree of Rage",
-     "img": "320d9f52a4f22fa3405bb9da82c4d02451d7c133-744x1039.png"
+     "img": "320d9f52a4f22fa3405bb9da82c4d02451d7c133-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Ferrous Forerunner",
-     "img": "b2873a352c0158a677255894cec458d1c17709f7-744x1039.png"
+     "img": "b2873a352c0158a677255894cec458d1c17709f7-744x1039.png",
+     "e": 6,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Sprite Fountain",
-     "img": "fcb3ea3e8f829b8dc845fbf49080552d635bb47b-744x1039.png"
+     "img": "fcb3ea3e8f829b8dc845fbf49080552d635bb47b-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 1,
      "name": "The Empyrean",
-     "img": "b7cd2e475834863bf4e66994118a835ba4377d16-744x1039.png"
+     "img": "b7cd2e475834863bf4e66994118a835ba4377d16-744x1039.png",
+     "e": 8
     }
    ],
    "id": "stuttgart-rc-19",
@@ -1306,108 +1496,137 @@
     {
      "n": 3,
      "name": "Astral Heron",
-     "img": "b1ce87efc9a1a7e2438c53e034a7f92caaa67ed6-744x1039.png"
+     "img": "b1ce87efc9a1a7e2438c53e034a7f92caaa67ed6-744x1039.png",
+     "e": 7
     },
     {
      "n": 1,
      "name": "Baron Nashor",
      "img": "59946969e8d21869c3ffe801a3ffbdd8165a873f-744x1039.png",
-     "versions": 3
+     "versions": 3,
+     "e": 10,
+     "p": 3
     },
     {
      "n": 2,
      "name": "Battle Preparations",
-     "img": "9422caf2fcd4cfb346cf0dce48245ef13a77180f-744x1039.png"
+     "img": "9422caf2fcd4cfb346cf0dce48245ef13a77180f-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Bedeviling Stranger",
      "img": "d112a706fe957e5cea58ea1e4366ac02e3ba292b-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 2
     },
     {
      "n": 3,
      "name": "Blade of the Exile",
-     "img": "04aaded01b23641e496e39f51882ccfe89715492-744x1040.png"
+     "img": "04aaded01b23641e496e39f51882ccfe89715492-744x1040.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Blitzcrank, Impassive",
      "img": "654dcc4aef0a0b5a0c6e928d7aae397a52c3ab17-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 5,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Charm",
-     "img": "62ae564505db8fcba70605eac2083ac2d4397b5a-744x1039.png"
+     "img": "62ae564505db8fcba70605eac2083ac2d4397b5a-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Defy",
-     "img": "4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png"
+     "img": "4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Discipline",
      "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 2
     },
     {
      "n": 2,
      "name": "Gust",
-     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png"
+     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png",
+     "e": 1
     },
     {
      "n": 1,
      "name": "Not So Fast",
-     "img": "e576fefdce72ad862a7e374bf8c0fd509f359da9-744x1039.png"
+     "img": "e576fefdce72ad862a7e374bf8c0fd509f359da9-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Rebuke",
-     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png"
+     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png",
+     "e": 2,
+     "p": 2
     },
     {
      "n": 2,
      "name": "Reckless Innovator",
      "img": "b7ff5684309bcd346e6b3534e0d1f38ec1a38726-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 3
     },
     {
      "n": 1,
      "name": "Scuttle Crab",
-     "img": "8c9a251b2deb21716fba0ac83c6aac96563fa19d-744x1039.png"
+     "img": "8c9a251b2deb21716fba0ac83c6aac96563fa19d-744x1039.png",
+     "e": 2
     },
     {
      "n": 1,
      "name": "Star-Crossed",
-     "img": "0bfa45e6e86dfc256de0163f96273b761e9592fb-744x1039.png"
+     "img": "0bfa45e6e86dfc256de0163f96273b761e9592fb-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Stellacorn Herder",
      "img": "1e7960a35d45dd55e934260ea23307853aa5afd4-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 4
     },
     {
      "n": 2,
      "name": "Switcheroo",
-     "img": "a4338f495feff5eee46d5349b5fded5e35e76176-744x1039.png"
+     "img": "a4338f495feff5eee46d5349b5fded5e35e76176-744x1039.png",
+     "e": 2,
+     "p": 2
     },
     {
      "n": 3,
      "name": "Tideturner",
-     "img": "bad355dba8b32d1fba33dc3924cad6a34b61b5af-744x1039.png"
+     "img": "bad355dba8b32d1fba33dc3924cad6a34b61b5af-744x1039.png",
+     "e": 2
     },
     {
      "n": 1,
      "name": "Traveling Merchant",
-     "img": "b7dbebe2bf5691391c8e4146e478b8bd2ac40aef-744x1039.png"
+     "img": "b7dbebe2bf5691391c8e4146e478b8bd2ac40aef-744x1039.png",
+     "e": 2
     },
     {
      "n": 2,
      "name": "Zhonya's Hourglass",
-     "img": "dc38172c56f838b407fc9f170ba973da32d7cd4d-744x1039.png"
+     "img": "dc38172c56f838b407fc9f170ba973da32d7cd4d-744x1039.png",
+     "e": 2
     }
    ],
    "battlefields": [
@@ -1448,40 +1667,49 @@
     {
      "n": 2,
      "name": "An Offer You Can't Refuse",
-     "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png"
+     "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png",
+     "e": 2
     },
     {
      "n": 2,
      "name": "Decree of Focus",
-     "img": "3f9a1b209cfd6097bac6fa9aec57531e300ef511-744x1039.png"
+     "img": "3f9a1b209cfd6097bac6fa9aec57531e300ef511-744x1039.png",
+     "e": 1
     },
     {
      "n": 1,
      "name": "Hush",
      "img": "b9c1b9441e42639805b715466938ccd26b89892d-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 1,
+     "p": 2
     },
     {
      "n": 1,
      "name": "Rebuke",
-     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png"
+     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png",
+     "e": 2,
+     "p": 2
     },
     {
      "n": 1,
      "name": "Reckless Innovator",
      "img": "b7ff5684309bcd346e6b3534e0d1f38ec1a38726-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 3
     },
     {
      "n": 2,
      "name": "Vex, Apathetic",
      "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 4
     },
     {
      "n": 1,
      "name": "Zhonya's Hourglass",
-     "img": "dc38172c56f838b407fc9f170ba973da32d7cd4d-744x1039.png"
+     "img": "dc38172c56f838b407fc9f170ba973da32d7cd4d-744x1039.png",
+     "e": 2
     }
    ],
    "id": "stuttgart-rc-18",
@@ -1513,95 +1741,121 @@
      "n": 2,
      "name": "Bedeviling Stranger",
      "img": "d112a706fe957e5cea58ea1e4366ac02e3ba292b-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 2
     },
     {
      "n": 1,
      "name": "Burn Away",
-     "img": "751629a34ee6ba6476ce2f0a821b9f84b5562acd-744x1039.png"
+     "img": "751629a34ee6ba6476ce2f0a821b9f84b5562acd-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Edge of Night",
      "img": "b3e385162bf3566618bb58b7a866eef846beefba-744x1039.png",
-     "versions": 3
+     "versions": 3,
+     "e": 3
     },
     {
      "n": 2,
      "name": "Fizz, Trickster",
-     "img": "6d1c6615fb6ef5fb520a35b2ce76f8feee9167dc-744x1039.png"
+     "img": "6d1c6615fb6ef5fb520a35b2ce76f8feee9167dc-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Gust",
-     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png"
+     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png",
+     "e": 1
     },
     {
      "n": 1,
      "name": "Hard Bargain",
-     "img": "2b09887a6e0d2f109aefea62ca6744488794c233-744x1039.png"
+     "img": "2b09887a6e0d2f109aefea62ca6744488794c233-744x1039.png",
+     "e": 2
     },
     {
      "n": 2,
      "name": "Last Rites",
-     "img": "6cfab85030bff454262794e4fa12f11b5dc45a74-744x1039.png"
+     "img": "6cfab85030bff454262794e4fa12f11b5dc45a74-744x1039.png",
+     "e": 3
     },
     {
      "n": 3,
      "name": "Lightning Rush",
-     "img": "22375e0d2d1a49cb0eb7e31aebf3e73a2e0bba55-744x1039.png"
+     "img": "22375e0d2d1a49cb0eb7e31aebf3e73a2e0bba55-744x1039.png",
+     "e": 1
     },
     {
      "n": 3,
      "name": "Nocturne, Horrifying",
-     "img": "19a751364bc6eb5297596e8733d0d30a1111ac78-744x1039.png"
+     "img": "19a751364bc6eb5297596e8733d0d30a1111ac78-744x1039.png",
+     "e": 4,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Reckless Innovator",
      "img": "b7ff5684309bcd346e6b3534e0d1f38ec1a38726-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 3
     },
     {
      "n": 3,
      "name": "Rhasa the Sunderer",
-     "img": "e34fe8a9ee533dee99f96b4e6677d1edbd6a262d-744x1039.png"
+     "img": "e34fe8a9ee533dee99f96b4e6677d1edbd6a262d-744x1039.png",
+     "e": 10,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Ride the Wind",
-     "img": "864d9f8992db7f9a9e795d9438d941ca564ddde7-744x1039.png"
+     "img": "864d9f8992db7f9a9e795d9438d941ca564ddde7-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Seal of Discord",
      "img": "dd8433e77e46ca77aaf0be35d1774218d9a2f037-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 0,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Star-Crossed",
-     "img": "0bfa45e6e86dfc256de0163f96273b761e9592fb-744x1039.png"
+     "img": "0bfa45e6e86dfc256de0163f96273b761e9592fb-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Switcheroo",
-     "img": "a4338f495feff5eee46d5349b5fded5e35e76176-744x1039.png"
+     "img": "a4338f495feff5eee46d5349b5fded5e35e76176-744x1039.png",
+     "e": 2,
+     "p": 2
     },
     {
      "n": 1,
      "name": "Tideturner",
-     "img": "bad355dba8b32d1fba33dc3924cad6a34b61b5af-744x1039.png"
+     "img": "bad355dba8b32d1fba33dc3924cad6a34b61b5af-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Traveling Merchant",
-     "img": "b7dbebe2bf5691391c8e4146e478b8bd2ac40aef-744x1039.png"
+     "img": "b7dbebe2bf5691391c8e4146e478b8bd2ac40aef-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Trifarian Captain",
-     "img": "914ced10400826a878ed5cf7294207a4e7b542b1-744x1039.png"
+     "img": "914ced10400826a878ed5cf7294207a4e7b542b1-744x1039.png",
+     "e": 2
     }
    ],
    "battlefields": [
@@ -1642,48 +1896,62 @@
     {
      "n": 1,
      "name": "Abandon",
-     "img": "89929cfa4417c99576477793529c6808af145919-744x1039.png"
+     "img": "89929cfa4417c99576477793529c6808af145919-744x1039.png",
+     "e": 2
     },
     {
      "n": 1,
      "name": "An Offer You Can't Refuse",
-     "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png"
+     "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png",
+     "e": 2
     },
     {
      "n": 1,
      "name": "Angler Beast",
-     "img": "68872e2119146768f8fa113376876fa64699297d-744x1039.png"
+     "img": "68872e2119146768f8fa113376876fa64699297d-744x1039.png",
+     "e": 5,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Decree of Unity",
-     "img": "220161ac48f1307e4d74c372d549fea18829a86b-744x1039.png"
+     "img": "220161ac48f1307e4d74c372d549fea18829a86b-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Glasc Mixologist",
-     "img": "e7422fee71796aa61f8d9691d07654b901fc20f2-744x1039.png"
+     "img": "e7422fee71796aa61f8d9691d07654b901fc20f2-744x1039.png",
+     "e": 5,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Invert Timelines",
-     "img": "b916326fdcf61af4630d953c7540a4aa97e6db01-744x1039.png"
+     "img": "b916326fdcf61af4630d953c7540a4aa97e6db01-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Ravenbloom Prefect",
-     "img": "57ecb26880ea084ea16b785c9a563ff298ee6a42-744x1039.png"
+     "img": "57ecb26880ea084ea16b785c9a563ff298ee6a42-744x1039.png",
+     "e": 3
     },
     {
      "n": 1,
      "name": "Rebuke",
-     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png"
+     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png",
+     "e": 2,
+     "p": 2
     },
     {
      "n": 1,
      "name": "Vex, Apathetic",
      "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 4
     }
    ],
    "id": "stuttgart-rc-17",
@@ -1714,90 +1982,114 @@
     {
      "n": 1,
      "name": "An Offer You Can't Refuse",
-     "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png"
+     "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png",
+     "e": 2
     },
     {
      "n": 2,
      "name": "Bedeviling Stranger",
      "img": "d112a706fe957e5cea58ea1e4366ac02e3ba292b-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 2
     },
     {
      "n": 2,
      "name": "Fizz, Trickster",
-     "img": "6d1c6615fb6ef5fb520a35b2ce76f8feee9167dc-744x1039.png"
+     "img": "6d1c6615fb6ef5fb520a35b2ce76f8feee9167dc-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Gust",
-     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png"
+     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png",
+     "e": 1
     },
     {
      "n": 2,
      "name": "Last Rites",
-     "img": "6cfab85030bff454262794e4fa12f11b5dc45a74-744x1039.png"
+     "img": "6cfab85030bff454262794e4fa12f11b5dc45a74-744x1039.png",
+     "e": 3
     },
     {
      "n": 3,
      "name": "Lightning Rush",
-     "img": "22375e0d2d1a49cb0eb7e31aebf3e73a2e0bba55-744x1039.png"
+     "img": "22375e0d2d1a49cb0eb7e31aebf3e73a2e0bba55-744x1039.png",
+     "e": 1
     },
     {
      "n": 3,
      "name": "Nocturne, Horrifying",
-     "img": "19a751364bc6eb5297596e8733d0d30a1111ac78-744x1039.png"
+     "img": "19a751364bc6eb5297596e8733d0d30a1111ac78-744x1039.png",
+     "e": 4,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Rhasa the Sunderer",
-     "img": "e34fe8a9ee533dee99f96b4e6677d1edbd6a262d-744x1039.png"
+     "img": "e34fe8a9ee533dee99f96b4e6677d1edbd6a262d-744x1039.png",
+     "e": 10,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Ride the Wind",
-     "img": "864d9f8992db7f9a9e795d9438d941ca564ddde7-744x1039.png"
+     "img": "864d9f8992db7f9a9e795d9438d941ca564ddde7-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Seal of Discord",
      "img": "dd8433e77e46ca77aaf0be35d1774218d9a2f037-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 0,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Star-Crossed",
-     "img": "0bfa45e6e86dfc256de0163f96273b761e9592fb-744x1039.png"
+     "img": "0bfa45e6e86dfc256de0163f96273b761e9592fb-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Switcheroo",
-     "img": "a4338f495feff5eee46d5349b5fded5e35e76176-744x1039.png"
+     "img": "a4338f495feff5eee46d5349b5fded5e35e76176-744x1039.png",
+     "e": 2,
+     "p": 2
     },
     {
      "n": 3,
      "name": "Tail-Cloaked Matriarch",
-     "img": "91a04e2131245c81c2eac486e63925592b0e253a-744x1039.png"
+     "img": "91a04e2131245c81c2eac486e63925592b0e253a-744x1039.png",
+     "e": 4
     },
     {
      "n": 1,
      "name": "Tideturner",
-     "img": "bad355dba8b32d1fba33dc3924cad6a34b61b5af-744x1039.png"
+     "img": "bad355dba8b32d1fba33dc3924cad6a34b61b5af-744x1039.png",
+     "e": 2
     },
     {
      "n": 2,
      "name": "Tornado Warrior",
      "img": "f9b2ffecc997670713bffd3168e5578b5fb7a014-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 3
     },
     {
      "n": 3,
      "name": "Traveling Merchant",
-     "img": "b7dbebe2bf5691391c8e4146e478b8bd2ac40aef-744x1039.png"
+     "img": "b7dbebe2bf5691391c8e4146e478b8bd2ac40aef-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Trifarian Captain",
-     "img": "914ced10400826a878ed5cf7294207a4e7b542b1-744x1039.png"
+     "img": "914ced10400826a878ed5cf7294207a4e7b542b1-744x1039.png",
+     "e": 2
     }
    ],
    "battlefields": [
@@ -1838,48 +2130,62 @@
     {
      "n": 1,
      "name": "Abandon",
-     "img": "89929cfa4417c99576477793529c6808af145919-744x1039.png"
+     "img": "89929cfa4417c99576477793529c6808af145919-744x1039.png",
+     "e": 2
     },
     {
      "n": 1,
      "name": "An Offer You Can't Refuse",
-     "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png"
+     "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png",
+     "e": 2
     },
     {
      "n": 1,
      "name": "Baron Nashor",
      "img": "59946969e8d21869c3ffe801a3ffbdd8165a873f-744x1039.png",
-     "versions": 3
+     "versions": 3,
+     "e": 10,
+     "p": 3
     },
     {
      "n": 2,
      "name": "Decree of Unity",
-     "img": "220161ac48f1307e4d74c372d549fea18829a86b-744x1039.png"
+     "img": "220161ac48f1307e4d74c372d549fea18829a86b-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Hard Bargain",
-     "img": "2b09887a6e0d2f109aefea62ca6744488794c233-744x1039.png"
+     "img": "2b09887a6e0d2f109aefea62ca6744488794c233-744x1039.png",
+     "e": 2
     },
     {
      "n": 1,
      "name": "Lacerate",
-     "img": "f21bbd09545d949f095756281e5506128eb4809d-744x1039.png"
+     "img": "f21bbd09545d949f095756281e5506128eb4809d-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Ravenbloom Prefect",
-     "img": "57ecb26880ea084ea16b785c9a563ff298ee6a42-744x1039.png"
+     "img": "57ecb26880ea084ea16b785c9a563ff298ee6a42-744x1039.png",
+     "e": 3
     },
     {
      "n": 1,
      "name": "Switcheroo",
-     "img": "a4338f495feff5eee46d5349b5fded5e35e76176-744x1039.png"
+     "img": "a4338f495feff5eee46d5349b5fded5e35e76176-744x1039.png",
+     "e": 2,
+     "p": 2
     },
     {
      "n": 1,
      "name": "The Harrowing",
-     "img": "6914034f56dd50ab37df26e3541c997479bb5a6d-744x1039.png"
+     "img": "6914034f56dd50ab37df26e3541c997479bb5a6d-744x1039.png",
+     "e": 6,
+     "p": 2
     }
    ],
    "id": "stuttgart-rc-16",
@@ -1910,83 +2216,107 @@
     {
      "n": 1,
      "name": "Avalanche",
-     "img": "7b2103352935061e19cf90036a6aa4cd35ad5922-744x1039.png"
+     "img": "7b2103352935061e19cf90036a6aa4cd35ad5922-744x1039.png",
+     "e": 5,
+     "p": 2
     },
     {
      "n": 3,
      "name": "Bellows Breath",
-     "img": "f0ae1c4bb788f6fadc251c9d9b36f3f92eef4c56-744x1039.png"
+     "img": "f0ae1c4bb788f6fadc251c9d9b36f3f92eef4c56-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Catalyst of Aeons",
-     "img": "4753707323ab6f9ac572c097f29f2f76ac62f54f-744x1039.png"
+     "img": "4753707323ab6f9ac572c097f29f2f76ac62f54f-744x1039.png",
+     "e": 4
     },
     {
      "n": 3,
      "name": "Clairvoyance",
-     "img": "f43cb85d4939cc6ea1ed67b1c6526eef912cf9a6-744x1039.png"
+     "img": "f43cb85d4939cc6ea1ed67b1c6526eef912cf9a6-744x1039.png",
+     "e": 7
     },
     {
      "n": 3,
      "name": "Dazzling Aurora",
-     "img": "c023856a50c75058465f283d181277ce265ba108-744x1039.png"
+     "img": "c023856a50c75058465f283d181277ce265ba108-744x1039.png",
+     "e": 9,
+     "p": 2
     },
     {
      "n": 3,
      "name": "Dredge Up",
-     "img": "cf561c8a0f8debde66b66d3e74ce861d0ce388ae-744x1039.png"
+     "img": "cf561c8a0f8debde66b66d3e74ce861d0ce388ae-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Elder Dragon",
      "img": "fcf578e447d4e2785c8b25f3c39928b98e7b44ca-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 12,
+     "p": 4
     },
     {
      "n": 3,
      "name": "Flurry of Blades",
-     "img": "c72f872e7e71b55b2074c5be4f2d7a44fa6fafca-744x1039.png"
+     "img": "c72f872e7e71b55b2074c5be4f2d7a44fa6fafca-744x1039.png",
+     "e": 1
     },
     {
      "n": 3,
      "name": "Garbage Grabber",
-     "img": "199f21237aeee2582904463a15ec62ce29452c10-744x1039.png"
+     "img": "199f21237aeee2582904463a15ec62ce29452c10-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Gutter Palace",
-     "img": "f1addf7bb3925871cbcf4615f5a449dc61f762da-744x1039.png"
+     "img": "f1addf7bb3925871cbcf4615f5a449dc61f762da-744x1039.png",
+     "e": 4
     },
     {
      "n": 3,
      "name": "Mobilize",
-     "img": "cb22153e84ce250192b8e6e75e7f4dc0b66a728c-744x1039.png"
+     "img": "cb22153e84ce250192b8e6e75e7f4dc0b66a728c-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Platewyrm Egg",
-     "img": "f6a3940440a38e34fe306947d663018dd2df7ca8-744x1039.png"
+     "img": "f6a3940440a38e34fe306947d663018dd2df7ca8-744x1039.png",
+     "e": 3
     },
     {
      "n": 1,
      "name": "Progress Day",
-     "img": "b15f479a8f29e31b6e4c06cf2d7c8cb8630073ef-744x1039.png"
+     "img": "b15f479a8f29e31b6e4c06cf2d7c8cb8630073ef-744x1039.png",
+     "e": 6,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Repulse",
-     "img": "ca56ad44ec24db67e10a4ee18f5c7f3756c83d94-744x1039.png"
+     "img": "ca56ad44ec24db67e10a4ee18f5c7f3756c83d94-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Sabotage",
-     "img": "70f186b85fd224ee23dcf64957f0fab835d28040-744x1039.png"
+     "img": "70f186b85fd224ee23dcf64957f0fab835d28040-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Temporal Breach",
-     "img": "7c670dc3d997c52b90d67043989b53c67a72f4c4-744x1039.png"
+     "img": "7c670dc3d997c52b90d67043989b53c67a72f4c4-744x1039.png",
+     "e": 2,
+     "p": 1
     }
    ],
    "battlefields": [
@@ -2027,27 +2357,34 @@
     {
      "n": 2,
      "name": "Deadly Flourish",
-     "img": "81195df7122beaba38ebc8b8212ceb0e7593afe9-744x1039.png"
+     "img": "81195df7122beaba38ebc8b8212ceb0e7593afe9-744x1039.png",
+     "e": 4
     },
     {
      "n": 3,
      "name": "Disposal Order",
-     "img": "de7b7c683f16a297418bc9a326178c520f17ef2b-744x1039.png"
+     "img": "de7b7c683f16a297418bc9a326178c520f17ef2b-744x1039.png",
+     "e": 2
     },
     {
      "n": 2,
      "name": "Rocket Barrage",
-     "img": "0378f9adf9df08fed264fdd217ce0e94c3f611cb-744x1039.png"
+     "img": "0378f9adf9df08fed264fdd217ce0e94c3f611cb-744x1039.png",
+     "e": 4,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Sabotage",
-     "img": "70f186b85fd224ee23dcf64957f0fab835d28040-744x1039.png"
+     "img": "70f186b85fd224ee23dcf64957f0fab835d28040-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Sprite Burst",
-     "img": "4427ceffae1c3e7b012167461ce7c080bb2c1fe4-744x1039.png"
+     "img": "4427ceffae1c3e7b012167461ce7c080bb2c1fe4-744x1039.png",
+     "e": 5
     }
    ],
    "id": "stuttgart-rc-13",
@@ -2078,74 +2415,95 @@
     {
      "n": 3,
      "name": "Baited Hook",
-     "img": "7b4e6a1e32878a7d5fe4e40869c83e47ea08de7c-744x1039.png"
+     "img": "7b4e6a1e32878a7d5fe4e40869c83e47ea08de7c-744x1039.png",
+     "e": 3
     },
     {
      "n": 3,
      "name": "Black Rose Dignitary",
-     "img": "b63912e07914c3ef7e2bcdb95d5521fc26c880f2-744x1039.png"
+     "img": "b63912e07914c3ef7e2bcdb95d5521fc26c880f2-744x1039.png",
+     "e": 3
     },
     {
      "n": 2,
      "name": "Deathgrip",
-     "img": "695304200c6fd3b287bd319ac564d31936b23d66-744x1039.png"
+     "img": "695304200c6fd3b287bd319ac564d31936b23d66-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Glasc Mixologist",
-     "img": "e7422fee71796aa61f8d9691d07654b901fc20f2-744x1039.png"
+     "img": "e7422fee71796aa61f8d9691d07654b901fc20f2-744x1039.png",
+     "e": 5,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Harnessed Dragon",
-     "img": "00bc15bc1c2f5b8e6d1713819998df1c04864dcb-744x1039.png"
+     "img": "00bc15bc1c2f5b8e6d1713819998df1c04864dcb-744x1039.png",
+     "e": 8,
+     "p": 2
     },
     {
      "n": 3,
      "name": "Honest Broker",
-     "img": "b3cc9bb93888f6f276f674baa16a0e53c724ae99-744x1039.png"
+     "img": "b3cc9bb93888f6f276f674baa16a0e53c724ae99-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Karthus, Eternal",
-     "img": "df3497ce6a602da554813340f572240675c7f0e2-744x1039.png"
+     "img": "df3497ce6a602da554813340f572240675c7f0e2-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Rift Herald",
      "img": "4da94f3af92222bebe7be49197ef8d840772d73d-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 8,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Ruined Rex",
-     "img": "05fc9613bd3a3c3c5002ff1d7d665b37fd18dcb7-744x1039.png"
+     "img": "05fc9613bd3a3c3c5002ff1d7d665b37fd18dcb7-744x1039.png",
+     "e": 6,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Sacrifice",
-     "img": "139153ae4b4f786442018c09765c67e35515df24-744x1039.png"
+     "img": "139153ae4b4f786442018c09765c67e35515df24-744x1039.png",
+     "e": 1
     },
     {
      "n": 3,
      "name": "Soaring Scout",
-     "img": "75b6ce420888035b566c3795cabe0999a9a918b0-744x1039.png"
+     "img": "75b6ce420888035b566c3795cabe0999a9a918b0-744x1039.png",
+     "e": 2
     },
     {
      "n": 2,
      "name": "Thousand-Tailed Watcher",
-     "img": "b20e5644c33924a58e0497dd9f7db19723147003-744x1039.png"
+     "img": "b20e5644c33924a58e0497dd9f7db19723147003-744x1039.png",
+     "e": 7,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Vi, Peacekeeper",
      "img": "51610bbdecd77b15f58b9a968611e536ebdf445e-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 5,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Watchful Sentry",
-     "img": "d84da2c62b1e218a0a74b227c49ce8a953918ebd-744x1039.png"
+     "img": "d84da2c62b1e218a0a74b227c49ce8a953918ebd-744x1039.png",
+     "e": 2
     }
    ],
    "battlefields": [
@@ -2186,28 +2544,36 @@
     {
      "n": 2,
      "name": "Decree of Unity",
-     "img": "220161ac48f1307e4d74c372d549fea18829a86b-744x1039.png"
+     "img": "220161ac48f1307e4d74c372d549fea18829a86b-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 1,
      "name": "LeBlanc, Everywhere at Once",
      "img": "a0389576206b1e750a0852c6ff46efd2646d47da-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 4
     },
     {
      "n": 2,
      "name": "Mirror Image",
-     "img": "a7ef8a09c0297cd796c4e2dee15922745ede7417-744x1039.png"
+     "img": "a7ef8a09c0297cd796c4e2dee15922745ede7417-744x1039.png",
+     "e": 3,
+     "p": 2
     },
     {
      "n": 2,
      "name": "Pickpocket",
-     "img": "ebf54af997e53079e1a476feb0411d1791b20f7e-744x1039.png"
+     "img": "ebf54af997e53079e1a476feb0411d1791b20f7e-744x1039.png",
+     "e": 3
     },
     {
      "n": 3,
      "name": "Salvage",
-     "img": "9bdbac358e7c9415c1354b6d1f6888dcf9c5519b-744x1039.png"
+     "img": "9bdbac358e7c9415c1354b6d1f6888dcf9c5519b-744x1039.png",
+     "e": 2,
+     "p": 1
     }
    ],
    "id": "stuttgart-rc-12",
@@ -2238,86 +2604,109 @@
     {
      "n": 3,
      "name": "Bellows Breath",
-     "img": "f0ae1c4bb788f6fadc251c9d9b36f3f92eef4c56-744x1039.png"
+     "img": "f0ae1c4bb788f6fadc251c9d9b36f3f92eef4c56-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Charm",
-     "img": "62ae564505db8fcba70605eac2083ac2d4397b5a-744x1039.png"
+     "img": "62ae564505db8fcba70605eac2083ac2d4397b5a-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Defy",
-     "img": "4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png"
+     "img": "4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Discipline",
      "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 2
     },
     {
      "n": 2,
      "name": "En Garde",
-     "img": "03c0ec7eaa5957a62869dad2a0ce40913fc874a9-744x1039.png"
+     "img": "03c0ec7eaa5957a62869dad2a0ce40913fc874a9-744x1039.png",
+     "e": 1
     },
     {
      "n": 3,
      "name": "Find Your Center",
-     "img": "cd9d798b496fdce133c5b0106d636a230b6e7ebe-744x1039.png"
+     "img": "cd9d798b496fdce133c5b0106d636a230b6e7ebe-744x1039.png",
+     "e": 3
     },
     {
      "n": 1,
      "name": "Hush",
      "img": "b9c1b9441e42639805b715466938ccd26b89892d-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 1,
+     "p": 2
     },
     {
      "n": 3,
      "name": "Lonely Poro",
      "img": "f5ab933035b7a6d6bb1d35c10c13f58c7fbf3398-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 2
     },
     {
      "n": 3,
      "name": "Ravenbloom Student",
      "img": "b98b1ff793b6eb263957258742cc83d50fda6537-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 2
     },
     {
      "n": 2,
      "name": "Scuttle Crab",
-     "img": "8c9a251b2deb21716fba0ac83c6aac96563fa19d-744x1039.png"
+     "img": "8c9a251b2deb21716fba0ac83c6aac96563fa19d-744x1039.png",
+     "e": 2
     },
     {
      "n": 2,
      "name": "Sprite Queen",
-     "img": "64b7debe0dd3d7b644f627eba562187bc45dd313-744x1039.png"
+     "img": "64b7debe0dd3d7b644f627eba562187bc45dd313-744x1039.png",
+     "e": 7,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Stupefy",
-     "img": "837a5976192bbf8bdb4086429802167548ecc119-744x1039.png"
+     "img": "837a5976192bbf8bdb4086429802167548ecc119-744x1039.png",
+     "e": 1
     },
     {
      "n": 2,
      "name": "Tasty Faefolk",
-     "img": "65f69ca9a1087deb12e91fb6fdee7b6efd0c088f-744x1039.png"
+     "img": "65f69ca9a1087deb12e91fb6fdee7b6efd0c088f-744x1039.png",
+     "e": 7
     },
     {
      "n": 2,
      "name": "Temporal Breach",
-     "img": "7c670dc3d997c52b90d67043989b53c67a72f4c4-744x1039.png"
+     "img": "7c670dc3d997c52b90d67043989b53c67a72f4c4-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Thousand-Tailed Watcher",
-     "img": "b20e5644c33924a58e0497dd9f7db19723147003-744x1039.png"
+     "img": "b20e5644c33924a58e0497dd9f7db19723147003-744x1039.png",
+     "e": 7,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Zhonya's Hourglass",
-     "img": "dc38172c56f838b407fc9f170ba973da32d7cd4d-744x1039.png"
+     "img": "dc38172c56f838b407fc9f170ba973da32d7cd4d-744x1039.png",
+     "e": 2
     }
    ],
    "battlefields": [
@@ -2358,39 +2747,49 @@
     {
      "n": 2,
      "name": "Decree of Focus",
-     "img": "3f9a1b209cfd6097bac6fa9aec57531e300ef511-744x1039.png"
+     "img": "3f9a1b209cfd6097bac6fa9aec57531e300ef511-744x1039.png",
+     "e": 1
     },
     {
      "n": 1,
      "name": "Decree of Insight",
-     "img": "da019355562b207814be6aec55bccf415bd416df-744x1039.png"
+     "img": "da019355562b207814be6aec55bccf415bd416df-744x1039.png",
+     "e": 1
     },
     {
      "n": 1,
      "name": "Not So Fast",
-     "img": "e576fefdce72ad862a7e374bf8c0fd509f359da9-744x1039.png"
+     "img": "e576fefdce72ad862a7e374bf8c0fd509f359da9-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Pickpocket",
-     "img": "ebf54af997e53079e1a476feb0411d1791b20f7e-744x1039.png"
+     "img": "ebf54af997e53079e1a476feb0411d1791b20f7e-744x1039.png",
+     "e": 3
     },
     {
      "n": 2,
      "name": "Tomb-Raider Barbara",
      "img": "31d0c16ecaa0bd8522d13d6dd5d940be8111f118-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 4
     },
     {
      "n": 1,
      "name": "Unchecked Power",
-     "img": "c44cd1f6f41144c770ac79f10e5ae75f0c6d6435-744x1039.png"
+     "img": "c44cd1f6f41144c770ac79f10e5ae75f0c6d6435-744x1039.png",
+     "e": 7,
+     "p": 2
     },
     {
      "n": 1,
      "name": "Vilemaw",
      "img": "cb6dde0284f9ef84cbc9c0f07d2e7aac2fe6f919-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 8,
+     "p": 2
     }
    ],
    "id": "stuttgart-rc-11",
@@ -2421,80 +2820,100 @@
     {
      "n": 3,
      "name": "Blossoming Dreamroot",
-     "img": "5b819cc232389f3ef1438350d68c7801e181961c-744x1039.png"
+     "img": "5b819cc232389f3ef1438350d68c7801e181961c-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Brutalizer",
-     "img": "3a0de7eec3de501f79f33c09b43c7fe42721d10d-744x1039.png"
+     "img": "3a0de7eec3de501f79f33c09b43c7fe42721d10d-744x1039.png",
+     "e": 2
     },
     {
      "n": 1,
      "name": "Card Sharp",
-     "img": "8bfd5dc22473d439cd78d5a3cb23ed03de66953d-744x1039.png"
+     "img": "8bfd5dc22473d439cd78d5a3cb23ed03de66953d-744x1039.png",
+     "e": 3
     },
     {
      "n": 3,
      "name": "Charm",
-     "img": "62ae564505db8fcba70605eac2083ac2d4397b5a-744x1039.png"
+     "img": "62ae564505db8fcba70605eac2083ac2d4397b5a-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Cloth Armor",
      "img": "fe02bf01609ff2e6cc6fa8fbd578fd596ab5cb84-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 1
     },
     {
      "n": 3,
      "name": "Defy",
-     "img": "4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png"
+     "img": "4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Discipline",
      "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 2
     },
     {
      "n": 3,
      "name": "Mask of Foresight",
-     "img": "03824709acbb4151d13b083a842c4702a3e61221-744x1039.png"
+     "img": "03824709acbb4151d13b083a842c4702a3e61221-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Patched Porobot",
      "img": "7667d7e0c902782c38221e9326d1bb98181ec17f-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 2
     },
     {
      "n": 3,
      "name": "Pit Crew",
-     "img": "8023223b55adc44bafe1f8c5f305d3dde6f6d114-744x1039.png"
+     "img": "8023223b55adc44bafe1f8c5f305d3dde6f6d114-744x1039.png",
+     "e": 3
     },
     {
      "n": 3,
      "name": "Scuttle Crab",
-     "img": "8c9a251b2deb21716fba0ac83c6aac96563fa19d-744x1039.png"
+     "img": "8c9a251b2deb21716fba0ac83c6aac96563fa19d-744x1039.png",
+     "e": 2
     },
     {
      "n": 1,
      "name": "Singularity",
-     "img": "792edce1a64d4a92740aa3fa240e21e161513944-744x1039.png"
+     "img": "792edce1a64d4a92740aa3fa240e21e161513944-744x1039.png",
+     "e": 6,
+     "p": 2
     },
     {
      "n": 2,
      "name": "Sprite Burst",
-     "img": "4427ceffae1c3e7b012167461ce7c080bb2c1fe4-744x1039.png"
+     "img": "4427ceffae1c3e7b012167461ce7c080bb2c1fe4-744x1039.png",
+     "e": 5
     },
     {
      "n": 3,
      "name": "Sprite Fountain",
-     "img": "fcb3ea3e8f829b8dc845fbf49080552d635bb47b-744x1039.png"
+     "img": "fcb3ea3e8f829b8dc845fbf49080552d635bb47b-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Sterak's Gage",
-     "img": "df16e6b668fc6771ff657512deba1bf48363e23a-744x1039.png"
+     "img": "df16e6b668fc6771ff657512deba1bf48363e23a-744x1039.png",
+     "e": 3,
+     "p": 2
     }
    ],
    "battlefields": [
@@ -2535,38 +2954,48 @@
     {
      "n": 1,
      "name": "Card Sharp",
-     "img": "8bfd5dc22473d439cd78d5a3cb23ed03de66953d-744x1039.png"
+     "img": "8bfd5dc22473d439cd78d5a3cb23ed03de66953d-744x1039.png",
+     "e": 3
     },
     {
      "n": 2,
      "name": "Decree of Focus",
-     "img": "3f9a1b209cfd6097bac6fa9aec57531e300ef511-744x1039.png"
+     "img": "3f9a1b209cfd6097bac6fa9aec57531e300ef511-744x1039.png",
+     "e": 1
     },
     {
      "n": 2,
      "name": "Decree of Insight",
-     "img": "da019355562b207814be6aec55bccf415bd416df-744x1039.png"
+     "img": "da019355562b207814be6aec55bccf415bd416df-744x1039.png",
+     "e": 1
     },
     {
      "n": 2,
      "name": "Disarming Rake",
-     "img": "523732db17d8cf3c7c55f57c5dfb397b73e2b116-744x1039.png"
+     "img": "523732db17d8cf3c7c55f57c5dfb397b73e2b116-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Hush",
      "img": "b9c1b9441e42639805b715466938ccd26b89892d-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 1,
+     "p": 2
     },
     {
      "n": 1,
      "name": "Not So Fast",
-     "img": "e576fefdce72ad862a7e374bf8c0fd509f359da9-744x1039.png"
+     "img": "e576fefdce72ad862a7e374bf8c0fd509f359da9-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Twilight Shroud",
-     "img": "0bd93298503d6b1b2f6faf7e97ab494e6e26db76-744x1039.png"
+     "img": "0bd93298503d6b1b2f6faf7e97ab494e6e26db76-744x1039.png",
+     "e": 1
     }
    ],
    "id": "stuttgart-rc-10",
@@ -2597,98 +3026,123 @@
     {
      "n": 3,
      "name": "Astral Heron",
-     "img": "b1ce87efc9a1a7e2438c53e034a7f92caaa67ed6-744x1039.png"
+     "img": "b1ce87efc9a1a7e2438c53e034a7f92caaa67ed6-744x1039.png",
+     "e": 7
     },
     {
      "n": 2,
      "name": "Back Off",
-     "img": "a0e7f7fa55ae618f94fe48920f92406ddd7e3512-744x1039.png"
+     "img": "a0e7f7fa55ae618f94fe48920f92406ddd7e3512-744x1039.png",
+     "e": 3
     },
     {
      "n": 2,
      "name": "Battle Preparations",
-     "img": "9422caf2fcd4cfb346cf0dce48245ef13a77180f-744x1039.png"
+     "img": "9422caf2fcd4cfb346cf0dce48245ef13a77180f-744x1039.png",
+     "e": 2
     },
     {
      "n": 1,
      "name": "Blitzcrank, Impassive",
      "img": "654dcc4aef0a0b5a0c6e928d7aae397a52c3ab17-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 5,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Charm",
-     "img": "62ae564505db8fcba70605eac2083ac2d4397b5a-744x1039.png"
+     "img": "62ae564505db8fcba70605eac2083ac2d4397b5a-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Defy",
-     "img": "4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png"
+     "img": "4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Discipline",
      "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 2
     },
     {
      "n": 1,
      "name": "Emperor's Divide",
-     "img": "80f367f06549d597c7b5a77be73eb647eab34f59-744x1039.png"
+     "img": "80f367f06549d597c7b5a77be73eb647eab34f59-744x1039.png",
+     "e": 2
     },
     {
      "n": 2,
      "name": "Falling Star",
-     "img": "9cf2d2e59e1bf839cdf5c2a77e95f5d1e871788f-744x1039.png"
+     "img": "9cf2d2e59e1bf839cdf5c2a77e95f5d1e871788f-744x1039.png",
+     "e": 2,
+     "p": 2
     },
     {
      "n": 3,
      "name": "Kai'Sa, Survivor",
      "img": "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png",
-     "versions": 3
+     "versions": 3,
+     "e": 4
     },
     {
      "n": 2,
      "name": "Long Sword",
      "img": "48d798bf93afd1ef139dcafc6cd8705742b93169-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 2,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Mischievous Marai",
-     "img": "fb2e82cca7aa93c857ed1fe54de7344016779520-744x1039.png"
+     "img": "fb2e82cca7aa93c857ed1fe54de7344016779520-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Mournful Witness",
-     "img": "2f31651fc37a3e8bc562d0a361c509c0998d82c8-744x1039.png"
+     "img": "2f31651fc37a3e8bc562d0a361c509c0998d82c8-744x1039.png",
+     "e": 2
     },
     {
      "n": 1,
      "name": "Not So Fast",
-     "img": "e576fefdce72ad862a7e374bf8c0fd509f359da9-744x1039.png"
+     "img": "e576fefdce72ad862a7e374bf8c0fd509f359da9-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Shuriken Flip",
-     "img": "bac1ecff92d022e99a3696ad00d020530a1a09e7-744x1039.png"
+     "img": "bac1ecff92d022e99a3696ad00d020530a1a09e7-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Stellacorn Herder",
      "img": "1e7960a35d45dd55e934260ea23307853aa5afd4-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 4
     },
     {
      "n": 1,
      "name": "Tomb-Raider Barbara",
      "img": "31d0c16ecaa0bd8522d13d6dd5d940be8111f118-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 4
     },
     {
      "n": 3,
      "name": "Zhonya's Hourglass",
-     "img": "dc38172c56f838b407fc9f170ba973da32d7cd4d-744x1039.png"
+     "img": "dc38172c56f838b407fc9f170ba973da32d7cd4d-744x1039.png",
+     "e": 2
     }
    ],
    "battlefields": [
@@ -2731,44 +3185,57 @@
      "n": 1,
      "name": "Akali, Silent",
      "img": "f1a4d73853194a3dde02c51b083d197af89d2bda-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 4,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Decree of Focus",
-     "img": "3f9a1b209cfd6097bac6fa9aec57531e300ef511-744x1039.png"
+     "img": "3f9a1b209cfd6097bac6fa9aec57531e300ef511-744x1039.png",
+     "e": 1
     },
     {
      "n": 1,
      "name": "Decree of Rage",
-     "img": "320d9f52a4f22fa3405bb9da82c4d02451d7c133-744x1039.png"
+     "img": "320d9f52a4f22fa3405bb9da82c4d02451d7c133-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Irelia, Fervent",
      "img": "fe05fa55781f8036f8bfc9c10bba94326a0c8cc9-744x1039.png",
-     "versions": 5
+     "versions": 5,
+     "e": 5
     },
     {
      "n": 1,
      "name": "Janna, Savior",
-     "img": "191f04059bbfd69dfe63d36010586597bb3549b2-744x1039.png"
+     "img": "191f04059bbfd69dfe63d36010586597bb3549b2-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Jhin, Murderous Artist",
      "img": "8da724a842cf61cb24c3c02dd99adc93a9222e06-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 4,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Minotaur Reckoner",
-     "img": "77bb46cd667e59f26310797ac99686f3a4d19af5-744x1039.png"
+     "img": "77bb46cd667e59f26310797ac99686f3a4d19af5-744x1039.png",
+     "e": 5
     },
     {
      "n": 1,
      "name": "Not So Fast",
-     "img": "e576fefdce72ad862a7e374bf8c0fd509f359da9-744x1039.png"
+     "img": "e576fefdce72ad862a7e374bf8c0fd509f359da9-744x1039.png",
+     "e": 2,
+     "p": 1
     }
    ],
    "id": "stuttgart-rc-9",
@@ -2799,90 +3266,112 @@
     {
      "n": 1,
      "name": "Elnuk Herd",
-     "img": "1799cd4c46fcf0243b4022de2d427b15e67a15ad-744x1039.png"
+     "img": "1799cd4c46fcf0243b4022de2d427b15e67a15ad-744x1039.png",
+     "e": 6
     },
     {
      "n": 1,
      "name": "Ferrous Forerunner",
-     "img": "b2873a352c0158a677255894cec458d1c17709f7-744x1039.png"
+     "img": "b2873a352c0158a677255894cec458d1c17709f7-744x1039.png",
+     "e": 6,
+     "p": 1
     },
     {
      "n": 3,
      "name": "First Mate",
-     "img": "85e2b436ea482d53563cc5fa955f2a867ee6c32f-744x1039.png"
+     "img": "85e2b436ea482d53563cc5fa955f2a867ee6c32f-744x1039.png",
+     "e": 3
     },
     {
      "n": 3,
      "name": "Grim Apothecary",
-     "img": "af548bbfc856e306c5feefb34eb6bd9a4e442904-744x1039.png"
+     "img": "af548bbfc856e306c5feefb34eb6bd9a4e442904-744x1039.png",
+     "e": 3
     },
     {
      "n": 3,
      "name": "Inferna",
-     "img": "5db9d66fc22887e8686a13ffdfe480106cbd3b35-744x1039.png"
+     "img": "5db9d66fc22887e8686a13ffdfe480106cbd3b35-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Irresistible Faefolk",
-     "img": "6834e4b00a22dd6d7476d36884b43cf59b60c611-744x1039.png"
+     "img": "6834e4b00a22dd6d7476d36884b43cf59b60c611-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Kai'Sa, Survivor",
      "img": "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png",
-     "versions": 3
+     "versions": 3,
+     "e": 4
     },
     {
      "n": 3,
      "name": "Kinkou Initiate",
-     "img": "358c56479ff4a02df622827092265fe4e8373fc2-744x1039.png"
+     "img": "358c56479ff4a02df622827092265fe4e8373fc2-744x1039.png",
+     "e": 3
     },
     {
      "n": 2,
      "name": "Nidalee, Cat Form",
-     "img": "0e51e39dfe4f922b2c8c9bff785d170350e9b803-744x1039.png"
+     "img": "0e51e39dfe4f922b2c8c9bff785d170350e9b803-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Noxus Hopeful",
-     "img": "c3bb6f4cb58feeb50e396d12ec9865c5434025af-744x1039.png"
+     "img": "c3bb6f4cb58feeb50e396d12ec9865c5434025af-744x1039.png",
+     "e": 4
     },
     {
      "n": 1,
      "name": "Pakaa Cub",
      "img": "156a66d7d44165367cc5a470fb35c86f337f9429-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 3
     },
     {
      "n": 3,
      "name": "Pit Rookie",
-     "img": "ec19eeaee85c7e5669387a3f6ccb7718f5a0f570-744x1039.png"
+     "img": "ec19eeaee85c7e5669387a3f6ccb7718f5a0f570-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Punch First",
-     "img": "d124efad90ff61d4ac29ee69fe71e48a7cd6ece2-744x1039.png"
+     "img": "d124efad90ff61d4ac29ee69fe71e48a7cd6ece2-744x1039.png",
+     "e": 1,
+     "p": 2
     },
     {
      "n": 1,
      "name": "Pyke, Dockside Butcher",
      "img": "e0ce05148d7368070bcc8c0a43f66ece0834653a-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 3
     },
     {
      "n": 2,
      "name": "Rampage",
-     "img": "3c85ae2c6bd5b2644651564fad0f86ad19c5709a-744x1039.png"
+     "img": "3c85ae2c6bd5b2644651564fad0f86ad19c5709a-744x1039.png",
+     "e": 3
     },
     {
      "n": 2,
      "name": "Sabotage",
-     "img": "70f186b85fd224ee23dcf64957f0fab835d28040-744x1039.png"
+     "img": "70f186b85fd224ee23dcf64957f0fab835d28040-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Thrill of the Hunt",
-     "img": "2753c2b3ea4fd55e5225a4451a29736b5c3434a8-744x1039.png"
+     "img": "2753c2b3ea4fd55e5225a4451a29736b5c3434a8-744x1039.png",
+     "e": 2,
+     "p": 1
     }
    ],
    "battlefields": [
@@ -2923,38 +3412,47 @@
     {
      "n": 1,
      "name": "Brittle Steel",
-     "img": "2264ab788558ec69b1b6ed3e03ce69a3f63bdbb7-744x1039.png"
+     "img": "2264ab788558ec69b1b6ed3e03ce69a3f63bdbb7-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Brynhir Thundersong",
-     "img": "44e805aa0f2928acf1156eef692403df319b333a-744x1039.png"
+     "img": "44e805aa0f2928acf1156eef692403df319b333a-744x1039.png",
+     "e": 6
     },
     {
      "n": 3,
      "name": "Decree of Strength",
-     "img": "12106889f9f76914421f38e8958a248462637a22-744x1039.png"
+     "img": "12106889f9f76914421f38e8958a248462637a22-744x1039.png",
+     "e": 1
     },
     {
      "n": 2,
      "name": "Ferrous Forerunner",
-     "img": "b2873a352c0158a677255894cec458d1c17709f7-744x1039.png"
+     "img": "b2873a352c0158a677255894cec458d1c17709f7-744x1039.png",
+     "e": 6,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Noxian Demolitionist",
-     "img": "a8c9a1b0eefc89106aa154ce3958c82d86e70940-744x1039.png"
+     "img": "a8c9a1b0eefc89106aa154ce3958c82d86e70940-744x1039.png",
+     "e": 2
     },
     {
      "n": 1,
      "name": "Pyke, Dockside Butcher",
      "img": "e0ce05148d7368070bcc8c0a43f66ece0834653a-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 3
     },
     {
      "n": 1,
      "name": "Rampage",
-     "img": "3c85ae2c6bd5b2644651564fad0f86ad19c5709a-744x1039.png"
+     "img": "3c85ae2c6bd5b2644651564fad0f86ad19c5709a-744x1039.png",
+     "e": 3
     }
    ],
    "id": "stuttgart-rc-8",
@@ -2985,113 +3483,141 @@
     {
      "n": 1,
      "name": "An Offer You Can't Refuse",
-     "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png"
+     "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png",
+     "e": 2
     },
     {
      "n": 1,
      "name": "Bedeviling Stranger",
      "img": "d112a706fe957e5cea58ea1e4366ac02e3ba292b-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 2
     },
     {
      "n": 1,
      "name": "Edge of Night",
      "img": "b3e385162bf3566618bb58b7a866eef846beefba-744x1039.png",
-     "versions": 3
+     "versions": 3,
+     "e": 3
     },
     {
      "n": 1,
      "name": "Evelynn, Entrancing",
-     "img": "1cea41a2b9c3de59a1c95ceacc59950be1d01907-744x1039.png"
+     "img": "1cea41a2b9c3de59a1c95ceacc59950be1d01907-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Fizz, Trickster",
-     "img": "6d1c6615fb6ef5fb520a35b2ce76f8feee9167dc-744x1039.png"
+     "img": "6d1c6615fb6ef5fb520a35b2ce76f8feee9167dc-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Grim Resolve",
-     "img": "4705a4ef2589f2a82021f1b70dcdb7e289a88fdf-744x1039.png"
+     "img": "4705a4ef2589f2a82021f1b70dcdb7e289a88fdf-744x1039.png",
+     "e": 2
     },
     {
      "n": 2,
      "name": "Gust",
-     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png"
+     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png",
+     "e": 1
     },
     {
      "n": 3,
      "name": "Irresistible Faefolk",
-     "img": "6834e4b00a22dd6d7476d36884b43cf59b60c611-744x1039.png"
+     "img": "6834e4b00a22dd6d7476d36884b43cf59b60c611-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Punch First",
-     "img": "d124efad90ff61d4ac29ee69fe71e48a7cd6ece2-744x1039.png"
+     "img": "d124efad90ff61d4ac29ee69fe71e48a7cd6ece2-744x1039.png",
+     "e": 1,
+     "p": 2
     },
     {
      "n": 2,
      "name": "Rampage",
-     "img": "3c85ae2c6bd5b2644651564fad0f86ad19c5709a-744x1039.png"
+     "img": "3c85ae2c6bd5b2644651564fad0f86ad19c5709a-744x1039.png",
+     "e": 3
     },
     {
      "n": 3,
      "name": "Reckless Innovator",
      "img": "b7ff5684309bcd346e6b3534e0d1f38ec1a38726-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 3
     },
     {
      "n": 2,
      "name": "Rengar, Trophy Hunter",
      "img": "8e159fd8aa9bb349e32bda6a10b0178cc28ca8dd-744x1039.png",
-     "versions": 5
+     "versions": 5,
+     "e": 5,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Sabotage",
-     "img": "70f186b85fd224ee23dcf64957f0fab835d28040-744x1039.png"
+     "img": "70f186b85fd224ee23dcf64957f0fab835d28040-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Shadow Order Disciple",
-     "img": "f85fb8b46a29360f9850826df11202ff8221fec8-744x1039.png"
+     "img": "f85fb8b46a29360f9850826df11202ff8221fec8-744x1039.png",
+     "e": 2
     },
     {
      "n": 2,
      "name": "Star-Crossed",
-     "img": "0bfa45e6e86dfc256de0163f96273b761e9592fb-744x1039.png"
+     "img": "0bfa45e6e86dfc256de0163f96273b761e9592fb-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Switcheroo",
-     "img": "a4338f495feff5eee46d5349b5fded5e35e76176-744x1039.png"
+     "img": "a4338f495feff5eee46d5349b5fded5e35e76176-744x1039.png",
+     "e": 2,
+     "p": 2
     },
     {
      "n": 1,
      "name": "Tail-Cloaked Matriarch",
-     "img": "91a04e2131245c81c2eac486e63925592b0e253a-744x1039.png"
+     "img": "91a04e2131245c81c2eac486e63925592b0e253a-744x1039.png",
+     "e": 4
     },
     {
      "n": 1,
      "name": "Traveling Merchant",
-     "img": "b7dbebe2bf5691391c8e4146e478b8bd2ac40aef-744x1039.png"
+     "img": "b7dbebe2bf5691391c8e4146e478b8bd2ac40aef-744x1039.png",
+     "e": 2
     },
     {
      "n": 2,
      "name": "Vex, Apathetic",
      "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 4
     },
     {
      "n": 3,
      "name": "Void Assault",
-     "img": "0b79108a9492fb34866cc63815b57bfab8a5aeae-744x1039.png"
+     "img": "0b79108a9492fb34866cc63815b57bfab8a5aeae-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Zed, Without a Sound",
      "img": "be97ca6a33e25b85a04ec1b3a163b31f141776cf-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 5
     }
    ],
    "battlefields": [
@@ -3133,37 +3659,47 @@
     {
      "n": 1,
      "name": "An Offer You Can't Refuse",
-     "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png"
+     "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png",
+     "e": 2
     },
     {
      "n": 2,
      "name": "Decree of Strength",
-     "img": "12106889f9f76914421f38e8958a248462637a22-744x1039.png"
+     "img": "12106889f9f76914421f38e8958a248462637a22-744x1039.png",
+     "e": 1
     },
     {
      "n": 1,
      "name": "Rampage",
-     "img": "3c85ae2c6bd5b2644651564fad0f86ad19c5709a-744x1039.png"
+     "img": "3c85ae2c6bd5b2644651564fad0f86ad19c5709a-744x1039.png",
+     "e": 3
     },
     {
      "n": 2,
      "name": "Ravenbloom Prefect",
-     "img": "57ecb26880ea084ea16b785c9a563ff298ee6a42-744x1039.png"
+     "img": "57ecb26880ea084ea16b785c9a563ff298ee6a42-744x1039.png",
+     "e": 3
     },
     {
      "n": 2,
      "name": "Sabotage",
-     "img": "70f186b85fd224ee23dcf64957f0fab835d28040-744x1039.png"
+     "img": "70f186b85fd224ee23dcf64957f0fab835d28040-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Switcheroo",
-     "img": "a4338f495feff5eee46d5349b5fded5e35e76176-744x1039.png"
+     "img": "a4338f495feff5eee46d5349b5fded5e35e76176-744x1039.png",
+     "e": 2,
+     "p": 2
     },
     {
      "n": 1,
      "name": "Unyielding Spirit",
-     "img": "9afea96ec04ce0c2ee76c4affbf4e6df470e7647-744x1039.png"
+     "img": "9afea96ec04ce0c2ee76c4affbf4e6df470e7647-744x1039.png",
+     "e": 1,
+     "p": 1
     }
    ],
    "id": "stuttgart-rc-7",
@@ -3194,90 +3730,113 @@
     {
      "n": 1,
      "name": "Back Off",
-     "img": "a0e7f7fa55ae618f94fe48920f92406ddd7e3512-744x1039.png"
+     "img": "a0e7f7fa55ae618f94fe48920f92406ddd7e3512-744x1039.png",
+     "e": 3
     },
     {
      "n": 3,
      "name": "Battle Preparations",
-     "img": "9422caf2fcd4cfb346cf0dce48245ef13a77180f-744x1039.png"
+     "img": "9422caf2fcd4cfb346cf0dce48245ef13a77180f-744x1039.png",
+     "e": 2
     },
     {
      "n": 1,
      "name": "Blastcone Fae",
-     "img": "fac53b2216490c99ad7ce11dc5e663a692d6c104-744x1039.png"
+     "img": "fac53b2216490c99ad7ce11dc5e663a692d6c104-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Brutalizer",
-     "img": "3a0de7eec3de501f79f33c09b43c7fe42721d10d-744x1039.png"
+     "img": "3a0de7eec3de501f79f33c09b43c7fe42721d10d-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Charm",
-     "img": "62ae564505db8fcba70605eac2083ac2d4397b5a-744x1039.png"
+     "img": "62ae564505db8fcba70605eac2083ac2d4397b5a-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Defy",
-     "img": "4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png"
+     "img": "4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Disarming Rake",
-     "img": "523732db17d8cf3c7c55f57c5dfb397b73e2b116-744x1039.png"
+     "img": "523732db17d8cf3c7c55f57c5dfb397b73e2b116-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Discipline",
      "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 2
     },
     {
      "n": 2,
      "name": "En Garde",
-     "img": "03c0ec7eaa5957a62869dad2a0ce40913fc874a9-744x1039.png"
+     "img": "03c0ec7eaa5957a62869dad2a0ce40913fc874a9-744x1039.png",
+     "e": 1
     },
     {
      "n": 1,
      "name": "Lonely Poro",
      "img": "f5ab933035b7a6d6bb1d35c10c13f58c7fbf3398-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 2
     },
     {
      "n": 3,
      "name": "Mask of Foresight",
-     "img": "03824709acbb4151d13b083a842c4702a3e61221-744x1039.png"
+     "img": "03824709acbb4151d13b083a842c4702a3e61221-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Ravenbloom Student",
      "img": "b98b1ff793b6eb263957258742cc83d50fda6537-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 2
     },
     {
      "n": 3,
      "name": "Smoke and Mirrors",
-     "img": "38886634ee8646707d9c26020f977f14c934a4c0-744x1039.png"
+     "img": "38886634ee8646707d9c26020f977f14c934a4c0-744x1039.png",
+     "e": 2
     },
     {
      "n": 1,
      "name": "Smoke Screen",
-     "img": "06c34457afd09b828ee0b2862ed51eb31004d888-744x1039.png"
+     "img": "06c34457afd09b828ee0b2862ed51eb31004d888-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Sprite Burst",
-     "img": "4427ceffae1c3e7b012167461ce7c080bb2c1fe4-744x1039.png"
+     "img": "4427ceffae1c3e7b012167461ce7c080bb2c1fe4-744x1039.png",
+     "e": 5
     },
     {
      "n": 3,
      "name": "Sprite Fountain",
-     "img": "fcb3ea3e8f829b8dc845fbf49080552d635bb47b-744x1039.png"
+     "img": "fcb3ea3e8f829b8dc845fbf49080552d635bb47b-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Stupefy",
-     "img": "837a5976192bbf8bdb4086429802167548ecc119-744x1039.png"
+     "img": "837a5976192bbf8bdb4086429802167548ecc119-744x1039.png",
+     "e": 1
     }
    ],
    "battlefields": [
@@ -3319,43 +3878,55 @@
      "n": 1,
      "name": "Akali, Silent",
      "img": "f1a4d73853194a3dde02c51b083d197af89d2bda-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 4,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Decree of Insight",
-     "img": "da019355562b207814be6aec55bccf415bd416df-744x1039.png"
+     "img": "da019355562b207814be6aec55bccf415bd416df-744x1039.png",
+     "e": 1
     },
     {
      "n": 2,
      "name": "Disarming Rake",
-     "img": "523732db17d8cf3c7c55f57c5dfb397b73e2b116-744x1039.png"
+     "img": "523732db17d8cf3c7c55f57c5dfb397b73e2b116-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Not So Fast",
-     "img": "e576fefdce72ad862a7e374bf8c0fd509f359da9-744x1039.png"
+     "img": "e576fefdce72ad862a7e374bf8c0fd509f359da9-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Pickpocket",
-     "img": "ebf54af997e53079e1a476feb0411d1791b20f7e-744x1039.png"
+     "img": "ebf54af997e53079e1a476feb0411d1791b20f7e-744x1039.png",
+     "e": 3
     },
     {
      "n": 1,
      "name": "Stalwart Poro",
      "img": "c4a5d7178e783c3975749271b6df333a82a2328a-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 2
     },
     {
      "n": 1,
      "name": "Twilight Shroud",
-     "img": "0bd93298503d6b1b2f6faf7e97ab494e6e26db76-744x1039.png"
+     "img": "0bd93298503d6b1b2f6faf7e97ab494e6e26db76-744x1039.png",
+     "e": 1
     },
     {
      "n": 1,
      "name": "Unchecked Power",
-     "img": "c44cd1f6f41144c770ac79f10e5ae75f0c6d6435-744x1039.png"
+     "img": "c44cd1f6f41144c770ac79f10e5ae75f0c6d6435-744x1039.png",
+     "e": 7,
+     "p": 2
     }
    ],
    "id": "stuttgart-rc-6",
@@ -3386,92 +3957,116 @@
     {
      "n": 3,
      "name": "Brutalizer",
-     "img": "3a0de7eec3de501f79f33c09b43c7fe42721d10d-744x1039.png"
+     "img": "3a0de7eec3de501f79f33c09b43c7fe42721d10d-744x1039.png",
+     "e": 2
     },
     {
      "n": 2,
      "name": "Charm",
-     "img": "62ae564505db8fcba70605eac2083ac2d4397b5a-744x1039.png"
+     "img": "62ae564505db8fcba70605eac2083ac2d4397b5a-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Clockwork Keeper",
-     "img": "417e606418349bb25d4b07d460fa043ad85f2778-744x1039.png"
+     "img": "417e606418349bb25d4b07d460fa043ad85f2778-744x1039.png",
+     "e": 2
     },
     {
      "n": 1,
      "name": "Cloth Armor",
      "img": "fe02bf01609ff2e6cc6fa8fbd578fd596ab5cb84-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 1
     },
     {
      "n": 2,
      "name": "Defy",
-     "img": "4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png"
+     "img": "4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Guardian Angel",
      "img": "d09a797345659a1853d6d12910cf3c634990ea0c-744x1039.png",
-     "versions": 3
+     "versions": 3,
+     "e": 2
     },
     {
      "n": 1,
      "name": "Mask of Foresight",
-     "img": "03824709acbb4151d13b083a842c4702a3e61221-744x1039.png"
+     "img": "03824709acbb4151d13b083a842c4702a3e61221-744x1039.png",
+     "e": 2
     },
     {
      "n": 1,
      "name": "Not So Fast",
-     "img": "e576fefdce72ad862a7e374bf8c0fd509f359da9-744x1039.png"
+     "img": "e576fefdce72ad862a7e374bf8c0fd509f359da9-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Orianna, Exquisite",
      "img": "3e608c51698b6fb0cc6a00335dbd1bca84f57c73-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 3
     },
     {
      "n": 3,
      "name": "Patched Porobot",
      "img": "7667d7e0c902782c38221e9326d1bb98181ec17f-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 2
     },
     {
      "n": 3,
      "name": "Pit Crew",
-     "img": "8023223b55adc44bafe1f8c5f305d3dde6f6d114-744x1039.png"
+     "img": "8023223b55adc44bafe1f8c5f305d3dde6f6d114-744x1039.png",
+     "e": 3
     },
     {
      "n": 3,
      "name": "Poro Snax",
-     "img": "8caaa64513b5ba57d676c7b2b9ee64af61711539-744x1039.png"
+     "img": "8caaa64513b5ba57d676c7b2b9ee64af61711539-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Scuttle Crab",
-     "img": "8c9a251b2deb21716fba0ac83c6aac96563fa19d-744x1039.png"
+     "img": "8c9a251b2deb21716fba0ac83c6aac96563fa19d-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Seal of Focus",
      "img": "288c300c4e4cb10ecfe6c3cbb543d0636b306852-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 0,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Sprite Fountain",
-     "img": "fcb3ea3e8f829b8dc845fbf49080552d635bb47b-744x1039.png"
+     "img": "fcb3ea3e8f829b8dc845fbf49080552d635bb47b-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Sterak's Gage",
-     "img": "df16e6b668fc6771ff657512deba1bf48363e23a-744x1039.png"
+     "img": "df16e6b668fc6771ff657512deba1bf48363e23a-744x1039.png",
+     "e": 3,
+     "p": 2
     },
     {
      "n": 2,
      "name": "Twilight Shroud",
-     "img": "0bd93298503d6b1b2f6faf7e97ab494e6e26db76-744x1039.png"
+     "img": "0bd93298503d6b1b2f6faf7e97ab494e6e26db76-744x1039.png",
+     "e": 1
     }
    ],
    "battlefields": [
@@ -3512,33 +4107,44 @@
     {
      "n": 2,
      "name": "Aspiring Engineer",
-     "img": "5d61995ae384bcee56838beb0eb6d83bf5faefad-744x1039.png"
+     "img": "5d61995ae384bcee56838beb0eb6d83bf5faefad-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Charm",
-     "img": "62ae564505db8fcba70605eac2083ac2d4397b5a-744x1039.png"
+     "img": "62ae564505db8fcba70605eac2083ac2d4397b5a-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Decree of Focus",
-     "img": "3f9a1b209cfd6097bac6fa9aec57531e300ef511-744x1039.png"
+     "img": "3f9a1b209cfd6097bac6fa9aec57531e300ef511-744x1039.png",
+     "e": 1
     },
     {
      "n": 1,
      "name": "Defy",
-     "img": "4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png"
+     "img": "4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Disarming Rake",
-     "img": "523732db17d8cf3c7c55f57c5dfb397b73e2b116-744x1039.png"
+     "img": "523732db17d8cf3c7c55f57c5dfb397b73e2b116-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Hush",
      "img": "b9c1b9441e42639805b715466938ccd26b89892d-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 1,
+     "p": 2
     }
    ],
    "id": "stuttgart-rc-5",
@@ -3569,82 +4175,106 @@
     {
      "n": 3,
      "name": "Baited Hook",
-     "img": "7b4e6a1e32878a7d5fe4e40869c83e47ea08de7c-744x1039.png"
+     "img": "7b4e6a1e32878a7d5fe4e40869c83e47ea08de7c-744x1039.png",
+     "e": 3
     },
     {
      "n": 3,
      "name": "Bilgewater Tracker",
-     "img": "b660759a6bcb9c7ca41ea969cf11463259e284c9-744x1039.png"
+     "img": "b660759a6bcb9c7ca41ea969cf11463259e284c9-744x1039.png",
+     "e": 3
     },
     {
      "n": 2,
      "name": "Carrion Dredger",
-     "img": "84d8b6d7a9cab2b78a465a8e0caf597f3ef5a175-744x1039.png"
+     "img": "84d8b6d7a9cab2b78a465a8e0caf597f3ef5a175-744x1039.png",
+     "e": 2
     },
     {
      "n": 1,
      "name": "Endless Riches",
-     "img": "e2c33bf55162086acd458775a5db3d976f137b61-744x1039.png"
+     "img": "e2c33bf55162086acd458775a5db3d976f137b61-744x1039.png",
+     "e": 5,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Glasc Mixologist",
-     "img": "e7422fee71796aa61f8d9691d07654b901fc20f2-744x1039.png"
+     "img": "e7422fee71796aa61f8d9691d07654b901fc20f2-744x1039.png",
+     "e": 5,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Honest Broker",
-     "img": "b3cc9bb93888f6f276f674baa16a0e53c724ae99-744x1039.png"
+     "img": "b3cc9bb93888f6f276f674baa16a0e53c724ae99-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Imperial Decree",
-     "img": "fc6ab617f1ce20c82ed76dc6446d42d416c08b34-744x1039.png"
+     "img": "fc6ab617f1ce20c82ed76dc6446d42d416c08b34-744x1039.png",
+     "e": 5,
+     "p": 2
     },
     {
      "n": 2,
      "name": "Kai'Sa, Survivor",
      "img": "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png",
-     "versions": 3
+     "versions": 3,
+     "e": 4
     },
     {
      "n": 1,
      "name": "Long Sword",
      "img": "48d798bf93afd1ef139dcafc6cd8705742b93169-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 2,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Realm of Death",
-     "img": "fd3b4c6939b6a80b33956da7e3a9102eba9c32a8-744x1040.png"
+     "img": "fd3b4c6939b6a80b33956da7e3a9102eba9c32a8-744x1040.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Seal of Unity",
      "img": "e6fbd41d69bc0d235ea7993d2e9fa74e75e17dff-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 0,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Spectral Matron",
-     "img": "c8aebd03c8722d485ebfc38774488778c756ff5c-744x1039.png"
+     "img": "c8aebd03c8722d485ebfc38774488778c756ff5c-744x1039.png",
+     "e": 4,
+     "p": 2
     },
     {
      "n": 3,
      "name": "Trifarian Captain",
-     "img": "914ced10400826a878ed5cf7294207a4e7b542b1-744x1039.png"
+     "img": "914ced10400826a878ed5cf7294207a4e7b542b1-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Vanguard Captain",
      "img": "f0c9ddb2af7a0d4991938cf1e3058eb0f5d2e357-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 3,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Xin Zhao, Vigilant",
      "img": "ec694ac53a49fd4419434cb144daaaf0f38da574-744x1039.png",
-     "versions": 4
+     "versions": 4,
+     "e": 3,
+     "p": 1
     }
    ],
    "battlefields": [
@@ -3687,33 +4317,44 @@
      "n": 2,
      "name": "Ashe, Focused",
      "img": "ebc033772f2005b7f39ba87ba9ea35f43df0da7a-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 5,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Brynhir Thundersong",
-     "img": "44e805aa0f2928acf1156eef692403df319b333a-744x1039.png"
+     "img": "44e805aa0f2928acf1156eef692403df319b333a-744x1039.png",
+     "e": 6
     },
     {
      "n": 2,
      "name": "Decree of Rage",
-     "img": "320d9f52a4f22fa3405bb9da82c4d02451d7c133-744x1039.png"
+     "img": "320d9f52a4f22fa3405bb9da82c4d02451d7c133-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Decree of Unity",
-     "img": "220161ac48f1307e4d74c372d549fea18829a86b-744x1039.png"
+     "img": "220161ac48f1307e4d74c372d549fea18829a86b-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Salvage",
-     "img": "9bdbac358e7c9415c1354b6d1f6888dcf9c5519b-744x1039.png"
+     "img": "9bdbac358e7c9415c1354b6d1f6888dcf9c5519b-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Vi, Peacekeeper",
      "img": "51610bbdecd77b15f58b9a968611e536ebdf445e-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 5,
+     "p": 1
     }
    ],
    "id": "stuttgart-rc-4",
@@ -3744,123 +4385,154 @@
     {
      "n": 1,
      "name": "An Offer You Can't Refuse",
-     "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png"
+     "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Astral Heron",
-     "img": "b1ce87efc9a1a7e2438c53e034a7f92caaa67ed6-744x1039.png"
+     "img": "b1ce87efc9a1a7e2438c53e034a7f92caaa67ed6-744x1039.png",
+     "e": 7
     },
     {
      "n": 1,
      "name": "Back Off",
-     "img": "a0e7f7fa55ae618f94fe48920f92406ddd7e3512-744x1039.png"
+     "img": "a0e7f7fa55ae618f94fe48920f92406ddd7e3512-744x1039.png",
+     "e": 3
     },
     {
      "n": 1,
      "name": "Baron Nashor",
      "img": "59946969e8d21869c3ffe801a3ffbdd8165a873f-744x1039.png",
-     "versions": 3
+     "versions": 3,
+     "e": 10,
+     "p": 3
     },
     {
      "n": 2,
      "name": "Bedeviling Stranger",
      "img": "d112a706fe957e5cea58ea1e4366ac02e3ba292b-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 2
     },
     {
      "n": 1,
      "name": "Blitzcrank, Impassive",
      "img": "654dcc4aef0a0b5a0c6e928d7aae397a52c3ab17-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 5,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Boots of Swiftness",
-     "img": "a8a8e977f7427227adac69b5d2db07f643d0df09-744x1039.png"
+     "img": "a8a8e977f7427227adac69b5d2db07f643d0df09-744x1039.png",
+     "e": 3
     },
     {
      "n": 3,
      "name": "Defy",
-     "img": "4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png"
+     "img": "4989bfcc4bd7be77051f0c2c349a981ba9c273e0-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Discipline",
      "img": "8b9613970b505e3ad6abe2d51d091778314a7d48-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 2
     },
     {
      "n": 1,
      "name": "Edge of Night",
      "img": "b3e385162bf3566618bb58b7a866eef846beefba-744x1039.png",
-     "versions": 3
+     "versions": 3,
+     "e": 3
     },
     {
      "n": 1,
      "name": "Gust",
-     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png"
+     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png",
+     "e": 1
     },
     {
      "n": 1,
      "name": "Kharox",
-     "img": "2453848e7069e994498c828d72c33df6905f38e5-744x1039.png"
+     "img": "2453848e7069e994498c828d72c33df6905f38e5-744x1039.png",
+     "e": 6
     },
     {
      "n": 1,
      "name": "Not So Fast",
-     "img": "e576fefdce72ad862a7e374bf8c0fd509f359da9-744x1039.png"
+     "img": "e576fefdce72ad862a7e374bf8c0fd509f359da9-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Ravenbloom Prefect",
-     "img": "57ecb26880ea084ea16b785c9a563ff298ee6a42-744x1039.png"
+     "img": "57ecb26880ea084ea16b785c9a563ff298ee6a42-744x1039.png",
+     "e": 3
     },
     {
      "n": 1,
      "name": "Rebuke",
-     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png"
+     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png",
+     "e": 2,
+     "p": 2
     },
     {
      "n": 2,
      "name": "Scuttle Crab",
-     "img": "8c9a251b2deb21716fba0ac83c6aac96563fa19d-744x1039.png"
+     "img": "8c9a251b2deb21716fba0ac83c6aac96563fa19d-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Sneaky Deckhand",
-     "img": "6f95b6aac293d8e477192281df47d8466da502bf-744x1039.png"
+     "img": "6f95b6aac293d8e477192281df47d8466da502bf-744x1039.png",
+     "e": 3
     },
     {
      "n": 1,
      "name": "Star-Crossed",
-     "img": "0bfa45e6e86dfc256de0163f96273b761e9592fb-744x1039.png"
+     "img": "0bfa45e6e86dfc256de0163f96273b761e9592fb-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Steel Paws",
-     "img": "79d9b6583ed8e7d5a1486f1c15b66b19fb7f69a5-744x1039.png"
+     "img": "79d9b6583ed8e7d5a1486f1c15b66b19fb7f69a5-744x1039.png",
+     "e": 1
     },
     {
      "n": 3,
      "name": "Switcheroo",
-     "img": "a4338f495feff5eee46d5349b5fded5e35e76176-744x1039.png"
+     "img": "a4338f495feff5eee46d5349b5fded5e35e76176-744x1039.png",
+     "e": 2,
+     "p": 2
     },
     {
      "n": 2,
      "name": "The Good Stuff",
-     "img": "e7dcc9ad059b471373f0093453a0ca7537d6aa0f-744x1039.png"
+     "img": "e7dcc9ad059b471373f0093453a0ca7537d6aa0f-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Tornado Warrior",
      "img": "f9b2ffecc997670713bffd3168e5578b5fb7a014-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 3
     },
     {
      "n": 1,
      "name": "Zhonya's Hourglass",
-     "img": "dc38172c56f838b407fc9f170ba973da32d7cd4d-744x1039.png"
+     "img": "dc38172c56f838b407fc9f170ba973da32d7cd4d-744x1039.png",
+     "e": 2
     }
    ],
    "battlefields": [
@@ -3902,49 +4574,61 @@
     {
      "n": 1,
      "name": "Decree of Focus",
-     "img": "3f9a1b209cfd6097bac6fa9aec57531e300ef511-744x1039.png"
+     "img": "3f9a1b209cfd6097bac6fa9aec57531e300ef511-744x1039.png",
+     "e": 1
     },
     {
      "n": 1,
      "name": "Evelynn, Entrancing",
-     "img": "1cea41a2b9c3de59a1c95ceacc59950be1d01907-744x1039.png"
+     "img": "1cea41a2b9c3de59a1c95ceacc59950be1d01907-744x1039.png",
+     "e": 2
     },
     {
      "n": 1,
      "name": "Gust",
-     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png"
+     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png",
+     "e": 1
     },
     {
      "n": 1,
      "name": "Hush",
      "img": "b9c1b9441e42639805b715466938ccd26b89892d-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 1,
+     "p": 2
     },
     {
      "n": 1,
      "name": "Not So Fast",
-     "img": "e576fefdce72ad862a7e374bf8c0fd509f359da9-744x1039.png"
+     "img": "e576fefdce72ad862a7e374bf8c0fd509f359da9-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Ravenbloom Prefect",
-     "img": "57ecb26880ea084ea16b785c9a563ff298ee6a42-744x1039.png"
+     "img": "57ecb26880ea084ea16b785c9a563ff298ee6a42-744x1039.png",
+     "e": 3
     },
     {
      "n": 1,
      "name": "Star-Crossed",
-     "img": "0bfa45e6e86dfc256de0163f96273b761e9592fb-744x1039.png"
+     "img": "0bfa45e6e86dfc256de0163f96273b761e9592fb-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Tideturner",
-     "img": "bad355dba8b32d1fba33dc3924cad6a34b61b5af-744x1039.png"
+     "img": "bad355dba8b32d1fba33dc3924cad6a34b61b5af-744x1039.png",
+     "e": 2
     },
     {
      "n": 2,
      "name": "Tomb-Raider Barbara",
      "img": "31d0c16ecaa0bd8522d13d6dd5d940be8111f118-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 4
     }
    ],
    "id": "stuttgart-rc-3",
@@ -3975,89 +4659,114 @@
     {
      "n": 1,
      "name": "An Offer You Can't Refuse",
-     "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png"
+     "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png",
+     "e": 2
     },
     {
      "n": 1,
      "name": "Eclipse",
-     "img": "9fcef3d1d7de3c219aabcab88d0550c9d8cd4311-744x1039.png"
+     "img": "9fcef3d1d7de3c219aabcab88d0550c9d8cd4311-744x1039.png",
+     "e": 3
     },
     {
      "n": 1,
      "name": "Fizz, Trickster",
-     "img": "6d1c6615fb6ef5fb520a35b2ce76f8feee9167dc-744x1039.png"
+     "img": "6d1c6615fb6ef5fb520a35b2ce76f8feee9167dc-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Gust",
-     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png"
+     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png",
+     "e": 1
     },
     {
      "n": 2,
      "name": "Hard Bargain",
-     "img": "2b09887a6e0d2f109aefea62ca6744488794c233-744x1039.png"
+     "img": "2b09887a6e0d2f109aefea62ca6744488794c233-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Hwei, Brooding Painter",
-     "img": "ddbb13ba5617cc443b9a3a51485b1697da570121-744x1039.png"
+     "img": "ddbb13ba5617cc443b9a3a51485b1697da570121-744x1039.png",
+     "e": 5,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Moonfall",
-     "img": "2eda8d4bbee47857b1916599b5c7d5fa7ca400dc-744x1039.png"
+     "img": "2eda8d4bbee47857b1916599b5c7d5fa7ca400dc-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Ravenbloom Student",
      "img": "b98b1ff793b6eb263957258742cc83d50fda6537-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 2
     },
     {
      "n": 1,
      "name": "Rebuke",
-     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png"
+     "img": "c8e1ad72e9d562f9267c1512f29e9c04dc5cc15f-744x1039.png",
+     "e": 2,
+     "p": 2
     },
     {
      "n": 3,
      "name": "Ride the Wind",
-     "img": "864d9f8992db7f9a9e795d9438d941ca564ddde7-744x1039.png"
+     "img": "864d9f8992db7f9a9e795d9438d941ca564ddde7-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Smoke Screen",
-     "img": "06c34457afd09b828ee0b2862ed51eb31004d888-744x1039.png"
+     "img": "06c34457afd09b828ee0b2862ed51eb31004d888-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Sprite Fountain",
-     "img": "fcb3ea3e8f829b8dc845fbf49080552d635bb47b-744x1039.png"
+     "img": "fcb3ea3e8f829b8dc845fbf49080552d635bb47b-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Star-Crossed",
-     "img": "0bfa45e6e86dfc256de0163f96273b761e9592fb-744x1039.png"
+     "img": "0bfa45e6e86dfc256de0163f96273b761e9592fb-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Stupefy",
-     "img": "837a5976192bbf8bdb4086429802167548ecc119-744x1039.png"
+     "img": "837a5976192bbf8bdb4086429802167548ecc119-744x1039.png",
+     "e": 1
     },
     {
      "n": 3,
      "name": "Tideturner",
-     "img": "bad355dba8b32d1fba33dc3924cad6a34b61b5af-744x1039.png"
+     "img": "bad355dba8b32d1fba33dc3924cad6a34b61b5af-744x1039.png",
+     "e": 2
     },
     {
      "n": 2,
      "name": "Traveling Merchant",
-     "img": "b7dbebe2bf5691391c8e4146e478b8bd2ac40aef-744x1039.png"
+     "img": "b7dbebe2bf5691391c8e4146e478b8bd2ac40aef-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Vex, Apathetic",
      "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 4
     }
    ],
    "battlefields": [
@@ -4099,48 +4808,63 @@
     {
      "n": 2,
      "name": "An Offer You Can't Refuse",
-     "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png"
+     "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png",
+     "e": 2
     },
     {
      "n": 1,
      "name": "Baron Nashor",
      "img": "59946969e8d21869c3ffe801a3ffbdd8165a873f-744x1039.png",
-     "versions": 3
+     "versions": 3,
+     "e": 10,
+     "p": 3
     },
     {
      "n": 1,
      "name": "Decree of Insight",
-     "img": "da019355562b207814be6aec55bccf415bd416df-744x1039.png"
+     "img": "da019355562b207814be6aec55bccf415bd416df-744x1039.png",
+     "e": 1
     },
     {
      "n": 1,
      "name": "Fizz, Trickster",
-     "img": "6d1c6615fb6ef5fb520a35b2ce76f8feee9167dc-744x1039.png"
+     "img": "6d1c6615fb6ef5fb520a35b2ce76f8feee9167dc-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Singularity",
-     "img": "792edce1a64d4a92740aa3fa240e21e161513944-744x1039.png"
+     "img": "792edce1a64d4a92740aa3fa240e21e161513944-744x1039.png",
+     "e": 6,
+     "p": 2
     },
     {
      "n": 1,
      "name": "Star-Crossed",
-     "img": "0bfa45e6e86dfc256de0163f96273b761e9592fb-744x1039.png"
+     "img": "0bfa45e6e86dfc256de0163f96273b761e9592fb-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Switcheroo",
-     "img": "a4338f495feff5eee46d5349b5fded5e35e76176-744x1039.png"
+     "img": "a4338f495feff5eee46d5349b5fded5e35e76176-744x1039.png",
+     "e": 2,
+     "p": 2
     },
     {
      "n": 1,
      "name": "Tail-Cloaked Matriarch",
-     "img": "91a04e2131245c81c2eac486e63925592b0e253a-744x1039.png"
+     "img": "91a04e2131245c81c2eac486e63925592b0e253a-744x1039.png",
+     "e": 4
     },
     {
      "n": 1,
      "name": "Thousand-Tailed Watcher",
-     "img": "b20e5644c33924a58e0497dd9f7db19723147003-744x1039.png"
+     "img": "b20e5644c33924a58e0497dd9f7db19723147003-744x1039.png",
+     "e": 7,
+     "p": 1
     }
    ],
    "id": "stuttgart-rc-2",
@@ -4171,86 +4895,110 @@
     {
      "n": 3,
      "name": "Blood Money",
-     "img": "0062fe2a96fc94bd8d85c01607a48e8619ed4e20-744x1039.png"
+     "img": "0062fe2a96fc94bd8d85c01607a48e8619ed4e20-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Catalyst of Aeons",
-     "img": "4753707323ab6f9ac572c097f29f2f76ac62f54f-744x1039.png"
+     "img": "4753707323ab6f9ac572c097f29f2f76ac62f54f-744x1039.png",
+     "e": 4
     },
     {
      "n": 3,
      "name": "Confront",
-     "img": "691a38a7c344fdb5ee86e34d41321d99754286a7-744x1039.png"
+     "img": "691a38a7c344fdb5ee86e34d41321d99754286a7-744x1039.png",
+     "e": 2
     },
     {
      "n": 2,
      "name": "Cull the Weak",
-     "img": "49338a4b31727c6ef50e7dbc54e7004dcd2b6f4c-744x1039.png"
+     "img": "49338a4b31727c6ef50e7dbc54e7004dcd2b6f4c-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Dazzling Aurora",
-     "img": "c023856a50c75058465f283d181277ce265ba108-744x1039.png"
+     "img": "c023856a50c75058465f283d181277ce265ba108-744x1039.png",
+     "e": 9,
+     "p": 2
     },
     {
      "n": 3,
      "name": "Elder Dragon",
      "img": "fcf578e447d4e2785c8b25f3c39928b98e7b44ca-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 12,
+     "p": 4
     },
     {
      "n": 2,
      "name": "Flurry of Blades",
-     "img": "c72f872e7e71b55b2074c5be4f2d7a44fa6fafca-744x1039.png"
+     "img": "c72f872e7e71b55b2074c5be4f2d7a44fa6fafca-744x1039.png",
+     "e": 1
     },
     {
      "n": 2,
      "name": "Forge of the Future",
-     "img": "8e6a76d28590bcd835b0a9a1e806fe0fa6883141-744x1039.png"
+     "img": "8e6a76d28590bcd835b0a9a1e806fe0fa6883141-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Mobilize",
-     "img": "cb22153e84ce250192b8e6e75e7f4dc0b66a728c-744x1039.png"
+     "img": "cb22153e84ce250192b8e6e75e7f4dc0b66a728c-744x1039.png",
+     "e": 2
     },
     {
      "n": 2,
      "name": "Mordekaiser, Dominating",
      "img": "43068166258356908b364566abcfc57123e96caa-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 9,
+     "p": 2
     },
     {
      "n": 2,
      "name": "Portable Portal",
      "img": "dba5c879aae5c614198eb8408e0104a1b0618102-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 2
     },
     {
      "n": 2,
      "name": "Rift Herald",
      "img": "4da94f3af92222bebe7be49197ef8d840772d73d-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 8,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Sabotage",
-     "img": "70f186b85fd224ee23dcf64957f0fab835d28040-744x1039.png"
+     "img": "70f186b85fd224ee23dcf64957f0fab835d28040-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Sacrifice",
-     "img": "139153ae4b4f786442018c09765c67e35515df24-744x1039.png"
+     "img": "139153ae4b4f786442018c09765c67e35515df24-744x1039.png",
+     "e": 1
     },
     {
      "n": 2,
      "name": "The Ruination",
-     "img": "f1fea5bfad864f8d58b1b55b04de951285f6ad4e-744x1039.png"
+     "img": "f1fea5bfad864f8d58b1b55b04de951285f6ad4e-744x1039.png",
+     "e": 9,
+     "p": 3
     },
     {
      "n": 2,
      "name": "Vanguard Armory",
-     "img": "4f4d735ff77ea599307e142196338d438fcedc05-744x1039.png"
+     "img": "4f4d735ff77ea599307e142196338d438fcedc05-744x1039.png",
+     "e": 7,
+     "p": 1
     }
    ],
    "battlefields": [
@@ -4291,34 +5039,46 @@
     {
      "n": 3,
      "name": "Burn Away",
-     "img": "751629a34ee6ba6476ce2f0a821b9f84b5562acd-744x1039.png"
+     "img": "751629a34ee6ba6476ce2f0a821b9f84b5562acd-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Decree of Unity",
-     "img": "220161ac48f1307e4d74c372d549fea18829a86b-744x1039.png"
+     "img": "220161ac48f1307e4d74c372d549fea18829a86b-744x1039.png",
+     "e": 2,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Rengar, Trophy Hunter",
      "img": "8e159fd8aa9bb349e32bda6a10b0178cc28ca8dd-744x1039.png",
-     "versions": 5
+     "versions": 5,
+     "e": 5,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Repulse",
-     "img": "ca56ad44ec24db67e10a4ee18f5c7f3756c83d94-744x1039.png"
+     "img": "ca56ad44ec24db67e10a4ee18f5c7f3756c83d94-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Rift Herald",
      "img": "4da94f3af92222bebe7be49197ef8d840772d73d-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 8,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Sabotage",
-     "img": "70f186b85fd224ee23dcf64957f0fab835d28040-744x1039.png"
+     "img": "70f186b85fd224ee23dcf64957f0fab835d28040-744x1039.png",
+     "e": 1,
+     "p": 1
     }
    ],
    "id": "stuttgart-rc-1",
@@ -4349,99 +5109,122 @@
     {
      "n": 1,
      "name": "An Offer You Can't Refuse",
-     "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png"
+     "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png",
+     "e": 2
     },
     {
      "n": 1,
      "name": "Baron Nashor",
      "img": "59946969e8d21869c3ffe801a3ffbdd8165a873f-744x1039.png",
-     "versions": 3
+     "versions": 3,
+     "e": 10,
+     "p": 3
     },
     {
      "n": 3,
      "name": "Bedeviling Stranger",
      "img": "d112a706fe957e5cea58ea1e4366ac02e3ba292b-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 2
     },
     {
      "n": 2,
      "name": "Boots of Swiftness",
-     "img": "a8a8e977f7427227adac69b5d2db07f643d0df09-744x1039.png"
+     "img": "a8a8e977f7427227adac69b5d2db07f643d0df09-744x1039.png",
+     "e": 3
     },
     {
      "n": 3,
      "name": "Edge of Night",
      "img": "b3e385162bf3566618bb58b7a866eef846beefba-744x1039.png",
-     "versions": 3
+     "versions": 3,
+     "e": 3
     },
     {
      "n": 2,
      "name": "Ember Monk",
-     "img": "0441f70a7acc377d8cbe08559b7a2fc3139c903b-744x1039.png"
+     "img": "0441f70a7acc377d8cbe08559b7a2fc3139c903b-744x1039.png",
+     "e": 4
     },
     {
      "n": 2,
      "name": "Ezreal, Prodigy",
      "img": "b48d6242ceb84c3eae7109317d51efaf1e56c9c3-744x1039.png",
-     "versions": 3
+     "versions": 3,
+     "e": 3,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Fizz, Trickster",
-     "img": "6d1c6615fb6ef5fb520a35b2ce76f8feee9167dc-744x1039.png"
+     "img": "6d1c6615fb6ef5fb520a35b2ce76f8feee9167dc-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 3,
      "name": "Gust",
-     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png"
+     "img": "dfd3b161ab76ba0c5d503384f1289b3395434b10-744x1039.png",
+     "e": 1
     },
     {
      "n": 2,
      "name": "Gutter Guardian",
-     "img": "756827744317003e4992163ff9bf1dc991682de8-744x1039.png"
+     "img": "756827744317003e4992163ff9bf1dc991682de8-744x1039.png",
+     "e": 3
     },
     {
      "n": 2,
      "name": "Hold 'Em",
      "img": "0d9af22d38d32b0ec2a6584d25abe201730f9e11-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 3
     },
     {
      "n": 2,
      "name": "Rampage",
-     "img": "3c85ae2c6bd5b2644651564fad0f86ad19c5709a-744x1039.png"
+     "img": "3c85ae2c6bd5b2644651564fad0f86ad19c5709a-744x1039.png",
+     "e": 3
     },
     {
      "n": 2,
      "name": "Star-Crossed",
-     "img": "0bfa45e6e86dfc256de0163f96273b761e9592fb-744x1039.png"
+     "img": "0bfa45e6e86dfc256de0163f96273b761e9592fb-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Switcheroo",
-     "img": "a4338f495feff5eee46d5349b5fded5e35e76176-744x1039.png"
+     "img": "a4338f495feff5eee46d5349b5fded5e35e76176-744x1039.png",
+     "e": 2,
+     "p": 2
     },
     {
      "n": 3,
      "name": "Tail-Cloaked Matriarch",
-     "img": "91a04e2131245c81c2eac486e63925592b0e253a-744x1039.png"
+     "img": "91a04e2131245c81c2eac486e63925592b0e253a-744x1039.png",
+     "e": 4
     },
     {
      "n": 2,
      "name": "Tideturner",
-     "img": "bad355dba8b32d1fba33dc3924cad6a34b61b5af-744x1039.png"
+     "img": "bad355dba8b32d1fba33dc3924cad6a34b61b5af-744x1039.png",
+     "e": 2
     },
     {
      "n": 3,
      "name": "Tornado Warrior",
      "img": "f9b2ffecc997670713bffd3168e5578b5fb7a014-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 3
     },
     {
      "n": 2,
      "name": "Vex, Apathetic",
      "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 4
     }
    ],
    "battlefields": [
@@ -4483,39 +5266,49 @@
     {
      "n": 1,
      "name": "An Offer You Can't Refuse",
-     "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png"
+     "img": "f724f95257abeacee82c774eff64973b56035357-744x1039.png",
+     "e": 2
     },
     {
      "n": 1,
      "name": "Baron Nashor",
      "img": "59946969e8d21869c3ffe801a3ffbdd8165a873f-744x1039.png",
-     "versions": 3
+     "versions": 3,
+     "e": 10,
+     "p": 3
     },
     {
      "n": 2,
      "name": "Disposal Order",
-     "img": "de7b7c683f16a297418bc9a326178c520f17ef2b-744x1039.png"
+     "img": "de7b7c683f16a297418bc9a326178c520f17ef2b-744x1039.png",
+     "e": 2
     },
     {
      "n": 2,
      "name": "Kharox",
-     "img": "2453848e7069e994498c828d72c33df6905f38e5-744x1039.png"
+     "img": "2453848e7069e994498c828d72c33df6905f38e5-744x1039.png",
+     "e": 6
     },
     {
      "n": 1,
      "name": "Star-Crossed",
-     "img": "0bfa45e6e86dfc256de0163f96273b761e9592fb-744x1039.png"
+     "img": "0bfa45e6e86dfc256de0163f96273b761e9592fb-744x1039.png",
+     "e": 3,
+     "p": 1
     },
     {
      "n": 2,
      "name": "Unyielding Spirit",
-     "img": "9afea96ec04ce0c2ee76c4affbf4e6df470e7647-744x1039.png"
+     "img": "9afea96ec04ce0c2ee76c4affbf4e6df470e7647-744x1039.png",
+     "e": 1,
+     "p": 1
     },
     {
      "n": 1,
      "name": "Vex, Apathetic",
      "img": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png",
-     "versions": 2
+     "versions": 2,
+     "e": 4
     }
    ],
    "id": "stuttgart-rc-0",
