@@ -34,12 +34,21 @@ const MIN_GALLERY_CARDS = 500;
 const MIN_GALLERY_LEGENDS = 30;
 const MIN_GALLERY_LANDSCAPE = 30;
 
-/** The art index with each card's version count taken from the site's card file. */
-function withVersionCounts(index, siteCards) {
+/** The art index with each card's version count, energy (e) and power (p) taken from the site's card
+ *  file: decklists show the count and are sorted by cost. */
+export function withCardFacts(index, siteCards) {
   return Object.fromEntries(Object.entries(index).map(([k, a]) => {
-    const { versions: _old, ...art } = a;
-    const n = siteCards[a.img]?.versions?.length ?? 0;
-    return [k, n > 1 ? { ...art, versions: n } : art];
+    const { versions: _old, e: _e, p: _p, ...art } = a;
+    const c = siteCards[a.img];
+    const n = c?.versions?.length ?? 0;
+    const energy = Number(c?.energy);
+    const power = Number(c?.power);
+    return [k, {
+      ...art,
+      ...(n > 1 ? { versions: n } : {}),
+      ...(c?.energy != null && Number.isFinite(energy) ? { e: energy } : {}),
+      ...(c?.power != null && Number.isFinite(power) ? { p: power } : {}),
+    }];
   }));
 }
 
@@ -433,8 +442,8 @@ export async function runUpdate(deps) {
     ? readdirSync(errataDir).filter((f) => f.endsWith('.json')).sort().map((f) => readJSON(join(errataDir, f)))
     : [];
   const siteCards = cardDetails ? cardsForSite(cardDetails, errataFiles, prices, readJSON(riftHuntPath, null)) : null;
-  // decklists show how many versions a card has: the same count as the large card view
-  const cardIndex = cards && siteCards ? withVersionCounts(cards, siteCards.cards) : cards;
+  // decklists show how many versions a card has (the same count as the large card view) and sort by cost
+  const cardIndex = cards && siteCards ? withCardFacts(cards, siteCards.cards) : cards;
   const { site, details } = buildSite({ registry, articles, rosters, standings, eventDecks, legendCodes, aliases, prefixes, cards: cardIndex, prices });
   // the player list is large (every entrant of every event with standings): fetched only by the pages that use it
   const { players, ...bundled } = site;

@@ -16,3 +16,17 @@ export function needsRotation(img: string, land: boolean | undefined): boolean {
   const m = img.match(/-(\d+)x(\d+)\.\w+$/);
   return Boolean(land && m && Number(m[2]) > Number(m[1]));
 }
+
+/** Cheapest first: energy, then power (rune cost), then name. Cards without an energy cost (or not
+ *  found in the gallery) come last, in their decklist order. */
+export function byCost<T extends { name: string; e?: number; p?: number }>(cards: T[]): T[] {
+  return cards
+    .map((c, i) => ({ c, i }))
+    .sort((a, b) => {
+      const ea = a.c.e ?? Infinity, eb = b.c.e ?? Infinity;
+      if (ea !== eb) return ea - eb;
+      if (ea === Infinity) return a.i - b.i;
+      return (a.c.p ?? 0) - (b.c.p ?? 0) || a.c.name.localeCompare(b.c.name) || a.i - b.i;
+    })
+    .map(({ c }) => c);
+}

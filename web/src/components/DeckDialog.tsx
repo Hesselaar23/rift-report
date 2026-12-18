@@ -6,6 +6,7 @@ import { PlayerLink } from "./PlayerLink";
 import { CardArt } from "./CardArt";
 import { InferredMark, splitLegend } from "./LegendName";
 import { DeckTools } from "./DeckTools";
+import { byCost } from "@/lib/cards";
 
 const total = (cards: CardLine[]) => cards.reduce((a, c) => a + (c.n || 0), 0);
 
@@ -58,13 +59,13 @@ export function DeckCards({ deck, event, className, withLegend }: {
           ))}
         </div>
       )}
-      <CardSection title="Main deck" cards={deck.main} min={92} width={180} />
+      <CardSection title="Main deck" cards={byCost(deck.main)} min={92} width={180} />
       <div className={cn("grid gap-6", deck.sideboard.length > 0 && "lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]")}>
         <div className="space-y-6">
           <CardSection title="Battlefields" cards={deck.battlefields} min={150} width={240} />
           <CardSection title="Rune pool" cards={deck.runePool} min={72} width={120} />
         </div>
-        <CardSection title="Sideboard" cards={deck.sideboard} min={84} width={150} />
+        <CardSection title="Sideboard" cards={byCost(deck.sideboard)} min={84} width={150} />
       </div>
       {event.sourceUrl && (
         <p className="text-[11px] text-muted-foreground">

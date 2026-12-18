@@ -587,3 +587,14 @@ test('event page discovery: a news link to the event page is found, checked and 
   await runUpdate(deps(dirs, { fetchText, fetchJSON, loadIndexHtml: async () => index, now: () => '2027-02-05T10:05:00.000Z', sleep: async () => {} }));
   assert.ok(!calls.some((u) => u.includes('nominatim') || u.includes('/api/gql') || u.includes(article)), 'found: no more searching');
 });
+
+test('withCardFacts: decklist cards get their version count, energy and power from the card file', async () => {
+  const { withCardFacts } = await import('../update.mjs');
+  const index = { 'sett, brawler': { img: 's.png', versions: 9 }, 'fury rune': { img: 'r.png' }, 'blind fury': { img: 'b.png' } };
+  const site = { 's.png': { energy: 3, power: '1', versions: ['s.png', 's2.png'] }, 'r.png': {}, 'b.png': { energy: 0 } };
+  assert.deepEqual(withCardFacts(index, site), {
+    'sett, brawler': { img: 's.png', versions: 2, e: 3, p: 1 },
+    'fury rune': { img: 'r.png' },
+    'blind fury': { img: 'b.png', e: 0 },
+  });
+});

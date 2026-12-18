@@ -1,7 +1,8 @@
 // Shapes of the generated data (pipeline/lib/site.mjs writes them).
 /** img: file name on Riot's CDN (see lib/cards.ts); land: landscape card (battlefields). */
 /** versions: how many printings the card has (alt art, signature, reprints), when more than one */
-export type CardLine = { n: number; name: string; img?: string; land?: true; versions?: number };
+/** A decklist line; e and p: the card's energy and power (rune) cost, when known. */
+export type CardLine = { n: number; name: string; img?: string; land?: true; versions?: number; e?: number; p?: number };
 /** bo: in a "best of" article without a top cut placing; d2/d1: official standings, made Day 2 or not. */
 export type Tier = "t1" | "t2" | "t4" | "t8" | "t16" | "bo" | "d2" | "d1";
 /** SIDE: a side event at a Championship (e.g. the Nation Clash); REGIONAL and CONTINENTAL: the 2027 names */
