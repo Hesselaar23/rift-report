@@ -67,7 +67,8 @@ export default function App() {
           <div className="mx-auto max-w-6xl px-5 py-6 text-xs leading-relaxed text-muted-foreground">
             Fan-made viewer over <b className="text-foreground/80">official Riot Organized Play</b> data (playriftbound.com),
             refreshed every few hours. Not affiliated with or endorsed by Riot Games. Riftbound and League of Legends are
-            trademarks of Riot Games, Inc.
+            trademarks of Riot Games, Inc. Card prices are TCGplayer market prices; links to TCGplayer are affiliate
+            links, so a purchase through one supports this site at no extra cost to you.
           </div>
         </footer>
       </div>

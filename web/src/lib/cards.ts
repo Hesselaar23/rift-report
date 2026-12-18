@@ -30,3 +30,17 @@ export function byCost<T extends { name: string; e?: number; p?: number }>(cards
     })
     .map(({ c }) => c);
 }
+
+/** The site's TCGplayer affiliate link (Impact). A purchase after a click earns the site a commission. */
+export const TCGPLAYER_AFFILIATE = "https://partner.tcgplayer.com/c/8472427/1780961/21018";
+
+/** A TCGplayer page through the affiliate link, which lands on that same page. Other links stay as they are. */
+export function affiliateUrl(url: string): string {
+  try {
+    const host = new URL(url).hostname;
+    if (host !== "tcgplayer.com" && !host.endsWith(".tcgplayer.com")) return url;
+  } catch {
+    return url;
+  }
+  return `${TCGPLAYER_AFFILIATE}?u=${encodeURIComponent(url)}`;
+}

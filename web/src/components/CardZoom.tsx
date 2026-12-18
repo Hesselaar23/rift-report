@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import type { CardData, CardInfo } from "@/types";
-import { artSrc, needsRotation, IMG_BASE } from "@/lib/cards";
+import { affiliateUrl, artSrc, needsRotation, IMG_BASE } from "@/lib/cards";
 import { cardTextPieces, GLYPH_BASE } from "@/lib/cardText";
 import { loadCards } from "@/lib/data";
 import { fmtDate } from "@/lib/format";
@@ -207,10 +207,21 @@ function CardDetails({ c, refs, pricesUpdated }: { c: CardInfo; refs: CardData["
             </Label>
             <Price usd={c.price.usd} className="text-base font-bold" />
           </div>
-          <a href={c.price.url} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-sm font-semibold rb-teal hover:underline">
+          <a
+            href={affiliateUrl(c.price.url)}
+            target="_blank"
+            rel="sponsored noopener noreferrer"
+            title="Affiliate link: a purchase through it supports this site, at no extra cost to you"
+            className="inline-flex items-center gap-1 text-sm font-semibold rb-teal hover:underline"
+          >
             TCGplayer <ExternalLink className="size-3.5" />
           </a>
         </div>
+      )}
+      {c.price && (
+        <p className="-mt-3 text-[11px] text-muted-foreground">
+          The TCGplayer link is an affiliate link: a purchase through it supports this site, at no extra cost to you.
+        </p>
       )}
     </div>
   );
