@@ -534,6 +534,7 @@
      "p": 1
     }
    ],
+   "bestOf": true,
    "id": "stuttgart-rc-15",
    "legendImg": "0eab83392b310417d2630d50a3bfee3dd02b31c4-744x1039.png",
    "championImg": "2f27c99f3df2940940dddd65105e5e42bbeeab3d-744x1039.png",
@@ -783,6 +784,7 @@
      "e": 4
     }
    ],
+   "bestOf": true,
    "id": "stuttgart-rc-14",
    "legendImg": "342befcaab98642a2348bd2f6fdb92c68563b6d7-744x1039.png",
    "championImg": "0c9ac0da1c144f46a1e0c5423f51f9b8f6ba295b-744x1039.png",
@@ -1008,6 +1010,7 @@
      "e": 4
     }
    ],
+   "bestOf": true,
    "id": "stuttgart-rc-21",
    "legendImg": "342befcaab98642a2348bd2f6fdb92c68563b6d7-744x1039.png",
    "championImg": "0c9ac0da1c144f46a1e0c5423f51f9b8f6ba295b-744x1039.png",
@@ -1252,6 +1255,7 @@
      "e": 2
     }
    ],
+   "bestOf": true,
    "id": "stuttgart-rc-20",
    "legendImg": "342befcaab98642a2348bd2f6fdb92c68563b6d7-744x1039.png",
    "championImg": "0c9ac0da1c144f46a1e0c5423f51f9b8f6ba295b-744x1039.png",
@@ -1468,6 +1472,7 @@
      "e": 8
     }
    ],
+   "bestOf": true,
    "id": "stuttgart-rc-19",
    "legendImg": "3ea826277086945a2cdfda4e41b771075aa8b15b-744x1039.png",
    "championImg": "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png",
@@ -1712,6 +1717,7 @@
      "e": 2
     }
    ],
+   "bestOf": true,
    "id": "stuttgart-rc-18",
    "legendImg": "342befcaab98642a2348bd2f6fdb92c68563b6d7-744x1039.png",
    "championImg": "0c9ac0da1c144f46a1e0c5423f51f9b8f6ba295b-744x1039.png",
@@ -1954,6 +1960,7 @@
      "e": 4
     }
    ],
+   "bestOf": true,
    "id": "stuttgart-rc-17",
    "legendImg": "0eab83392b310417d2630d50a3bfee3dd02b31c4-744x1039.png",
    "championImg": "2f27c99f3df2940940dddd65105e5e42bbeeab3d-744x1039.png",
@@ -2188,6 +2195,7 @@
      "p": 2
     }
    ],
+   "bestOf": true,
    "id": "stuttgart-rc-16",
    "legendImg": "0eab83392b310417d2630d50a3bfee3dd02b31c4-744x1039.png",
    "championImg": "2f27c99f3df2940940dddd65105e5e42bbeeab3d-744x1039.png",
@@ -2387,6 +2395,7 @@
      "e": 5
     }
    ],
+   "bestOf": true,
    "id": "stuttgart-rc-13",
    "legendImg": "670b7efd367a42beba11c18fb59e240a7c574a57-744x1039.png",
    "championImg": "123e949085a63fdb6e1590ff0e519cab5758688b-744x1039.png",
@@ -2576,6 +2585,7 @@
      "p": 1
     }
    ],
+   "bestOf": true,
    "id": "stuttgart-rc-12",
    "legendImg": "c17d29602d61d6702372fec4db44c6fb2a29e8a2-744x1039.png",
    "championImg": "ee9f8d7a65e57c1d907edd4e5df2a3ea6966bff9-744x1039.png",
@@ -2792,6 +2802,7 @@
      "p": 2
     }
    ],
+   "bestOf": true,
    "id": "stuttgart-rc-11",
    "legendImg": "f26a25c5fddba7da788455c3d82b85c5abc7a2eb-744x1039.png",
    "championImg": "4d9e9cc17be6aebf33ee1db42b515ad87ba8ee8c-744x1039.png",
@@ -2998,6 +3009,7 @@
      "e": 1
     }
    ],
+   "bestOf": true,
    "id": "stuttgart-rc-10",
    "legendImg": "d1f940425d4d913d8f56c017254343bc898f4892-744x1039.png",
    "championImg": "3e608c51698b6fb0cc6a00335dbd1bca84f57c73-744x1039.png",
@@ -3238,6 +3250,7 @@
      "p": 1
     }
    ],
+   "bestOf": true,
    "id": "stuttgart-rc-9",
    "legendImg": "0d53b477ed43fb9bbed84858443a606b2b51a2b5-744x1039.png",
    "championImg": "564e5f35ae39b6604290e83f39ffb61c2b2b9175-744x1039.png",
@@ -3455,6 +3468,7 @@
      "e": 3
     }
    ],
+   "bestOf": true,
    "id": "stuttgart-rc-8",
    "legendImg": "b3d3085f62aee993b9f5b80d4659a88439da83be-744x1039.png",
    "championImg": "8e159fd8aa9bb349e32bda6a10b0178cc28ca8dd-744x1039.png",
@@ -3702,6 +3716,7 @@
      "p": 1
     }
    ],
+   "bestOf": true,
    "id": "stuttgart-rc-7",
    "legendImg": "a5db0b3340a189de1cf9d8174b11eb583f19ea28-744x1039.png",
    "championImg": "8306abc5ffce45add8c75c2e215162b2d1aed320-744x1039.png",
@@ -3929,6 +3944,7 @@
      "p": 2
     }
    ],
+   "bestOf": true,
    "id": "stuttgart-rc-6",
    "legendImg": "7e1554365120c5042947aef8bcac48a07445e9f3-744x1039.png",
    "championImg": "65d0af5361b335a7e65c7aa03a099fc0de3431e6-744x1039.png",
@@ -4147,6 +4163,7 @@
      "p": 2
     }
    ],
+   "bestOf": true,
    "id": "stuttgart-rc-5",
    "legendImg": "ed58d654034d545e54c85d836f3a6552772dd75b-744x1039.png",
    "championImg": "77b48a28f48f26714f4bcf860379945a2d7186aa-744x1039.png",
@@ -4357,6 +4374,7 @@
      "p": 1
     }
    ],
+   "bestOf": true,
    "id": "stuttgart-rc-4",
    "legendImg": "90ec3319518771820909592eee963d34dab037bc-744x1039.png",
    "championImg": "43068166258356908b364566abcfc57123e96caa-744x1039.png",
@@ -4631,6 +4649,7 @@
      "e": 4
     }
    ],
+   "bestOf": true,
    "id": "stuttgart-rc-3",
    "legendImg": "653e9b8fc4989bba59aa7ade4e0c33ffd5596e5a-744x1039.png",
    "championImg": "7f13b0216c5d805400bb64cf26cd119acfc6c5ca-744x1039.png",
@@ -4867,6 +4886,7 @@
      "p": 1
     }
    ],
+   "bestOf": true,
    "id": "stuttgart-rc-2",
    "legendImg": "b00d922d62daca19190e13149fe3cf725c900330-744x1039.png",
    "championImg": "3e284397713abb21d2c8d9b85202ab65d21689e9-744x1039.png",
@@ -5081,6 +5101,7 @@
      "p": 1
     }
    ],
+   "bestOf": true,
    "id": "stuttgart-rc-1",
    "legendImg": "ee1393b9bace7bfea4e87405b793bb5462305ed0-744x1039.png",
    "championImg": "ef8a8434e1a4c4262dd97213741a4b126cb1449b-744x1039.png",
@@ -5311,6 +5332,7 @@
      "e": 4
     }
    ],
+   "bestOf": true,
    "id": "stuttgart-rc-0",
    "legendImg": "ca217b57d0e8d2e04e7a35105deaa6be17e854f0-744x1039.png",
    "championImg": "1cea41a2b9c3de59a1c95ceacc59950be1d01907-744x1039.png",

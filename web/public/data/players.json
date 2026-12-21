@@ -4371,18 +4371,6 @@
   ],
   "results": [
    {
-    "eventSlug": "best-ofs-for-the-north-american-championship",
-    "eventName": "Best-Ofs For The North American Championship",
-    "date": "2026-12-17",
-    "kind": "RC",
-    "deckId": "best-ofs-for-the-north-american-championship-27",
-    "placement": "Champion",
-    "tier": "t1",
-    "overallRank": 1,
-    "legend": "Kennen, Heart of the Tempest",
-    "champion": "Kennen, Keeper of Balance"
-   },
-   {
     "eventSlug": "vegas-rc",
     "eventName": "North American Regional Championship",
     "date": "2026-12-11",
@@ -5933,18 +5921,6 @@
    "matcharuzu"
   ],
   "results": [
-   {
-    "eventSlug": "best-ofs-for-the-north-american-championship",
-    "eventName": "Best-Ofs For The North American Championship",
-    "date": "2026-12-17",
-    "kind": "RC",
-    "deckId": "best-ofs-for-the-north-american-championship-5",
-    "placement": "Best of",
-    "tier": "bo",
-    "overallRank": 261,
-    "legend": "Seraphine, Starry-Eyed Songstress",
-    "champion": "Seraphine, Not Alone"
-   },
    {
     "eventSlug": "vegas-rc",
     "eventName": "North American Regional Championship",
@@ -10294,18 +10270,6 @@
   ],
   "results": [
    {
-    "eventSlug": "best-ofs-for-the-north-american-championship",
-    "eventName": "Best-Ofs For The North American Championship",
-    "date": "2026-12-17",
-    "kind": "RC",
-    "deckId": "best-ofs-for-the-north-american-championship-19",
-    "placement": "Top 16",
-    "tier": "t16",
-    "overallRank": 15,
-    "legend": "Draven, Glorious Executioner",
-    "champion": "Draven, Showboat"
-   },
-   {
     "eventSlug": "vegas-rc",
     "eventName": "North American Regional Championship",
     "date": "2026-12-11",
@@ -14325,18 +14289,6 @@
    "100T AliEldrazi"
   ],
   "results": [
-   {
-    "eventSlug": "best-ofs-for-the-north-american-championship",
-    "eventName": "Best-Ofs For The North American Championship",
-    "date": "2026-12-17",
-    "kind": "RC",
-    "deckId": "best-ofs-for-the-north-american-championship-10",
-    "placement": "Best of",
-    "tier": "bo",
-    "overallRank": 135,
-    "legend": "LeBlanc, Deceiver",
-    "champion": "LeBlanc, Everywhere at Once"
-   },
    {
     "eventSlug": "vegas-rc",
     "eventName": "North American Regional Championship",
@@ -19437,18 +19389,6 @@
    "apexlyy"
   ],
   "results": [
-   {
-    "eventSlug": "best-ofs-for-the-north-american-championship",
-    "eventName": "Best-Ofs For The North American Championship",
-    "date": "2026-12-17",
-    "kind": "RC",
-    "deckId": "best-ofs-for-the-north-american-championship-8",
-    "placement": "Best of",
-    "tier": "bo",
-    "overallRank": 194,
-    "legend": "Ezreal, Prodigal Explorer",
-    "champion": "Ezreal, Prodigy"
-   },
    {
     "eventSlug": "vegas-rc",
     "eventName": "North American Regional Championship",
@@ -25041,18 +24981,6 @@
    "asiptofu"
   ],
   "results": [
-   {
-    "eventSlug": "best-ofs-for-the-north-american-championship",
-    "eventName": "Best-Ofs For The North American Championship",
-    "date": "2026-12-17",
-    "kind": "RC",
-    "deckId": "best-ofs-for-the-north-american-championship-21",
-    "placement": "Top 8",
-    "tier": "t8",
-    "overallRank": 8,
-    "legend": "Fiora, Grand Duelist",
-    "champion": "Fiora, Victorious"
-   },
    {
     "eventSlug": "vegas-rc",
     "eventName": "North American Regional Championship",
@@ -53593,18 +53521,6 @@
   ],
   "results": [
    {
-    "eventSlug": "best-ofs-for-the-north-american-championship",
-    "eventName": "Best-Ofs For The North American Championship",
-    "date": "2026-12-17",
-    "kind": "RC",
-    "deckId": "best-ofs-for-the-north-american-championship-22",
-    "placement": "Top 8",
-    "tier": "t8",
-    "overallRank": 7,
-    "legend": "Vex, Gloomist",
-    "champion": "Vex, Apathetic"
-   },
-   {
     "eventSlug": "vegas-rc",
     "eventName": "North American Regional Championship",
     "date": "2026-12-11",
@@ -55511,18 +55427,6 @@
    "BurningX"
   ],
   "results": [
-   {
-    "eventSlug": "best-ofs-for-the-north-american-championship",
-    "eventName": "Best-Ofs For The North American Championship",
-    "date": "2026-12-17",
-    "kind": "RC",
-    "deckId": "best-ofs-for-the-north-american-championship-17",
-    "placement": "Best of",
-    "tier": "bo",
-    "overallRank": 18,
-    "legend": "Riven, The Exile",
-    "champion": "Riven, Deserter"
-   },
    {
     "eventSlug": "vegas-rc",
     "eventName": "North American Regional Championship",
@@ -75045,18 +74949,6 @@
    "Collin K"
   ],
   "results": [
-   {
-    "eventSlug": "best-ofs-for-the-north-american-championship",
-    "eventName": "Best-Ofs For The North American Championship",
-    "date": "2026-12-17",
-    "kind": "RC",
-    "deckId": "best-ofs-for-the-north-american-championship-26",
-    "placement": "Finalist",
-    "tier": "t2",
-    "overallRank": 2,
-    "legend": "Sett, The Boss",
-    "champion": "Sett, Kingpin"
-   },
    {
     "eventSlug": "vegas-rc",
     "eventName": "North American Regional Championship",
@@ -106041,18 +105933,6 @@
   ],
   "results": [
    {
-    "eventSlug": "best-ofs-for-the-north-american-championship",
-    "eventName": "Best-Ofs For The North American Championship",
-    "date": "2026-12-17",
-    "kind": "RC",
-    "deckId": "best-ofs-for-the-north-american-championship-25",
-    "placement": "Top 4",
-    "tier": "t4",
-    "overallRank": 3,
-    "legend": "Rek'Sai, Void Burrower",
-    "champion": "Rek'Sai, Breacher"
-   },
-   {
     "eventSlug": "vegas-rc",
     "eventName": "North American Regional Championship",
     "date": "2026-12-11",
@@ -124231,18 +124111,6 @@
    "Fatpoe"
   ],
   "results": [
-   {
-    "eventSlug": "best-ofs-for-the-north-american-championship",
-    "eventName": "Best-Ofs For The North American Championship",
-    "date": "2026-12-17",
-    "kind": "RC",
-    "deckId": "best-ofs-for-the-north-american-championship-16",
-    "placement": "Best of",
-    "tier": "bo",
-    "overallRank": 24,
-    "legend": "Lillia, Bashful Bloom",
-    "champion": "Lillia, Fae Fawn"
-   },
    {
     "eventSlug": "vegas-rc",
     "eventName": "North American Regional Championship",
@@ -166407,18 +166275,6 @@
   ],
   "results": [
    {
-    "eventSlug": "best-ofs-for-the-north-american-championship",
-    "eventName": "Best-Ofs For The North American Championship",
-    "date": "2026-12-17",
-    "kind": "RC",
-    "deckId": "best-ofs-for-the-north-american-championship-6",
-    "placement": "Best of",
-    "tier": "bo",
-    "overallRank": 237,
-    "legend": "Viktor, Herald of the Arcane",
-    "champion": "Viktor, Leader"
-   },
-   {
     "eventSlug": "vegas-rc",
     "eventName": "North American Regional Championship",
     "date": "2026-12-11",
@@ -196561,18 +196417,6 @@
   ],
   "results": [
    {
-    "eventSlug": "best-ofs-for-the-north-american-championship",
-    "eventName": "Best-Ofs For The North American Championship",
-    "date": "2026-12-17",
-    "kind": "RC",
-    "deckId": "best-ofs-for-the-north-american-championship-14",
-    "placement": "Best of",
-    "tier": "bo",
-    "overallRank": 30,
-    "legend": "Ornn, Fire Below the Mountain",
-    "champion": "Ornn, Blacksmith"
-   },
-   {
     "eventSlug": "vegas-rc",
     "eventName": "North American Regional Championship",
     "date": "2026-12-11",
@@ -208314,18 +208158,6 @@
    "Kiiro"
   ],
   "results": [
-   {
-    "eventSlug": "best-ofs-for-the-north-american-championship",
-    "eventName": "Best-Ofs For The North American Championship",
-    "date": "2026-12-17",
-    "kind": "RC",
-    "deckId": "best-ofs-for-the-north-american-championship-13",
-    "placement": "Best of",
-    "tier": "bo",
-    "overallRank": 60,
-    "legend": "Kha'Zix, Voidreaver",
-    "champion": "Kha'Zix, Mutating Horror"
-   },
    {
     "eventSlug": "vegas-rc",
     "eventName": "North American Regional Championship",
@@ -222070,18 +221902,6 @@
   ],
   "results": [
    {
-    "eventSlug": "best-ofs-for-the-north-american-championship",
-    "eventName": "Best-Ofs For The North American Championship",
-    "date": "2026-12-17",
-    "kind": "RC",
-    "deckId": "best-ofs-for-the-north-american-championship-11",
-    "placement": "Best of",
-    "tier": "bo",
-    "overallRank": 69,
-    "legend": "Kai'Sa, Daughter of the Void",
-    "champion": "Kai'Sa, Survivor"
-   },
-   {
     "eventSlug": "vegas-rc",
     "eventName": "North American Regional Championship",
     "date": "2026-12-11",
@@ -226447,18 +226267,6 @@
    "lets see lol"
   ],
   "results": [
-   {
-    "eventSlug": "best-ofs-for-the-north-american-championship",
-    "eventName": "Best-Ofs For The North American Championship",
-    "date": "2026-12-17",
-    "kind": "RC",
-    "deckId": "best-ofs-for-the-north-american-championship-20",
-    "placement": "Top 16",
-    "tier": "t16",
-    "overallRank": 9,
-    "legend": "Irelia, Blade Dancer",
-    "champion": "Irelia, Fervent"
-   },
    {
     "eventSlug": "vegas-rc",
     "eventName": "North American Regional Championship",
@@ -231147,18 +230955,6 @@
    "LMJeffJones"
   ],
   "results": [
-   {
-    "eventSlug": "best-ofs-for-the-north-american-championship",
-    "eventName": "Best-Ofs For The North American Championship",
-    "date": "2026-12-17",
-    "kind": "RC",
-    "deckId": "best-ofs-for-the-north-american-championship-9",
-    "placement": "Best of",
-    "tier": "bo",
-    "overallRank": 145,
-    "legend": "Evelynn, Agony's Embrace",
-    "champion": "Evelynn, Entrancing"
-   },
    {
     "eventSlug": "vegas-rc",
     "eventName": "North American Regional Championship",
@@ -242976,18 +242772,6 @@
    "Malakx"
   ],
   "results": [
-   {
-    "eventSlug": "best-ofs-for-the-north-american-championship",
-    "eventName": "Best-Ofs For The North American Championship",
-    "date": "2026-12-17",
-    "kind": "RC",
-    "deckId": "best-ofs-for-the-north-american-championship-3",
-    "placement": "Best of",
-    "tier": "bo",
-    "overallRank": 270,
-    "legend": "Volibear, Relentless Storm",
-    "champion": "Volibear, Furious"
-   },
    {
     "eventSlug": "vegas-rc",
     "eventName": "North American Regional Championship",
@@ -274601,18 +274385,6 @@
    "Nashun"
   ],
   "results": [
-   {
-    "eventSlug": "best-ofs-for-the-north-american-championship",
-    "eventName": "Best-Ofs For The North American Championship",
-    "date": "2026-12-17",
-    "kind": "RC",
-    "deckId": "best-ofs-for-the-north-american-championship-4",
-    "placement": "Best of",
-    "tier": "bo",
-    "overallRank": 265,
-    "legend": "Pyke, Bloodharbor Ripper",
-    "champion": "Pyke, Dockside Butcher"
-   },
    {
     "eventSlug": "vegas-rc",
     "eventName": "North American Regional Championship",
@@ -306314,18 +306086,6 @@
   ],
   "results": [
    {
-    "eventSlug": "best-ofs-for-the-north-american-championship",
-    "eventName": "Best-Ofs For The North American Championship",
-    "date": "2026-12-17",
-    "kind": "RC",
-    "deckId": "best-ofs-for-the-north-american-championship-24",
-    "placement": "Top 4",
-    "tier": "t4",
-    "overallRank": 4,
-    "legend": "Azir, Emperor of the Sands",
-    "champion": "Azir, Sovereign"
-   },
-   {
     "eventSlug": "vegas-rc",
     "eventName": "North American Regional Championship",
     "date": "2026-12-11",
@@ -314224,18 +313984,6 @@
    "Prismaticismism"
   ],
   "results": [
-   {
-    "eventSlug": "best-ofs-for-the-north-american-championship",
-    "eventName": "Best-Ofs For The North American Championship",
-    "date": "2026-12-17",
-    "kind": "RC",
-    "deckId": "best-ofs-for-the-north-american-championship-12",
-    "placement": "Best of",
-    "tier": "bo",
-    "overallRank": 65,
-    "legend": "Rengar, Pridestalker",
-    "champion": "Rengar, Trophy Hunter"
-   },
    {
     "eventSlug": "vegas-rc",
     "eventName": "North American Regional Championship",
@@ -335052,18 +334800,6 @@
   ],
   "results": [
    {
-    "eventSlug": "best-ofs-for-the-north-american-championship",
-    "eventName": "Best-Ofs For The North American Championship",
-    "date": "2026-12-17",
-    "kind": "RC",
-    "deckId": "best-ofs-for-the-north-american-championship-1",
-    "placement": "Best of",
-    "tier": "bo",
-    "overallRank": 338,
-    "legend": "Rumble, Mechanized Menace",
-    "champion": "Rumble, Hotheaded"
-   },
-   {
     "eventSlug": "vegas-rc",
     "eventName": "North American Regional Championship",
     "date": "2026-12-11",
@@ -342889,18 +342625,6 @@
   ],
   "results": [
    {
-    "eventSlug": "best-ofs-for-the-north-american-championship",
-    "eventName": "Best-Ofs For The North American Championship",
-    "date": "2026-12-17",
-    "kind": "RC",
-    "deckId": "best-ofs-for-the-north-american-championship-18",
-    "placement": "Best of",
-    "tier": "bo",
-    "overallRank": 17,
-    "legend": "Diana, Scorn of the Moon",
-    "champion": "Diana, Lunari"
-   },
-   {
     "eventSlug": "vegas-rc",
     "eventName": "North American Regional Championship",
     "date": "2026-12-11",
@@ -346297,18 +346021,6 @@
    "Sand Bird"
   ],
   "results": [
-   {
-    "eventSlug": "best-ofs-for-the-north-american-championship",
-    "eventName": "Best-Ofs For The North American Championship",
-    "date": "2026-12-17",
-    "kind": "RC",
-    "deckId": "best-ofs-for-the-north-american-championship-15",
-    "placement": "Best of",
-    "tier": "bo",
-    "overallRank": 29,
-    "legend": "Master Yi, Wuju Bladesman",
-    "champion": "Master Yi, Tempered"
-   },
    {
     "eventSlug": "vegas-rc",
     "eventName": "North American Regional Championship",
@@ -407949,24 +407661,11 @@
  },
  {
   "slug": "thundertrees",
-  "name": "Thundertrees",
+  "name": "ThunderTrees",
   "handles": [
-   "ThunderTrees",
-   "Thundertrees"
+   "ThunderTrees"
   ],
   "results": [
-   {
-    "eventSlug": "best-ofs-for-the-north-american-championship",
-    "eventName": "Best-Ofs For The North American Championship",
-    "date": "2026-12-17",
-    "kind": "RC",
-    "deckId": "best-ofs-for-the-north-american-championship-28",
-    "placement": "Top 8",
-    "tier": "t8",
-    "overallRank": 5,
-    "legend": "Kennen, Heart of the Tempest",
-    "champion": "Kennen, Storm of Shuriken"
-   },
    {
     "eventSlug": "vegas-rc",
     "eventName": "North American Regional Championship",
@@ -409713,18 +409412,6 @@
    "tingfw"
   ],
   "results": [
-   {
-    "eventSlug": "best-ofs-for-the-north-american-championship",
-    "eventName": "Best-Ofs For The North American Championship",
-    "date": "2026-12-17",
-    "kind": "RC",
-    "deckId": "best-ofs-for-the-north-american-championship-0",
-    "placement": "Best of",
-    "tier": "bo",
-    "overallRank": 358,
-    "legend": "Lux, Lady of Luminosity",
-    "champion": "Lux, Crownguard"
-   },
    {
     "eventSlug": "vegas-rc",
     "eventName": "North American Regional Championship",
@@ -437795,18 +437482,6 @@
   ],
   "results": [
    {
-    "eventSlug": "best-ofs-for-the-north-american-championship",
-    "eventName": "Best-Ofs For The North American Championship",
-    "date": "2026-12-17",
-    "kind": "RC",
-    "deckId": "best-ofs-for-the-north-american-championship-23",
-    "placement": "Top 8",
-    "tier": "t8",
-    "overallRank": 6,
-    "legend": "Nasus, Curator of the Sands",
-    "champion": "Nasus, Ascended"
-   },
-   {
     "eventSlug": "vegas-rc",
     "eventName": "North American Regional Championship",
     "date": "2026-12-11",
@@ -446592,18 +446267,6 @@
    "xjonag"
   ],
   "results": [
-   {
-    "eventSlug": "best-ofs-for-the-north-american-championship",
-    "eventName": "Best-Ofs For The North American Championship",
-    "date": "2026-12-17",
-    "kind": "RC",
-    "deckId": "best-ofs-for-the-north-american-championship-2",
-    "placement": "Best of",
-    "tier": "bo",
-    "overallRank": 302,
-    "legend": "Jax, Grandmaster at Arms",
-    "champion": "Jax, Unmatched"
-   },
    {
     "eventSlug": "vegas-rc",
     "eventName": "North American Regional Championship",
@@ -462001,18 +461664,6 @@
    "Zoe"
   ],
   "results": [
-   {
-    "eventSlug": "best-ofs-for-the-north-american-championship",
-    "eventName": "Best-Ofs For The North American Championship",
-    "date": "2026-12-17",
-    "kind": "RC",
-    "deckId": "best-ofs-for-the-north-american-championship-7",
-    "placement": "Best of",
-    "tier": "bo",
-    "overallRank": 201,
-    "legend": "Lucian, Purifier",
-    "champion": "Lucian, Merciless"
-   },
    {
     "eventSlug": "vegas-rc",
     "eventName": "North American Regional Championship",
