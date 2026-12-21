@@ -4600,8 +4600,8 @@
     "url": "https://www.tcgplayer.com/product/666406/riftbound-league-of-legends-trading-card-game-spiritforged-jax-unmatched-alternate-art"
    },
    "versions": [
-    "3d425589c74dbff818fa09db134fdd8bb7136420-744x1039.png",
-    "1d2eae793e415c5f53d7b11c335b5f0ed08c2086-744x1039.png"
+    "1d2eae793e415c5f53d7b11c335b5f0ed08c2086-744x1039.png",
+    "tcg-666402"
    ]
   },
   "1d55c475f395c2b1bac63844208687bb9b3232b2-744x1039.png": {
@@ -9212,46 +9212,6 @@
     "8bd4006c34aa020211e501e3cb7ee14ab5b4c41f-744x1039.png",
     "3cd6320dd2bbdcc047695d4eb6b758e84c420096-744x1039.png",
     "tcg-696689"
-   ]
-  },
-  "3d425589c74dbff818fa09db134fdd8bb7136420-744x1039.png": {
-   "name": "Jax",
-   "subtitle": "Unmatched",
-   "type": "unit",
-   "code": "SFD-054/221",
-   "tags": [
-    "Jax",
-    "Icathia"
-   ],
-   "typeLabel": "Unit",
-   "typeIcon": "cb0caf49361546ece0c25d65b7fbf57c0eee57f0-64x64.png",
-   "superType": "Champion",
-   "set": "Spiritforged",
-   "energy": 5,
-   "power": 1,
-   "might": 5,
-   "text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\nEach Equipment in your hand has [Quick-Draw]. (It gains [Reaction]. When you play it, attach it to a unit you control.)",
-   "artist": "Envar Studio",
-   "rarity": "rare",
-   "domains": [
-    "calm"
-   ],
-   "errata": {
-    "text": "[Deflect] (Opponents must pay [A] to choose me with a spell or ability.)\nYour Equipment everywhere have [Quick-Draw]. (Each gains [Reaction]. When you play it, attach it to a unit you control.)",
-    "oldText": "[Deflect] (Opponents must pay [A] to choose me with a spell or ability.)\nEach Equipment in your hand has [Quick-Draw]. (It gains [Reaction]. When you play it, attach it to a unit you control.)",
-    "source": {
-     "title": "Riftbound Spiritforged Errata",
-     "url": "https://playriftbound.com/en-us/news/rules-and-releases/riftbound-spiritforged-errata/",
-     "published": "2026-01-14"
-    }
-   },
-   "price": {
-    "usd": 0.21,
-    "url": "https://www.tcgplayer.com/product/666402/riftbound-league-of-legends-trading-card-game-spiritforged-jax-unmatched"
-   },
-   "versions": [
-    "3d425589c74dbff818fa09db134fdd8bb7136420-744x1039.png",
-    "1d2eae793e415c5f53d7b11c335b5f0ed08c2086-744x1039.png"
    ]
   },
   "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png": {
@@ -23860,6 +23820,37 @@
     "url": "https://www.tcgplayer.com/product/653060/riftbound-league-of-legends-trading-card-game-origins-zenith-blade"
    }
   },
+  "a5796125bdb0af8ceb60cd0c5c273c6417e0f7da-744x1039.png": {
+   "name": "Jax",
+   "subtitle": "Unrelenting",
+   "type": "unit",
+   "code": "SFD-119a/221",
+   "tags": [
+    "Jax",
+    "Icathia"
+   ],
+   "typeLabel": "Unit",
+   "typeIcon": "cb0caf49361546ece0c25d65b7fbf57c0eee57f0-64x64.png",
+   "superType": "Champion",
+   "set": "Spiritforged",
+   "energy": 4,
+   "power": 1,
+   "might": 3,
+   "text": "[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for :rb_rune_rainbow: less, even if it's already attached.)\nWhen you attach an Equipment to me, you may pay :rb_energy_1: to draw 1.",
+   "artist": "League Splash Team",
+   "rarity": "showcase",
+   "domains": [
+    "body"
+   ],
+   "price": {
+    "usd": 0.7,
+    "url": "https://www.tcgplayer.com/product/665016/riftbound-league-of-legends-trading-card-game-spiritforged-jax-unrelenting-alternate-art"
+   },
+   "versions": [
+    "e63ab3370a6e4ce4baddfba12ab92468f6cc9541-744x1039.png",
+    "a5796125bdb0af8ceb60cd0c5c273c6417e0f7da-744x1039.png"
+   ]
+  },
   "a58871b08a51efb8ce33f399fe4d168fd25b596a-744x1039.png": {
    "name": "Wild Claw",
    "type": "spell",
@@ -32314,7 +32305,11 @@
    "price": {
     "usd": 0.57,
     "url": "https://www.tcgplayer.com/product/665011/riftbound-league-of-legends-trading-card-game-spiritforged-jax-unrelenting"
-   }
+   },
+   "versions": [
+    "e63ab3370a6e4ce4baddfba12ab92468f6cc9541-744x1039.png",
+    "a5796125bdb0af8ceb60cd0c5c273c6417e0f7da-744x1039.png"
+   ]
   },
   "e646f9850571e20eca22e07af5d4dd68813fdd19-744x1039.png": {
    "name": "Scorched Earth",
@@ -39428,6 +39423,47 @@
     "e171fc13d69ea7bafb03982cf0f8233d2830c1d2-744x1039.png",
     "tcg-696702",
     "tcg-709101"
+   ]
+  },
+  "tcg-666402": {
+   "name": "Jax",
+   "subtitle": "Unmatched",
+   "type": "unit",
+   "tags": [
+    "Jax",
+    "Icathia"
+   ],
+   "typeLabel": "Unit",
+   "typeIcon": "cb0caf49361546ece0c25d65b7fbf57c0eee57f0-64x64.png",
+   "superType": "Champion",
+   "energy": 5,
+   "power": 1,
+   "might": 5,
+   "text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\nEach Equipment in your hand has [Quick-Draw]. (It gains [Reaction]. When you play it, attach it to a unit you control.)",
+   "domains": [
+    "calm"
+   ],
+   "errata": {
+    "text": "[Deflect] (Opponents must pay [A] to choose me with a spell or ability.)\nYour Equipment everywhere have [Quick-Draw]. (Each gains [Reaction]. When you play it, attach it to a unit you control.)",
+    "oldText": "[Deflect] (Opponents must pay [A] to choose me with a spell or ability.)\nEach Equipment in your hand has [Quick-Draw]. (It gains [Reaction]. When you play it, attach it to a unit you control.)",
+    "source": {
+     "title": "Riftbound Spiritforged Errata",
+     "url": "https://playriftbound.com/en-us/news/rules-and-releases/riftbound-spiritforged-errata/",
+     "published": "2026-01-14"
+    }
+   },
+   "code": "054/221",
+   "set": "Spiritforged",
+   "artist": "Envar Studio",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/666402_in_1000x1000.jpg",
+   "rarity": "rare",
+   "price": {
+    "usd": 0.21,
+    "url": "https://www.tcgplayer.com/product/666402/riftbound-league-of-legends-trading-card-game-spiritforged-jax-unmatched"
+   },
+   "versions": [
+    "1d2eae793e415c5f53d7b11c335b5f0ed08c2086-744x1039.png",
+    "tcg-666402"
    ]
   },
   "tcg-724664": {
