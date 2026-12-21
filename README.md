@@ -1,11 +1,11 @@
-# Riftbound Regionals: deck, meta and player explorer
+# Rift Report: Riftbound deck, meta and player explorer
 
 Browse every Riftbound Regional Qualifier (RQ) and Regional Championship (RC) that Riot has
 published results for: **legend meta breakdowns, full decklists, rosters, and a page per player**
 with all of their published placements. All data comes from **official Riot Organized Play** pages
 on playriftbound.com.
 
-Live at **https://riftbound.hesselaar.dev**. It updates itself every 3 hours, and every 5 minutes
+Live at **https://riftreport.hesselaar.dev**. It updates itself every 3 hours, and every 5 minutes
 while an event is going on. The home page lists the next five events Riot has announced.
 
 ## How the data flows
@@ -79,7 +79,7 @@ the standings again every 5 minutes and shows a "Live" badge.
 
 The timer needs one Cloudflare secret, `GITHUB_TOKEN`: a fine-grained GitHub token for this
 repository only, with **Actions: Read and write**. Store it with
-`npx wrangler secret put GITHUB_TOKEN` (or in the Cloudflare dashboard: Workers → riftbound-regionals →
+`npx wrangler secret put GITHUB_TOKEN` (or in the Cloudflare dashboard: Workers → rift-report →
 Settings → Variables and Secrets). Without it the timer only logs that an event is live.
 
 ## Things you may want to edit by hand
@@ -190,7 +190,7 @@ pipeline/           updater, scraper and pure helpers (parse, official, identity
 data/               committed caches and owner-edited registry/aliases/prefixes
 web/                React + Vite + Tailwind + shadcn/ui app (hash routes: #/ home, #/events, #/event/<slug>, #/players, #/player/<slug>)
 worker/             the 5-minute timer that starts the update while an event is going on
-wrangler.jsonc      Cloudflare Worker serving web/dist as static assets on riftbound.hesselaar.dev, plus the timer
+wrangler.jsonc      Cloudflare Worker serving web/dist as static assets on riftreport.hesselaar.dev, plus the timer
 ```
 
 ## Deploying by hand

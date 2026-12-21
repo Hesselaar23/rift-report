@@ -23,7 +23,7 @@ test('the timer starts the update only while an event is live', async () => {
     assert.equal(calls.length, 0);
     await worker.scheduled({ scheduledTime: Date.parse('2027-02-13T00:00:00Z') }, env);
     assert.equal(calls.length, 1);
-    assert.equal(calls[0].url, 'https://api.github.com/repos/Hesselaar23/riftbound-regionals/actions/workflows/update.yml/dispatches');
+    assert.equal(calls[0].url, 'https://api.github.com/repos/Hesselaar23/rift-report/actions/workflows/update.yml/dispatches');
     assert.equal(calls[0].init.headers.authorization, 'Bearer t');
     assert.deepEqual(JSON.parse(calls[0].init.body), { ref: 'main' });
     await worker.scheduled({ scheduledTime: Date.parse('2027-02-13T00:00:00Z') }, { ASSETS: assets(live) });
@@ -32,4 +32,13 @@ test('the timer starts the update only while an event is live', async () => {
     globalThis.fetch = realFetch;
     console.log = log;
   }
+});
+
+test('the old address redirects to the same page at the new one', async () => {
+  const env = { ASSETS: { fetch: async () => new Response('site') } };
+  const res = await worker.fetch(new Request('https://riftbound.hesselaar.dev/events/houston-rq?x=1#top'), env);
+  assert.equal(res.status, 301);
+  assert.equal(res.headers.get('location'), 'https://riftreport.hesselaar.dev/events/houston-rq?x=1#top');
+  const same = await worker.fetch(new Request('https://riftreport.hesselaar.dev/'), env);
+  assert.equal(await same.text(), 'site');
 });

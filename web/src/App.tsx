@@ -9,6 +9,7 @@ import { PlayerPage } from "@/components/PlayerPage";
 import { Home } from "@/components/Home";
 import { EventsIndex } from "@/components/EventCard";
 import { TooltipProvider } from "@/components/ui/tooltip";
+import { Logo } from "@/components/Logo";
 import { cn } from "@/lib/utils";
 
 const pill = (active: boolean) =>
@@ -50,8 +51,8 @@ export default function App() {
       <div className="min-h-dvh rb-app-bg">
         <header className="sticky top-0 z-30 border-b bg-background/80 backdrop-blur">
           <div className="mx-auto flex max-w-6xl items-center gap-4 px-5 py-3">
-            <a href={href({ name: "home" })} className="flex shrink-0 items-baseline gap-2.5 font-extrabold tracking-tight">
-              <span className="rb-gold">◆</span> <span className="hidden sm:inline">Riftbound Regionals</span>
+            <a href={href({ name: "home" })} className="flex shrink-0 items-center gap-2.5 font-extrabold tracking-tight" aria-label="Rift Report home">
+              <Logo size={28} /> <span className="hidden sm:inline">Rift Report</span>
             </a>
             <nav className="ml-auto flex gap-1.5">
               <a href={href({ name: "home" })} className={pill(route.name === "home")}>Home</a>

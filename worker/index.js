@@ -4,7 +4,7 @@
 // workflow's own 3-hourly schedule otherwise.
 // Needs the secret GITHUB_TOKEN: a fine-grained token with "Actions: read and write" on this repository.
 
-const REPO = 'Hesselaar23/riftbound-regionals';
+const REPO = 'Hesselaar23/rift-report';
 const WORKFLOW = 'update.yml';
 
 /** @param {{ windows?: { slug: string, from: string, to: string }[] }} live @param {number} now */
@@ -12,9 +12,20 @@ export function liveNow(live, now) {
   return (live?.windows ?? []).filter((w) => Date.parse(w.from) <= now && now <= Date.parse(w.to));
 }
 
+export const HOST = 'riftreport.hesselaar.dev';
+const OLD_HOSTS = new Set(['riftbound.hesselaar.dev']);
+
 export default {
-  // every request is a static file; anything else gets the static 404 as before
-  fetch: (request, env) => env.ASSETS.fetch(request),
+  // every request is a static file; anything else gets the static 404 as before.
+  // The site's old address sends visitors on to the same page at the new one.
+  fetch(request, env) {
+    const url = new URL(request.url);
+    if (OLD_HOSTS.has(url.hostname)) {
+      url.hostname = HOST;
+      return Response.redirect(url.toString(), 301);
+    }
+    return env.ASSETS.fetch(request);
+  },
 
   async scheduled(controller, env, ctx) {
     const res = await env.ASSETS.fetch('https://assets.invalid/data/live.json');
@@ -29,7 +40,7 @@ export default {
       headers: {
         authorization: `Bearer ${env.GITHUB_TOKEN}`,
         accept: 'application/vnd.github+json',
-        'user-agent': 'riftbound-regionals-timer',
+        'user-agent': 'rift-report-timer',
         'x-github-api-version': '2022-11-28',
       },
       body: JSON.stringify({ ref: 'main' }),

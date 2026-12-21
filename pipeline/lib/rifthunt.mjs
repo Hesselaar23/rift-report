@@ -4,7 +4,7 @@
 
 export const RIFTHUNT_BULK = 'https://api.rifthunt.com/bulk/cards';
 // RiftHunt asks for a user agent that names the project
-export const RIFTHUNT_HEADERS = { 'user-agent': 'riftbound-regionals-fansite/1.0' };
+export const RIFTHUNT_HEADERS = { 'user-agent': 'rift-report-fansite/1.0' };
 
 /** A printing's place: set, collector number and whether it's the metal card ("opp|139/166|metal"). */
 export const printKey = (abbr, number, metal) =>

@@ -104,7 +104,7 @@ export function Home() {
       <header className="flex flex-wrap items-end justify-between gap-6">
         <div>
           <div className="text-xs font-bold uppercase tracking-[0.2em] rb-gold">Riftbound Organized Play</div>
-          <h1 className="mt-2 text-4xl sm:text-5xl font-extrabold leading-none rb-title">Riftbound Regionals</h1>
+          <h1 className="mt-2 text-4xl sm:text-5xl font-extrabold leading-none rb-title">Rift Report</h1>
           <p className="mt-3 text-sm text-muted-foreground">
             <b className="text-foreground">{SITE.events.length}</b> events ·{" "}
             <b className="text-foreground">{SITE.playerCount}</b> players ·{" "}
