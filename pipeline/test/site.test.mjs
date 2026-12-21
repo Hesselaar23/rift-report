@@ -394,3 +394,34 @@ test('linkDecksByRank: a row that already has its own deck is not taken by anoth
   linkDecksByRank(decks, ranked);
   assert.deepEqual(decks.map((d) => d.key), ['samdsherman', 'amdsherman']);
 });
+
+test('a Best Ofs article tags its picks among the event page decks; without event decks, its decks are the event', () => {
+  const withId = (p, playerId) => ({ ...p, playerId, matches: [] });
+  const reg = { entries: [
+    { articleSlug: 'best-ofs-for-the-e-championship', slug: 'eee-rc', name: 'E Regional Championship', kind: 'RC', city: 'E', location: 'E', date: '2026-09-01' },
+    { articleSlug: 'best-ofs-for-the-f-championship', slug: 'fff-rc', name: 'F Regional Championship', kind: 'RC', city: 'F', location: 'F', date: '2026-10-01' },
+  ] };
+  const arts = {
+    'best-ofs-for-the-e-championship': article('best-ofs-for-the-e-championship', [
+      mk('Newbie', 'Vex, Gloomist', 'Vex, Apathetic', 30),
+      mk('Ghost', 'Irelia, Blade Dancer', 'Irelia, Fervent', 99), // not on the event page: added
+    ]),
+    'best-ofs-for-the-f-championship': article('best-ofs-for-the-f-championship', [mk('Solo', 'Vex, Gloomist', 'Vex, Apathetic', 40)]),
+  };
+  const standings = { 'eee-rc': { eventId: '11', status: 'COMPLETED', day1Rounds: 6, swissRounds: 12, topCut: 8, players: [
+    withId(standing('Q', 1, 'unl-193', true, 1), 'pq'),
+    withId(standing('Newbie', 30, 'unl-193', false), 'pn'),
+  ] } };
+  const text = 'Legend:\n1 Vex, Gloomist\n\nChampion:\n1 Vex, Apathetic\n\nMainDeck:\n3 X';
+  const eventDecks = { 'eee-rc': { eventId: '11', decks: { pq: { player: 'Q', text }, pn: { player: 'Newbie', text } } } };
+  const { site, details } = buildSite({ ...input, registry: reg, articles: arts, standings, eventDecks, legendCodes });
+
+  const e = details.find((x) => x.event.slug === 'eee-rc');
+  assert.deepEqual(e.decks.map((d) => [d.player, Boolean(d.bestOf), Boolean(d.fromEventPage)]), [
+    ['Q', false, true], ['Newbie', true, true], ['Ghost', true, false],
+  ]);
+  const f = details.find((x) => x.event.slug === 'fff-rc');
+  assert.deepEqual(f.decks.map((d) => [d.player, d.bestOf]), [['Solo', true]]);
+  // no event of its own
+  assert.deepEqual(site.events.map((x) => x.slug).sort(), ['eee-rc', 'fff-rc']);
+});

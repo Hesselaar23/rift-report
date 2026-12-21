@@ -9,6 +9,10 @@ import { slugify, cmp } from './identity.mjs';
 
 const TOP_DECKS = /[’']s?\s+Top Decks\s*$/i;
 
+/** "Best Ofs for the North American Championship" → "North American": the championship it picks decks from */
+const BEST_OFS = /\bbest[\s-]*ofs?\s+(?:for|from|of)\s+the\s+(.+?)\s+(?:regional\s+)?championship\b/i;
+export const bestOfsRegion = (title) => title.match(BEST_OFS)?.[1].trim() ?? null;
+
 /** @param {string} s */
 const titleCase = (s) => s.toLowerCase().replace(/(^|[\s-])(\p{L})/gu, (_, sep, c) => sep + c.toUpperCase());
 
@@ -28,10 +32,24 @@ export function cityFromTitle(title) {
 /**
  * @param {Registry} reg
  * @param {{ articleSlug: string, title: string, lead: string, published: string|null }} a
- * @returns {{ registry: Registry, added: RegistryEntry|null, linked?: string }}
+ * @returns {{ registry: Registry, added: RegistryEntry|null, linked?: string, waiting?: string }}
  */
 export function upsertFromArticle(reg, a) {
   if (reg.entries.some((e) => e.articleSlug === a.articleSlug)) return { registry: reg, added: null };
+  // a "Best Ofs" article is a selection of decks from a championship: it belongs to that event (its decks
+  // get a Best Ofs tag there), never an event of its own. Until the championship is listed, it waits.
+  const region = bestOfsRegion(a.title);
+  if (region) {
+    const want = region.toLowerCase();
+    const day = a.published?.slice(0, 10) ?? null;
+    const target = reg.entries
+      .filter((e) => e.kind === 'RC' && !e.articleSlug && e.name.toLowerCase().includes(want)
+        && (!day || !e.date || (e.date <= day && Date.parse(day) - Date.parse(e.date) <= 60 * 86_400_000)))
+      .sort((x, y) => cmp(y.date ?? '', x.date ?? ''))[0];
+    if (!target) return { registry: reg, added: null, waiting: region };
+    const entries = reg.entries.map((e) => (e === target ? { articleSlug: a.articleSlug, ...e } : e));
+    return { registry: { ...reg, entries }, added: null, linked: target.slug };
+  }
   const kind = inferKind(a.title, a.lead);
   const city = cityFromTitle(a.title);
   // the results of an event already listed (added from the schedule, without an article): link the two

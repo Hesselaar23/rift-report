@@ -118,7 +118,7 @@ export function EventView({ summary }: { summary: EventSummary }) {
           Source:{" "}
           {e.sourceUrl && (
             <a className="underline hover:text-foreground" href={e.sourceUrl} target="_blank" rel="noopener">
-              Riot Organized Play: Top Decks article
+              Riot Organized Play article{e.sourceUrl.includes("best-of") ? " (Best Ofs)" : " (Top Decks)"}
             </a>
           )}
           {e.sourceUrl && e.standingsUrl && " · "}

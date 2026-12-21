@@ -10,15 +10,6 @@
    "locatorEventId": "1231374"
   },
   {
-   "slug": "vegas-rc",
-   "name": "North American Regional Championship",
-   "kind": "RC",
-   "city": "Las Vegas",
-   "location": "Las Vegas Convention Center, NV, USA",
-   "date": "2026-12-11",
-   "rosterEventId": "117670866933751199"
-  },
-  {
    "articleSlug": "atlantas-top-decks",
    "slug": "atlanta-rq",
    "name": "Atlanta Regional Qualifier",
@@ -50,12 +41,13 @@
   },
   {
    "articleSlug": "best-ofs-for-the-north-american-championship",
-   "slug": "best-ofs-for-the-north-american-championship",
-   "name": "Best-Ofs For The North American Championship",
+   "slug": "vegas-rc",
+   "name": "North American Regional Championship",
    "kind": "RC",
-   "city": "",
-   "location": "",
-   "date": "2026-12-17"
+   "city": "Las Vegas",
+   "location": "Las Vegas Convention Center, NV, USA",
+   "date": "2026-12-11",
+   "rosterEventId": "117670866933751199"
   },
   {
    "articleSlug": "from-garen-to-annie-rq-houstons-top-decks",

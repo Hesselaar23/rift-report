@@ -42,3 +42,12 @@ test('the old address redirects to the same page at the new one', async () => {
   const same = await worker.fetch(new Request('https://riftreport.hesselaar.dev/og.png'), env);
   assert.equal(await same.text(), 'site');
 });
+
+test('an event folded into another redirects there, with the pages under it', async () => {
+  const go = (path) => worker.fetch(new Request(`https://riftreport.hesselaar.dev${path}`), { ASSETS: assets({}) });
+  let res = await go('/event/best-ofs-for-the-north-american-championship');
+  assert.equal(res.status, 301);
+  assert.equal(res.headers.get('location'), 'https://riftreport.hesselaar.dev/event/vegas-rc');
+  res = await go('/event/best-ofs-for-the-north-american-championship/player/a-turtle');
+  assert.equal(res.headers.get('location'), 'https://riftreport.hesselaar.dev/event/vegas-rc/player/a-turtle');
+});

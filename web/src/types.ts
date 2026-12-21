@@ -93,6 +93,10 @@ export type Deck = {
   overallRank: number | null;
   placement: string;
   tier: Tier;
+  /** picked for Riot's "Best Ofs" article of the event */
+  bestOf?: true;
+  /** the list as submitted on the official event page, not from Riot's article */
+  fromEventPage?: true;
   counts: { main: number; battlefields: number; sideboard: number };
   /** cheapest copies at TCGplayer market price; missing = card copies with no price */
   price?: { usd: number; sideboardUsd: number; missing: number; missingSideboard: number; asOf: string | null };

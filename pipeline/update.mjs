@@ -131,6 +131,8 @@ export async function runUpdate(deps) {
       registry = up.registry;
       result.added.push(slug);
       log(`results article ${slug} linked to ${up.linked}`);
+    } else if (up.waiting) {
+      log(`Best Ofs article ${slug}: no ${up.waiting} championship listed yet — it joins that event once it is`);
     }
   }
   if (result.added.length) writeJSON(regPath, registry);

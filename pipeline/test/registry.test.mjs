@@ -38,10 +38,29 @@ test('a new RQ article adds a derived entry', () => {
 });
 
 test("a Championship title gives an RC entry (named from the title for the owner to tidy)", () => {
-  const { added } = upsertFromArticle(seed, { articleSlug: "best-ofs-for-the-asia-championship", title: "Best Ofs for the Asia Championship", lead: "", published: null });
+  const { added } = upsertFromArticle(seed, { articleSlug: "worlds-top-decks", title: "The World Championship Top Decks", lead: "", published: null });
   assert.equal(added.kind, "RC");
-  assert.equal(added.name, "Best Ofs For The Asia Championship");
-  assert.equal(added.slug, "best-ofs-for-the-asia-championship");
+});
+
+test("a Best Ofs article joins its championship instead of becoming an event", () => {
+  const reg = { entries: [
+    ...seed.entries,
+    { slug: "na-rc-2026", name: "North American Regional Championship", kind: "RC", city: "Las Vegas", location: "", date: "2026-12-11" },
+    { slug: "old-na-rc", name: "North American Regional Championship", kind: "RC", city: "Dallas", location: "", date: "2026-03-01" },
+  ] };
+  const up = upsertFromArticle(reg, { articleSlug: "best-ofs-for-the-north-american-championship", title: "Best-Ofs for the North American Championship", lead: "", published: "2026-12-17T10:00:00Z" });
+  assert.equal(up.added, null);
+  assert.equal(up.linked, "na-rc-2026");
+  assert.equal(up.registry.entries.length, reg.entries.length);
+  assert.equal(up.registry.entries.find((e) => e.slug === "na-rc-2026").articleSlug, "best-ofs-for-the-north-american-championship");
+  assert.equal(up.registry.entries.find((e) => e.slug === "old-na-rc").articleSlug, undefined);
+});
+
+test("a Best Ofs article for a championship that isn't listed yet waits", () => {
+  const up = upsertFromArticle(seed, { articleSlug: "best-ofs-for-the-asia-championship", title: "Best Ofs for the Asia Championship", lead: "", published: "2027-01-20" });
+  assert.equal(up.added, null);
+  assert.equal(up.waiting, "Asia");
+  assert.equal(up.registry, seed);
 });
 
 test('a derived slug that already exists gets -2', () => {

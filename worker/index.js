@@ -16,6 +16,8 @@ export function liveNow(live, now) {
 
 const HOST = 'riftreport.hesselaar.dev';
 const OLD_HOSTS = new Set(['riftbound.hesselaar.dev']);
+/** Events folded into another: their old addresses (and pages under them) lead to the event they joined. */
+const MOVED_EVENTS = { 'best-ofs-for-the-north-american-championship': 'vegas-rc' };
 
 /** One of the app's pages: index.html with this page's title, description and summary. */
 async function page(url, env) {
@@ -39,6 +41,11 @@ export default {
     const url = new URL(request.url);
     if (OLD_HOSTS.has(url.hostname)) {
       url.hostname = HOST;
+      return Response.redirect(url.toString(), 301);
+    }
+    const moved = url.pathname.match(/^\/event\/([a-z0-9-]+)(\/.*)?$/);
+    if (moved && MOVED_EVENTS[moved[1]]) {
+      url.pathname = `/event/${MOVED_EVENTS[moved[1]]}${moved[2] ?? ''}`;
       return Response.redirect(url.toString(), 301);
     }
     if ((request.method === 'GET' || request.method === 'HEAD') && isPagePath(url.pathname)) return page(url, env);

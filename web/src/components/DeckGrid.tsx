@@ -40,6 +40,7 @@ function DeckTile({ deck, onClick }: { deck: Deck; onClick: () => void }) {
       </div>
       <div className="text-xs font-bold text-muted-foreground">
         {deck.overallRank ? `#${deck.overallRank} overall` : "Notable deck"}
+        {deck.bestOf && <span className="ml-2 whitespace-nowrap rb-gold" title="Picked for Riot's Best Ofs article">★ Best Of</span>}
       </div>
       <div className="mt-1 pr-14 text-lg font-extrabold leading-tight">
         {legendName || <span className="italic font-semibold text-muted-foreground">Legend not listed</span>}
@@ -63,6 +64,10 @@ export function DeckGrid({ decks, event }: { decks: Deck[]; event: EventSummary 
   const [active, setActive] = useState<Deck | null>(null);
   const [open, setOpen] = useState(false);
   const [shown, setShown] = useState(PAGE);
+  const [bestOnly, setBestOnly] = useState(false);
+  const bestCount = useMemo(() => decks.filter((d) => d.bestOf).length, [decks]);
+  // only worth a filter when Riot's Best Ofs picked some of the decks, not all of them
+  const showBest = bestCount > 0 && bestCount < decks.length;
 
   const legends = useMemo(
     () => [...new Set(decks.map((d) => baseLegend(d.legend)).filter(Boolean))].sort(),
@@ -72,11 +77,12 @@ export function DeckGrid({ decks, event }: { decks: Deck[]; event: EventSummary 
   const filtered = useMemo(() => {
     const needle = q.trim().toLowerCase();
     return decks.filter((d) => {
+      if (bestOnly && showBest && !d.bestOf) return false;
       if (legend && baseLegend(d.legend) !== legend) return false;
       if (needle && !`${d.player} ${d.legend} ${d.champion}`.toLowerCase().includes(needle)) return false;
       return true;
     });
-  }, [decks, q, legend]);
+  }, [decks, q, legend, bestOnly, showBest]);
 
   return (
     <section className="space-y-4">
@@ -97,6 +103,12 @@ export function DeckGrid({ decks, event }: { decks: Deck[]; event: EventSummary 
             className="pl-9"
           />
         </div>
+        {showBest && (
+          <div className="flex gap-1.5" role="group" aria-label="Which decks">
+            <FilterChip label="All decks" active={!bestOnly} onClick={() => setBestOnly(false)} />
+            <FilterChip label={`★ Best Ofs (${bestCount})`} active={bestOnly} onClick={() => setBestOnly(true)} />
+          </div>
+        )}
         <span className="text-sm text-muted-foreground">{filtered.length} deck{filtered.length === 1 ? "" : "s"}</span>
       </div>
 

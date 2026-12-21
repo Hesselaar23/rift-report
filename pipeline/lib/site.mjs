@@ -15,6 +15,9 @@ export function placement(rank) {
   return { label: 'Best of', tier: 'bo' };
 }
 
+/** Riot's "Best Ofs for the … Championship" articles: a selection of decks from that event */
+export const BEST_OFS_SLUG = /(^|-)best-ofs?(-|$)/;
+
 const normName = (s) => s.trim().toLowerCase().replace(/’/g, "'").replace(/\s+/g, ' ');
 const character = (s) => normName(s.split(',')[0]);
 const sum = (cards) => cards.reduce((a, c) => a + (c.n || 0), 0);
@@ -219,9 +222,12 @@ export function buildSite({ registry, articles, rosters, standings = {}, eventDe
         key: keyOf(p.name),
       }))
       : [];
-    // decks from the article; without one, the decks fetched from the event page (in standings order)
+    // decks from the article; without one, the decks fetched from the event page (in standings order).
+    // A "Best Ofs" article is a pick of decks: with the event page's decks, those stay and the picked
+    // ones are tagged (a pick missing from the event page is added); without, its decks are the event's.
     const fetched = eventDecks[entry.slug]?.decks ?? {};
-    const raw = okArt?.decks?.length ? okArt.decks : ranked
+    const bestOfs = Boolean(okArt && BEST_OFS_SLUG.test(entry.articleSlug ?? ''));
+    const pageDecks = ranked
       .filter((p) => p.playerId && fetched[p.playerId])
       .map((p) => {
         const pl = standingPlacement(p, st.status === 'COMPLETED');
@@ -235,6 +241,16 @@ export function buildSite({ registry, articles, rosters, standings = {}, eventDe
         // the event page's legend is official; the typed one is only a fallback
         return { ...parsed, legend: p.legendName ?? parsed.legend, player: p.name, overallRank: p.rank, placement: pl.label, tier: pl.tier, fromEventPage: true };
       });
+    const articleDecks = (okArt?.decks ?? []).map((d) => (bestOfs ? { ...d, bestOf: true } : d));
+    let raw = articleDecks.length ? articleDecks : pageDecks;
+    if (bestOfs && pageDecks.length) {
+      const picked = new Set(articleDecks.map((d) => keyOf(d.player)));
+      const onPage = new Set(pageDecks.map((d) => keyOf(d.player)));
+      raw = [
+        ...pageDecks.map((d) => (picked.has(keyOf(d.player)) ? { ...d, bestOf: true } : d)),
+        ...articleDecks.filter((d) => !onPage.has(keyOf(d.player))),
+      ];
+    }
     if (!raw.length && !roster && !st) continue;
     const decks = raw
       .map((d, i) => ({ d, i }))
@@ -311,6 +327,8 @@ export function buildSite({ registry, articles, rosters, standings = {}, eventDe
       const championImg = cards && d.champion ? lookupCard(cards, d.champion)?.img : undefined;
       return {
         ...d,
+        // the list as the player submitted it on the event page (otherwise: from Riot's article)
+        ...(fromEventPage ? { fromEventPage: true } : {}),
         ...(legendImg ? { legendImg } : {}),
         ...(championImg ? { championImg } : {}),
         main: fix(d.main), battlefields: fix(d.battlefields),

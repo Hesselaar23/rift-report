@@ -67,12 +67,13 @@ export function DeckCards({ deck, event, className, withLegend }: {
         </div>
         <CardSection title="Sideboard" cards={byCost(deck.sideboard)} min={84} width={150} />
       </div>
-      {event.sourceUrl && (
+      {(deck.fromEventPage ? event.standingsUrl : event.sourceUrl) && (
         <p className="text-[11px] text-muted-foreground">
-          Decklist from{" "}
-          <a className="underline hover:text-foreground" href={event.sourceUrl} target="_blank" rel="noopener">
-            Riot's Top Decks article
+          {deck.fromEventPage ? "Decklist as submitted on the " : "Decklist from "}
+          <a className="underline hover:text-foreground" href={(deck.fromEventPage ? event.standingsUrl : event.sourceUrl)!} target="_blank" rel="noopener">
+            {deck.fromEventPage ? "official event page" : "Riot's article"}
           </a>
+          {deck.bestOf && (deck.fromEventPage ? "; picked for Riot's Best Ofs" : ", picked for its Best Ofs")}
           ; card art from Riot's official card gallery.
         </p>
       )}
