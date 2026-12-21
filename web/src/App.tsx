@@ -11,6 +11,25 @@ import { EventsIndex } from "@/components/EventCard";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { Logo } from "@/components/Logo";
 import { cn } from "@/lib/utils";
+import { useEffect } from "react";
+import { eventsTitle, eventTitle, homeTitle, notFoundTitle, playersTitle, playerTitle } from "@/lib/pageMeta";
+import type { Route } from "@/lib/route";
+
+/** The tab title for this page (player pages set theirs once they know the name). */
+function useTitle(route: Route) {
+  useEffect(() => {
+    const ev = "slug" in route ? eventBySlug(route.slug) : undefined;
+    let t = homeTitle;
+    if (route.name === "events") t = eventsTitle;
+    else if (route.name === "players") t = playersTitle;
+    else if (route.name === "event") t = ev ? eventTitle(ev.name) : notFoundTitle;
+    // player pages set their own title (they know the name); React runs this effect after theirs
+    else if (route.name === "player") return;
+    else if (route.name === "eventPlayer") { if (!ev) document.title = notFoundTitle; return; }
+    else if (route.name === "notFound") t = notFoundTitle;
+    document.title = t;
+  }, [route]);
+}
 
 const pill = (active: boolean) =>
   cn(
@@ -22,6 +41,8 @@ const pill = (active: boolean) =>
 
 function PlayerRoute({ slug }: { slug: string }) {
   const { players, error } = usePlayers();
+  const name = players?.find((x) => x.slug === slug)?.name;
+  useEffect(() => { document.title = name ? playerTitle(name) : players ? notFoundTitle : playersTitle; }, [name, players]);
   if (error) return <p className="py-10 text-center text-muted-foreground">{error}</p>;
   if (!players) return <Loading />;
   const p = players.find((x) => x.slug === slug);
@@ -30,6 +51,7 @@ function PlayerRoute({ slug }: { slug: string }) {
 
 export default function App() {
   const route = useRoute();
+  useTitle(route);
 
   let page: React.ReactNode;
   if (route.name === "home") page = <Home />;

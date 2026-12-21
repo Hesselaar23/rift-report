@@ -4,6 +4,8 @@
 // workflow's own 3-hourly schedule otherwise.
 // Needs the secret GITHUB_TOKEN: a fine-grained token with "Actions: read and write" on this repository.
 
+import { fillShell, isPagePath, pageFor } from './pages.js';
+
 const REPO = 'Hesselaar23/rift-report';
 const WORKFLOW = 'update.yml';
 
@@ -12,8 +14,23 @@ export function liveNow(live, now) {
   return (live?.windows ?? []).filter((w) => Date.parse(w.from) <= now && now <= Date.parse(w.to));
 }
 
-export const HOST = 'riftreport.hesselaar.dev';
+const HOST = 'riftreport.hesselaar.dev';
 const OLD_HOSTS = new Set(['riftbound.hesselaar.dev']);
+
+/** One of the app's pages: index.html with this page's title, description and summary. */
+async function page(url, env) {
+  const asset = (path) => env.ASSETS.fetch(new Request(new URL(path, url)));
+  const getJSON = async (path) => {
+    const res = await asset(path);
+    return res.ok ? res.json() : null;
+  };
+  const [shellRes, p] = await Promise.all([asset('/'), pageFor(url.pathname, getJSON)]);
+  const shell = await shellRes.text();
+  return new Response(p.meta ? fillShell(shell, p.meta, p.body) : shell, {
+    status: p.status,
+    headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=0, must-revalidate' },
+  });
+}
 
 export default {
   // every request is a static file; anything else gets the static 404 as before.
@@ -24,6 +41,7 @@ export default {
       url.hostname = HOST;
       return Response.redirect(url.toString(), 301);
     }
+    if ((request.method === 'GET' || request.method === 'HEAD') && isPagePath(url.pathname)) return page(url, env);
     return env.ASSETS.fetch(request);
   },
 

@@ -188,9 +188,12 @@ npm install --prefix web && npm run dev --prefix web   # app with hot reload →
 ```
 pipeline/           updater, scraper and pure helpers (parse, official, identity, registry, site) + tests
 data/               committed caches and owner-edited registry/aliases/prefixes
-web/                React + Vite + Tailwind + shadcn/ui app (hash routes: #/ home, #/events, #/event/<slug>, #/players, #/player/<slug>)
+web/                React + Vite + Tailwind + shadcn/ui app (pages: /, /events, /event/<slug>, /players, /player/<slug>,
+                    /event/<slug>/player/<slug>; old #/ links still work). The build also writes data/seo/
+                    (per-page summaries) and sitemap.xml (web/scripts/seo.mjs)
 worker/             the 5-minute timer that starts the update while an event is going on
-wrangler.jsonc      Cloudflare Worker serving web/dist as static assets on riftreport.hesselaar.dev, plus the timer
+wrangler.jsonc      Cloudflare Worker serving web/dist on riftreport.hesselaar.dev: each page gets its own title,
+                    description and summary (worker/pages.js); plus the timer
 ```
 
 ## Deploying by hand

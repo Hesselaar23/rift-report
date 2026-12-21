@@ -19,7 +19,7 @@ const cache = new Map<string, Promise<EventDetail>>();
 export function loadEvent(slug: string): Promise<EventDetail> {
   let p = cache.get(slug);
   if (!p) {
-    p = fetchJSON<EventDetail>(`./data/events/${slug}.json`);
+    p = fetchJSON<EventDetail>(`/data/events/${slug}.json`);
     p.catch(() => cache.delete(slug));
     cache.set(slug, p);
   }
@@ -28,7 +28,7 @@ export function loadEvent(slug: string): Promise<EventDetail> {
 
 /** The event's file again, past the browser cache: the update rewrites it during the event. */
 export function reloadEvent(slug: string): Promise<EventDetail> {
-  const p = fetchJSON<EventDetail>(`./data/events/${slug}.json`, { cache: "no-cache" });
+  const p = fetchJSON<EventDetail>(`/data/events/${slug}.json`, { cache: "no-cache" });
   p.then(() => cache.set(slug, p), () => {});
   return p;
 }
@@ -83,7 +83,7 @@ let players: Promise<PlayerSummary[]> | null = null;
 /** Every player with a result (thousands): public/data/players.json, too large to bundle. */
 export function loadPlayers(): Promise<PlayerSummary[]> {
   if (!players) {
-    players = fetchJSON<PlayerSummary[]>("./data/players.json");
+    players = fetchJSON<PlayerSummary[]>("/data/players.json");
     players.catch(() => { players = null; });
   }
   return players;
@@ -107,7 +107,7 @@ let cards: Promise<CardData> | null = null;
 /** Card details (text, errata, domains, price), fetched the first time someone opens a card. */
 export function loadCards(): Promise<CardData> {
   if (!cards) {
-    cards = fetchJSON<CardData>("./data/cards.json");
+    cards = fetchJSON<CardData>("/data/cards.json");
     cards.catch(() => { cards = null; });
   }
   return cards;

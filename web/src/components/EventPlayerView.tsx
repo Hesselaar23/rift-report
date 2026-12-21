@@ -1,10 +1,11 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import type { Deck, EventSummary, Standing } from "@/types";
 import { useEventDetail } from "@/lib/data";
 import { EventContext } from "@/lib/eventContext";
 import { baseLegend, fmtDate, topCutRoundName } from "@/lib/format";
 import { fmtRec, gameScore, pct, playerStats } from "@/lib/playerStats";
 import { href } from "@/lib/route";
+import { eventPlayerTitle, eventTitle } from "@/lib/pageMeta";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -32,6 +33,7 @@ export function EventPlayerView({ event: summary, playerSlug }: { event: EventSu
     [row, detail],
   );
   const name = row?.player ?? deck?.player ?? null;
+  useEffect(() => { document.title = name ? eventPlayerTitle(name, e.name) : eventTitle(e.name); }, [name, e.name]);
   const openDeck = (id: string) => {
     const d = detail?.decks.find((x) => x.id === id);
     if (d) { setOppDeck(d); setOppOpen(true); }

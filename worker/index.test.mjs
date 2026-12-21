@@ -39,6 +39,6 @@ test('the old address redirects to the same page at the new one', async () => {
   const res = await worker.fetch(new Request('https://riftbound.hesselaar.dev/events/houston-rq?x=1#top'), env);
   assert.equal(res.status, 301);
   assert.equal(res.headers.get('location'), 'https://riftreport.hesselaar.dev/events/houston-rq?x=1#top');
-  const same = await worker.fetch(new Request('https://riftreport.hesselaar.dev/'), env);
+  const same = await worker.fetch(new Request('https://riftreport.hesselaar.dev/og.png'), env);
   assert.equal(await same.text(), 'site');
 });

@@ -1,5 +1,6 @@
-// Hash routes (no imports, so Node's type stripping can run the tests directly).
-// Hash routing needs no server-side fallback, which suits a static Cloudflare deploy.
+// Routes are plain paths (/event/houston-rq), so search engines see every page. Old links used
+// hashes (#/event/houston-rq); routeFromLocation still reads those (main.tsx rewrites them).
+// No imports, so Node's type stripping can run the tests directly, and the Worker shares the shapes.
 export type Route =
   | { name: "home" }
   | { name: "event"; slug: string }
@@ -12,10 +13,11 @@ export type Route =
 
 const SLUG = /^[a-z0-9][a-z0-9-]*$/;
 
-export function parseRoute(hash: string): Route {
-  const path = hash.replace(/^#/, "").replace(/^\/+/, "");
-  if (path === "") return { name: "home" };
-  const parts = path.split("/");
+/** A path ("/event/x", "event/x/") or an old hash ("#/event/x") to its route. */
+export function parseRoute(path: string): Route {
+  const p = path.replace(/^#/, "").replace(/^\/+/, "").replace(/\/+$/, "");
+  if (p === "") return { name: "home" };
+  const parts = p.split("/");
   if (parts.length === 1 && parts[0] === "players") return { name: "players" };
   if (parts.length === 1 && parts[0] === "events") return { name: "events" };
   if (parts.length === 2 && SLUG.test(parts[1])) {
@@ -28,14 +30,21 @@ export function parseRoute(hash: string): Route {
   return { name: "notFound" };
 }
 
+/** An old hash link (#/event/x) as its path, or null for any other hash. */
+export const pathFromOldHash = (hash: string): string | null => (/^#\//.test(hash) ? hash.slice(1) : null);
+
 export function href(r: Route): string {
   switch (r.name) {
-    case "home": return "#/";
-    case "event": return `#/event/${r.slug}`;
-    case "players": return "#/players";
-    case "events": return "#/events";
-    case "player": return `#/player/${r.slug}`;
-    case "eventPlayer": return `#/event/${r.slug}/player/${r.player}`;
-    case "notFound": return "#/404";
+    case "home": return "/";
+    case "event": return `/event/${r.slug}`;
+    case "players": return "/players";
+    case "events": return "/events";
+    case "player": return `/player/${r.slug}`;
+    case "eventPlayer": return `/event/${r.slug}/player/${r.player}`;
+    case "notFound": return "/404";
   }
 }
+
+/** Should a click on a link with this href stay in the app (instead of loading a new page)? */
+export const isAppLink = (h: string | null): h is string =>
+  !!h && h.startsWith("/") && !h.startsWith("//") && !h.startsWith("/data/") && !/\.\w+$/.test(h);
