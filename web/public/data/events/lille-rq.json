@@ -557,11 +557,11 @@
    "placement": "Champion",
    "tier": "t1",
    "price": {
-    "usd": 78.07,
-    "sideboardUsd": 3.48,
+    "usd": 76.98,
+    "sideboardUsd": 3.57,
     "missing": 0,
     "missingSideboard": 0,
-    "asOf": "2026-12-20T20:05:43+0000"
+    "asOf": "2026-12-21T20:06:23+0000"
    },
    "counts": {
     "main": 39,
@@ -781,11 +781,11 @@
    "placement": "Finalist",
    "tier": "t2",
    "price": {
-    "usd": 32.4,
-    "sideboardUsd": 3.51,
+    "usd": 31.84,
+    "sideboardUsd": 3.47,
     "missing": 0,
     "missingSideboard": 0,
-    "asOf": "2026-12-20T20:05:43+0000"
+    "asOf": "2026-12-21T20:06:23+0000"
    },
    "counts": {
     "main": 39,
@@ -998,11 +998,11 @@
    "placement": "Top 4",
    "tier": "t4",
    "price": {
-    "usd": 215.34,
-    "sideboardUsd": 15.64,
+    "usd": 214.22,
+    "sideboardUsd": 14.78,
     "missing": 0,
     "missingSideboard": 0,
-    "asOf": "2026-12-20T20:05:43+0000"
+    "asOf": "2026-12-21T20:06:23+0000"
    },
    "counts": {
     "main": 39,
@@ -1215,11 +1215,11 @@
    "placement": "Top 4",
    "tier": "t4",
    "price": {
-    "usd": 195.58,
-    "sideboardUsd": 5.09,
+    "usd": 195.21,
+    "sideboardUsd": 4.84,
     "missing": 0,
     "missingSideboard": 0,
-    "asOf": "2026-12-20T20:05:43+0000"
+    "asOf": "2026-12-21T20:06:23+0000"
    },
    "counts": {
     "main": 39,
@@ -1439,11 +1439,11 @@
    "placement": "Top 8",
    "tier": "t8",
    "price": {
-    "usd": 90.52,
-    "sideboardUsd": 5.53,
+    "usd": 87.63,
+    "sideboardUsd": 5.68,
     "missing": 0,
     "missingSideboard": 0,
-    "asOf": "2026-12-20T20:05:43+0000"
+    "asOf": "2026-12-21T20:06:23+0000"
    },
    "counts": {
     "main": 39,
@@ -1657,11 +1657,11 @@
    "placement": "Top 8",
    "tier": "t8",
    "price": {
-    "usd": 90.28,
+    "usd": 87.03,
     "sideboardUsd": 3.17,
     "missing": 0,
     "missingSideboard": 0,
-    "asOf": "2026-12-20T20:05:43+0000"
+    "asOf": "2026-12-21T20:06:23+0000"
    },
    "counts": {
     "main": 39,
@@ -1881,11 +1881,11 @@
    "placement": "Top 8",
    "tier": "t8",
    "price": {
-    "usd": 147.52,
-    "sideboardUsd": 4.44,
+    "usd": 141.06,
+    "sideboardUsd": 4.68,
     "missing": 0,
     "missingSideboard": 0,
-    "asOf": "2026-12-20T20:05:43+0000"
+    "asOf": "2026-12-21T20:06:23+0000"
    },
    "counts": {
     "main": 39,
@@ -2095,11 +2095,11 @@
    "placement": "Top 8",
    "tier": "t8",
    "price": {
-    "usd": 90.55,
-    "sideboardUsd": 6.24,
+    "usd": 86.56,
+    "sideboardUsd": 6.2,
     "missing": 0,
     "missingSideboard": 0,
-    "asOf": "2026-12-20T20:05:43+0000"
+    "asOf": "2026-12-21T20:06:23+0000"
    },
    "counts": {
     "main": 39,
@@ -2324,11 +2324,11 @@
    "placement": "Top 16",
    "tier": "t16",
    "price": {
-    "usd": 32.22,
-    "sideboardUsd": 6.58,
+    "usd": 33.2,
+    "sideboardUsd": 6.13,
     "missing": 0,
     "missingSideboard": 0,
-    "asOf": "2026-12-20T20:05:43+0000"
+    "asOf": "2026-12-21T20:06:23+0000"
    },
    "counts": {
     "main": 39,
@@ -2540,11 +2540,11 @@
    "placement": "Best of",
    "tier": "bo",
    "price": {
-    "usd": 83.65,
-    "sideboardUsd": 31.16,
+    "usd": 80.07,
+    "sideboardUsd": 29.63,
     "missing": 0,
     "missingSideboard": 0,
-    "asOf": "2026-12-20T20:05:43+0000"
+    "asOf": "2026-12-21T20:06:23+0000"
    },
    "counts": {
     "main": 39,
@@ -2781,11 +2781,11 @@
    "placement": "Best of",
    "tier": "bo",
    "price": {
-    "usd": 282.61,
-    "sideboardUsd": 21.02,
+    "usd": 278.19,
+    "sideboardUsd": 20.39,
     "missing": 0,
     "missingSideboard": 0,
-    "asOf": "2026-12-20T20:05:43+0000"
+    "asOf": "2026-12-21T20:06:23+0000"
    },
    "counts": {
     "main": 39,
@@ -3003,11 +3003,11 @@
    "placement": "Best of",
    "tier": "bo",
    "price": {
-    "usd": 71.82,
-    "sideboardUsd": 7.41,
+    "usd": 70.84,
+    "sideboardUsd": 6.97,
     "missing": 0,
     "missingSideboard": 0,
-    "asOf": "2026-12-20T20:05:43+0000"
+    "asOf": "2026-12-21T20:06:23+0000"
    },
    "counts": {
     "main": 39,
@@ -3201,11 +3201,11 @@
    "placement": "Best of",
    "tier": "bo",
    "price": {
-    "usd": 30.02,
-    "sideboardUsd": 13.72,
+    "usd": 29.84,
+    "sideboardUsd": 12.63,
     "missing": 0,
     "missingSideboard": 0,
-    "asOf": "2026-12-20T20:05:43+0000"
+    "asOf": "2026-12-21T20:06:23+0000"
    },
    "counts": {
     "main": 39,
@@ -3419,11 +3419,11 @@
    "placement": "Best of",
    "tier": "bo",
    "price": {
-    "usd": 30.49,
-    "sideboardUsd": 35.75,
+    "usd": 30.82,
+    "sideboardUsd": 34.79,
     "missing": 0,
     "missingSideboard": 0,
-    "asOf": "2026-12-20T20:05:43+0000"
+    "asOf": "2026-12-21T20:06:23+0000"
    },
    "counts": {
     "main": 39,
@@ -3618,11 +3618,11 @@
    "placement": "Best of",
    "tier": "bo",
    "price": {
-    "usd": 47.95,
-    "sideboardUsd": 13.12,
+    "usd": 44.33,
+    "sideboardUsd": 11.52,
     "missing": 0,
     "missingSideboard": 0,
-    "asOf": "2026-12-20T20:05:43+0000"
+    "asOf": "2026-12-21T20:06:23+0000"
    },
    "counts": {
     "main": 39,
@@ -3814,11 +3814,11 @@
    "placement": "Best of",
    "tier": "bo",
    "price": {
-    "usd": 88.77,
-    "sideboardUsd": 18.13,
+    "usd": 88.02,
+    "sideboardUsd": 17.76,
     "missing": 0,
     "missingSideboard": 0,
-    "asOf": "2026-12-20T20:05:43+0000"
+    "asOf": "2026-12-21T20:06:23+0000"
    },
    "counts": {
     "main": 39,
@@ -4018,11 +4018,11 @@
    "placement": "Best of",
    "tier": "bo",
    "price": {
-    "usd": 82.47,
-    "sideboardUsd": 8.89,
+    "usd": 78.53,
+    "sideboardUsd": 8.56,
     "missing": 0,
     "missingSideboard": 0,
-    "asOf": "2026-12-20T20:05:43+0000"
+    "asOf": "2026-12-21T20:06:23+0000"
    },
    "counts": {
     "main": 39,
@@ -4227,11 +4227,11 @@
    "placement": "Best of",
    "tier": "bo",
    "price": {
-    "usd": 170.54,
-    "sideboardUsd": 12.36,
+    "usd": 170.17,
+    "sideboardUsd": 11.6,
     "missing": 0,
     "missingSideboard": 0,
-    "asOf": "2026-12-20T20:05:43+0000"
+    "asOf": "2026-12-21T20:06:23+0000"
    },
    "counts": {
     "main": 39,
@@ -4451,11 +4451,11 @@
    "placement": "Best of",
    "tier": "bo",
    "price": {
-    "usd": 120.65,
-    "sideboardUsd": 2.94,
+    "usd": 117.65,
+    "sideboardUsd": 2.71,
     "missing": 0,
     "missingSideboard": 0,
-    "asOf": "2026-12-20T20:05:43+0000"
+    "asOf": "2026-12-21T20:06:23+0000"
    },
    "counts": {
     "main": 39,
@@ -4685,11 +4685,11 @@
    "placement": "Best of",
    "tier": "bo",
    "price": {
-    "usd": 68.29,
-    "sideboardUsd": 6,
+    "usd": 66.88,
+    "sideboardUsd": 5.7,
     "missing": 0,
     "missingSideboard": 0,
-    "asOf": "2026-12-20T20:05:43+0000"
+    "asOf": "2026-12-21T20:06:23+0000"
    },
    "counts": {
     "main": 39,
@@ -4897,11 +4897,11 @@
    "placement": "Best of",
    "tier": "bo",
    "price": {
-    "usd": 55.75,
-    "sideboardUsd": 3.01,
+    "usd": 53.13,
+    "sideboardUsd": 3.03,
     "missing": 0,
     "missingSideboard": 0,
-    "asOf": "2026-12-20T20:05:43+0000"
+    "asOf": "2026-12-21T20:06:23+0000"
    },
    "counts": {
     "main": 39,
@@ -5095,11 +5095,11 @@
    "placement": "Best of",
    "tier": "bo",
    "price": {
-    "usd": 24.29,
-    "sideboardUsd": 5.75,
+    "usd": 22.95,
+    "sideboardUsd": 5.43,
     "missing": 0,
     "missingSideboard": 0,
-    "asOf": "2026-12-20T20:05:43+0000"
+    "asOf": "2026-12-21T20:06:23+0000"
    },
    "counts": {
     "main": 39,
@@ -5304,11 +5304,11 @@
    "placement": "Best of",
    "tier": "bo",
    "price": {
-    "usd": 168.02,
-    "sideboardUsd": 10.54,
+    "usd": 167.67,
+    "sideboardUsd": 9.68,
     "missing": 0,
     "missingSideboard": 0,
-    "asOf": "2026-12-20T20:05:43+0000"
+    "asOf": "2026-12-21T20:06:23+0000"
    },
    "counts": {
     "main": 39,
@@ -5489,11 +5489,11 @@
    "placement": "Best of",
    "tier": "bo",
    "price": {
-    "usd": 30.88,
-    "sideboardUsd": 14.41,
+    "usd": 31.11,
+    "sideboardUsd": 13.62,
     "missing": 0,
     "missingSideboard": 0,
-    "asOf": "2026-12-20T20:05:43+0000"
+    "asOf": "2026-12-21T20:06:23+0000"
    },
    "counts": {
     "main": 39,
@@ -5706,11 +5706,11 @@
    "placement": "Best of",
    "tier": "bo",
    "price": {
-    "usd": 63.88,
-    "sideboardUsd": 3.84,
+    "usd": 61.8,
+    "sideboardUsd": 3.74,
     "missing": 0,
     "missingSideboard": 0,
-    "asOf": "2026-12-20T20:05:43+0000"
+    "asOf": "2026-12-21T20:06:23+0000"
    },
    "counts": {
     "main": 39,
@@ -5939,11 +5939,11 @@
    "placement": "Best of",
    "tier": "bo",
    "price": {
-    "usd": 84.29,
-    "sideboardUsd": 8.18,
+    "usd": 80.67,
+    "sideboardUsd": 7.5,
     "missing": 0,
     "missingSideboard": 0,
-    "asOf": "2026-12-20T20:05:43+0000"
+    "asOf": "2026-12-21T20:06:23+0000"
    },
    "counts": {
     "main": 39,
@@ -6196,11 +6196,11 @@
    "placement": "Best of",
    "tier": "bo",
    "price": {
-    "usd": 59.24,
-    "sideboardUsd": 5.99,
+    "usd": 57.83,
+    "sideboardUsd": 5.45,
     "missing": 0,
     "missingSideboard": 0,
-    "asOf": "2026-12-20T20:05:43+0000"
+    "asOf": "2026-12-21T20:06:23+0000"
    },
    "counts": {
     "main": 39,
@@ -6415,11 +6415,11 @@
    "placement": "Best of",
    "tier": "bo",
    "price": {
-    "usd": 66.61,
-    "sideboardUsd": 76.47,
+    "usd": 63.97,
+    "sideboardUsd": 75.29,
     "missing": 0,
     "missingSideboard": 0,
-    "asOf": "2026-12-20T20:05:43+0000"
+    "asOf": "2026-12-21T20:06:23+0000"
    },
    "counts": {
     "main": 39,
@@ -6642,11 +6642,11 @@
    "placement": "Best of",
    "tier": "bo",
    "price": {
-    "usd": 115.97,
-    "sideboardUsd": 10.54,
+    "usd": 112.82,
+    "sideboardUsd": 10.4,
     "missing": 0,
     "missingSideboard": 0,
-    "asOf": "2026-12-20T20:05:43+0000"
+    "asOf": "2026-12-21T20:06:23+0000"
    },
    "counts": {
     "main": 39,
@@ -6833,11 +6833,11 @@
    "placement": "Best of",
    "tier": "bo",
    "price": {
-    "usd": 122.11,
-    "sideboardUsd": 10.9,
+    "usd": 120.09,
+    "sideboardUsd": 10.59,
     "missing": 0,
     "missingSideboard": 0,
-    "asOf": "2026-12-20T20:05:43+0000"
+    "asOf": "2026-12-21T20:06:23+0000"
    },
    "counts": {
     "main": 39,
@@ -7054,11 +7054,11 @@
    "placement": "Best of",
    "tier": "bo",
    "price": {
-    "usd": 208.31,
-    "sideboardUsd": 2.14,
+    "usd": 203.66,
+    "sideboardUsd": 2.1,
     "missing": 0,
     "missingSideboard": 0,
-    "asOf": "2026-12-20T20:05:43+0000"
+    "asOf": "2026-12-21T20:06:23+0000"
    },
    "counts": {
     "main": 39,
