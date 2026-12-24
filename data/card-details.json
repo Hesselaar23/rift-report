@@ -6714,29 +6714,6 @@
     "chaos"
    ]
   },
-  "3d425589c74dbff818fa09db134fdd8bb7136420-744x1039.png": {
-   "name": "Jax",
-   "subtitle": "Unmatched",
-   "type": "unit",
-   "code": "SFD-054/221",
-   "tags": [
-    "Jax",
-    "Icathia"
-   ],
-   "typeLabel": "Unit",
-   "typeIcon": "cb0caf49361546ece0c25d65b7fbf57c0eee57f0-64x64.png",
-   "superType": "Champion",
-   "set": "Spiritforged",
-   "energy": 5,
-   "power": 1,
-   "might": 5,
-   "text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\nEach Equipment in your hand has [Quick-Draw]. (It gains [Reaction]. When you play it, attach it to a unit you control.)",
-   "artist": "Envar Studio",
-   "rarity": "rare",
-   "domains": [
-    "calm"
-   ]
-  },
   "3d942c02ad4e96a36dba14d663c5105bb6614500-744x1039.png": {
    "name": "Kai'Sa",
    "subtitle": "Survivor",
