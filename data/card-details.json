@@ -3357,29 +3357,6 @@
     "body"
    ]
   },
-  "1d2eae793e415c5f53d7b11c335b5f0ed08c2086-744x1039.png": {
-   "name": "Jax",
-   "subtitle": "Unmatched",
-   "type": "unit",
-   "code": "SFD-054a/221",
-   "tags": [
-    "Jax",
-    "Icathia"
-   ],
-   "typeLabel": "Unit",
-   "typeIcon": "cb0caf49361546ece0c25d65b7fbf57c0eee57f0-64x64.png",
-   "superType": "Champion",
-   "set": "Spiritforged",
-   "energy": 5,
-   "power": 1,
-   "might": 5,
-   "text": "[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)\nEach Equipment in your hand has [Quick-Draw]. (It gains [Reaction]. When you play it, attach it to a unit you control.)",
-   "artist": "League Splash Team",
-   "rarity": "showcase",
-   "domains": [
-    "calm"
-   ]
-  },
   "1d55c475f395c2b1bac63844208687bb9b3232b2-744x1039.png": {
    "name": "Kennen",
    "subtitle": "Keeper of Balance",
@@ -17337,6 +17314,29 @@
    "domains": [
     "calm",
     "order"
+   ]
+  },
+  "a5796125bdb0af8ceb60cd0c5c273c6417e0f7da-744x1039.png": {
+   "name": "Jax",
+   "subtitle": "Unrelenting",
+   "type": "unit",
+   "code": "SFD-119a/221",
+   "tags": [
+    "Jax",
+    "Icathia"
+   ],
+   "typeLabel": "Unit",
+   "typeIcon": "cb0caf49361546ece0c25d65b7fbf57c0eee57f0-64x64.png",
+   "superType": "Champion",
+   "set": "Spiritforged",
+   "energy": 4,
+   "power": 1,
+   "might": 3,
+   "text": "[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for :rb_rune_rainbow: less, even if it's already attached.)\nWhen you attach an Equipment to me, you may pay :rb_energy_1: to draw 1.",
+   "artist": "League Splash Team",
+   "rarity": "showcase",
+   "domains": [
+    "body"
    ]
   },
   "a58871b08a51efb8ce33f399fe4d168fd25b596a-744x1039.png": {
